@@ -1,145 +1,210 @@
 # Chapter 9, Laws of 1999: 56th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE HOUSE BILL 1963
+HOUSE BILL 2295
 Chapter 9, Laws of 1999
 56th Legislature
-1999 Regular Session
-FLOOD PLAIN MANAGEMENT
-EFFECTIVE DATE: 4/15/99
-Passed by the House March 17, 1999
-Yeas 98 Nays 0
+1999 1st Special Session
+PACKING AGRICULTURAL PRODUCTS--MANUFACTURING ACTIVITY
+EFFECTIVE DATE: 6/7/99
+Passed by the House May 18, 1999
+Yeas 97 Nays 0
 CLYDE BALLARD
-Speaker of the House of Representatives
+Speaker of the House of
+Representatives
 FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate April 7, 1999
-Yeas 47 Nays 0
+Speaker of the House of
+Representatives
+Passed by the Senate May 19, 1999
+Yeas 42 Nays 2
 CERTIFICATE
 We, Dean R. Foster and Timothy A.
 Martin, Co-Chief Clerks of the House
 of Representatives of the State of
-Washington, do hereby certify that the
-attached isENGROSSED SUBSTITUTE HOUSE
-BILL 1963 as passed by the House of
-Representatives and the Senate on the
-dates hereon set forth.
+Washington, do hereby certify that
+the attached is HOUSE BILL 2295 as
+passed by the House of
+Representatives and the Senate on
+the dates hereon set forth.
 DEAN R. FOSTER
 Chief Clerk
 TIMOTHY A. MARTIN
 Chief Clerk
-BRAD OWEN
+R. LORRAINE WOJAHN
 President of the Senate
-Approved April 15, 1999 FILED
-April 15, 1999 - 3:41 p.m.
+Approved June 7, 1999 FILED
+June 7, 1999 - 1:46 p.m.
 GARY LOCKE
 Governor of the State of Washington
 Secretary of State
 State of Washington
 
 _______________________________________________
-ENGROSSED SUBSTITUTE HOUSE BILL 1963
+HOUSE BILL 2295
 _______________________________________________
-Passed Legislature - 1999 Regular Session
-State of Washington 56th Legislature 1999 Regular Session
-By House Committee on Local Government (originally sponsored by
-Representatives Koster, Dunshee, O’Brien, Anderson, G. Chandler, Sump,
-Dunn, B. Chandler and Mulliken)
-Read first time 03/02/1999.
-AN ACT Relating to flood plain management; amending RCW 86.16.041;1
-and declaring an emergency.2
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
-Sec. 1. RCW 86.16.041 and 1989 c 64 s 4 are each amended to read4
-as follows:5
-(1) Beginning July 26, 1987, every county and incorporated city and6
-town shall submit to the department of ecology any new flood plain7
-management ordinance or amendment to any existing flood plain8
-management ordinance. Such ordinance or amendment shall take effect9
-thirty days from filing with the department unless the department10
-disapproves such ordinance or amendment within that time period.11
-(2) The department may disapprove any ordinance or amendment12
-submitted to it under subsection (1) of this section if it finds that13
-an ordinance or amendment does not comply with any of the following:14
-(a) Restriction of land uses within designated floodways including15
-the prohibition of construction or reconstruction, repair, or16
-replacement of residential structures, except for: (i) Repairs,17
-reconstruction, or improvements to a structure which do not increase18
-the ground floor area; and (ii) repairs, reconstruction, or19
-p. 1 ESHB 1963.SL
+Passed Legislature - 1999 1st Special Session
+State of Washington 56 th Legislature 1999 1 st Special Session
+By Representatives B. Chandler, Clements, G. Chandler, Sump and
+McMorris
+Prefiled May 14, 1999. Read first time May 17, 1999.
+AN ACT Relating to stating the intent of the legislature that the1
+activities of growing or packing agricultural products is not a2
+manufacturing activity; amending RCW 82.04.120, 82.60.020, and3
+82.62.010; creating a new section; and declaring an emergency.4
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
+Sec. 1. RCW 82.04.120 and 1999 c 211 s 2 are each amended to read6
+as follows:7
+"To manufacture" embraces all activities of a commercial or8
+industrial nature wherein labor or skill is applied, by hand or9
+machinery, to materials so that as a result thereof a new, different or10
+useful substance or article of tangible personal property is produced11
+for sale or commercial or industrial use, and shall include: (1) The12
+production or fabrication of special made or custom made articles; (2)13
+the production or fabrication of dental appliances, devices,14
+restorations, substitutes, or other dental laboratory products by a15
+dental laboratory or dental technician; (3) cutting, delimbing, and16
+measuring of felled, cut, or taken trees; and (4) crushing and/or17
+blending of rock, sand, stone, gravel, or ore.18
+p. 1 HB 2295.SL
 
-improvements to a structure the cost of which does not exceed fifty1
-percent of the market value of the structure either, (A) before the2
-repair, reconstruction, or repair is started, or (B) if the structure3
-has been damaged, and is being restored, before the damage occurred.4
-Work done on structures to comply with existing health, sanitary, or5
-safety codes or to structures identified as historic places shall not6
-be included in the fifty percent determination. However, the floodway7
-prohibition in this subsection does not apply to existing farmhouses in8
-designated floodways that meet the provisions of subsection (3) of this9
-section;10
-(b) The minimum requirements of the national flood insurance11
-program; and12
-(c) The minimum state requirements adopted pursuant to RCW13
-86.16.031(8) that are applicable to the particular county, city, or14
-town.15
-(3) Repairs, reconstruction, replacement, or improvements to16
-existing farmhouse structures located in designated floodways and which17
-are located on lands designated as agricultural lands of long-term18
-commercial significance under RCW 36.70A.170 shall be permitted subject19
-to the following:20
-(a) The new farmhouse is a replacement for an existing farmhouse on21
-the same farm site;22
-(b) There is no potential building site for a replacement farmhouse23
-on the same farm outside the designated floodway;24
-(c) Repairs, reconstruction, or improvements to a farmhouse shall25
-not increase the total square footage of encroachment of the existing26
-farmhouse;27
-(d) A replacement farmhouse shall not exceed the total square28
-footage of encroachment of the structure it is replacing;29
-(e) A farmhouse being replaced shall be removed, in its entirety,30
-including foundation, from the floodway within ninety days after31
-occupancy of a new farmhouse;32
-(f) For substantial improvements, and replacement farmhouses, the33
-elevation of the lowest floor of the improvement and farmhouse34
-respectively, including basement, is one foot higher than the base35
-flood elevation;36
-(g) New and replacement water supply systems are designed to37
-eliminate or minimize infiltration of flood waters into the system;38
-ESHB 1963.SL p. 2
+"To manufacture" shall not include: Conditioning of seed for use1
+in planting; cubing hay or alfalfa; activities which consist of2
+cutting, grading, or ice glazing seafood which has been cooked, frozen,3
+or canned outside this state; ((or)) the growing, harvesting, or4
+((production)) producing of agricultural products; or packing of5
+agricultural products, including sorting, washing, rinsing, grading,6
+waxing, treating with fungicide, packaging, chilling, or placing in7
+controlled atmospheric storage.8
+Sec. 2. RCW 82.60.020 and 1999 c 164 s 301 are each amended to9
+read as follows:10
+Unless the context clearly requires otherwise, the definitions in11
+this section apply throughout this chapter.12
+(1) "Applicant" means a person applying for a tax deferral under13
+this chapter.14
+(2) "Department" means the department of revenue.15
+(3) "Eligible area" means a county with fewer than one hundred16
+persons per square mile as determined annually by the office of17
+financial management and published by the department of revenue18
+effective for the period July 1st through June 30th.19
+(4)(a) "Eligible investment project" means an investment project in20
+an eligible area as defined in subsection (3) of this section.21
+(b) The lessor/owner of a qualified building is not eligible for a22
+deferral unless the underlying ownership of the buildings, machinery,23
+and equipment vests exclusively in the same person, or unless the24
+lessor by written contract agrees to pass the economic benefit of the25
+deferral to the lessee in the form of reduced rent payments.26
+(c) "Eligible investment project" does not include any portion of27
+an investment project undertaken by a light and power business as28
+defined in RCW 82.16.010(5), other than that portion of a cogeneration29
+project that is used to generate power for consumption within the30
+manufacturing site of which the cogeneration project is an integral31
+part, or investment projects which have already received deferrals32
+under this chapter.33
+(5) "Investment project" means an investment in qualified buildings34
+or qualified machinery and equipment, including labor and services35
+rendered in the planning, installation, and construction of the36
+project.37
+HB 2295.SL p. 2
 
-(h) New and replacement sanitary sewerage systems are designed and1
-located to eliminate or minimize infiltration of flood water into the2
-system and discharge from the system into the flood waters; and3
-(i) All other utilities and connections to public utilities are4
-designed, constructed, and located to eliminate or minimize flood5
-damage.6
-(4) Replacement home siting other than farmhouses must evaluate7
-flood depth, flood velocity, and flood-related erosion, in order to8
-identify a building site that offers the least risk of harm to life and9
-property.10
-(5) For all other residential structures located in a designated11
-floodway and damaged by flooding or flood-related erosion, the12
-department is authorized to assess the risk of harm to life and13
-property posed by the specific conditions of the floodway, and, based14
-upon scientific analysis of depth, velocity, and flood-related erosion,15
-may exercise best professional judgment in recommending to the16
-permitting authority, repair, replacement, or relocation of such17
-damaged structures. The effect of the department’s recommendation to18
-allow repair or replacement of a flood-damaged residence within the19
-designated floodway is a waiver of the floodway prohibition.20
-(6) The department shall develop a rule or rule amendment guiding21
-the assessment procedures and criteria described in subsections (3),22
-(4), and (5) of this section no later than December 31, 1999.23
-(7) For the purposes of this section, "farmhouse" means a single-24
-family dwelling locating on a farm site where resulting agricultural25
-products are not produced for the primary consumption or use by the26
-occupants and the farm owner.27
-NEW SECTION. Sec. 2. This act is necessary for the immediate28
-preservation of the public peace, health, or safety, or support of the29
-state government and its existing public institutions, and takes effect30
-immediately.31
-Passed the House March 17, 1999.
-Passed the Senate April 7, 1999.
-Approved by the Governor April 15, 1999.
-Filed in Office of Secretary of State April 15, 1999.
-p. 3 ESHB 1963.SL
+(6) "Manufacturing" means ((all activities of a commercial or1
+industrial nature wherein labor or skill is applied, by hand or2
+machinery, to materials so that as a result thereof a new, different,3
+or useful substance or article of tangible personal property is4
+produced for sale or commercial or industrial use and shall include the5
+production or fabrication of specially made or custom made articles))6
+the same as defined in RCW 82.04.120 . "Manufacturing" also includes7
+computer programming, the production of computer software, and other8
+computer-related services, and the activities performed by research and9
+development laboratories and commercial testing laboratories.10
+(7) "Person" has the meaning given in RCW 82.04.030.11
+(8) "Qualified buildings" means construction of new structures, and12
+expansion or renovation of existing structures for the purpose of13
+increasing floor space or production capacity used for manufacturing14
+and research and development activities, including plant offices and15
+warehouses or other facilities for the storage of raw material or16
+finished goods if such facilities are an essential or an integral part17
+of a factory, mill, plant, or laboratory used for manufacturing or18
+research and development. If a building is used partly for19
+manufacturing or research and development and partly for other20
+purposes, the applicable tax deferral shall be determined by21
+apportionment of the costs of construction under rules adopted by the22
+department.23
+(9) "Qualified machinery and equipment" means all new industrial24
+and research fixtures, equipment, and support facilities that are an25
+integral and necessary part of a manufacturing or research and26
+development operation. "Qualified machinery and equipment" includes:27
+Computers; software; data processing equipment; laboratory equipment;28
+manufacturing components such as belts, pulleys, shafts, and moving29
+parts; molds, tools, and dies; operating structures; and all equipment30
+used to control or operate the machinery.31
+(10) "Recipient" means a person receiving a tax deferral under this32
+chapter.33
+(11) "Research and development" means the development, refinement,34
+testing, marketing, and commercialization of a product, service, or35
+process before commercial sales have begun. As used in this36
+subsection, "commercial sales" excludes sales of prototypes or sales37
+for market testing if the total gross receipts from such sales of the38
+product, service, or process do not exceed one million dollars.39
+p. 3 HB 2295.SL
+
+Sec. 3. RCW 82.62.010 and 1999 c 164 s 305 are each amended to1
+read as follows:2
+Unless the context clearly requires otherwise, the definitions in3
+this section apply throughout this chapter.4
+(1) "Applicant" means a person applying for a tax credit under this5
+chapter.6
+(2) "Department" means the department of revenue.7
+(3) "Eligible area" means an area as defined in RCW 82.60.020.8
+(4)(a) "Eligible business project" means manufacturing or research9
+and development activities which are conducted by an applicant in an10
+eligible area at a specific facility, provided the applicant’s average11
+full-time qualified employment positions at the specific facility will12
+be at least fifteen percent greater in the year for which the credit is13
+being sought than the applicant’s average full-time qualified14
+employment positions at the same facility in the immediately preceding15
+year.16
+(b) "Eligible business project" does not include any portion of a17
+business project undertaken by a light and power business as defined in18
+RCW 82.16.010(5) or that portion of a business project creating19
+qualified full-time employment positions outside an eligible area or20
+those recipients of a sales tax deferral under chapter 82.61 RCW.21
+(5) "Manufacturing" means ((all activities of a commercial or22
+industrial nature wherein labor or skill is applied, by hand or23
+machinery, to materials so that as a result thereof a new, different,24
+or useful substance or article of tangible personal property is25
+produced for sale or commercial or industrial use and shall include the26
+production or fabrication of specially made or custom made articles))27
+the same as defined in RCW 82.04.120 . "Manufacturing" also includes28
+computer programming, the production of computer software, and other29
+computer-related services, and the activities performed by research and30
+development laboratories and commercial testing laboratories.31
+(6) "Person" has the meaning given in RCW 82.04.030.32
+(7) "Qualified employment position" means a permanent full-time33
+employee employed in the eligible business project during the entire34
+tax year.35
+(8) "Tax year" means the calendar year in which taxes are due.36
+(9) "Recipient" means a person receiving tax credits under this37
+chapter.38
+HB 2295.SL p. 4
+
+(10) "Research and development" means the development, refinement,1
+testing, marketing, and commercialization of a product, service, or2
+process before commercial sales have begun. As used in this3
+subsection, "commercial sales" excludes sales of prototypes or sales4
+for market testing if the total gross receipts from such sales of the5
+product, service, or process do not exceed one million dollars.6
+NEW SECTION. Sec. 4. This act is intended to clarify that this is7
+the intent of the legislature both retroactively and prospectively.8
+NEW SECTION. Sec. 5. If any provision of this act or its9
+application to any person or circumstance is held invalid, the10
+remainder of the act or the application of the provision to other11
+persons or circumstances is not affected.12
+NEW SECTION. Sec. 6. This act is necessary for the immediate13
+preservation of the public peace, health, or safety, or support of the14
+state government and its existing public institutions, and takes effect15
+immediately.16
+Passed the House May 18, 1999.
+Passed the Senate May 19, 1999.
+Approved by the Governor June 7, 1999.
+Filed in Office of Secretary of State June 7, 1999.
+p. 5 HB 2295.SL
