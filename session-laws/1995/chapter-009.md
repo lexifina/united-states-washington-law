@@ -1,187 +1,126 @@
 # Chapter 9, Laws of 1995: 54th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE HOUSE BILL 1440
+HOUSE BILL 1188
 Chapter 9, Laws of 1995
 54th Legislature
-1995 2nd Special Session
-NONPROFIT BLOOD BANKS--TAX EXEMPTION
-EFFECTIVE DATE: 7/1/95
-Passed by the House May 24, 1995
-Yeas 93 Nays 0
+1995 Regular Session
+Loan-to-value ratios--Real estate-secured loans
+EFFECTIVE DATE: 7/23/95
+Passed by the House February 3, 1995
+Yeas 96 Nays 0
 CLYDE BALLARD
 Speaker of the
 House of Representatives
-Passed by the Senate May 25, 1995
-Yeas 35 Nays 13
+Passed by the Senate April 4, 1995
+Yeas 47 Nays 0
 CERTIFICATE
 I, Timothy A. Martin, Chief Clerk of
 the House of Representatives of the
 State of Washington, do hereby certify
-that the attached is ENGROSSED
-SUBSTITUTE HOUSE BILL 1440 as passed
-by the House of Representatives and
-the Senate on the dates hereon set
-forth.
+that the attached is HOUSE BILL 1188
+as passed by the House of
+Representatives and the Senate on the
+dates hereon set forth.
 JOEL PRITCHARD
 President of the Senate
 TIMOTHY A. MARTIN
 Chief Clerk
-Approved June 15, 1995 FILED
-June 15, 1995 - 4:16 p.m.
+Approved April 12, 1995 FILED
+April 12, 1995 - 11:08 a.m.
 MIKE LOWRY
 Governor of the State of Washington
 Secretary of State
 State of Washington
 
 _______________________________________________
-ENGROSSED SUBSTITUTE HOUSE BILL 1440
+HOUSE BILL 1188
 _______________________________________________
-Passed Legislature - 1995 2nd Special Session
+Passed Legislature - 1995 Regular Session
 State of Washington 54th Legislature 1995 Regular Session
-By House Committee on Finance (originally sponsored by Representatives
-Boldt, Dyer, Morris, Backlund, Van Luven, Dellwo, Carrell, B. Thomas,
-L. Thomas, Thompson, Costa, Sherstad, Chandler, Kremen, Cooke and
-Jacobsen)
-Read first time 03/06/95.
-AN ACT Relating to tax exemptions for nonprofit blood banks;1
-amending RCW 84.36.035 and 84.36.805; adding a new section to chapter2
-82.04 RCW; adding a new section to chapter 82.08 RCW; adding a new3
-section to chapter 82.12 RCW; creating a new section; providing an4
-effective date; and declaring an emergency.5
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:6
-Sec. 1. RCW 84.36.035 and 1971 ex.s. c 206 s 1 are each amended to7
-read as follows:8
-The following property shall be exempt from taxation:9
-All property, whether real or personal, belonging to or leased by10
-any nonprofit corporation or association and used exclusively in the11
-business of ((procuring, processing, storing, distributing, or using12
-whole blood, plasma, blood products, and blood derivatives)) a blood,13
-bone, or tissue bank as defined in section 3 of this act, or in the14
-administration of such business. If the real or personal property is15
-leased, the benefit of the exemption shall inure to the nonprofit16
-corporation or association.17
-p. 1 ESHB 1440.SL
+By Representatives L. Thomas, Dyer, Grant, Benton, Campbell, Costa,
+Pelesky, Huff and Mielke
+Read first time 01/17/95. Referred to Committee on Financial
+Institutions & Insurance.
+AN ACT Relating to loan-to-value ratios and examination periods;1
+and amending RCW 31.04.125 and 31.04.145.2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
+Sec. 1. RCW 31.04.125 and 1991 c 208 s 13 are each amended to read4
+as follows:5
+(1) No licensee may make a loan with a repayment period greater6
+than six years and fifteen days after the loan origination date except7
+for open-end loans or loans secured by real estate or personal property8
+used as a residence.9
+(2) No licensee may make a loan using any method of calculating10
+interest other than the simple interest method; except that the add-on11
+method of calculating interest may be used for a loan not secured by12
+real property or personal property used as a residence when the13
+repayment period does not exceed three years and fifteen days after the14
+loan origination date.15
+(3) ((No licensee may make a loan secured by real estate in an16
+amount in excess of ninety percent of the value of such real estate and17
+improvements, including all prior liens against the property.18
+p. 1 HB 1188.SL
 
-Sec. 2. RCW 84.36.805 and 1993 c 79 s 3 are each amended to read1
-as follows:2
-In order to be exempt pursuant to RCW 84.36.030, 84.36.550,3
-84.36.035, 84.36.037, 84.36.040, 84.36.041, 84.36.043, 84.36.045,4
-84.36.047, 84.36.050, 84.36.060, 84.36.350, and 84.36.480, the5
-nonprofit organizations, associations or corporations shall satisfy the6
-following conditions:7
-(1) The property is used exclusively for the actual operation of8
-the activity for which exemption is granted, unless otherwise provided,9
-and does not exceed an amount reasonably necessary for that purpose,10
-except:11
-(a) The loan or rental of the property does not subject the12
-property to tax if:13
-(i) The rents and donations received for the use of the portion of14
-the property are reasonable and do not exceed the maintenance and15
-operation expenses attributable to the portion of the property loaned16
-or rented; and17
-(ii) Except for the exemptions under RCW 84.36.030(4) and18
-84.36.037, the property would be exempt from tax if owned by the19
-organization to which it is loaned or rented;20
-(b) The use of the property for fund-raising activities does not21
-subject the property to tax if the fund-raising activities are22
-consistent with the purposes for which the exemption is granted;23
-(2) The property is irrevocably dedicated to the purpose for which24
-exemption has been granted, and on the liquidation, dissolution, or25
-abandonment by said organization, association, or corporation, said26
-property will not inure directly or indirectly to the benefit of any27
-shareholder or individual, except a nonprofit organization,28
-association, or corporation which too would be entitled to property tax29
-exemption: PROVIDED, That the property need not be irrevocably30
-dedicated if it is leased or rented to those qualified for exemption31
-pursuant to RCW 84.36.035, 84.36.040, 84.36.041, or 84.36.043 or those32
-qualified for exemption as an association engaged in the production or33
-performance of musical, dance, artistic, dramatic, or literary works34
-pursuant to RCW 84.36.060, but only if under the terms of the lease or35
-rental agreement the nonprofit organization, association, or36
-corporation receives the benefit of the exemption;37
-(3) The facilities and services are available to all regardless of38
-race, color, national origin or ancestry;39
-ESHB 1440.SL p. 2
+(4))) No licensee may make a loan using the add-on method to1
+calculate interest that does not provide for a refund to the borrower2
+or a credit to the borrower’s account of any unearned interest when the3
+loan is repaid before the original maturity date in full by cash, by a4
+new loan, by refinancing, or otherwise before the final due date. The5
+refund must be calculated using the actuarial method, unless a sum6
+equal to two or more installments has been prepaid and the account is7
+not in arrears and continues to be paid ahead, in which case the8
+interest on the account must be recalculated by the simple interest9
+method with the refund of unearned interest made as if the loan had10
+been made using the simple interest method. When computing an11
+actuarial refund, the lender may round the annual rate used to the12
+nearest quarter of one percent.13
+In computing a required refund of unearned interest, a prepayment14
+made on or before the fifteenth day after the scheduled payment date is15
+deemed to have been made on the payment date preceding the prepayment.16
+In the case of prepayment before the first installment due date, the17
+company may retain an amount not to exceed one-thirtieth of the first18
+month’s interest charge for each day between the origination date of19
+the loan and the actual date of prepayment.20
+(((5))) (4) No licensee may provide credit life or disability21
+insurance in an amount greater than that required to pay off the total22
+balance owing on the date of the borrower’s death net of refunds in the23
+case of credit life insurance, or all minimum payments that become due24
+on the loan during the covered period of disability in the case of25
+credit disability insurance. The lender may not require any such26
+insurance.27
+(((6))) (5) Except in the case of loans by mail, where the borrower28
+has sufficient time to review papers before returning them, no licensee29
+may prepare loan papers in advance of the loan closing without having30
+reviewed with the borrower the terms and conditions of the loan to31
+include the type and amount of insurance, if any, requested by the32
+borrower.33
+Sec. 2. RCW 31.04.145 and 1994 c 92 s 169 are each amended to read34
+as follows:35
+For the purpose of discovering violations of this chapter or36
+securing information lawfully required under this chapter, the director37
+may at any time, either personally or by a designee, investigate the38
+HB 1188.SL p. 2
 
-(4) The organization, association, or corporation is duly licensed1
-or certified where such licensing or certification is required by law2
-or regulation;3
-(5) Property sold to organizations, associations, or corporations4
-with an option to be repurchased by the seller shall not qualify for5
-exempt status;6
-(6) The director of the department of revenue shall have access to7
-its books in order to determine whether such organization, association,8
-or corporation is exempt from taxes within the intent of RCW 84.36.030,9
-84.36.035, 84.36.037, 84.36.040, 84.36.041, 84.36.043, 84.36.045,10
-84.36.047, 84.36.050, 84.36.060, 84.36.350, and 84.36.480.11
-NEW SECTION. Sec. 3. A new section is added to chapter 82.04 RCW12
-to read as follows:13
-(1) As used in this section:14
-(a) "Blood" includes human whole blood, plasma, blood derivatives,15
-and related products.16
-(b) "Bone" includes human bone, bone marrow, and related products.17
-(c) "Tissue" includes human musculoskeletal tissue, musculoskeletal18
-tissue derivatives, and related products.19
-(d) "Blood, bone, or tissue bank" means an organization exempt from20
-federal income tax under section 501(c)(3) of the federal internal21
-revenue code, organized solely for the purpose of performing research22
-on, procuring, testing, processing, storing, packaging, distributing,23
-or using blood, bone, or tissue.24
-(e) "Medical supplies" means any item of tangible personal25
-property, including any repair and replacement parts for such tangible26
-personal property, used by a blood, tissue, or bone bank for the27
-purpose of performing research on, procuring, testing, processing,28
-storing, packaging, distributing, or using blood, bone, or tissue. The29
-term includes tangible personal property used to:30
-(i) Provide preparatory treatment of blood, bone, or tissue;31
-(ii) Control, guide, measure, tune, verify, align, regulate, test,32
-or physically support blood, bone, or tissue; and33
-(iii) Protect the health and safety of employees or others present34
-during research on, procuring, testing, processing, storing, packaging,35
-distributing, or using blood, bone, or tissue.36
-p. 3 ESHB 1440.SL
-
-(f) "Chemical" means any catalyst, solvent, water, acid, oil, or1
-other additive that physically or chemically interacts with blood,2
-bone, or tissue.3
-(g) "Materials" means any item of tangible personal property,4
-including, but not limited to, bags, packs, collecting sets, filtering5
-materials, testing reagents, antisera, and refrigerants used or6
-consumed in performing research on, procuring, testing, processing,7
-storing, packaging, distributing, or using blood, bone, or tissue.8
-(h) "Research" means basic and applied research that has as its9
-objective the design, development, refinement, testing, marketing, or10
-commercialization of a product, service, or process.11
-(2) This chapter does not apply to amounts received by blood, bone,12
-or tissue banks, to the extent the amounts are exempt from federal13
-income tax.14
-NEW SECTION. Sec. 4. A new section is added to chapter 82.08 RCW15
-to read as follows:16
-The tax levied by RCW 82.08.020 does not apply to the sale of17
-medical supplies, chemicals, or materials to a blood, bone, or tissue18
-bank. The definitions in section 3 of this act apply to this section.19
-The exemption in this section does not apply to the sale of20
-construction materials, office equipment, building equipment,21
-administrative supplies, or vehicles.22
-NEW SECTION. Sec. 5. A new section is added to chapter 82.12 RCW23
-to read as follows:24
-The provisions of this chapter do not apply in respect to the use25
-of medical supplies, chemicals, or materials by a blood, bone, or26
-tissue bank. The definitions in section 3 of this act apply to this27
-section. The exemption in this section does not apply to the use of28
-construction materials, office equipment, building equipment,29
-administrative supplies, or vehicles.30
-NEW SECTION. Sec. 6. Sections 1 and 2 of this act are effective31
-for taxes levied for collection in 1996 and thereafter.32
-NEW SECTION. Sec. 7. This act is necessary for the immediate33
-preservation of the public peace, health, or safety, or support of the34
-ESHB 1440.SL p. 4
-
-state government and its existing public institutions, and shall take1
-effect July 1, 1995.2
-Passed the House May 24, 1995.
-Passed the Senate May 25, 1995.
-Approved by the Governor June 15, 1995.
-Filed in Office of Secretary of State June 15, 1995.
-p. 5 ESHB 1440.SL
+loans and business and examine, wherever located, the books, accounts,1
+records, and files used in the business of every licensee and of every2
+person who is engaged in the business described in RCW 31.04.035,3
+whether the person acts or claims to act as principal or agent, or4
+under or without the authority of this chapter. For that purpose the5
+director and designated representative shall have free access to the6
+offices and places of business, books, accounts, papers, records,7
+files, safes, and vaults of all such persons. The director and persons8
+designated by the director may require the attendance of and examine9
+under oath all persons whose testimony may be required about the loans10
+or the business or the subject matter of any investigation,11
+examination, or hearing. The director shall make such an examination12
+of the affairs, business, office, and records of each licensee ((at13
+least once each eighteen months)) as determined by rule. The licensee14
+so examined shall pay to the director the actual cost of examining and15
+supervising each licensed place of business.16
+Passed the House February 3, 1995.
+Passed the Senate April 4, 1995.
+Approved by the Governor April 12, 1995.
+Filed in Office of Secretary of State April 12, 1995.
+--- END ---
+p. 3 HB 1188.SL
