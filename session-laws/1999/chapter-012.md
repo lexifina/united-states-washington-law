@@ -1,224 +1,187 @@
 # Chapter 12, Laws of 1999: 56th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED HOUSE BILL 2304
+SUBSTITUTE SENATE BILL 5047
 Chapter 12, Laws of 1999
 56th Legislature
-1999 1st Special Session
-SCHOOL SAFETY
-EFFECTIVE DATE: 7/1/99
-Passed by the House May 19, 1999
-Yeas 93 Nays 0
-CLYDE BALLARD
-Speaker of the House of Representatives
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate May 19, 1999
-Yeas 46 Nays 0
-CERTIFICATE
-We, Dean R. Foster and Timothy A.
-Martin, Co-Chief Clerks of the House
-of Representatives of the State of
-Washington, do hereby certify that the
-attached is ENGROSSED HOUSE BILL 2304
-as passed by the House of
-Representatives and the Senate on the
-dates hereon set forth.
-DEAN R. FOSTER
-Chief Clerk
-TIMOTHY A. MARTIN
-Chief Clerk
-R. LORRAINE WOJAHN
+1999 Regular Session
+MENTAL HEALTH PROFESSIONALS--CONFIDENTIALITY
+EFFECTIVE DATE: 7/25/99
+Passed by the Senate February 17, 1999
+YEAS 49 NAYS 0
+BRAD OWEN
 President of the Senate
-Approved June 11, 1999 FILED
-June 11, 1999 - 9:50 a.m.
+Passed by the House April 6, 1999
+YEAS 92 NAYS 0
+CERTIFICATE
+I, Tony M. Cook, Secretary of the
+Senate of the State of Washington, do
+hereby certify that the attached is
+SUBSTITUTE SENATE BILL 5047 as passed
+by the Senate and the House of
+Representatives on the dates hereon
+set forth.
+CLYDE BALLARD
+Speaker of the
+House of Representatives
+TONY M. COOK
+Secretary
+FRANK CHOPP
+Speaker of the
+House of Representatives
+Approved April 15, 1999 FILED
+April 15, 1999 - 3:44 p.m.
 GARY LOCKE
 Governor of the State of Washington
 Secretary of State
 State of Washington
 
 _______________________________________________
-ENGROSSED HOUSE BILL 2304
+SUBSTITUTE SENATE BILL 5047
 _______________________________________________
-AS AMENDED BY THE SENATE
-Passed Legislature - 1999 1st Special Session
-State of Washington 56th Legislature 1999 1st Special Session
-By Representative Quall
-Read first time . Referred to Committee on .
-AN ACT Relating to school safety programs; amending 1999 c 309 s1
-221 (uncodified); creating new sections; making appropriations;2
-providing an effective date; and declaring an emergency.3
+Passed Legislature - 1999 Regular Session
+State of Washington 56th Legislature 1999 Regular Session
+By Senate Committee on Human Services & Corrections (originally
+sponsored by Senators Long, Hargrove and Costa)
+Read first time 01/29/1999.
+AN ACT Relating to the sharing of information received by mental1
+health professionals performing services under chapter 10.77 RCW; and2
+amending RCW 71.05.390.3
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-NEW SECTION. Sec. 1. The sum of four million dollars, or as much5
-thereof as may be necessary, is appropriated from the general fund to6
-the superintendent of public instruction for the biennium ending June7
-30, 2001, for:8
-(1) Alternative school start-up grants which are in addition to the9
-grants funded in the two million dollars alternative school start-up10
-appropriation contained in section 501(2)(l), chapter 309, Laws of11
-1999, and these grants shall be awarded in the same manner and for the12
-same purposes;13
-(2) School safety programs for prevention and intervention. School14
-districts may apply for and administer these grants independently or15
-jointly with other school districts or educational service districts.16
-The funds may be expended for proven-effective programs to improve17
-safety in schools, including: Security assessments of school18
-facilities; violence prevention and reporting training for staff as19
-p. 1 EHB 2304.SL
+Sec. 1. RCW 71.05.390 and 1998 c 297 s 22 are each amended to read5
+as follows:6
+Except as provided in this section, the fact of admission and all7
+information and records compiled, obtained, or maintained in the course8
+of providing services to either voluntary or involuntary recipients of9
+services at public or private agencies shall be confidential.10
+Information and records may be disclosed only:11
+(1) In communications between qualified professional persons to12
+meet the requirements of this chapter, in the provision of services or13
+appropriate referrals, or in the course of guardianship proceedings.14
+The consent of the patient, or his or her guardian, shall be obtained15
+before information or records may be disclosed by a professional person16
+employed by a facility unless provided to a professional person: (a)17
+Employed by the facility; (b) who has medical responsibility for the18
+patient’s care; (c) who is a county designated mental health19
+p. 1 SSB 5047.SL
 
-appropriate to the particular duties and responsibilities of the1
-specific staff, including administrators; nonviolence and leadership2
-training for staff and students; and school safety plans. The3
-educational service districts and school districts may contract for any4
-services under this subsection.5
-(3) The superintendent of public instruction shall report to the6
-education committees of the house of representatives and senate on the7
-number and types of programs administered through these grants by8
-February 15, 2001, and February 15th of every two years thereafter.9
-NEW SECTION. Sec. 2. For the fiscal biennium ending June 30,10
-2001, the sum of three million dollars, or as much thereof as may be11
-necessary, is appropriated from the general fund--state to the12
-superintendent of public instruction for matching grants to enhance13
-security in schools. This appropriation is a supplement to the five14
-million nine hundred twenty-three thousand dollar appropriation for15
-school security contained in section 501(2)(e), chapter 309, Laws of16
-1999, and shall be expended in the same manner and for the same17
-purposes.18
-NEW SECTION. Sec. 3. The biennial appropriations in sections 119
-and 2 of this act shall be allotted by the office of financial20
-management evenly between fiscal year 2000 and fiscal year 2001.21
-Sec. 4. 1999 c 309 s 221 (uncodified) is amended to read as22
-follows:23
-FOR THE DEPARTMENT OF HEALTH24
-General Fund--State Appropriation (FY 2000)...$ ((68,937,000))25
-65,437,00026
-General Fund--State Appropriation (FY 2001)...$ ((69,635,000))27
-66,135,00028
-General Fund--Federal Appropriation.......$ 268,710,00029
-General Fund--Private/Local Appropriation....$ 68,648,00030
-Hospital Commission Account--State31
-Appropriation................$ 3,128,00032
-Health Professions Account--State33
-Appropriation................$ 37,529,00034
-Emergency Medical Services and Trauma Care Systems35
-Trust Account--State Appropriation .....$ 14,856,00036
-EHB 2304.SL p. 2
+professional; (d) who is providing services under chapter 71.24 RCW;1
+((or)) (e) who is employed by a state or local correctional facility2
+where the person is confined; or (f) who is providing evaluation,3
+treatment, or follow-up services under chapter 10.77 RCW.4
+(2) When the communications regard the special needs of a patient5
+and the necessary circumstances giving rise to such needs and the6
+disclosure is made by a facility providing outpatient services to the7
+operator of a care facility in which the patient resides.8
+(3) When the person receiving services, or his or her guardian,9
+designates persons to whom information or records may be released, or10
+if the person is a minor, when his or her parents make such11
+designation.12
+(4) To the extent necessary for a recipient to make a claim, or for13
+a claim to be made on behalf of a recipient for aid, insurance, or14
+medical assistance to which he or she may be entitled.15
+(5) For either program evaluation or research, or both: PROVIDED,16
+That the secretary ((of social and health services)) adopts rules for17
+the conduct of the evaluation or research, or both. Such rules shall18
+include, but need not be limited to, the requirement that all19
+evaluators and researchers must sign an oath of confidentiality20
+substantially as follows:21
+"As a condition of conducting evaluation or research concerning22
+persons who have received services from (fill in the facility, agency,23
+or person) I, ......... , agree not to divulge, publish, or24
+otherwise make known to unauthorized persons or the public any25
+information obtained in the course of such evaluation or research26
+regarding persons who have received services such that the person who27
+received such services is identifiable.28
+I recognize that unauthorized release of confidential information29
+may subject me to civil liability under the provisions of state law.30
+/ s / ................"31
+(6) To the courts as necessary to the administration of this32
+chapter.33
+(7) To law enforcement officers, public health officers, or34
+personnel of the department of corrections or the indeterminate35
+sentence review board for persons who are the subject of the records36
+and who are committed to the custody of the department of corrections37
+or indeterminate sentence review board which information or records are38
+SSB 5047.SL p. 2
 
-State Drinking Water Account--State1
-Appropriation................$ 2,531,0002
-Drinking Water Assistance Account--Federal3
-Appropriation................$ 5,456,0004
-Waterworks Operator Certification--State5
-Appropriation................$ 593,0006
-Water Quality Account--State Appropriation ...$ 3,124,0007
-Accident Account--State Appropriation......$ 258,0008
-Medical Aid Account--State Appropriation ....$ 45,0009
-State Toxics Control Account--State10
-Appropriation................$ 2,614,00011
-Health Services Account Appropriation ......$ 7,000,00012
-Medical Test Site Licensure Account--State13
-Appropriation................$ 1,651,00014
-Youth Tobacco Prevention Account--State15
-Appropriation................$ 1,804,00016
-Tobacco Prevention and Control Account--State17
-Appropriation................$ 620,00018
-TOTAL APPROPRIATION .........$ 550,139,00019
-The appropriations in this section are subject to the following20
-conditions and limitations:21
-(1) $2,434,000 of the health professions account appropriation is22
-provided solely for the development and implementation of a licensing23
-and disciplinary management system. Expenditures are conditioned upon24
-compliance with section 902 of this act. These funds shall not be25
-expended without appropriate project approval by the department of26
-information systems.27
-(2) The department or any successor agency is authorized to raise28
-existing fees charged to the nursing assistants, podiatrists, and29
-osteopaths; for certificate of need; for temporary worker housing; for30
-state institution inspection; for residential care facilities and for31
-transient accommodations, in excess of the fiscal growth factor32
-established by Initiative Measure No. 601, if necessary, to meet the33
-actual costs of conducting business and the appropriation levels in34
-this section.35
-(3) $339,000 of the general fund--state appropriation for fiscal36
-year 2000, $339,000 of the general fund--state appropriation for fiscal37
-year 2001, and $678,000 of the general fund--federal appropriation are38
-provided solely for technical assistance to local governments and39
-p. 3 EHB 2304.SL
+necessary to carry out the responsibilities of their office. Except1
+for dissemination of information released pursuant to RCW 71.05.425 and2
+4.24.550, regarding persons committed under this chapter under RCW3
+71.05.280(3) and 71.05.320(2)(c) after dismissal of a sex offense as4
+defined in RCW 9.94A.030, the extent of information that may be5
+released is limited as follows:6
+(a) Only the fact, place, and date of involuntary admission, the7
+fact and date of discharge, and the last known address shall be8
+disclosed upon request; and9
+(b) The law enforcement and public health officers or personnel of10
+the department of corrections or indeterminate sentence review board11
+shall be obligated to keep such information confidential in accordance12
+with this chapter; and13
+(c) Additional information shall be disclosed only after giving14
+notice to said person and his or her counsel and upon a showing of15
+clear, cogent and convincing evidence that such information is16
+necessary and that appropriate safeguards for strict confidentiality17
+are and will be maintained. However, in the event the said person has18
+escaped from custody, said notice prior to disclosure is not necessary19
+and that the facility from which the person escaped shall include an20
+evaluation as to whether the person is of danger to persons or property21
+and has a propensity toward violence.22
+(8) To the attorney of the detained person.23
+(9) To the prosecuting attorney as necessary to carry out the24
+responsibilities of the office under RCW 71.05.330(2) and25
+71.05.340(1)(b) and 71.05.335. The prosecutor shall be provided access26
+to records regarding the committed person’s treatment and prognosis,27
+medication, behavior problems, and other records relevant to the issue28
+of whether treatment less restrictive than inpatient treatment is in29
+the best interest of the committed person or others. Information shall30
+be disclosed only after giving notice to the committed person and the31
+person’s counsel.32
+(10) To appropriate law enforcement agencies and to a person, when33
+the identity of the person is known to the public or private agency,34
+whose health and safety has been threatened, or who is known to have35
+been repeatedly harassed, by the patient. The person may designate a36
+representative to receive the disclosure. The disclosure shall be made37
+by the professional person in charge of the public or private agency or38
+his or her designee and shall include the dates of admission,39
+p. 3 SSB 5047.SL
 
-special districts on water conservation and reuse. $339,000 of the1
-general fund--federal amount may be expended in each fiscal year of the2
-biennium, only if the state receives greater than $25,000,000 from the3
-federal government for salmon recovery activities in that fiscal year.4
-Funds authorized for expenditure in fiscal year 2000 may be expended in5
-fiscal year 2001.6
-(4) $1,685,000 of the general fund--state fiscal year 20007
-appropriation and $1,686,000 of the general fund--state fiscal year8
-2001 appropriation are provided solely for the implementation of the9
-Puget Sound water work plan and agency action items, DOH-01, DOH-02,10
-DOH-03, and DOH-04.11
-(5) (($4,645,000 of the general fund--state fiscal year 200012
-appropriation and $4,645,000 of the general fund--state fiscal year13
-2001 appropriation are provided solely for distribution to local health14
-departments.15
-(6))) The department of health shall not initiate any services that16
-will require expenditure of state general fund moneys unless expressly17
-authorized in this act or other law. The department may seek, receive,18
-and spend, under RCW 43.79.260 through 43.79.282, federal moneys not19
-anticipated in this act as long as the federal funding does not require20
-expenditure of state moneys for the program in excess of amounts21
-anticipated in this act. If the department receives unanticipated22
-unrestricted federal moneys, those moneys shall be spent for services23
-authorized in this act or in any other legislation that provides24
-appropriation authority, and an equal amount of appropriated state25
-moneys shall lapse. Upon the lapsing of any moneys under this26
-subsection, the office of financial management shall notify the27
-legislative fiscal committees. As used in this subsection,28
-"unrestricted federal moneys" includes block grants and other funds29
-that federal law does not require to be spent on specifically defined30
-projects or matched on a formula basis by state funds.31
-(((7))) (6) $620,000 of the tobacco prevention and control account32
-appropriation and $209,000 of the general fund--federal appropriation33
-are provided solely for implementation of Engrossed Substitute Senate34
-Bill No. 5516 or, if the bill is not enacted, for the development of a35
-sustainable, long-term, comprehensive tobacco control program. The36
-plan shall identify a specific set of outcome measures that shall be37
-used to track long range progress in reducing the use of tobacco.38
-Nationally accepted measures that can be used to compare progress with39
-EHB 2304.SL p. 4
-
-other states shall be included. The plan shall emphasize programs that1
-have demonstrated effectiveness in achieving progress towards the2
-specified outcome measures. Components of the plan that do not have a3
-record of success may be included, provided that the plan also includes4
-the means of evaluating those components. The plan shall also include5
-an inventory of existing publically funded programs that seek to6
-prevent the use of tobacco, alcohol, or other drugs by children and7
-youth and recommendations to coordinate and consolidate these programs8
-in order to achieve greatest positive outcomes within total available9
-resources. A preliminary plan shall be submitted to the appropriate10
-committees of the legislature by December 1, 1999, with the final plan11
-submitted by September 1, 2000.12
-(((8))) (7) $2,075,000 of fiscal year 2000 general fund--state13
-appropriation and $2,075,000 of fiscal year 2001 general fund--state14
-appropriation are provided for the Washington poison center. The15
-department shall require the center to develop a long range financing16
-plan that identifies options for diversifying funding for center17
-operations, including, but not limited to, federal grants, private18
-sector grants and sponsorships, and multistate or regional operating19
-agreements. The plan shall be submitted to the appropriate committees20
-of the legislature by December 1, 2000.21
-(((9))) (8) $50,000 of fiscal year 2000 general fund--state22
-appropriation and $50,000 of fiscal year 2001 general fund--state23
-appropriation are provided solely for fund raising and other activities24
-for the development of early hearing loss clinics. The development25
-plan for these clinics shall not assume ongoing general fund--state26
-appropriations.27
-NEW SECTION. Sec. 5. This act is necessary for the immediate28
-preservation of the public peace, health, or safety, or support of the29
-state government and its existing public institutions, and takes effect30
-July 1, 1999.31
-Passed the House May 19, 1999.
-Passed the Senate May 19, 1999.
-Approved by the Governor June 11, 1999.
-Filed in Office of Secretary of State June 11, 1999.
-p. 5 EHB 2304.SL
+discharge, authorized or unauthorized absence from the agency’s1
+facility, and only such other information that is pertinent to the2
+threat or harassment. The decision to disclose or not shall not result3
+in civil liability for the agency or its employees so long as the4
+decision was reached in good faith and without gross negligence.5
+(11) To the persons designated in RCW 71.05.425 for the purposes6
+described in that section.7
+(12) Civil liability and immunity for the release of information8
+about a particular person who is committed to the department under RCW9
+71.05.280(3) and 71.05.320(2)(c) after dismissal of a sex offense as10
+defined in RCW 9.94A.030, is governed by RCW 4.24.550.11
+(13) To a patient’s next of kin, guardian, or conservator, if any,12
+in the event of death, as provided in RCW 71.05.400.13
+(14) To the department of health of the purposes of determining14
+compliance with state or federal licensure, certification, or15
+registration rules or laws. However, the information and records16
+obtained under this subsection are exempt from public inspection and17
+copying pursuant to chapter 42.17 RCW.18
+The fact of admission, as well as all records, files, evidence,19
+findings, or orders made, prepared, collected, or maintained pursuant20
+to this chapter shall not be admissible as evidence in any legal21
+proceeding outside this chapter without the written consent of the22
+person who was the subject of the proceeding except in a subsequent23
+criminal prosecution of a person committed pursuant to RCW 71.05.280(3)24
+or 71.05.320(2)(c) on charges that were dismissed pursuant to chapter25
+10.77 RCW due to incompetency to stand trial or in a civil commitment26
+proceeding pursuant to chapter 71.09 RCW. The records and files27
+maintained in any court proceeding pursuant to this chapter shall be28
+confidential and available subsequent to such proceedings only to the29
+person who was the subject of the proceeding or his or her attorney.30
+In addition, the court may order the subsequent release or use of such31
+records or files only upon good cause shown if the court finds that32
+appropriate safeguards for strict confidentiality are and will be33
+maintained.34
+Passed the Senate February 17, 1999.
+Passed the House April 6, 1999.
+Approved by the Governor April 15, 1999.
+Filed in Office of Secretary of State April 15, 1999.
+SSB 5047.SL p. 4
