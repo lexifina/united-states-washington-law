@@ -1,0 +1,8 @@
+# JuCR 10.4 - MOTIONS CONCERNING JUVENILE RECORDS
+
+JuCR 10.4 
+MOTIONS CONCERNING JUVENILE RECORDS 
+ 
+[Rescinded. See RCW 13.50.010 through .250.] 
+ 
+[Rescinded effective September 1, 1987.]
