@@ -1,119 +1,111 @@
 # Chapter 15, Laws of 2003: 58th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE SENATE BILL 5028
+HOUSE BILL 1117
 Chapter 15, Laws of 2003
 58th Legislature
-2003 1st Special Session
-WATER QUALITY ENFORCEMENT
-EFFECTIVE DATE: 9/9/03
-Passed by the Senate June 5, 2003
-  YEAS 26  NAYS 22  
-BRAD OWEN
-President of the Senate
-Passed by the House June 10, 2003
-  YEAS 61  NAYS 31  
+2003 Regular Session
+WEB SITE ADDRESS--DEPARTMENT OF AGRICULTURE
+EFFECTIVE DATE: 1/1/04
+Passed by the House February 10, 2003
+  Yeas 93  Nays 0  
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate April 8, 2003
+  Yeas 47  Nays 0  
+BRAD OWEN
+President of the Senate
   CERTIFICATE
-I, Milton H. Doumit, Jr.,
-Secretary of the Senate of the
-State of Washington, do hereby
-certify that the attached is
-ENGROSSED SUBSTITUTE SENATE BILL
-5028 as passed by the Senate and
-the House of Representatives on
-the dates hereon set forth.
-MILTON H. DOUMIT JR.
-Secretary
-Approved June 20, 2003.
-GARY LOCKE
+I, Cynthia Zehnder, Chief Clerk of
+the House of Representatives of
+the State of Washington, do hereby
+certify that the attached is HOUSE
+BILL 1117 as passed by the House
+of Representatives and the Senate
+on the dates hereon set forth.
+CYNTHIA ZEHNDER
+Chief Clerk
+Approved April 16, 2003.
+GARY F. LOCKE
 Governor of the State of Washington
   FILED
-June 20, 2003 - 2:22 p.m.
+April 16, 2003 - 4:03 p.m.
 Secretary of State
 State of Washington
 
 _____________________________________________
-ENGROSSED SUBSTITUTE SENATE BILL 5028
+HOUSE BILL 1117
 _____________________________________________
-Passed Legislature - 2003 1st Special Session
+Passed Legislature - 2003 Regular Session
 State of Washington 58th Legislature 2003 Regular Session
-By Senate Committee on Natural Resources, Energy & Water (originally
-sponsored by Senators Morton and Hale)
-READ FIRST TIME 02/07/03.  
- 1 AN ACT Relating to water pollution; amending RCW 90.03.400 and
- 2 90.03.600; and adding a new section to chapter 90.48 RCW.
+By Representatives Linville, Schoesler and Grant; by request of
+Department of Agriculture
+Read first time 01/17/2003.  Referred to Committee on Agriculture &
+Natural Resources.
+ 1 AN ACT Relating to moving a web site address from statute to rule;
+ 2 amending RCW 15.54.340; and providing an effective date.
  3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 4 NEW SECTION.  Sec. 1.  A new section is added to chapter 90.48 RCW
- 5 to read as follows:
- 6 (1) The legislature finds that the courts have rendered decisions
- 7 in Elkhorn (Public Utility District No. 1 v. Washington Department of
- 8 Ecology, 511 U.S. 700, 114 S. Ct. 1900, 128 L.Ed. 2d 716 (1994)) and
- 9 Sullivan Creek (Public Utility District No. 1 of Pend Oreille County v.
-10 Washington Department of Ecology, 146 Wn.2d 778, 51 P.3d 744 (2002))
-11 related to water quality certifications issued under section 401 of the
-12 clean water act, 33 U.S.C. 1251 et seq.  Enactment of this legislation
-13 does not expand or contract the legal holdings of these decisions and
-14 does not affect in any way the application of these holdings to any
-15 future case or fact pattern related to water quality certifications
-16 issued for federally licensed hydropower facilities under section 401
-17 of the clean water act, 33 U.S.C. 1251 et seq.
-18 (2) When a water quality standard cannot be reasonably met through
-19 the issuance of permits or regulatory orders issued under the authority
-p. 1 ESSB 5028.SL
+ 4 Sec. 1.  RCW 15.54.340 and 1999 c 381 s 1 are each amended to read
+ 5 as follows:
+ 6 (1) Any commercial fertilizer distributed in this state shall have
+ 7 placed on or affixed to the package a label setting forth in clearly
+ 8 legible and conspicuous form the following information:
+ 9 (a) The net weight;
+10 (b) The product name, brand, and grade.  The grade is not required
+11 if no primary nutrients are claimed;
+12 (c) The guaranteed analysis;
+13 (d) The name and address of the registrant or licensee.  The name
+14 and address of the manufacturer, if different from the registrant or
+15 licensee, may also be stated;
+16 (e) Any information required under WAC 296-62-054;
+17 (f) ((At a minimum, one of the following labeling statements:
+18 (i) "Information received by the Washington State Department of
+p. 1 1117.SL
 
- 1 of this chapter, the department may use voluntary, incentive-based
- 2 methods including funding of water conservation projects, lease and
- 3 purchase of water rights, development of new storage projects, or
- 4 habitat restoration projects in an attempt to meet water quality
- 5 standards.
- 6 (3) The department may not abrogate, supersede, impair, or
- 7 condition the ability of a water right holder to fully divert or
- 8 withdraw water under a water right permit, certificate, statutory
- 9 exemption, or claim granted or recognized under chapter 90.03, 90.14,
-10 or 90.44 RCW through the authority granted to the department in this
-11 chapter.  However, nothing in this act shall be construed to affect the
-12 department's authority related to the issuance of certifications under
-13 section 401 of the federal clean water act, 33 U.S.C. 1251 et seq.,
-14 with respect to the application of federally authorized water quality
-15 standards, for federal energy regulatory commission licensed hydropower
-16 projects as provided under this chapter and chapter 90.74 RCW.  With
-17 respect to federal energy regulatory commission licensed hydropower
-18 projects, the department may only require a person to mitigate or
-19 remedy a water quality violation or problem to the extent there is
-20 substantial evidence such person has caused such violation or problem.
-21 Sec. 2.  RCW 90.03.400 and 2003 c 53 s 418 are each amended to read
-22 as follows:
-23 (1)(a) The unauthorized use of water to which another person is
-24 entitled or the willful or negligent waste of water to the detriment of
-25 another, is a misdemeanor.
-26 (b) For instances of the waste of water under this subsection, the
-27 department may alternatively follow the sequence of enforcement actions
-28 as provided in RCW 90.03.605.
-29 (2) The possession or use of water without legal right shall be
-30 prima facie evidence of the guilt of the person using it.
-31 (3) It is also a misdemeanor to use, store, or divert any water
-32 until after the issuance of permit to appropriate such water.
-33 Sec. 3.  RCW 90.03.600 and 1995 c 403 s 635 are each amended to
-34 read as follows:
-35 In determining the amount of a penalty to be levied, the department
-36 shall consider the seriousness of the violation, whether the violation
-ESSB 5028.SL p. 2
+ 1 Agriculture regarding the components in this product is available on
+ 2 the internet at http://www.wa.gov/agr/"; or
+ 3 (ii) "Information regarding the contents and levels of metals in
+ 4 this product is available on the internet at http://www.wa.gov/agr/";
+ 5 or
+ 6 (iii) "Information regarding the contents and levels of metals in
+ 7 this product is available on the internet at http://www.regulatory-
+ 8 info-xx.com".  Each registrant must substitute a unique alpha numeric
+ 9 identifier for "xx".  This statement may be used only if the registrant
+10 establishes and maintains the internet site and the internet site meets
+11 the following criteria:
+12 (A) There is no advertising or company-specific information on the
+13 site;
+14 (B) There is a clearly visible, direct hyperlink to the
+15 department's internet site specified in (f)(i) and (ii) of this
+16 subsection (1); and
+17 (C) Any other criteria adopted by the director by rule)) A
+18 statement, established by rule, referring persons to the department's
+19 Uniform Resource Locator (URL) internet address where data regarding
+20 the metals content of the product is located; and
+21 (g) Other information as required by the department by rule.
+22 (2) If a commercial fertilizer is distributed in bulk, a written or
+23 printed statement of the information required by subsection (1) of this
+24 section shall accompany delivery and be supplied to the purchaser at
+25 the time of delivery.
+26 (3) Each delivery of a customer-formula fertilizer shall be subject
+27 to containing those ingredients specified by the purchaser, which
+28 ingredients shall be shown on the statement or invoice with the amount
+29 contained therein, and a record of all invoices of customer-formula
+30 grade mixes shall be kept by the registrant or licensee for a period of
+31 twelve months and shall be available to the department upon request:
+32 PROVIDED, That each such delivery shall be accompanied by either a
+33 statement, invoice, a delivery slip, or a label if bagged, containing
+34 the following information:  The net weight; the brand; the guaranteed
+35 analysis which may be stated to the nearest tenth of a percent or to
+36 the next lower whole number; the name and address of the registrant or
+37 licensee, or manufacturer, or both; and the name and address of the
+38 purchaser.
+1117.SL p. 2
 
- 1 is repeated or continuous after notice of the violation is given, and
- 2 whether any damage has occurred to the health or property of other
- 3 persons.  Except as provided in RCW 43.05.060 through 43.05.080 and
- 4 43.05.150, ((the power is granted to)) the department of ecology ((to))
- 5 may levy civil penalties ((of up to)) ranging from one hundred dollars
- 6 to five thousand dollars per day for violation of any of the provisions
- 7 of this chapter and chapters 43.83B, 90.22, and 90.44 RCW, and rules,
- 8 permits, and similar documents and regulatory orders of the department
- 9 of ecology adopted or issued pursuant to such chapters.  The procedures
-10 of RCW 90.48.144 shall be applicable to all phases of the levying of a
-11 penalty as well as review and appeal of the same.
-Passed by the Senate June 5, 2003.
-Passed by the House June 10, 2003.
-Approved by the Governor June 20, 2003.
-Filed in Office of Secretary of State June 20, 2003.
-p. 3 ESSB 5028.SL
+ 1 NEW SECTION.  Sec. 2.  Section 1 of this act takes effect January
+ 2 1, 2004.
+Passed by the House February 10, 2003.
+Passed by the Senate April 8, 2003.
+Approved by the Governor April 16, 2003.
+Filed in Office of Secretary of State April 16, 2003.
+p. 3 1117.SL
