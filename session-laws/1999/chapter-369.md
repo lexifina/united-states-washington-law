@@ -1,0 +1,309 @@
+# Chapter 369, Laws of 1999: 56th Legislature
+
+CERTIFICATION OF ENROLLMENT
+ENGROSSED HOUSE BILL 2015
+Chapter 369, Laws of 1999
+56th Legislature
+1999 Regular Session
+YEAR 2000 FAILURES--LIABILITY
+EFFECTIVE DATE: 5/17/99
+Passed by the House April 23, 1999
+Yeas 96 Nays 0
+CLYDE BALLARD
+Speaker of the House of Representatives
+FRANK CHOPP
+Speaker of the House of Representatives
+Passed by the Senate April 15, 1999
+Yeas 44 Nays 4
+CERTIFICATE
+We, Dean R. Foster and Timothy A.
+Martin, Co-Chief Clerks of the House
+of Representatives of the State of
+Washington, do hereby certify that the
+attached is ENGROSSED HOUSE BILL 2015
+as passed by the House of
+Representatives and the Senate on the
+dates hereon set forth.
+DEAN R. FOSTER
+Chief Clerk
+TIMOTHY A. MARTIN
+Chief Clerk
+BRAD OWEN
+President of the Senate
+Approved May 17, 1999 FILED
+May 17, 1999 - 3:35 p.m.
+GARY LOCKE
+Governor of the State of Washington
+Secretary of State
+State of Washington
+
+_______________________________________________
+ENGROSSED HOUSE BILL 2015
+_______________________________________________
+AS AMENDED BY THE SENATE
+Passed Legislature - 1999 Regular Session
+State of Washington 56th Legislature 1999 Regular Session
+By Representatives Radcliff, Wolfe, Lambert, Romero, DeBolt, Morris,
+Constantine, Ruderman, D. Schmidt, Crouse, Carrell, Poulsen, Miloscia
+and Rockefeller; by request of Department of General Administration and
+Department of Information Services
+Read first time 02/12/1999. Referred to Committee on Judiciary.
+AN ACT Relating to restricting liability for harm caused by1
+incorrectly calculated or interpreted dates associated with year 20002
+date-changes processed by electronic computing devices; adding a new3
+section to chapter 4.22 RCW; adding a new section to chapter 4.24 RCW;4
+adding a new section to chapter 48.18 RCW; adding a new section to5
+chapter 51.04 RCW; adding a new section to chapter 82.32 RCW; adding a6
+new section to chapter 84.56 RCW; providing expiration dates; and7
+declaring an emergency.8
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:9
+NEW SECTION. Sec. 1. A new section is added to chapter 4.22 RCW10
+to read as follows:11
+(1) The definitions in this section apply throughout this section12
+and sections 2 through 5 of this act.13
+(a) "Agency" means any state or local government board, commission,14
+bureau, committee, department, institution, division, or tribunal in15
+the legislative, executive, or judicial branch, including elective and16
+legislative offices, institutions of higher education created and17
+supported by state government, counties, cities, towns, special purpose18
+districts, local service districts, municipal corporations, quasi-19
+p. 1 EHB 2015.SL
+
+municipal corporations, and political subdivisions of such agencies and1
+corporations, and any officer, employee, or agent of these entities2
+acting within the scope of the officer, employee, or agent’s employment3
+or duties. "Agency" does not include municipal electric or gas4
+utilities formed under Title 35 RCW or electric public utility5
+districts formed under Title 54 RCW.6
+(b) "Electric cooperative utility" means any nonprofit, member-7
+owned cooperative organized under chapter 23.86 RCW and engaged in the8
+business of distributing electric energy in the state.9
+(c) "Electric mutual utility" means any nonprofit, member-owned10
+corporation or association organized under chapter 24.06 RCW and11
+engaged in the business of distributing electric energy in the state.12
+(d) "Electronic computing device" means any computer hardware or13
+software, computer chip, embedded chip, process control equipment, or14
+other information system used to capture, store, manipulate, or process15
+data, or that controls, monitors, or assists in the operation of16
+physical apparatus that is not primarily used as a computer, but that17
+relies on automation or digital technology to function, including but18
+not limited to vehicles, vessels, buildings, structures, facilities,19
+elevators, medical equipment, traffic signals, factory machinery, and20
+the like.21
+(e) "Public service provider" means any municipal electric or gas22
+utility formed under Title 35 RCW, electric public utility district23
+formed under Title 54 RCW, electrical company, as defined in RCW24
+80.04.010, gas company, as defined in RCW 80.04.010, electric25
+cooperative utility, and electric mutual utility.26
+(f) "Year 2000 failure" means with respect to an electronic27
+computing device, a computing failure that prevents such electronic28
+computing device from accurately interpreting, producing, computing,29
+generating, accounting for, processing, calculating, comparing, or30
+sequencing date or time data from, into, or between the years 1999 and31
+2000, or with regard to leap year calculations.32
+(2) In any action against an agency or public service provider,33
+whether based in tort, contract, or otherwise, for damages caused in34
+whole or in part by computational or interpretive errors generated by35
+an electronic computing device in connection with a year 2000 failure:36
+(a) Any liability shall be several, not joint, and the liability37
+shall be determined as a percentage of fault in a manner consistent38
+with RCW 4.22.070; and39
+EHB 2015.SL p. 2
+
+(b) Agencies as defined in this section shall have no liability for1
+the first one hundred dollars of damages per claimant that would2
+otherwise be owed by the agency.3
+(3) This section shall not apply to any action for damages arising4
+from bodily personal injury, or to wrongful death and survival actions5
+under chapter 4.20 RCW or RCW 4.24.010.6
+(4) This section does not apply to any claim or cause of action7
+filed after December 31, 2003.8
+(5) This section expires December 31, 2009.9
+NEW SECTION. Sec. 2. A new section is added to chapter 4.24 RCW10
+to read as follows:11
+(1) A person has an affirmative defense to any claim or action,12
+based on a contract, brought against the person if he or she13
+establishes that:14
+(a) The default, failure to pay, breach, omission, or other15
+violation that is the basis of the claim against him or her was caused,16
+in whole or in part, by a year 2000 failure associated with an17
+electronic computing device;18
+(b) The year 2000 failure being asserted was not proximately caused19
+by a failure of the person to update an electronic computing device,20
+that is under his or her dominion or control, to be year 200021
+compliant; and22
+(c) If it were not for the year 2000 failure, the person would have23
+been able to satisfy the contractual obligation that was the basis of24
+the claim.25
+(2) If an affirmative defense as set forth in subsection (1) of26
+this section is established, then the person or entity making the claim27
+may not reassert the claim against which the affirmative defense was28
+asserted for a period of thirty days from the date on which the court29
+dismissed the case as a result of the affirmative defense. Any statute30
+of limitations applicable to the claim shall be tolled for forty-five31
+days upon the dismissal of the case under this section.32
+(3) The dismissal of an action as the result of the affirmative33
+defense under this section does not impair, extinguish, discharge,34
+satisfy, or otherwise affect the underlying obligation that is the35
+basis of the claim against which the affirmative defense was asserted.36
+However, the ability of a party to bring the claim based upon the37
+obligation is delayed as set forth in subsection (2) of this section.38
+p. 3 EHB 2015.SL
+
+(4) A person who has established an affirmative defense as set1
+forth in subsection (1) of this section may dispute directly with a2
+credit reporting agency operating in this state any item of information3
+in the person’s consumer file relating to the subject of the4
+affirmative defense. The dispute shall be filed in accordance with RCW5
+19.182.090(6). If requested by the person under this subsection (4),6
+the credit reporting agency shall furnish a statement, made in7
+accordance with RCW 19.182.090(7), to the person and include the8
+statement in the person’s consumer file. The credit reporting agency9
+may not charge the person a fee for the inclusion of this statement in10
+the person’s consumer file.11
+(5)(a) The definitions in section 1 of this act apply to this12
+section unless the context clearly requires otherwise.13
+(b) As used in this section, unless the context clearly requires14
+otherwise, "person" means a natural person or a small business as15
+defined in RCW 19.85.020.16
+(6) This section does not affect those transactions upon which a17
+default has occurred before any disruption of financial or data18
+transfer operations attributable to a year 2000 failure.19
+(7) This section does not apply to or affect any contract that20
+specifically provides for a year 2000 failure.21
+(8) This section does not apply to any claim or cause of action22
+filed after December 31, 2003.23
+(9) This section expires December 31, 2006.24
+NEW SECTION. Sec. 3. A new section is added to chapter 48.18 RCW25
+to read as follows:26
+(1) An insurer shall reinstate back to the effective date of27
+cancellation, with no penalties or interest, any personal lines28
+insurance policy, subject to this chapter, that was canceled for29
+nonpayment of premium, if the named insured:30
+(a) Provides notice to the insurer, no later than ten days after31
+the effective date of cancellation, that the failure to pay the premium32
+due for the insurance policy is caused by a year 2000 failure33
+associated with an electronic computing device that is not under the34
+named insured’s dominion or control;35
+(b) Establishes that a year 2000 failure occurred and that if it36
+were not for the year 2000 failure, the named insured would have been37
+able to pay the premium due in a timely manner;38
+EHB 2015.SL p. 4
+
+(c) Makes a premium payment to bring the insurance policy current1
+as soon as possible, but no later than ten days after the year 20002
+failure has been corrected or reasonably should have been corrected.3
+(2) If the named insured fails to pay the premium due within ten4
+days after the year 2000 failure has been corrected or reasonably5
+should have been corrected, the insurer’s previous notice of6
+cancellation for nonpayment of premium remains effective.7
+(3)(a) The definitions in section 1 of this act apply to this8
+section unless the context clearly requires otherwise.9
+(b) As used in this section, unless the context clearly requires10
+otherwise, "named insurer" means a natural person or a small business11
+as defined in RCW 19.85.020.12
+(4) This section does not effect the cancellation of any insurance13
+policy that is unrelated to a year 2000 failure, or occurs before any14
+disruption of financial or data transfer operations attributable to the15
+year 2000 failure.16
+(5) This section does not apply to any claim or cause of action17
+filed after December 31, 2003.18
+(6) This section expires December 31, 2006.19
+NEW SECTION. Sec. 4. A new section is added to chapter 51.04 RCW20
+to read as follows:21
+(1) No interest or penalties shall be imposed on any employer22
+because of the failure to pay any premium required by this title to be23
+made to the state treasury for the accident fund, the medical aid fund,24
+the supplemental pension fund, or any other fund created under this25
+title if the employer establishes that:26
+(a) The failure to pay was caused, in whole or in part, by a year27
+2000 failure associated with an electronic computing device;28
+(b) The year 2000 failure being asserted was not proximately caused29
+by a failure of the employer to update an electronic computing device,30
+that is under his or her dominion or control, to be year 200031
+compliant; and32
+(c) If it were not for the year 2000 failure, the employer would33
+have been able to satisfy the payment of premiums in a timely manner.34
+Payment of such premiums shall be made within thirty days after the35
+year 2000 failure has been corrected or reasonably should have been36
+corrected.37
+p. 5 EHB 2015.SL
+
+(2)(a) The definitions in section 1 of this act apply to this1
+section unless the context clearly requires otherwise.2
+(b) As used in this section, unless the context clearly requires3
+otherwise, "employer" means a natural person or a small business as4
+defined in RCW 19.85.020.5
+(3) This section does not affect those transactions upon which a6
+default has occurred before any disruption of financial or data7
+transfer operations attributable to a year 2000 failure.8
+(4) This section does not apply to any claim or cause of action9
+filed after December 31, 2003.10
+(5) This section expires December 31, 2006.11
+NEW SECTION. Sec. 5. A new section is added to chapter 82.32 RCW12
+to read as follows:13
+(1) Notwithstanding any other provision in this chapter, no14
+interest or penalties may be imposed on any person because of the15
+failure to pay excise taxes on or before the date due for payment if16
+the person establishes that:17
+(a) The failure to pay was caused, in whole or in part, by a year18
+2000 failure associated with an electronic computing device;19
+(b) The year 2000 failure being asserted was not proximately caused20
+by a failure of the person to update an electronic computing device,21
+that is under his or her dominion or control, to be year 200022
+compliant; and23
+(c) If it were not for the year 2000 failure, the person would have24
+been able to satisfy the payment of taxes in a timely manner.25
+Payment of such taxes shall be made within thirty days after the26
+year 2000 failure has been corrected or reasonably should have been27
+corrected.28
+(2)(a) The definitions in section 1 of this act apply to this29
+section unless the context clearly requires otherwise.30
+(b) As used in this section, unless the context clearly requires31
+otherwise, "person" means a natural person or a small business as32
+defined in RCW 19.85.020.33
+(3) This section does not affect those transactions upon which a34
+default has occurred before any disruption of financial or data35
+transfer operations attributable to a year 2000 failure.36
+(4) This section does not apply to any claim or cause of action37
+filed after December 31, 2003.38
+EHB 2015.SL p. 6
+
+(5) This section expires December 31, 2006.1
+NEW SECTION. Sec. 6. A new section is added to chapter 84.56 RCW2
+to read as follows:3
+(1) Notwithstanding any other provision in this chapter, no4
+interest or penalties may be imposed on any person because of the5
+failure to pay real or personal property taxes on or before the date6
+due for payment if the person establishes that:7
+(a) The failure to pay was caused, in whole or in part, by a year8
+2000 failure associated with an electronic computing device;9
+(b) The year 2000 failure being asserted was not proximately caused10
+by a failure of the person to update an electronic computing device,11
+that is under his or her dominion or control, to be year 200012
+compliant; and13
+(c) If it were not for the year 2000 failure, the person would have14
+been able to satisfy the payment of taxes in a timely manner.15
+Payment of such taxes shall be made within thirty days after the16
+year 2000 failure has been corrected or reasonably should have been17
+corrected.18
+(2)(a) The definitions in section 1 of this act apply to this19
+section unless the context clearly requires otherwise.20
+(b) As used in this section, unless the context clearly requires21
+otherwise, "person" means a natural person or a small business as22
+defined in RCW 19.85.020.23
+(3) This section does not affect those transactions upon which a24
+default has occurred before any disruption of financial or data25
+transfer operations attributable to a year 2000 failure.26
+(4) This section does not apply to any claim or cause of action27
+filed after December 31, 2003.28
+(5) This section expires December 31, 2006.29
+NEW SECTION. Sec. 7. This act is necessary for the immediate30
+preservation of the public peace, health, or safety, or support of the31
+state government and its existing public institutions, and takes effect32
+immediately.33
+Passed the House April 23, 1999.
+Passed the Senate April 15, 1999.
+Approved by the Governor May 17, 1999.
+Filed in Office of Secretary of State May 17, 1999.
+p. 7 EHB 2015.SL
