@@ -1,288 +1,262 @@
 # Chapter 25, Laws of 2001: 57th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE HOUSE BILL 1375
+ENGROSSED SUBSTITUTE HOUSE BILL 2138
 Chapter 25, Laws of 2001
 57th Legislature
-2001 Regular Legislative Session
-EXPEDITED RULE ADOPTION
-EFFECTIVE DATE: 7/22/01
-Passed by the House March 12, 2001
-Yeas 94 Nays 0
-CLYDE BALLARD
-Speaker of the House of
-Representatives
+2001 Second Special Legislative Session
+DAIRY PRODUCTS, POULTRY FARMING--TAX EXEMPTION
+EFFECTIVE DATE: 9/20/01
+Passed by the House June 4, 2001
+Yeas 88 Nays 0
 FRANK CHOPP
-Speaker of the House of
-Representatives
-Passed by the Senate April 4, 2001
-Yeas 49 Nays 0
+Speaker of the House of Representatives
+CLYDE BALLARD
+Speaker of the House of Representatives
+Passed by the Senate June 14, 2001
+Yeas 45 Nays 2
 CERTIFICATE
 We, Timothy A. Martin and Cynthia
-Zehnder, Co-Chief Clerks of the
-House of Representatives of the
-State of Washington, do hereby
-certify that the attached is
-SUBSTITUTE HOUSE BILL 1375 as
-passed by the House of
-Representatives and the Senate on
-the dates hereon set forth.
-CYNTHIA ZEHNDER
-Chief Clerk
+Zehnder, Co-Chief Clerks of the House
+of Representatives of the State of
+Washington, do hereby certify that the
+attached isENGROSSED SUBSTITUTE HOUSE
+BILL 2138 as passed by the House of
+Representatives and the Senate on the
+dates hereon set forth.
 TIMOTHY A. MARTIN
 Chief Clerk
-ROSA FRANKLIN
+CYNTHIA ZEHNDER
+Chief Clerk
+BRAD OWEN
 President of the Senate
-Approved April 13, 2001 FILED
-April 13, 2001 - 10:29 a.m.
+Approved July 13, 2001 FILED
+July 13, 2001 - 3:16 p.m.
 GARY LOCKE
 Governor of the State of Washington
 Secretary of State
 State of Washington
 
 _______________________________________________
-SUBSTITUTE HOUSE BILL 1375
+ENGROSSED SUBSTITUTE HOUSE BILL 2138
 _______________________________________________
-Passed Legislature - 2001 Regular Session
+Passed Legislature - 2001 2nd Special Session
 State of Washington 57th Legislature 2001 Regular Session
-By House Committee on State Government (originally sponsored by
-Representatives Miloscia and Cox; by request of Governor Locke)
-Read first time 02/26/2001. Referred to Committee on .
-AN ACT Relating to reauthorizing the expedited rule adoption1
-process; amending RCW 34.05.230; adding a new section to chapter 34.052
-RCW; and repealing RCW 34.05.354.3
+By House Committee on Finance (originally sponsored by Representatives
+G. Chandler, Linville, Mulliken, Clements, Ericksen, Hatfield, Sump,
+Doumit, Morell, Grant, Pearson, Schoesler, Barlean, Buck, B. Chandler,
+Edwards and Jackley)
+Read first time 03/08/2001. Referred to Committee on .
+AN ACT Relating to rural economic development; reenacting and1
+amending RCW 82.04.260; adding new sections to chapter 82.08 RCW;2
+adding new sections to chapter 82.12 RCW; and creating new sections.3
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1. RCW 34.05.230 and 1997 c 409 s 202 are each amended to5
-read as follows:6
-(1) ((An agency may file notice for the expedited adoption of rules7
-in accordance with the procedures set forth in this section for rules8
-meeting any one of the following criteria:9
-(a) The proposed rules relate only to internal governmental10
-operations that are not subject to violation by a person;11
-(b) The proposed rules adopt or incorporate by reference without12
-material change federal statutes or regulations, Washington state13
-statutes, rules of other Washington state agencies, shoreline master14
-programs other than those programs governing shorelines of state-wide15
-significance, or, as referenced by Washington state law, national16
-consensus codes that generally establish industry standards, if the17
-material adopted or incorporated regulates the same subject matter and18
-conduct as the adopting or incorporating rule;19
-p. 1 SHB 1375.SL
+PART I: Dairy Products B&O Tax Exemption5
+NEW SECTION. Sec. 1. The purpose of sections 2 and 3 of this act6
+is to provide a tax rate for persons who manufacture dairy products7
+that is commensurate to the rate imposed on certain other processors of8
+agricultural commodities. This tax rate applies to persons who9
+manufacture dairy products from raw materials such as fluid milk,10
+dehydrated milk, or byproducts of milk such as cream, buttermilk, whey,11
+butter, or casein. It is not the intent of the legislature to provide12
+this tax rate to persons who use dairy products as an ingredient or13
+component of their manufactured product, such as milk-based soups or14
+pizza. It is the intent that persons who manufacture products such as15
+milk, cheese, yogurt, ice cream, whey, or whey products be subject to16
+this rate.17
+p. 1 ESHB 2138.SL
 
-(c) The proposed rules only correct typographical errors, make1
-address or name changes, or clarify language of a rule without changing2
-its effect;3
-(d) The content of the proposed rules is explicitly and4
-specifically dictated by statute;5
-(e) The proposed rules have been the subject of negotiated rule6
-making, pilot rule making, or some other process that involved7
-substantial participation by interested parties before the development8
-of the proposed rule; or9
-(f) The proposed rule is being amended after a review under RCW10
-34.05.328 or section 210 of this act.11
-(2) The expedited rule-making process must follow the requirements12
-for rule making set forth in RCW 34.05.320, except that the agency is13
-not required to prepare a small business economic impact statement14
-under RCW 19.85.025, a statement indicating whether the rule15
-constitutes a significant legislative rule under RCW16
-34.05.328(5)(c)(iii), or a significant legislative rule analysis under17
-RCW 34.05.328. An agency is not required to prepare statements of18
-inquiry under RCW 34.05.310 or conduct a hearing for the expedited19
-adoption of rules. The notice for the expedited adoption of rules must20
-contain a statement in at least ten-point type, that is substantially21
-in the following form:22
-NOTICE23
-THIS RULE IS BEING PROPOSED TO BE ADOPTED USING AN24
-EXPEDITED RULE-MAKING PROCESS THAT WILL ELIMINATE THE NEED FOR25
-THE AGENCY TO HOLD PUBLIC HEARINGS, PREPARE A SMALL BUSINESS26
-ECONOMIC IMPACT STATEMENT, OR PROVIDE RESPONSES TO THE CRITERIA27
-FOR A SIGNIFICANT LEGISLATIVE RULE. IF YOU OBJECT TO THIS RULE28
-BEING ADOPTED USING THE EXPEDITED RULE-MAKING PROCESS, YOU MUST29
-EXPRESS YOUR OBJECTIONS IN WRITING AND THEY MUST BE SENT TO30
-(INSERT NAME AND ADDRESS) AND RECEIVED BY (INSERT DATE).31
-(3) The agency shall send a copy of the notice of the proposed32
-expedited rule making to any person who has requested notification of33
-proposals for the expedited adoption of rules or of agency rule making,34
-as well as the joint administrative rules review committee, within35
-three days after its publication in the Washington State Register. An36
-agency may charge for the actual cost of providing a requesting party37
-mailed copies of these notices. The notice of the proposed expedited38
-SHB 1375.SL p. 2
+Sec. 2. RCW 82.04.260 and 1998 c 312 s 5 and 1998 c 311 s 2 are1
+each reenacted and amended to read as follows:2
+(1) Upon every person engaging within this state in the business of3
+manufacturing:4
+(a) Wheat into flour, barley into pearl barley, soybeans into5
+soybean oil, canola into canola oil, canola meal, or canola byproducts,6
+or sunflower seeds into sunflower oil; as to such persons the amount of7
+tax with respect to such business shall be equal to the value of the8
+flour, pearl barley, oil, canola meal, or canola byproduct9
+manufactured, multiplied by the rate of 0.138 percent;10
+(b) Seafood products which remain in a raw, raw frozen, or raw11
+salted state at the completion of the manufacturing by that person; as12
+to such persons the amount of tax with respect to such business shall13
+be equal to the value of the products manufactured, multiplied by the14
+rate of 0.138 percent; ((and))15
+(c) By canning, preserving, freezing, processing, or dehydrating16
+fresh fruits and vegetables, or selling at wholesale fresh fruits and17
+vegetables canned, preserved, frozen, processed, or dehydrated by the18
+seller and sold to purchasers who transport in the ordinary course of19
+business the goods out of this state; as to such persons the amount of20
+tax with respect to such business shall be equal to the value of the21
+products canned, preserved, frozen, processed, or dehydrated multiplied22
+by the rate of 0.138 percent. As proof of sale to a person who23
+transports in the ordinary course of business goods out of this state,24
+the seller shall annually provide a statement in a form prescribed by25
+the department and retain the statement as a business record; and26
+(d) Dairy products that as of the effective date of this section27
+are identified in 21 C.F.R., chapter 1, parts 131, 133, and 135,28
+including byproducts from the manufacturing of the dairy products such29
+as whey and casein; or selling the same to purchasers who transport in30
+the ordinary course of business the goods out of state; as to such31
+persons the tax imposed shall be equal to the value of the products32
+manufactured multiplied by the rate of 0.138 percent. As proof of sale33
+to a person who transports in the ordinary course of business goods out34
+of this state, the seller shall annually provide a statement in a form35
+prescribed by the department and retain the statement as a business36
+record.37
+(2) Upon every person engaging within this state in the business of38
+splitting or processing dried peas; as to such persons the amount of39
+ESHB 2138.SL p. 2
 
-rule making must be preceded by a statement substantially in the form1
-provided in subsection (2) of this section. The notice must also2
-include an explanation of the reasons the agency believes the expedited3
-adoption of the rule is appropriate.4
-(4) The code reviser shall publish the text of all rules proposed5
-for expedited adoption along with the notice required in this section6
-in a separate section of the Washington State Register. Once the text7
-of the proposed rules has been published in the Washington State8
-Register, the only changes that an agency may make in the text of these9
-proposed rules before their final adoption are to correct typographical10
-errors.11
-(5) Any person may file a written objection to the expedited12
-adoption of a rule. The objection must be filed with the agency rules13
-coordinator within forty-five days after the notice of the proposed14
-expedited rule making has been published in the Washington State15
-Register. A person who has filed a written objection to the expedited16
-adoption of a rule may withdraw the objection.17
-(6) If no written objections to the expedited adoption of a rule18
-are filed with the agency within forty-five days after the notice of19
-proposed expedited rule making is published, or if all objections that20
-have been filed are withdrawn by the persons filing the objections, the21
-agency may enter an order adopting the rule without further notice or22
-a public hearing. The order must be published in the manner required23
-by this chapter for any other agency order adopting, amending, or24
-repealing a rule.25
-(7) If a written notice of objection to the expedited adoption of26
-the rule is timely filed with the agency and is not withdrawn, the27
-notice of proposed expedited rule making published under this section28
-is considered a statement of inquiry for the purposes of RCW 34.05.310,29
-and the agency may initiate further rule adoption proceedings in30
-accordance with this chapter.31
-(8) Subsections (1) through (8) of this section expire on December32
-31, 2000.33
-an [An])) An agency is encouraged to advise the public of its34
-current opinions, approaches, and likely courses of action by means of35
-interpretive or policy statements. Current interpretive and policy36
-statements are advisory only. To better inform and involve the public,37
-an agency is encouraged to convert long-standing interpretive and38
-policy statements into rules.39
-p. 3 SHB 1375.SL
+tax with respect to such business shall be equal to the value of the1
+peas split or processed, multiplied by the rate of 0.138 percent.2
+(3) Upon every nonprofit corporation and nonprofit association3
+engaging within this state in research and development, as to such4
+corporations and associations, the amount of tax with respect to such5
+activities shall be equal to the gross income derived from such6
+activities multiplied by the rate of 0.484 percent.7
+(4) Upon every person engaging within this state in the business of8
+slaughtering, breaking and/or processing perishable meat products9
+and/or selling the same at wholesale only and not at retail; as to such10
+persons the tax imposed shall be equal to the gross proceeds derived11
+from such sales multiplied by the rate of 0.138 percent.12
+(5) Upon every person engaging within this state in the business of13
+making sales, at retail or wholesale, of nuclear fuel assemblies14
+manufactured by that person, as to such persons the amount of tax with15
+respect to such business shall be equal to the gross proceeds of sales16
+of the assemblies multiplied by the rate of 0.275 percent.17
+(6) Upon every person engaging within this state in the business of18
+manufacturing nuclear fuel assemblies, as to such persons the amount of19
+tax with respect to such business shall be equal to the value of the20
+products manufactured multiplied by the rate of 0.275 percent.21
+(7) Upon every person engaging within this state in the business of22
+acting as a travel agent or tour operator; as to such persons the23
+amount of the tax with respect to such activities shall be equal to the24
+gross income derived from such activities multiplied by the rate of25
+0.275 percent.26
+(8) Upon every person engaging within this state in business as an27
+international steamship agent, international customs house broker,28
+international freight forwarder, vessel and/or cargo charter broker in29
+foreign commerce, and/or international air cargo agent; as to such30
+persons the amount of the tax with respect to only international31
+activities shall be equal to the gross income derived from such32
+activities multiplied by the rate of 0.275 percent.33
+(9) Upon every person engaging within this state in the business of34
+stevedoring and associated activities pertinent to the movement of35
+goods and commodities in waterborne interstate or foreign commerce; as36
+to such persons the amount of tax with respect to such business shall37
+be equal to the gross proceeds derived from such activities multiplied38
+by the rate of 0.275 percent. Persons subject to taxation under this39
+p. 3 ESHB 2138.SL
 
-(2) A person may petition an agency requesting the conversion of1
-interpretive and policy statements into rules. Upon submission, the2
-agency shall notify the joint administrative rules review committee of3
-the petition. Within sixty days after submission of a petition, the4
-agency shall either deny the petition in writing, stating its reasons5
-for the denial, or initiate rule-making proceedings in accordance with6
-this chapter.7
-(((11))) (3) Each agency shall maintain a roster of interested8
-persons, consisting of persons who have requested in writing to be9
-notified of all interpretive and policy statements issued by that10
-agency. Each agency shall update the roster once each year and11
-eliminate persons who do not indicate a desire to continue on the12
-roster. Whenever an agency issues an interpretive or policy statement,13
-it shall send a copy of the statement to each person listed on the14
-roster. The agency may charge a nominal fee to the interested person15
-for this service.16
-(((12))) (4) Whenever an agency issues an interpretive or policy17
-statement, it shall submit to the code reviser for publication in the18
-Washington State Register a statement describing the subject matter of19
-the interpretive or policy statement, and listing the person at the20
-agency from whom a copy of the interpretive or policy statement may be21
-obtained.22
-NEW SECTION. Sec. 2. A new section is added to chapter 34.05 RCW23
-to read as follows:24
-(1) An agency may file notice for the expedited adoption of rules25
-in accordance with the procedures set forth in this section for rules26
-meeting any one of the following criteria:27
-(a) The proposed rules relate only to internal governmental28
-operations that are not subject to violation by a person;29
-(b) The proposed rules adopt or incorporate by reference without30
-material change federal statutes or regulations, Washington state31
-statutes, rules of other Washington state agencies, shoreline master32
-programs other than those programs governing shorelines of statewide33
-significance, or, as referenced by Washington state law, national34
-consensus codes that generally establish industry standards, if the35
-material adopted or incorporated regulates the same subject matter and36
-conduct as the adopting or incorporating rule;37
-SHB 1375.SL p. 4
+subsection shall be exempt from payment of taxes imposed by chapter1
+82.16 RCW for that portion of their business subject to taxation under2
+this subsection. Stevedoring and associated activities pertinent to3
+the conduct of goods and commodities in waterborne interstate or4
+foreign commerce are defined as all activities of a labor, service or5
+transportation nature whereby cargo may be loaded or unloaded to or6
+from vessels or barges, passing over, onto or under a wharf, pier, or7
+similar structure; cargo may be moved to a warehouse or similar holding8
+or storage yard or area to await further movement in import or export9
+or may move to a consolidation freight station and be stuffed,10
+unstuffed, containerized, separated or otherwise segregated or11
+aggregated for delivery or loaded on any mode of transportation for12
+delivery to its consignee. Specific activities included in this13
+definition are: Wharfage, handling, loading, unloading, moving of14
+cargo to a convenient place of delivery to the consignee or a15
+convenient place for further movement to export mode; documentation16
+services in connection with the receipt, delivery, checking, care,17
+custody and control of cargo required in the transfer of cargo;18
+imported automobile handling prior to delivery to consignee; terminal19
+stevedoring and incidental vessel services, including but not limited20
+to plugging and unplugging refrigerator service to containers,21
+trailers, and other refrigerated cargo receptacles, and securing ship22
+hatch covers.23
+(10) Upon every person engaging within this state in the business24
+of disposing of low-level waste, as defined in RCW 43.145.010; as to25
+such persons the amount of the tax with respect to such business shall26
+be equal to the gross income of the business, excluding any fees27
+imposed under chapter 43.200 RCW, multiplied by the rate of 3.328
+percent.29
+If the gross income of the taxpayer is attributable to activities30
+both within and without this state, the gross income attributable to31
+this state shall be determined in accordance with the methods of32
+apportionment required under RCW 82.04.460.33
+(11) Upon every person engaging within this state as an insurance34
+agent, insurance broker, or insurance solicitor licensed under chapter35
+48.17 RCW; as to such persons, the amount of the tax with respect to36
+such licensed activities shall be equal to the gross income of such37
+business multiplied by the rate of 0.484 percent.38
+ESHB 2138.SL p. 4
 
-(c) The proposed rules only correct typographical errors, make1
-address or name changes, or clarify language of a rule without changing2
-its effect;3
-(d) The content of the proposed rules is explicitly and4
-specifically dictated by statute;5
-(e) The proposed rules have been the subject of negotiated rule6
-making, pilot rule making, or some other process that involved7
-substantial participation by interested parties before the development8
-of the proposed rule; or9
-(f) The proposed rule is being amended after a review under RCW10
-34.05.328.11
-(2) An agency may file notice for the expedited repeal of rules12
-under the procedures set forth in this section for rules meeting any13
-one of the following criteria:14
-(a) The statute on which the rule is based has been repealed and15
-has not been replaced by another statute providing statutory authority16
-for the rule;17
-(b) The statute on which the rule is based has been declared18
-unconstitutional by a court with jurisdiction, there is a final19
-judgment, and no statute has been enacted to replace the20
-unconstitutional statute;21
-(c) The rule is no longer necessary because of changed22
-circumstances; or23
-(d) Other rules of the agency or of another agency govern the same24
-activity as the rule, making the rule redundant.25
-(3) The expedited rule-making process must follow the requirements26
-for rule making set forth in RCW 34.05.320, except that the agency is27
-not required to prepare a small business economic impact statement28
-under RCW 19.85.025, a statement indicating whether the rule29
-constitutes a significant legislative rule under RCW30
-34.05.328(5)(c)(iii), or a significant legislative rule analysis under31
-RCW 34.05.328. An agency is not required to prepare statements of32
-inquiry under RCW 34.05.310 or conduct a hearing for the expedited rule33
-making. The notice for the expedited rule making must contain a34
-statement in at least ten-point type, that is substantially in the35
-following form:36
-NOTICE37
-p. 5 SHB 1375.SL
+(12) Upon every person engaging within this state in business as a1
+hospital, as defined in chapter 70.41 RCW, that is operated as a2
+nonprofit corporation or by the state or any of its political3
+subdivisions, as to such persons, the amount of tax with respect to4
+such activities shall be equal to the gross income of the business5
+multiplied by the rate of 0.75 percent through June 30, 1995, and 1.56
+percent thereafter. The moneys collected under this subsection shall7
+be deposited in the health services account created under RCW8
+43.72.900.9
+PART II: Retail Sales Tax Exemption - Poultry Farming10
+NEW SECTION. Sec. 3. A new section is added to chapter 82.08 RCW11
+to read as follows:12
+(1) The tax levied by RCW 82.08.020 does not apply to sales to13
+farmers of propane or natural gas used to heat structures used to house14
+chickens. The propane or natural gas must be used exclusively to heat15
+the structures. The structures must be used exclusively to house16
+chickens that are sold as agricultural products.17
+(2) The exemption is available only when the buyer provides the18
+seller with an exemption certificate in a form and manner prescribed by19
+the department. The seller must retain a copy of the certificate for20
+the seller’s files.21
+(3) The definitions in this subsection apply to this section and22
+section 4 of this act.23
+(a) "Structures" means barns, sheds, and other similar buildings in24
+which chickens are housed.25
+(b) "Farmer" has the same meaning as provided in RCW 82.04.213.26
+(c) "Agricultural product" has the same meaning as provided in RCW27
+82.04.213.28
+NEW SECTION. Sec. 4. A new section is added to chapter 82.12 RCW29
+to read as follows:30
+(1) The provisions of this chapter do not apply with respect to the31
+use by a farmer of propane or natural gas to heat structures used to32
+house chickens. The propane or natural gas must be used exclusively to33
+heat the structures used to house chickens. The structures must be34
+used exclusively to house chickens that are sold as agricultural35
+products.36
+p. 5 ESHB 2138.SL
 
-THIS RULE IS BEING PROPOSED UNDER AN EXPEDITED RULE-1
-MAKING PROCESS THAT WILL ELIMINATE THE NEED FOR THE AGENCY TO2
-HOLD PUBLIC HEARINGS, PREPARE A SMALL BUSINESS ECONOMIC IMPACT3
-STATEMENT, OR PROVIDE RESPONSES TO THE CRITERIA FOR A4
-SIGNIFICANT LEGISLATIVE RULE. IF YOU OBJECT TO THIS USE OF THE5
-EXPEDITED RULE-MAKING PROCESS, YOU MUST EXPRESS YOUR OBJECTIONS6
-IN WRITING AND THEY MUST BE SENT TO (INSERT NAME AND ADDRESS)7
-AND RECEIVED BY (INSERT DATE).8
-(4) The agency shall send a copy of the notice of the proposed9
-expedited rule making to any person who has requested notification of10
-proposals for expedited rule making or of regular agency rule making,11
-as well as the joint administrative rules review committee, within12
-three days after its publication in the Washington State Register. An13
-agency may charge for the actual cost of providing a requesting party14
-mailed copies of these notices. The notice of the proposed expedited15
-rule making must be preceded by a statement substantially in the form16
-provided in subsection (3) of this section. The notice must also17
-include an explanation of the reasons the agency believes the expedited18
-rule-making process is appropriate.19
-(5) The code reviser shall publish the text of all rules proposed20
-for expedited adoption, and the citation and caption of all rules21
-proposed for expedited repeal, along with the notice required in this22
-section in a separate section of the Washington State Register. Once23
-the notice of expedited rule making has been published in the24
-Washington State Register, the only changes that an agency may make in25
-the noticed materials before their final adoption or repeal are to26
-correct typographical errors.27
-(6) Any person may file a written objection to the expedited rule28
-making. The objection must be filed with the agency rules coordinator29
-within forty-five days after the notice of the proposed expedited rule30
-making has been published in the Washington State Register. A person31
-who has filed a written objection to the expedited rule making may32
-withdraw the objection.33
-(7) If no written objections to the expedited rule making are filed34
-with the agency within forty-five days after the notice of proposed35
-expedited rule making is published, or if all objections that have been36
-filed are withdrawn by the persons filing the objections, the agency37
-may enter an order adopting or repealing the rule without further38
-notice or a public hearing. The order must be published in the manner39
-SHB 1375.SL p. 6
-
-required by this chapter for any other agency order adopting, amending,1
-or repealing a rule.2
-(8) If a written notice of objection to the expedited rule making3
-is timely filed with the agency and is not withdrawn, the notice of4
-proposed expedited rule making published under this section is5
-considered a statement of inquiry for the purposes of RCW 34.05.310,6
-and the agency may initiate further rule-making proceedings in7
-accordance with this chapter.8
-(9) As used in this section, "expedited rule making" includes both9
-the expedited adoption of rules and the expedited repeal of rules.10
-NEW SECTION. Sec. 3. RCW 34.05.354 (Expedited repeal) and 1998 c11
-280 s 6, 1997 c 409 s 208, & 1995 c 403 s 701 are each repealed.12
-Passed the House March 12, 2001.
-Passed the Senate April 4, 2001.
-Approved by the Governor April 13, 2001.
-Filed in Office of Secretary of State April 13, 2001.
-p. 7 SHB 1375.SL
+(2) The exemption certificate, recordkeeping requirements, and1
+definitions of section 3 of this act apply to this section.2
+NEW SECTION. Sec. 5. A new section is added to chapter 82.08 RCW3
+to read as follows:4
+(1) The tax levied by RCW 82.08.020 does not apply to sales to a5
+farmer of bedding materials used to accumulate and facilitate the6
+removal of chicken manure. The farmer must be raising chickens that7
+are sold as agricultural products.8
+(2) The exemption is available only when the buyer provides the9
+seller with an exemption certificate in a form and manner prescribed by10
+the department. The seller must retain a copy of the certificate for11
+the seller’s files.12
+(3) The definitions in this subsection apply to this section and13
+section 6 of this act.14
+(a) "Bedding materials" means wood shavings, straw, sawdust,15
+shredded paper, and other similar materials.16
+(b) "Farmer" has the same meaning as provided in RCW 82.04.213.17
+(c) "Agricultural product" has the same meaning as provided in RCW18
+82.04.213.19
+NEW SECTION. Sec. 6. A new section is added to chapter 82.12 RCW20
+to read as follows:21
+(1) The provisions of this chapter do not apply with respect to the22
+use by a farmer of bedding materials used to accumulate and facilitate23
+the removal of chicken manure. The farmer must be raising chickens24
+that are sold as agricultural products.25
+(2) The exemption certificate, recordkeeping requirements, and26
+definitions of section 5 of this act apply to this section.27
+NEW SECTION. Sec. 7. Part headings used in this act are not any28
+part of the law.29
+Passed the House June 4, 2001.
+Passed the Senate June 14, 2001.
+Approved by the Governor July 13, 2001.
+Filed in Office of Secretary of State July 13, 2001.
+ESHB 2138.SL p. 6
