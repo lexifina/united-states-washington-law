@@ -1,185 +1,120 @@
 # Chapter 16, Laws of 2003: 58th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SECOND SUBSTITUTE SENATE BILL 5341
+SUBSTITUTE HOUSE BILL 1195
 Chapter 16, Laws of 2003
 58th Legislature
-2003 1st Special Session
-NURSING FACILITIES--QUALITY MAINTENANCE FEE
-EFFECTIVE DATE: 7/1/03
-Passed by the Senate June 4, 2003
-  YEAS 38  NAYS 8  
-BRAD OWEN
-President of the Senate
-Passed by the House June 5, 2003
-  YEAS 89  NAYS 8  
+2003 Regular Session
+ROCK CLIMBING
+EFFECTIVE DATE: 7/27/03
+Passed by the House March 6, 2003
+  Yeas 91  Nays 0  
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate April 8, 2003
+  Yeas 47  Nays 2  
+BRAD OWEN
+President of the Senate
   CERTIFICATE
-I, Milton H. Doumit, Jr.,
-Secretary of the Senate of the
-State of Washington, do hereby
+I, Cynthia Zehnder, Chief Clerk of
+the House of Representatives of
+the State of Washington, do hereby
 certify that the attached is
-ENGROSSED SECOND SUBSTITUTE SENATE
-BILL 5341 as passed by the Senate
-and the House of Representatives
-on the dates hereon set forth.
-MILTON H. DOUMIT JR.
-Secretary
-Approved June 20, 2003.
+SUBSTITUTE HOUSE BILL 1195 as
+passed by the House of
+Representatives and the Senate on
+the dates hereon set forth.
+CYNTHIA ZEHNDER
+Chief Clerk
+Approved April 16, 2003.
 GARY LOCKE
 Governor of the State of Washington
   FILED
-June 20, 2003 - 2:23 p.m.
+April 16, 2003 - 4:04 p.m.
 Secretary of State
 State of Washington
 
 _____________________________________________
-ENGROSSED SECOND SUBSTITUTE SENATE BILL 5341
+SUBSTITUTE HOUSE BILL 1195
 _____________________________________________
-Passed Legislature - 2003 1st Special Session
+Passed Legislature - 2003 Regular Session
 State of Washington 58th Legislature 2003 Regular Session
-By Senate Committee on Ways & Means (originally sponsored by
-Senators Winsley, Kline, Thibaudeau, Carlson, Parlette and Kohl-
-Welles)
-READ FIRST TIME 04/04/03.  
- 1 AN ACT Relating to a quality maintenance fee levied on nursing
- 2 facilities; adding new sections to chapter 74.46 RCW; adding a new
- 3 chapter to Title 82 RCW; creating a new section; providing an effective
- 4 date; providing a contingent expiration date; and declaring an
- 5 emergency.
- 6 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 7 NEW SECTION.  Sec. 1.  The definitions in this section apply
- 8 throughout this chapter unless the context clearly requires otherwise.
- 9 (1) "Department" means the department of revenue.
-10 (2) "Gross income" means all revenue, without deduction, that is
-11 derived from the performance of nursing facility services.  "Gross
-12 income" does not include other operating revenue or nonoperating
-13 revenue.
-14 (3) "Other operating revenue" means income from nonpatient care
-15 services to patients, as well as sales and activities to persons other
-16 than patients.  It is derived in the course of operating the facility,
-17 such as providing personal laundry service for patients, or from other
-18 sources such as meals provided to persons other than patients, personal
-19 telephones, gift shops, and vending machine commissions.
-p. 1 E2SSB 5341.SL
+By House Committee on Judiciary (originally sponsored by
+Representatives Delvin, Dunshee, Hinkle, Lovick, Mastin, Armstrong,
+Sump, Fromhold, Quall, Hatfield, Blake, Lantz, Mielke and McMahan)
+READ FIRST TIME 02/27/03.  
+ 1 AN ACT Relating to rock climbing; amending RCW 4.24.210; and
+ 2 creating a new section.
+ 3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 4 NEW SECTION.  Sec. 1.  The legislature finds that some property
+ 5 owners in Washington are concerned about the possibility of liability
+ 6 arising when individuals are permitted to engage in potentially
+ 7 dangerous outdoor recreational activities, such as rock climbing.
+ 8 Although RCW 4.24.210 provides property owners with immunity from legal
+ 9 claims for any unintentional injuries suffered by certain individuals
+10 recreating on their land, the legislature finds that it is important to
+11 the promotion of rock climbing opportunities to specifically include
+12 rock climbing as one of the recreational activities that are included
+13 in RCW 4.24.210.  By including rock climbing in RCW 4.24.210, the
+14 legislature intends merely to provide assurance to the owners of
+15 property suitable for this type of recreation, and does not intend to
+16 limit the application of RCW 4.24.210 to other types of recreation.  By
+17 providing that a landowner shall not be liable for any unintentional
+18 injuries resulting from the condition or use of a fixed anchor used in
+p. 1 1195-S.SL
 
- 1 (4) "Nonoperating revenue" means income from activities not
- 2 relating directly to the day-to-day operations of an organization.
- 3 "Nonoperating revenue" includes such items as gains on disposal of a
- 4 facility's assets, dividends, and interest from security investments,
- 5 gifts, grants, and endowments.
- 6 (5) "Patient day" means a calendar day of care provided to a
- 7 nursing facility resident, excluding a medicare patient day.  Patient
- 8 days include the day of admission and exclude the day of discharge;
- 9 except that, when admission and discharge occur on the same day, one
-10 day of care shall be deemed to exist.
-11 (6) "Medicare patient day" means a patient day for medicare
-12 beneficiaries on a medicare Part A stay and a patient day for persons
-13 who have opted for managed care coverage using their medicare benefit.
-14 (7) "Nonexempt nursing facility" means a nursing facility that is
-15 not exempt from the quality maintenance fee under section 4 of this
-16 act.
-17 (8) "Nursing facility" has the same meaning as the term is defined
-18 in RCW 18.51.010; it does not include a boarding home as defined in RCW
-19 18.20.020 or an adult family home as defined in RCW 70.128.010.
-20 (9) "Nursing facility operator" means a person who engages in the
-21 business of operating a nursing facility or facilities within this
-22 state.
-23 (10) "Nursing facility services" means health-related services to
-24 individuals who do not require hospital care, but whose mental or
-25 physical condition requires services that are above the level of room
-26 and board and can be made available only through institutional
-27 facilities.
-28 NEW SECTION.  Sec. 2.  (1) In addition to any other tax, a quality
-29 maintenance fee is imposed on every operator of a nonexempt nursing
-30 facility in this state.  The quality maintenance fee shall be six
-31 dollars and fifty cents per patient day.
-32 (2) Each operator of a nonexempt nursing facility shall file a
-33 return with the department on a monthly basis.  The return shall
-34 include the following:
-35 (a) The number of patient days for nonexempt nursing facilities
-36 operated by that person in that month; and
-E2SSB 5341.SL p. 2
+ 1 rock climbing, the legislature recognizes that such fixed anchors are
+ 2 recreational equipment used by climbers for which a landowner has no
+ 3 duty of care.
+ 4 Sec. 2.  RCW 4.24.210 and 1997 c 26 s 1 are each amended to read as
+ 5 follows:
+ 6 (1) Except as otherwise provided in subsection (3) or (4) of this
+ 7 section, any public or private landowners or others in lawful
+ 8 possession and control of any lands whether designated resource, rural,
+ 9 or urban, or water areas or channels and lands adjacent to such areas
+10 or channels, who allow members of the public to use them for the
+11 purposes of outdoor recreation, which term includes, but is not limited
+12 to, the cutting, gathering, and removing of firewood by private persons
+13 for their personal use without purchasing the firewood from the
+14 landowner, hunting, fishing, camping, picnicking, swimming, hiking,
+15 bicycling, skateboarding or other nonmotorized wheel-based activities,
+16 hanggliding, paragliding, rock climbing, the riding of horses or other
+17 animals, clam digging, pleasure driving of off-road vehicles,
+18 snowmobiles, and other vehicles, boating, nature study, winter or water
+19 sports, viewing or enjoying historical, archaeological, scenic, or
+20 scientific sites, without charging a fee of any kind therefor, shall
+21 not be liable for unintentional injuries to such users.
+22 (2) Except as otherwise provided in subsection (3) or (4) of this
+23 section, any public or private landowner or others in lawful possession
+24 and control of any lands whether rural or urban, or water areas or
+25 channels and lands adjacent to such areas or channels, who offer or
+26 allow such land to be used for purposes of a fish or wildlife
+27 cooperative project, or allow access to such land for cleanup of litter
+28 or other solid waste, shall not be liable for unintentional injuries to
+29 any volunteer group or to any other users.
+30 (3) Any public or private landowner, or others in lawful possession
+31 and control of the land, may charge an administrative fee of up to
+32 twenty-five dollars for the cutting, gathering, and removing of
+33 firewood from the land.
+34 (4) Nothing in this section shall prevent the liability of ((such))
+35 a landowner or others in lawful possession and control for injuries
+36 sustained to users by reason of a known dangerous artificial latent
+37 condition for which warning signs have not been conspicuously posted.
+1195-S.SL p. 2
 
- 1 (b) Remittance of the nonexempt nursing facility operator's quality
- 2 maintenance fee for that month.
- 3 NEW SECTION.  Sec. 3.  All of chapter 82.32 RCW, except RCW
- 4 82.32.270, applies to the fee imposed by this chapter, in addition to
- 5 any other provisions of law for the payment and enforcement of the fee
- 6 imposed by this chapter.  The department may adopt rules, in accordance
- 7 with chapter 34.05 RCW, as necessary to provide for the effective
- 8 administration of this chapter.
- 9 NEW SECTION.  Sec. 4.  (1) By July 1st of each year, each nursing
-10 facility operator shall file a report with the department of social and
-11 health services listing the patient days and the gross income for the
-12 prior calendar year for each nursing facility that he or she operates.
-13 (2) By August 1, 2003, the department of social and health services
-14 shall submit for approval to the federal department of health and human
-15 services a request for a waiver pursuant to 42 C.F.R. 433.68.  The
-16 waiver shall identify the nursing facilities that the department
-17 proposes to exempt from the quality maintenance fee.  Those facilities
-18 shall include at least:
-19 (a) Nursing facilities operated by any agency of the state of
-20 Washington;
-21 (b) Nursing facilities operated by a public hospital district; and
-22 (c) As many nursing facilities with no or disproportionately low
-23 numbers of medicaid-funded residents as, within the judgment of the
-24 department, may be exempted from the fee pursuant to 42 C.F.R. 433.68.
-25 (3) The department of social and health services shall notify the
-26 department of revenue and the nursing facility operator of the nursing
-27 facilities that would be exempted from the quality maintenance fee
-28 pursuant to the waiver request submitted to the federal department of
-29 health and human services.  The nursing facilities included in the
-30 waiver request may withhold payment of the fee pending final action by
-31 the federal government on the request for waiver.
-32 (4) If the request for waiver is approved, the department of social
-33 and health services shall notify the department of revenue and the
-34 nursing facility operator that no quality maintenance fee is due from
-35 the facility.  If the request for waiver is denied, nursing facility
-36 operators who have withheld payment of the fee shall pay all such fees
-p. 3 E2SSB 5341.SL
-
- 1 as have been withheld.  No interest or penalties shall be due upon such
- 2 withheld payments for the period during which final federal action was
- 3 pending.
- 4 (5) The department of social and health services shall take
- 5 whatever action is necessary to continue the waiver from the federal
- 6 government.
- 7 (6) The department of social and health services may adopt such
- 8 rules, in accordance with chapter 34.05 RCW, as necessary to provide
- 9 for effective administration of this section and section 5 of this act.
-10 NEW SECTION.  Sec. 5.  The department of social and health services
-11 shall prospectively add the medicaid cost of the quality maintenance
-12 fee under section 2 of this act to the nursing facility component rate
-13 allocation calculated after application of all other provisions of RCW
-14 74.46.521.
-15 NEW SECTION.  Sec. 6.  (1) Sections 1 through 5 of this act shall
-16 expire on the effective date that federal medicaid matching funds are
-17 substantially reduced or that a federal sanction is imposed due to the
-18 quality maintenance fee under section 2 of this act, as such date is
-19 certified by the secretary of social and health services.
-20 (2) The expiration of sections 1 through 5 of this act shall not be
-21 construed as affecting any existing right acquired or liability or
-22 obligation incurred under those sections or under any rule or order
-23 adopted under those sections, nor as affecting any proceeding
-24 instituted under those sections.
-25 NEW SECTION.  Sec. 7.  If any provision of this act or its
-26 application to any person or circumstance is held invalid, the
-27 remainder of the act or the application of the provision to other
-28 persons or circumstances is not affected.
-29 NEW SECTION.  Sec. 8.  (1) Sections 1 through 3 of this act
-30 constitute a new chapter in Title 82 RCW.
-31 (2) Sections 4 and 5 of this act are each added to chapter 74.46
-32 RCW.
-E2SSB 5341.SL p. 4
-
- 1 NEW SECTION.  Sec. 9.  This act is necessary for the immediate
- 2 preservation of the public peace, health, or safety, or support of the
- 3 state government and its existing public institutions, and takes effect
- 4 July 1, 2003.
-Passed by the Senate June 4, 2003.
-Passed by the House June 5, 2003.
-Approved by the Governor June 20, 2003.
-Filed in Office of Secretary of State June 20, 2003.
-p. 5 E2SSB 5341.SL
+ 1 A fixed anchor used in rock climbing and put in place by someone other
+ 2 than a landowner is not a known dangerous artificial latent condition
+ 3 and a landowner under subsection (1) of this section shall not be
+ 4 liable for unintentional injuries resulting from the condition or use
+ 5 of such an anchor.  Nothing in RCW 4.24.200 and 4.24.210 limits or
+ 6 expands in any way the doctrine of attractive nuisance.  Usage by
+ 7 members of the public, volunteer groups, or other users is permissive
+ 8 and does not support any claim of adverse possession.
+ 9 (((4))) (5) For purposes of this section, a license or permit
+10 issued for statewide use under authority of chapter ((43.51)) 79A.05
+11 RCW((, Title 75,)) or Title 77 RCW is not a fee.
+Passed by the House March 6, 2003.
+Passed by the Senate April 8, 2003.
+Approved by the Governor April 16, 2003.
+Filed in Office of Secretary of State April 16, 2003.
+p. 3 1195-S.SL
