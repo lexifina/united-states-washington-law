@@ -1,107 +1,141 @@
 # Chapter 3, Laws of 2003: 58th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SENATE BILL 5001
+ENGROSSED SUBSTITUTE HOUSE BILL 1288
 Chapter 3, Laws of 2003
 58th Legislature
-2003 Regular Session
-FELONY MURDER
-EFFECTIVE DATE: 2/12/03
-Passed by the Senate January 29, 2003
-  YEAS 49  NAYS 0  
-BRAD OWEN
-President of the Senate
-Passed by the House February 5, 2003
-  YEAS 95  NAYS 1  
+2003 1st Special Session
+STATE GENERAL OBLIGATION BONDS
+EFFECTIVE DATE: 6/20/03
+Passed by the House June 5, 2003
+  Yeas 90  Nays 6  
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate June 5, 2003
+  Yeas 46  Nays 0  
+BRAD OWEN
+President of the Senate
   CERTIFICATE
-I, Milton H. Doumit, Jr.,
-Secretary of the Senate of the
-State of Washington, do hereby
+I, Cynthia Zehnder, Chief Clerk of
+the House of Representatives of
+the State of Washington, do hereby
 certify that the attached is
-SENATE BILL 5001 as passed by the
-Senate and the House of
-Representatives on the dates
-hereon set forth.
-MILTON H. DOUMIT JR.
-Secretary
-Approved February 12, 2003.
-GARY F. LOCKE
+ENGROSSED SUBSTITUTE HOUSE BILL
+1288 as passed by the House of
+Representatives and the Senate on
+the dates hereon set forth.
+CYNTHIA ZEHNDER
+Chief Clerk
+Approved June 20, 2003.
+GARY LOCKE
 Governor of the State of Washington
   FILED
-February 12, 2003 - 3:40 p.m.
+June 20, 2003 - 2:10 p.m.
 Secretary of State
 State of Washington
 
 _____________________________________________
-SENATE BILL 5001
+ENGROSSED SUBSTITUTE HOUSE BILL 1288
 _____________________________________________
-Passed Legislature - 2003 Regular Session
+Passed Legislature - 2003 1st Special Session
 State of Washington 58th Legislature 2003 Regular Session
-By Senators Zarelli, McCaslin, Kastama, T. Sheldon, Carlson, Esser
-and Sheahan
-Read first time 01/13/2003.  Referred to Committee on Judiciary.
- 1 AN ACT Relating to assault as a predicate for felony murder;
- 2 amending RCW 9A.32.050; creating a new section; and declaring an
+By House Committee on Capital Budget (originally sponsored by
+Representatives Dunshee and Alexander; by request of Office of
+Financial Management)
+READ FIRST TIME 04/23/03.  
+ 1 AN ACT Relating to state general obligation bonds and related
+ 2 accounts; adding a new chapter to Title 43 RCW; and declaring an
  3 emergency.
  4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 5 NEW SECTION.  Sec. 1.  The legislature finds that the 1975
- 6 legislature clearly and unambiguously stated that any felony, including
- 7 assault, can be a predicate offense for felony murder.  The intent was
- 8 evident:  Punish, under the applicable murder statutes, those who
- 9 commit a homicide in the course and in furtherance of a felony.  This
-10 legislature reaffirms that original intent and further intends to honor
-11 and reinforce the court's decisions over the past twenty-eight years
-12 interpreting "in furtherance of" as requiring the death to be
-13 sufficiently close in time and proximity to the predicate felony.  The
-14 legislature does not agree with or accept the court's findings of
-15 legislative intent in State v. Andress, Docket No. 71170-4 (October 24,
-16 2002), and reasserts that assault has always been and still remains a
-17 predicate offense for felony murder in the second degree.
-p. 1 5001.SL
+ 5 NEW SECTION.  Sec. 1.  For the purpose of providing funds to
+ 6 finance the projects described and authorized by the legislature in the
+ 7 capital and operating appropriation acts for the 2003-2005 fiscal
+ 8 biennium, and all costs incidental thereto, the state finance committee
+ 9 is authorized to issue general obligation bonds of the state of
+10 Washington in the sum of one billion two hundred twelve million
+11 dollars, or as much thereof as may be required, to finance these
+12 projects and all costs incidental thereto.  Bonds authorized in this
+13 section may be sold at such price as the state finance committee shall
+14 determine.  No bonds authorized in this section may be offered for sale
+15 without prior legislative appropriation of the net proceeds of the sale
+16 of the bonds.
+17 NEW SECTION.  Sec. 2.  The proceeds from the sale of the bonds
+p. 1 ESHB 1288.SL
 
- 1 To prevent a miscarriage of the legislature's original intent, the
- 2 legislature finds in light of State v. Andress, Docket No. 71170-4
- 3 (October 24, 2002), that it is necessary to amend RCW 9A.32.050.  This
- 4 amendment is intended to be curative in nature.  The legislature urges
- 5 the supreme court to apply this interpretation retroactively to July 1,
- 6 1976.
- 7 Sec. 2.  RCW 9A.32.050 and 1975-'76 2nd ex.s. c 38 s 4 are each
- 8 amended to read as follows:
- 9 (1) A person is guilty of murder in the second degree when:
-10 (a) With intent to cause the death of another person but without
-11 premeditation, he or she causes the death of such person or of a third
-12 person; or
-13 (b) He or she commits or attempts to commit any felony, including
-14 assault, other than those enumerated in RCW 9A.32.030(1)(c), and, in
-15 the course of and in furtherance of such crime or in immediate flight
-16 therefrom, he or she, or another participant, causes the death of a
-17 person other than one of the participants; except that in any
-18 prosecution under this subdivision (1)(b) in which the defendant was
-19 not the only participant in the underlying crime, if established by the
-20 defendant by a preponderance of the evidence, it is a defense that the
-21 defendant:
-22 (i) Did not commit the homicidal act or in any way solicit,
-23 request, command, importune, cause, or aid the commission thereof; and
-24 (ii) Was not armed with a deadly weapon, or any instrument,
-25 article, or substance readily capable of causing death or serious
-26 physical injury; and
-27 (iii) Had no reasonable grounds to believe that any other
-28 participant was armed with such a weapon, instrument, article, or
-29 substance; and
-30 (iv) Had no reasonable grounds to believe that any other
-31 participant intended to engage in conduct likely to result in death or
-32 serious physical injury.
-33 (2) Murder in the second degree is a class A felony.
-34 NEW SECTION.  Sec. 3.  This act is necessary for the immediate
-35 preservation of the public peace, health, or safety, or support of the
-5001.SL p. 2
+ 1 authorized in section 1 of this act shall be deposited in the state
+ 2 building construction account created by RCW 43.83.020.  The proceeds
+ 3 shall be transferred as follows:
+ 4 (1) One billion fifty-one million dollars to remain in the state
+ 5 building construction account created by RCW 43.83.020;
+ 6 (2) Twenty-two million five hundred thousand dollars to the outdoor
+ 7 recreation account created by RCW 79A.25.060;
+ 8 (3) Twenty-two million five hundred thousand dollars to the habitat
+ 9 conservation account created by RCW 79A.15.020;
+10 (4) Eighty million dollars to the state taxable building
+11 construction account.  All receipts from taxable bond issues are to be
+12 deposited into the account.  If the state finance committee deems it
+13 necessary to issue more than the amount specified in this subsection
+14 (4) as taxable bonds in order to comply with federal internal revenue
+15 service rules and regulations pertaining to the use of nontaxable bond
+16 proceeds, the proceeds of such additional taxable bonds shall be
+17 transferred to the state taxable building construction account in lieu
+18 of any transfer otherwise provided by this section.  The state
+19 treasurer shall submit written notice to the director of financial
+20 management if it is determined that any such additional transfer to the
+21 state taxable building construction account is necessary.  Moneys in
+22 the account may be spent only after appropriation.
+23 These proceeds shall be used exclusively for the purposes specified
+24 in this section and for the payment of expenses incurred in the
+25 issuance and sale of the bonds issued for the purposes of this section,
+26 and shall be administered by the office of financial management subject
+27 to legislative appropriation.
+28 NEW SECTION.  Sec. 3.  (1) The debt-limit general fund bond
+29 retirement account shall be used for the payment of the principal of
+30 and interest on the bonds authorized in section 2 (1), (2), (3), and
+31 (4) of this act.
+32 (2) The state finance committee shall, on or before June 30th of
+33 each year, certify to the state treasurer the amount needed in the
+34 ensuing twelve months to meet the bond retirement and interest
+35 requirements on the bonds authorized in section 2 (1), (2), (3), and
+36 (4) of this act.
+ESHB 1288.SL p. 2
 
- 1 state government and its existing public institutions, and takes effect
- 2 immediately.
-Passed by the Senate January 29, 2003.
-Passed by the House February 5, 2003.
-Approved by the Governor February 12, 2003.
-Filed in Office of Secretary of State February 12, 2003.
-p. 3 5001.SL
+ 1 (3) On each date on which any interest or principal and interest
+ 2 payment is due on bonds issued for the purposes of section 2 (1), (2),
+ 3 (3), and (4) of this act the state treasurer shall withdraw from any
+ 4 general state revenues received in the state treasury and deposit in
+ 5 the debt-limit general fund bond retirement account an amount equal to
+ 6 the amount certified by the state finance committee to be due on the
+ 7 payment date.
+ 8 NEW SECTION.  Sec. 4.  (1) Bonds issued under sections 1 through 3
+ 9 of this act shall state that they are a general obligation of the state
+10 of Washington, shall pledge the full faith and credit of the state to
+11 the payment of the principal thereof and the interest thereon, and
+12 shall contain an unconditional promise to pay the principal and
+13 interest as the same shall become due.
+14 (2) The owner and holder of each of the bonds or the trustee for
+15 the owner and holder of any of the bonds may by mandamus or other
+16 appropriate proceeding require the transfer and payment of funds as
+17 directed in this section.
+18 NEW SECTION.  Sec. 5.  The legislature may provide additional means
+19 for raising moneys for the payment of the principal of and interest on
+20 the bonds authorized in section 1 of this act, and sections 2 and 3 of
+21 this act shall not be deemed to provide an exclusive method for the
+22 payment.
+23 NEW SECTION.  Sec. 6.  Sections 1 through 5 of this act constitute
+24 a new chapter in Title 43 RCW.
+25 NEW SECTION.  Sec. 7.  If any provision of this act or its
+26 application to any person or circumstance is held invalid, the
+27 remainder of the act or the application of the provision to other
+28 persons or circumstances is not affected.
+29 NEW SECTION.  Sec. 8.  This act is necessary for the immediate
+30 preservation of the public peace, health, or safety, or support of the
+31 state government and its existing public institutions, and takes effect
+p. 3 ESHB 1288.SL
+
+ 1 immediately.
+Passed by the House June 5, 2003.
+Passed by the Senate June 5, 2003.
+Approved by the Governor June 20, 2003.
+Filed in Office of Secretary of State June 20, 2003.
+ESHB 1288.SL p. 4
