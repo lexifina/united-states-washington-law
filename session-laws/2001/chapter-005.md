@@ -1,98 +1,76 @@
 # Chapter 5, Laws of 2001: 57th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED HOUSE BILL 1845
+HOUSE BILL 2233
 Chapter 5, Laws of 2001
 57th Legislature
-2001 1st Special Session
-SURFACE MINING PERMITS
-EFFECTIVE DATE: 7/1/01
-Passed by the House May 8, 2001
-Yeas 75 Nays 9
+2001 Second Special Legislative Session
+SUPPLEMENTAL SECURITY INCOME--STATE SUPPLEMENTATION
+EFFECTIVE DATE: 9/20/01
+Passed by the House June 4, 2001
+Yeas 89 Nays 0
 FRANK CHOPP
-Speaker of the House of Representatives
+Speaker of the House of
+Representatives
 CLYDE BALLARD
-Speaker of the House of Representatives
-Passed by the Senate May 24, 2001
-Yeas 42 Nays 9
-BRAD OWEN
-President of the Senate
+Speaker of the House of
+Representatives
+Passed by the Senate June 8, 2001
+Yeas 43 Nays 0
 CERTIFICATE
 We, Timothy A. Martin and Cynthia
-Zehnder, Co-Chief Clerks of the
-House of Representatives of the
-State of Washington, do hereby
-certify that the attached is
-ENGROSSED HOUSE BILL 1845 as passed
+Zehnder, Co-Chief Clerks of the House
+of Representatives of the State of
+Washington, do hereby certify that the
+attached is HOUSE BILL 2233 as passed
 by the House of Representatives and
 the Senate on the dates hereon set
 forth.
-TIMOTHY A. MARTIN
-Chief Clerk
 CYNTHIA ZEHNDER
 Chief Clerk
-Approved June 11, 2001
+TIMOTHY A. MARTIN
+Chief Clerk
+BRAD OWEN
+President of the Senate
+Approved June 15, 2001 FILED
+June 15, 2001 - 11:08 a.m.
 GARY LOCKE
 Governor of the State of Washington
-FILED
-June 11, 2001 - 3:05 p.m.
 Secretary of State
 State of Washington
 
-_____________________________________________
-ENGROSSED HOUSE BILL 1845
-_____________________________________________
-Passed Legislature - 2001 1st Special Session
+H-2349.1 _______________________________________________
+HOUSE BILL 2233
+_______________________________________________
+Passed Legislature - 2001 2nd Special Session
 State of Washington 57th Legislature 2001 Regular Session
-By Representatives Sehlin and H. Sommers; by request of Department of
-Natural Resources
-Read first time 02/06/2001. Referred to Committee on Appropriations.
-AN ACT Relating to surface mining reclamation permit fees; amending1
-RCW 78.44.085; creating a new section; providing an effective date; and2
-declaring an emergency.3
+By Representatives H. Sommers and Sehlin
+Read first time 04/06/2001. Referred to Committee on Appropriations.
+AN ACT Relating to contractual agreements with federal government1
+for administration of state supplementation of supplemental security2
+income; and amending RCW 74.04.630.3
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1. RCW 78.44.085 and 1997 c 413 s 1 are each amended to read5
+Sec. 1. RCW 74.04.630 and 1986 c 158 s 22 are each amended to read5
 as follows:6
-(1) An applicant for a public or private reclamation permit shall7
-pay ((an)) a nonrefundable application fee to the department before8
-being granted a surface mining permit. The amount of the application9
-fee shall be ((six hundred fifty)) one thousand dollars.10
-(2) After June 30, ((1993)) 2001 , each public or private permit11
-holder shall pay an annual permit fee of ((six hundred fifty)) one12
-thousand dollars. The annual permit fee shall be payable to the13
-department on the first anniversary of the permit date and each year14
-thereafter. Annual fees paid by a county for mines used exclusively15
-for public works projects and having less than seven acres of disturbed16
-area per mine shall not exceed one thousand dollars. Annual fees are17
-waived for all mines used primarily for public works projects if the18
-mines are owned and primarily operated by counties with 199319
-p. 1 EHB 1845.SL
+The department ((shall)) mayenter into contractual agreements with7
+the United States department of health, education and welfare,8
+consistent with the provisions of Public Laws 92-603 and 93-66, and to9
+be effective January 1, 1974, for the purpose of enabling the secretary10
+of the department of health, education and welfare to perform11
+administrative functions of state supplementation to the national12
+supplemental security income program and the determination of medicaid13
+eligibility on behalf of the state. The department is authorized to14
+transfer and make payments of state funds to the secretary of the15
+department of health, education and welfare as required by Public Laws16
+92-603 and 93-66((: PROVIDED, HOWEVER, That such)). These agreements17
+shall be submitted for review and comment to the social and health18
+services committees of the senate and house of representatives. The19
+p. 1 HB 2233.SL
 
-populations of less than twenty thousand persons, and if each mine has1
-less than seven acres of disturbed area.2
-(3) Appeals from any determination of the department shall not stay3
-the requirement to pay any annual permit fee. Failure to pay the4
-annual fee may constitute grounds for an order to suspend surface5
-mining or cancellation of the reclamation permit as provided in this6
-chapter.7
-(4) All fees collected by the department shall be deposited into8
-the surface mining reclamation account.9
-(5) If the department delegates enforcement responsibilities to a10
-county, city, or town, the department may allocate funds collected11
-under this section to the county, city, or town.12
-(6) Within sixty days after receipt of a permit application, the13
-department shall advise applicants of any information necessary to14
-successfully complete the application.15
-NEW SECTION. Sec. 2. By January 1, 2003, the department of16
-natural resources shall report to the appropriate policy and fiscal17
-committees of the legislature regarding program deliverables and uses18
-of the new fee revenue.19
-NEW SECTION. Sec. 3. This act is necessary for the immediate20
-preservation of the public peace, health, or safety, or support of the21
-state government and its existing public institutions, and takes effect22
-July 1, 2001.23
-Passed the House May 8, 2001.
-Passed the Senate May 24, 2001.
-Approved by the Governor June 11, 2001.
-Filed in Office of Secretary of State June 11, 2001.
-EHB 1845.SL p. 2
+department of social and health services shall administer the state1
+supplemental program as established in RCW 74.04.620.2
+Passed the House June 4, 2001.
+Passed the Senate June 8, 2001.
+Approved by the Governor June 15, 2001.
+Filed in Office of Secretary of State June 15, 2001.
+HB 2233.SL p. 2
