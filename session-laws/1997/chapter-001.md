@@ -1,73 +1,81 @@
-# Chapter 1, Laws of 1997: METHODS OF TAKING WILDLIFE
+# Chapter 1, Laws of 1997: 55th Legislature
 
-INITIATIVE 655
-to the People
+CERTIFICATION OF ENROLLMENT
+HOUSE BILL 3902
 Chapter 1, Laws of 1997
-METHODS OF TAKING WILDLIFE
-EFFECTIVE DATE: 12/5/96
-Approved by the
-People of the State of Washington
-in the General Election on
-November 5, 1996
-ORIGINALLY FILED
-January 12, 1996
+55th Legislature
+1997 First Special Session
+WARRANT CHECKS
+EFFECTIVE DATE: 9/17/97
+Passed by the House September 17, 1997
+Yeas 93 Nays 1
+CLYDE BALLARD
+Speaker of the
+House of Representatives
+Passed by the Senate September 17, 1997
+Yeas 42 Nays 2
+CERTIFICATE
+I, Timothy A. Martin, Chief Clerk of
+the House of Representatives of the
+State of Washington, do hereby certify
+that the attached is HOUSE BILL 3902
+as passed by the House of
+Representatives and the Senate on the
+dates hereon set forth.
+BRAD OWEN
+President of the Senate
+TIMOTHY A. MARTIN
+Chief Clerk
+Approved September 17, 1997 FILED
+September 17, 1997 - 5:37 p.m.
+GARY LOCKE
+Governor of the State of Washington
 Secretary of State
 State of Washington
 
-AN ACT Relating to methods of taking wildlife; adding a new section1
-to chapter 77.16 RCW; and prescribing penalties.2
-BE IT ENACTED BY THE PEOPLE OF THE STATE OF WASHINGTON:3
-NEW SECTION. Sec. 1. A new section is added to chapter 77.16 RCW4
-to read as follows:5
-(1) Notwithstanding the provisions of RCW 77.12.240 and 77.12.2656
-or other provisions of law, it is unlawful to take, hunt, or attract7
-black bear with the aid of bait.8
-(a) Nothing in this subsection shall be construed to prohibit the9
-killing of black bear with the aid of bait by employees or agents of10
-county, state, or federal agencies while acting in their official11
-capacities for the purpose of protecting livestock, domestic animals,12
-private property, or the public safety.13
-(b) Nothing in this subsection shall be construed to prevent the14
-establishment and operation of feeding stations for black bear in order15
-to prevent damage to commercial timber land.16
-(c) Nothing in this subsection shall be construed to prohibit the17
-director from issuing a permit or memorandum of understanding to a18
-public agency, university, or scientific or educational institution for19
-the use of bait to attract black bear for scientific purposes.20
+_______________________________________________
+HOUSE BILL 3902
+_______________________________________________
+Passed Legislature - 1997 First Special
+State of Washington 55th Legislature 1997 1 st Special Session
+By Representatives Lisk, Appelwick, Delvin, Hatfield, Robertson, Chopp,
+Sheahan, Dickerson, Lambert, O’Brien, Huff, Kastama, Mitchell, Dunn,
+Kessler, Ogden, Hickel, Grant, McDonald, Morris, Mulliken, Doumit,
+Ballasiotes, Carrell, H. Sommers, Dunshee, Pennington, Linville,
+Honeyford, Anderson, Thompson, Lantz, Benson, Blalock, Zellinsky,
+Conway, Reams, Wood, K. Schmidt, Cooper, Wensman, Regala, Van Luven,
+Constantine, Hankins, Keiser, L. Thomas, Talcott, Skinner, Parlette,
+DeBolt, Chandler, D. Sommers, Sterk and Scott;
+By Senators McDonald, Snyder, Deccio, Long, Wood, Prince, Horn,
+Winsley, Sellar, McCaslin, Hale, Newhouse, Anderson, Swecker and
+Johnson; by request of Governor Locke
+Read first time 9/17/97. (Introduced with Senate sponsors.)
+AN ACT Relating to warrant checks; amending RCW 46.61.021; and1
+declaring an emergency.2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
+Sec. 1. RCW 46.61.021 and 1989 c 353 s 7 are each amended to read4
+as follows:5
+(1) Any person requested or signaled to stop by a law enforcement6
+officer for a traffic infraction has a duty to stop.7
+(2) Whenever any person is stopped for a traffic infraction, the8
+officer may detain that person for a reasonable period of time9
+necessary to identify the person, check for outstanding warrants,check10
+the status of the person’s license, insurance identification card, and11
+the vehicle’s registration, and complete and issue a notice of traffic12
+infraction.13
+(3) Any person requested to identify himself or herself to a law14
+enforcement officer pursuant to an investigation of a traffic15
+infraction has a duty to identify himself or herself, give his or her16
+current address, and sign an acknowledgement of receipt of the notice17
+of infraction.18
+p. 1 HB 3902.SL
 
-(d) As used in this subsection, "bait" means a substance placed,1
-exposed, deposited, distributed, scattered, or otherwise used for the2
-purpose of attracting black bears to an area where one or more persons3
-hunt or intend to hunt them.4
-(2) Notwithstanding RCW 77.12.240 or any other provisions of law,5
-it is unlawful to hunt or pursue black bear, cougar, bobcat, or lynx6
-with the aid of a dog or dogs.7
-(a) Nothing in this subsection shall be construed to prohibit the8
-killing of black bear, cougar, bobcat, or lynx with the aid of a dog or9
-dogs by employees or agents of county, state, or federal agencies while10
-acting in their official capacities for the purpose of protecting11
-livestock, domestic animals, private property, or the public safety.12
-A dog or dogs may be used by the owner or tenant of real property13
-consistent with a permit issued and conditioned by the director under14
-RCW 77.12.265.15
-(b) Nothing in this subsection shall be construed to prohibit the16
-director from issuing a permit or memorandum of understanding to a17
-public agency, university, or scientific or educational institution for18
-the use of a dog or dogs for the pursuit of black bear, cougar, bobcat,19
-or lynx for scientific purposes.20
-(3) A person who violates subsection (1) or (2) of this section is21
-guilty of a gross misdemeanor. In addition to appropriate criminal22
-penalties, the director shall revoke the hunting license of a person23
-who violates subsection (1) or (2) of this section and a hunting24
-license shall not be issued for a period of five years following the25
-revocation. Following a subsequent violation of subsection (1) or (2)26
-of this section by the same person, a hunting license shall not be27
-issued to the person at any time.28
-NEW SECTION. Sec. 2. If any provision of this act or its29
-application to any person or circumstance is held invalid, the30
-remainder of the act or the application of the provision to other31
-persons or circumstances is not affected.32
-Originally filed in Office of Secretary of State January 12, 1996.
-Approved by the People of the State of Washington in the General
-Election on November 5, 1996.
-655.SL p. 2
+NEW SECTION. Sec. 2. This act is necessary for the immediate1
+preservation of the public peace, health, or safety, or support of the2
+state government and its existing public institutions, and takes effect3
+immediately.4
+Passed the House September 17, 1997.
+Passed the Senate September 17, 1997.
+Approved by the Governor September 17, 1997.
+Filed in Office of Secretary of State September 17, 1997.
+HB 3902.SL p. 2
