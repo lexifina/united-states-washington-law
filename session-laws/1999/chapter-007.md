@@ -1,221 +1,274 @@
 # Chapter 7, Laws of 1999: 56th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE HOUSE BILL 2247
+SENATE BILL 6048
 Chapter 7, Laws of 1999
 56th Legislature
-1999 1st Special Session
-OIL SPILL RESPONSE TAX
-EFFECTIVE DATE: 6/7/99
-Passed by the House May 17, 1999
-Yeas 96 Nays 0
-CLYDE BALLARD
-Speaker of the House of Representatives
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate May 19, 1999
-Yeas 45 Nays 0
-CERTIFICATE
-We, Dean R. Foster and Timothy A.
-Martin, Co-Chief Clerks of the House
-of Representatives of the State of
-Washington, do hereby certify that the
-attached isENGROSSED SUBSTITUTE HOUSE
-BILL 2247 as passed by the House of
-Representatives and the Senate on the
-dates hereon set forth.
-DEAN R. FOSTER
-Chief Clerk
-TIMOTHY A. MARTIN
-Chief Clerk
-R. LORRAINE WOJAHN
+1999 Regular Session
+RETROSPECTIVE RATING GROUPS
+EFFECTIVE DATE: 7/25/99
+Passed by the Senate March 17, 1999
+YEAS 46 NAYS 2
+BRAD OWEN
 President of the Senate
-Approved June 7, 1999 FILED
-June 7, 1999 - 1:44 p.m.
+Passed by the House March 26, 1999
+YEAS 78 NAYS 14
+CERTIFICATE
+I, Tony M. Cook, Secretary of the
+Senate of the State of Washington, do
+hereby certify that the attached is
+SENATE BILL 6048 as passed by the
+Senate and the House of
+Representatives on the dates hereon
+set forth.
+CLYDE BALLARD
+Speaker of the
+House of Representatives
+TONY M. COOK
+Secretary
+FRANK CHOPP
+Speaker of the
+House of Representatives
+Approved April 5, 1999 FILED
+April 5, 1999 - 4:05 p.m.
 GARY LOCKE
 Governor of the State of Washington
 Secretary of State
 State of Washington
 
 _______________________________________________
-ENGROSSED SUBSTITUTE HOUSE BILL 2247
+SENATE BILL 6048
 _______________________________________________
-Passed Legislature - 1999 1st Special Session
-State of Washington 56th Legislature 1999 1st Special Session
-By House Committee on Appropriations (originally sponsored by
-Representatives Cooper, Linville and Ruderman; by request of Office of
-Financial Management)
-Read first time 03/08/1999.
-AN ACT Relating to the oil spill response tax; amending RCW1
-82.23B.020 and 90.56.510; creating a new section; and declaring an2
-emergency.3
+Passed Legislature - 1999 Regular Session
+State of Washington 56th Legislature 1999 Regular Session
+By Senators Haugen, Hochstatter, Loveland, T. Sheldon, Oke, Goings,
+Rasmussen and Hale; by request of Department of Labor & Industries
+Read first time 02/25/1999. Referred to Committee on Labor & Workforce
+Development.
+AN ACT Relating to the entrance criteria for retrospective rating1
+groups; amending RCW 51.16.035; and adding a new chapter to Title 512
+RCW.3
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1. RCW 82.23B.020 and 1997 c 449 s 2 are each amended to read5
-as follows:6
-(1) An oil spill response tax is imposed on the privilege of7
-receiving crude oil or petroleum products at a marine terminal within8
-this state from a waterborne vessel or barge operating on the navigable9
-waters of this state. The tax imposed in this section is levied upon10
-the owner of the crude oil or petroleum products immediately after11
-receipt of the same into the storage tanks of a marine terminal from a12
-waterborne vessel or barge at the rate of one cent per barrel of crude13
-oil or petroleum product received.14
-(2) In addition to the tax imposed in subsection (1) of this15
-section, an oil spill administration tax is imposed on the privilege of16
-receiving crude oil or petroleum products at a marine terminal within17
-this state from a waterborne vessel or barge operating on the navigable18
-waters of this state. The tax imposed in this section is levied upon19
-p. 1 ESHB 2247.SL
+NEW SECTION. Sec. 1. The legislature finds that the retrospective5
+rating plan provided for in RCW 51.16.035 has proven to be highly6
+effective both in terms of improved workplace safety and injured worker7
+outcomes. As a result, the number of industrial insurance claims of8
+many employers participating in the retrospective rating plan have been9
+reduced through sound risk management strategies and enhanced10
+cooperation with department claims management activities.11
+The legislature further finds that entrance criteria for the12
+retrospective rating plan under RCW 51.16.035 should be clear and13
+understandable to both the department and potential retrospective14
+rating plan participants.15
+The legislature therefore declares that a new retrospective rating16
+plan is needed in order to protect and preserve the integrity and17
+welfare of the retrospective rating system.18
+p. 1 SB 6048.SL
 
-the owner of the crude oil or petroleum products immediately after1
-receipt of the same into the storage tanks of a marine terminal from a2
-waterborne vessel or barge at the rate of four cents per barrel of3
-crude oil or petroleum product.4
-(3) The taxes imposed by this chapter shall be collected by the5
-marine terminal operator from the taxpayer. If any person charged with6
-collecting the taxes fails to bill the taxpayer for the taxes, or in7
-the alternative has not notified the taxpayer in writing of the8
-imposition of the taxes, or having collected the taxes, fails to pay9
-them to the department in the manner prescribed by this chapter,10
-whether such failure is the result of the person’s own acts or the11
-result of acts or conditions beyond the person’s control, he or she12
-shall, nevertheless, be personally liable to the state for the amount13
-of the taxes. Payment of the taxes by the owner to a marine terminal14
-operator shall relieve the owner from further liability for the taxes.15
-(4) Taxes collected under this chapter shall be held in trust until16
-paid to the department. Any person collecting the taxes who17
-appropriates or converts the taxes collected shall be guilty of a gross18
-misdemeanor if the money required to be collected is not available for19
-payment on the date payment is due. The taxes required by this chapter20
-to be collected shall be stated separately from other charges made by21
-the marine terminal operator in any invoice or other statement of22
-account provided to the taxpayer.23
-(5) If a taxpayer fails to pay the taxes imposed by this chapter to24
-the person charged with collection of the taxes and the person charged25
-with collection fails to pay the taxes to the department, the26
-department may, in its discretion, proceed directly against the27
-taxpayer for collection of the taxes.28
-(6) The taxes shall be due from the marine terminal operator, along29
-with reports and returns on forms prescribed by the department, within30
-twenty-five days after the end of the month in which the taxable31
-activity occurs.32
-(7) The amount of taxes, until paid by the taxpayer to the marine33
-terminal operator or to the department, shall constitute a debt from34
-the taxpayer to the marine terminal operator. Any person required to35
-collect the taxes under this chapter who, with intent to violate the36
-provisions of this chapter, fails or refuses to do so as required and37
-any taxpayer who refuses to pay any taxes due under this chapter, shall38
-be guilty of a misdemeanor as provided in chapter 9A.20 RCW.39
-ESHB 2247.SL p. 2
+NEW SECTION. Sec. 2. (1) The department shall offer a1
+retrospective rating plan to insure the workers’ compensation2
+obligations of employers and groups of employers. The plan is to be3
+made available to any employer or group of employers who:4
+(a) Voluntarily elects to participate in the plan; and5
+(b) Meets the requirements of this chapter and rules adopted by the6
+department under subsection (2) of this section.7
+(2) The retrospective rating plan shall be consistent with8
+recognized insurance principles and shall be administered according to9
+rules adopted by the department. Rules adopted under this section10
+shall encourage broad participation by qualified employers and sponsors11
+of retrospective rating groups.12
+(3) Each retrospective rating group approved by the department13
+under this chapter shall select a coverage period and may be renewed at14
+the end of each coverage period. For the purposes of this section,15
+"coverage period" means a twelve-month period provided by the16
+department by rule.17
+NEW SECTION. Sec. 3. Prior to allowing initial entrance into the18
+state’s retrospective rating plan, the department shall review each19
+proposed retrospective rating group to ensure that the following20
+criteria are met:21
+(1) The entity sponsoring the retrospective rating group must have22
+been in existence for at least four years;23
+(2) The entity sponsoring the retrospective rating group must exist24
+primarily for a purpose other than that of obtaining or offering25
+insurance coverage or insurance related services;26
+(3) The entity sponsoring the retrospective rating group must have27
+a written workplace safety and accident prevention plan in place for28
+the proposed retrospective rating group and must propose methods by29
+which the retrospective rating group will cooperate with department30
+claims management activities;31
+(4) All employers in the retrospective rating group must be members32
+of the sponsoring entity;33
+(5) All employers in the retrospective rating group must have an34
+industrial insurance account in good standing with the department;35
+(6) Fifty percent of the original employers in the retrospective36
+rating group must have been members of the sponsoring entity for one37
+year prior to the group’s entrance into the retrospective rating plan;38
+SB 6048.SL p. 2
 
-(8) Upon prior approval of the department, the taxpayer may pay the1
-taxes imposed by this chapter directly to the department. The2
-department shall give its approval for direct payment under this3
-section whenever it appears, in the department’s judgment, that direct4
-payment will enhance the administration of the taxes imposed under this5
-chapter. The department shall provide by rule for the issuance of a6
-direct payment certificate to any taxpayer qualifying for direct7
-payment of the taxes. Good faith acceptance of a direct payment8
-certificate by a terminal operator shall relieve the marine terminal9
-operator from any liability for the collection or payment of the taxes10
-imposed under this chapter.11
-(9) All receipts from the tax imposed in subsection (1) of this12
-section shall be deposited into the state oil spill response account.13
-All receipts from the tax imposed in subsection (2) of this section14
-shall be deposited into the oil spill administration account.15
-(10) Within forty-five days after the end of each calendar quarter,16
-the office of financial management shall determine the balance of the17
-oil spill response account as of the last day of that calendar quarter.18
-Balance determinations by the office of financial management under this19
-section are final and shall not be used to challenge the validity of20
-any tax imposed under this chapter. The office of financial management21
-shall promptly notify the departments of revenue and ecology of the22
-account balance once a determination is made. For each subsequent23
-calendar quarter, the tax imposed by subsection (1) of this section24
-shall be imposed during the entire calendar quarter unless:25
-(a) Tax was imposed under subsection (1) of this section during the26
-immediately preceding calendar quarter, and the most recent quarterly27
-balance is more than ((ten)) nine million dollars; or28
-(b) Tax was not imposed under subsection (1) of this section during29
-the immediately preceding calendar quarter, and the most recent30
-quarterly balance is more than ((nine)) eight million dollars.31
-Sec. 2. RCW 90.56.510 and 1997 c 449 s 3 are each amended to read32
-as follows:33
-(1) The oil spill administration account is created in the state34
-treasury. All receipts from RCW 82.23B.020(2) shall be deposited in35
-the account. Moneys from the account may be spent only after36
-appropriation. The account is subject to allotment procedures under37
-chapter 43.88 RCW. If, on the first day of any calendar month, the38
-p. 3 ESHB 2247.SL
+(7) The retrospective rating group must be composed of employers1
+who are substantially similar considering the services or activities2
+performed by the employees of those employers;3
+(8) The initial premium level for the retrospective rating group4
+must be at least one million five hundred thousand dollars and shall be5
+based on the standard premium of the proposed group members’ most6
+current previous coverage period; and7
+(9) The formation and operation of the retrospective rating group8
+must seek to substantially improve workplace safety and accident9
+prevention for the employers in the group.10
+NEW SECTION. Sec. 4. (1) Entities which sponsored retrospective11
+rating groups prior to the effective date of this act, may not sponsor12
+additional retrospective rating groups in a new business or industry13
+category until the coverage period beginning January 1, 2003.14
+(2) For retrospective rating groups approved by the department on15
+or after the effective date of this act, the sponsoring entity may not16
+propose another retrospective rating group in a new business or17
+industry category until the minimum mandatory adjustment periods18
+required by the department for the first two coverage periods of the19
+last formed retrospective rating group are completed.20
+(3) Subsections (1) and (2) of this section do not prohibit a21
+sponsoring entity from proposing to:22
+(a) Divide an existing retrospective rating group into two or more23
+groups provided that the proposed new groups fall within the same24
+business or industry category as the group that is proposed to be25
+divided; or26
+(b) Merge existing retrospective rating groups into one business or27
+industry category provided that the proposed merged groups fall within28
+the same business or industry category as the groups that are proposed29
+to be merged.30
+(4) Under no circumstances may a sponsoring entity propose31
+retrospective rating groups in multiple business or industry categories32
+in the same application to the department.33
+(5) An insurer, insurance broker, agent, or solicitor may not:34
+(a) Participate in the formation of a retrospective rating group;35
+or36
+(b) Sponsor a retrospective rating group.37
+p. 3 SB 6048.SL
 
-balance of the oil spill response account is greater than ((ten)) nine1
-million dollars and the balance of the oil spill administration account2
-exceeds the unexpended appropriation for the current biennium, then the3
-tax under RCW 82.23B.020(2) shall be suspended on the first day of the4
-next calendar month until the beginning of the following biennium,5
-provided that the tax shall not be suspended during the last six months6
-of the biennium. If the tax imposed under RCW 82.23B.020(2) is7
-suspended during two consecutive biennia, the department shall by8
-November 1st after the end of the second biennium, recommend to the9
-appropriate standing committees an adjustment in the tax rate. For the10
-biennium ending June 30, ((1997)) 1999, and the biennium ending June11
-30, 2001 , the state treasurer may transfer a total of up to12
-(($1,718,000)) one million dollars from the oil spill response account13
-to the oil spill administration account to support appropriations made14
-from the oil spill administration account in the omnibus ((and15
-transportation)) appropriations act((s)) adopted not later than June16
-30, ((1997)) 1999.17
-(2) Expenditures from the oil spill administration account shall be18
-used exclusively for the administrative costs related to the purposes19
-of this chapter, and chapters 90.48, 88.40, and 88.46 RCW. Starting20
-with the 1995-1997 biennium, the legislature shall give activities of21
-state agencies related to prevention of oil spills priority in funding22
-from the oil spill administration account. Costs of administration23
-include the costs of:24
-(a) Routine responses not covered under RCW 90.56.500;25
-(b) Management and staff development activities;26
-(c) Development of rules and policies and the state-wide plan27
-provided for in RCW 90.56.060;28
-(d) Facility and vessel plan review and approval, drills,29
-inspections, investigations, enforcement, and litigation;30
-(e) Interagency coordination and public outreach and education;31
-(f) Collection and administration of the tax provided for in32
-chapter 82.23B RCW; and33
-(g) Appropriate travel, goods and services, contracts, and34
-equipment.35
-NEW SECTION. Sec. 3. The house of representatives, jointly with36
-the senate, shall convene the Washington waters oil spill risk37
-reduction work group. The work group shall develop recommendations for38
-ESHB 2247.SL p. 4
+NEW SECTION. Sec. 5. (1) In order to ensure that all1
+retrospective rating groups are made up of employers who are2
+substantially similar, considering the services or activities performed3
+by the employees of those employers, the sponsoring entity of a4
+retrospective rating group shall select a single, broad industry or5
+business category for each retrospective rating group. Once an6
+industry or business category is selected, the department shall allow7
+all risk classifications reasonably related to that business or8
+industry category into that retrospective rating group.9
+(2) The following broad industry and business categories shall be10
+used by the sponsoring entity and the department in establishing11
+retrospective rating groups:12
+(a) Agriculture and related services;13
+(b) Automotive, truck and boat manufacturing, sales, repair, and14
+related services;15
+(c) Construction and related services;16
+(d) Distillation, chemical production, food, and related services;17
+(e) Facilities or property management, maintenance, and related18
+services;19
+(f) Government, utilities, schools, health care, and related20
+services;21
+(g) Health care, pharmaceutical, laboratories, and related22
+services;23
+(h) Logging, wood products manufacturing, and related services;24
+(i) Manufacturing, processing, mining, quarrying, and related25
+services;26
+(j) Retail stores, wholesale stores, professional services, and27
+related services;28
+(k) Temporary help and related services; and29
+(l) Transportation, recycling, warehousing, facility maintenance,30
+and related services.31
+(3) The industry and business categories in subsection (2) of this32
+section are not exclusive. In response to significant changes in33
+marketplace demographics or the discovery of unique business or34
+industry categories, the department may, by rule, include additional35
+broad industry or business category selections. The department may, by36
+rule, remove an industry covered within an industry or business37
+category in the event that the business or industry is no longer found38
+within this state.39
+SB 6048.SL p. 4
 
-an oil spill risk management plan and maintaining maritime commerce for1
-all Washington shipping corridors.2
-The work group shall: (1) Identify risk reduction measures already3
-in place and build upon this work and the work of the scoping risk4
-assessment; (2) identify new safety measures and determine if they are5
-needed; (3) make an evaluation of the international tug of opportunity6
-system; (4) evaluate current state, federal, and Canadian studies7
-pertaining to marine safety, environmental protection, and the8
-viability of maritime commerce in Washington state and the adjoining9
-waters of the province of British Columbia; (5) evaluate the United10
-States coast guard cost-benefit analysis of extending escorts or11
-establishing a dedicated rescue tug; and (6) evaluate the port access12
-route study, and other studies concerning marine safety and maritime13
-commerce issues.14
-The work group will discuss and develop a recommended risk15
-management plan for Washington state marine corridors after taking into16
-consideration input from existing information and studies, ongoing17
-initiatives, the reports of various stakeholders and experts, potential18
-impact to the state’s economy, and the cost-benefit analysis being19
-conducted by the United States coast guard to be submitted to the20
-legislature by December 1, 1999. The work group shall report to the21
-legislature by January 10, 2000.22
-NEW SECTION. Sec. 4. This act is necessary for the immediate23
-preservation of the public peace, health, or safety, or support of the24
-state government and its existing public institutions, and takes effect25
-immediately.26
-Passed the House May 17, 1999.
-Passed the Senate May 19, 1999.
-Approved by the Governor June 7, 1999.
-Filed in Office of Secretary of State June 7, 1999.
-p. 5 ESHB 2247.SL
+(4) Given the broad nature of the industry and business categories1
+in subsection (2) of this section, the risk classification or2
+classifications assigned to an individual employer may appropriately3
+fall into multiple business or industry categories.4
+(5) In order to simplify administration and keep the administrative5
+costs associated with devising a different classification system for a6
+retrospective rating plan to a minimum, the state’s retrospective7
+rating plan shall follow the same classification procedure established8
+by the department to assign workers’ compensation insurance9
+classifications to an employer.10
+(6) Employers who have been a member of an existing, approved11
+retrospective rating group prior to the effective date of this act, may12
+continue in that group even if they are not substantially similar to13
+the industry or business category selected pursuant to subsection (1)14
+of this section. However, new employers proposed for addition to a15
+retrospective rating group on or after the effective date of this act16
+must fall within the selected industry or business category.17
+NEW SECTION. Sec. 6. (1) Any retrospective rating group required18
+to pay additional net premium assessments in two consecutive coverage19
+periods shall be immediately placed on probationary status. Once a20
+group is placed on probationary status, the department shall review the21
+group’s workplace safety and accident prevention plan and its methods22
+for cooperation with department claims management activities.23
+Following the review, the department shall make recommendations for24
+corrective steps that may be taken to improve the group’s performance.25
+(2) If the same retrospective rating group is required to pay an26
+additional net premium assessment in the third consecutive coverage27
+period, that group shall be denied future enrollment in the state’s28
+retrospective rating plan. In addition, the sponsoring entity of the29
+failed group may not sponsor another group in the same business or30
+industry category for five coverage periods from the ending date of the31
+failed group’s last coverage period.32
+(3) This section applies prospectively only and not retroactively.33
+It applies only to net assessments received by a retrospective rating34
+group for plan years beginning after the effective date of this act.35
+NEW SECTION. Sec. 7. All retrospective rating groups approved by36
+the department prior to the effective date of this act, under RCW37
+p. 5 SB 6048.SL
+
+51.16.035 as it existed prior to the effective date of this act, remain1
+approved and, with the exception of section 3 of this act, are subject2
+to the provisions of this chapter.3
+Sec. 8. RCW 51.16.035 and 1989 c 49 s 1 are each amended to read4
+as follows:5
+(1) The department shall classify all occupations or industries in6
+accordance with their degree of hazard and fix therefor basic rates of7
+premium which shall be the lowest necessary to maintain actuarial8
+solvency of the accident and medical aid funds in accordance with9
+recognized insurance principles. The department shall formulate and10
+adopt rules and regulations governing the method of premium calculation11
+and collection and providing for a rating system consistent with12
+recognized principles of workers’ compensation insurance which shall be13
+designed to stimulate and encourage accident prevention and to14
+facilitate collection. The department may annually, or at such other15
+times as it deems necessary to maintain solvency of the funds, readjust16
+rates in accordance with the rating system to become effective on such17
+dates as the department may designate.18
+((The department may insure the workers’ compensation obligations19
+of employers as a group if the following conditions are met:20
+(1) All the employers in the group are members of an organization21
+that has been in existence for at least two years;22
+(2) The organization was formed for a purpose other than that of23
+obtaining workers’ compensation coverage;24
+(3) The occupations or industries of the employers in the25
+organization are substantially similar, taking into consideration the26
+nature of the services being performed by workers of such employers;27
+and28
+(4) The formation and operation of the group program in the29
+organization will substantially improve accident prevention and claim30
+management for the employers in the group.))31
+(2) In providing ((an employer group)) a retrospective ratingplan32
+under ((this)) section 2 of this act, the department may consider ((an33
+employer)) each individual retrospective rating group as a single34
+employing entity for purposes of dividends or premium discounts.35
+NEW SECTION. Sec. 9. Sections 1 through 7 of this act constitute36
+a new chapter in Title 51 RCW.37
+SB 6048.SL p. 6
+
+NEW SECTION. Sec. 10. If any provision of this act or its1
+application to any person or circumstance is held invalid, the2
+remainder of the act or the application of the provision to other3
+persons or circumstances is not affected.4
+Passed the Senate March 17, 1999.
+Passed the House March 26, 1999.
+Approved by the Governor April 5, 1999.
+Filed in Office of Secretary of State April 5, 1999.
+p. 7 SB 6048.SL
