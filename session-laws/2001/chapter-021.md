@@ -1,77 +1,84 @@
 # Chapter 21, Laws of 2001: 57th Legislature
 
 CERTIFICATION OF ENROLLMENT
-HOUSE BILL 1296
+ENGROSSED SENATE BILL 6198
 Chapter 21, Laws of 2001
 57th Legislature
-2001 Regular Session
-DEPOSITORY INSTITUTIONS--INSURERS
-EFFECTIVE DATE: 7/22/01
-Passed by the House March 9, 2001
-Yeas 98 Nays 0
-CLYDE BALLARD
-Speaker of the House of Representatives
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate April 4, 2001
-Yeas 47 Nays 0
-ROSA FRANKLIN
+2001 Second Special Session
+CIGARETTE TAX CONTRACTS
+EFFECTIVE DATE: 9/20/01
+Passed by the Senate June 19, 2001
+YEAS 41 NAYS 0
+BRAD OWEN
 President of the Senate
+Passed by the House June 20, 2001
+YEAS 81 NAYS 2
 CERTIFICATE
-We, Timothy A. Martin and Cynthia
-Zehnder, Co-Chief Clerks of the
-House of Representatives of the
-State of Washington, do hereby
-certify that the attached is HOUSE
-BILL 1296 as passed by the House of
-Representatives and the Senate on
-the dates hereon set forth.
-CYNTHIA ZEHNDER
-Chief Clerk
-TIMOTHY A. MARTIN
-Chief Clerk
-Approved April 13, 2001.
+I, Tony M. Cook, Secretary of the
+Senate of the State of Washington, do
+hereby certify that the attached is
+ENGROSSED SENATE BILL 6198 as passed
+by the Senate and the House of
+Representatives on the dates hereon
+set forth.
+FRANK CHOPP
+Speaker of the
+House of Representatives
+TONY M. COOK
+Secretary
+CLYDE BALLARD
+Speaker of the
+House of Representatives
+Approved July 13, 2001 FILED
+July 13, 2001 - 3:12 p.m.
 GARY LOCKE
 Governor of the State of Washington
-FILED
-April 13, 2001 - 10:24 a.m.
 Secretary of State
 State of Washington
 
-_____________________________________________
-HOUSE BILL 1296
-_____________________________________________
-Passed Legislature - 2001 Regular Session
-State of Washington 57th Legislature 2001 Regular Session
-By Representatives Hatfield, Benson and McIntire; by request of
-Insurance Commissioner
-Read first time 01/23/2001. Referred to Committee on Financial
-Institutions & Insurance.
-AN ACT Relating to restricting the investment of insurers in1
-depository institutions or any company which controls a depository2
-institution; and amending RCW 48.13.030.3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1. RCW 48.13.030 and 1993 c 92 s 1 are each amended to read5
-as follows:6
-(1) Except as set forth in RCW 48.13.273, an insurer shall not,7
-except with the consent of the commissioner, have at any time any8
-combination of investments in or loans upon the security of the9
-obligations, property, and securities of any one person, institution,10
-or municipal corporation aggregating an amount exceeding four percent11
-of the insurer’s assets. This section shall not apply to investments12
-in, or loans upon the security of general obligations of the government13
-of the United States or of any state of the United States, nor to14
-investments in foreign securities pursuant to ((subsection (1) of)) RCW15
-48.13.180(1), nor include policy loans made pursuant to RCW 48.13.190.16
-(2) An insurer shall not, except with the consent of the17
-commissioner, have at any time investments in the voting securities of18
-a depository institution or any company which controls a depository19
-p. 1 HB 1296.SL
+_______________________________________________
+ENGROSSED SENATE BILL 6198
+_______________________________________________
+Passed Legislature - 2001 Second Special Session
+State of Washington 57th Legislature 2001 Second Special Session
+By Senators Prentice, Deccio, B. Sheldon, Honeyford, T. Sheldon,
+Jacobsen and Rasmussen
+READ FIRST TIME 06/08/2001. HELD AT THE DESK. 06/15/2001. UNDER
+SUSPENSION OF THE RULES, PLACED ON SECOND READING CALENDAR.
+AN ACT Relating to contracts concerning the sale of cigarettes; and1
+amending RCW 43.06.---.2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
+Sec. 1. RCW 43.06.--- and 2001 c 235 s 3 are each amended to read4
+as follows:5
+(1) The governor is authorized to enter into cigarette tax6
+contracts with the Squaxin Island Tribe, the Nisqually Tribe, Tulalip7
+Tribes, the Muckleshoot Indian Tribe, the Quinault Nation, the8
+Jamestown S’Klallam Indian Tribe, the Port Gamble S’Klallam Tribe, the9
+Stillaguamish Tribe, the Sauk-Suiattle Tribe, the Skokomish Indian10
+Tribe, the Yakama Nation, the Suquamish Tribe, the Nooksack Indian11
+Tribe, the Lummi Nation, the Chehalis Confederated Tribes, and the12
+Upper Skagit Tribe. Each contract adopted under this section shall13
+provide that the tribal cigarette tax rate be one hundred percent of14
+the state cigarette and state and local sales and use taxes within15
+three years of enacting the tribal tax and shall be set no lower than16
+eighty percent of the state cigarette and state and local sales and use17
+taxes during the three-year phase-in period. The three-year phase-in18
+period shall be shortened by three months each quarter the number of19
+p. 1 ESB 6198.SL
 
-institution aggregating an amount exceeding five percent of the1
-insurer’s admitted assets.2
-Passed the House March 9, 2001.
-Passed the Senate April 4, 2001.
-Approved by the Governor April 13, 2001.
-Filed in Office of Secretary of State April 13, 2001.
-HB 1296.SL p. 2
+cartons of nontribal manufactured cigarettes is at least ten percent or1
+more than the quarterly average number of cartons of nontribal2
+manufactured cigarettes from the six-month period preceding the3
+imposition of the tribal tax under the contract. Sales at a retailer4
+operation not in existence as of the date a tribal tax under this5
+section is imposed are subject to the full rate of the tribal tax under6
+the contract. The tribal cigarette tax is in lieu of the state7
+cigarette and state and local sales and use taxes, as provided in RCW8
+43.06.---(3) (section 2, chapter 235, Laws of 2001).9
+(2) A cigarette tax contract under this section is subject to RCW10
+43.06.--- (section 2, chapter 235, Laws of 2001).11
+Passed the Senate June 19, 2001.
+Passed the House June 20, 2001.
+Approved by the Governor July 13, 2001.
+Filed in Office of Secretary of State July 13, 2001.
+ESB 6198.SL p. 2
