@@ -1,143 +1,153 @@
 # Chapter 22, Laws of 2003: 58th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE HOUSE BILL 1466
+SENATE BILL 6092
 Chapter 22, Laws of 2003
 58th Legislature
-2003 Regular Session
-ENVIRONMENTAL EDUCATION
-EFFECTIVE DATE: 7/27/03
-Passed by the House March 13, 2003
-  Yeas 77  Nays 19  
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate April 8, 2003
-  Yeas 48  Nays 0  
+2003 1st Special Session
+WASHINGTON PROFESSIONAL EDUCATOR STANDARDS BOARD--MEMBERSHIP
+EFFECTIVE DATE: 9/9/03
+Passed by the Senate June 5, 2003
+  YEAS 45  NAYS 0  
 BRAD OWEN
 President of the Senate
+Passed by the House June 6, 2003
+  YEAS 94  NAYS 0  
+FRANK CHOPP
+Speaker of the House of Representatives
   CERTIFICATE
-I, Cynthia Zehnder, Chief Clerk of
-the House of Representatives of
-the State of Washington, do hereby
+I, Milton H. Doumit, Jr.,
+Secretary of the Senate of the
+State of Washington, do hereby
 certify that the attached is
-ENGROSSED SUBSTITUTE HOUSE BILL
-1466 as passed by the House of
-Representatives and the Senate on
-the dates hereon set forth.
-CYNTHIA ZEHNDER
-Chief Clerk
-Approved April 16, 2003.
-GARY F. LOCKE
+SENATE BILL 6092 as passed by the
+Senate and the House of
+Representatives on the dates
+hereon set forth.
+MILTON H. DOUMIT JR.
+Secretary
+Approved June 20, 2003.
+GARY LOCKE
 Governor of the State of Washington
   FILED
-April 16, 2003 - 4:10 p.m.
+June 20, 2003 - 2:29 p.m.
 Secretary of State
 State of Washington
 
 _____________________________________________
-ENGROSSED SUBSTITUTE HOUSE BILL 1466
+SENATE BILL 6092
 _____________________________________________
-Passed Legislature - 2003 Regular Session
-State of Washington 58th Legislature 2003 Regular Session
-By House Committee on Education (originally sponsored by
-Representatives Quall, Tom, Haigh, Talcott, McDermott, Anderson,
-Linville, Rockefeller, Ericksen, Upthegrove, Jarrett, Dunshee, Nixon,
-Kessler, Ruderman, Eickmeyer, Cox, Lovick, Hunt, Grant, Woods,
-Wallace, Pflug, Kenney and Fromhold)
-READ FIRST TIME 3/10/03.  
- 1 AN ACT Relating to natural science, wildlife, and environmental
- 2 education; adding new sections to chapter 28A.300 RCW; and creating a
- 3 new section.
+Passed Legislature - 2003 1st Special Session
+State of Washington 58th Legislature 2003 1st Special Session
+By Senators Zarelli, Rossi, Johnson, McAuliffe and Roach
+Read first time 06/05/2003.  Referred to .
+ 1 AN ACT Relating to including a classified employee on the
+ 2 Washington professional educator standards board; and amending RCW
+ 3 28A.410.200.
  4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 5 NEW SECTION.  Sec. 1.  (1) Effective, natural science, wildlife,
- 6 and environmental education programs provide the foundation for the
- 7 development of literate children and adults, setting the stage for
- 8 lifelong learning.  Furthermore, integrating the basic subject areas of
- 9 the common school curriculum in chapter 28A.230 RCW through natural
-10 science, wildlife, and environmental education offers many
-11 opportunities for achieving excellence in our schools.  Well-designed
-12 programs, aligned with the state's essential academic learning
-13 requirements, contribute to the state's educational reform goals.
-14 (2) Washington is fortunate to have institutions and programs that
-15 currently provide quality natural science, wildlife, and environmental
-16 education and teacher training that is already aligned with the state's
-17 essential academic learning requirements.
-p. 1 1466-S.SL
+ 5 Sec. 1.  RCW 28A.410.200 and 2002 c 92 s 1 are each amended to read
+ 6 as follows:
+ 7 (1)(a) The Washington professional educator standards board is
+ 8 created, consisting of ((nineteen)) twenty members to be appointed by
+ 9 the governor to four-year terms and the superintendent of public
+10 instruction, who shall be an ex officio, nonvoting member.
+11 (b) As the four-year terms of the first appointees expire or
+12 vacancies to the board occur for the first time, the governor shall
+13 appoint or reappoint the members of the board to one-year to four-year
+14 staggered terms.  Once the one-year to three-year terms expire, all
+15 subsequent terms shall be for four years, with the terms expiring on
+16 June 30th of the applicable year.  The terms shall be staggered in such
+17 a way that, where possible, the terms of members representing a
+18 specific group do not expire simultaneously.
+p. 1 SB 6092.SL
 
- 1 (3) The legislature intends to further the development of natural
- 2 science, wildlife, and environmental education by establishing a
- 3 competitive grant program, funded through state moneys to the extent
- 4 those moneys are appropriated, or made available through other sources,
- 5 for proven natural science, wildlife, and environmental education
- 6 programs that are fully aligned with the state's essential academic
- 7 learning requirements.
- 8 NEW SECTION.  Sec. 2.  A new section is added to chapter 28A.300
- 9 RCW to read as follows:
-10 The Washington natural science, wildlife, and environmental
-11 education partnership account is hereby created in the custody of the
-12 state treasurer to provide natural science, wildlife, and environmental
-13 education opportunities for teachers and students to help achieve the
-14 highest quality of excellence in education through compliance with the
-15 essential academic learning requirements.  Revenues to the account
-16 shall consist of appropriations made by the legislature or other
-17 sources.  Grants and their administration shall be paid from the
-18 account.  Only the superintendent of public instruction or the
-19 superintendent's designee may authorize expenditures from the account.
-20 The fund is subject to allotment procedures under chapter 43.88 RCW,
-21 but an appropriation is not required for expenditures.
-22 NEW SECTION.  Sec. 3.  A new section is added to chapter 28A.300
-23 RCW to read as follows:
-24 (1) The natural science, wildlife, and environmental education
-25 grant program is hereby created, subject to the availability of funds
-26 in the natural science, wildlife, and environmental education
-27 partnership account.  The program is created to promote proven and
-28 innovative natural science, wildlife, and environmental education
-29 programs that are fully aligned with the state's essential academic
-30 learning requirements, and includes but is not limited to instruction
-31 about renewable resources, responsible use of resources, and
-32 conservation.
-33 (2) The superintendent of public instruction shall establish and
-34 publish funding criteria for environmental, natural science, wildlife,
-35 forestry, and agricultural education grants.  The office of
-36 superintendent of public instruction shall involve a cross-section of
-1466-S.SL p. 2
+ 1 (c) No person may serve as a member of the board for more than two
+ 2 consecutive full four-year terms.
+ 3 (d) The governor shall annually appoint the chair of the board from
+ 4 among the teachers and principals on the board.  No board member may
+ 5 serve as chair for more than two consecutive years.
+ 6 (2) Seven of the members shall be public school teachers, one shall
+ 7 be a private school teacher, three shall represent higher education
+ 8 educator preparation programs, four shall be school administrators, two
+ 9 shall be educational staff associates, one shall be a classified
+10 employee who assists in public school student instruction, one shall be
+11 a parent, and one shall be a member of the public.
+12 (3) Public school teachers appointed to the board must:
+13 (a) Have at least three years of teaching experience in a
+14 Washington public school;
+15 (b) Be currently certificated and actively employed in a teaching
+16 position; and
+17 (c) Include one teacher currently teaching at the elementary school
+18 level, one at the middle school level, one at the high school level,
+19 and one vocationally certificated.
+20 (4) Private school teachers appointed to the board must:
+21 (a) Have at least three years of teaching experience in a
+22 Washington approved private school; and
+23 (b) Be currently certificated and actively employed in a teaching
+24 position in an approved private school.
+25 (5) Appointees from higher education educator preparation programs
+26 must include two representatives from institutions of higher education
+27 as defined in RCW 28B.10.016 and one representative from an institution
+28 of higher education as defined in RCW 28B.07.020(4).
+29 (6) School administrators appointed to the board must:
+30 (a) Have at least three years of administrative experience in a
+31 Washington public school district;
+32 (b) Be currently certificated and actively employed in a school
+33 administrator position; and
+34 (c) Include two public school principals, one Washington approved
+35 private school principal, and one superintendent.
+36 (7) Educational staff associates appointed to the board must:
+37 (a) Have at least three years of educational staff associate
+38 experience in a Washington public school district; and
+SB 6092.SL p. 2
 
- 1 stakeholder groups to develop socially, economically, and
- 2 environmentally balanced funding criteria.  These criteria shall be
- 3 based on compliance with the essential academic learning requirements
- 4 and use methods that encourage critical thinking.  The criteria must
- 5 also include environmental, natural science, wildlife, forestry, and
- 6 agricultural education programs with one or more of the following
- 7 features:
- 8 (a) Interdisciplinary approaches to environmental, natural science,
- 9 wildlife, forestry, and agricultural issues;
-10 (b) Programs that target underserved, disadvantaged, and
-11 multicultural populations;
-12 (c) Programs that reach out to schools across the state that would
-13 otherwise not have access to specialized environmental, natural
-14 science, wildlife, forestry, and agricultural education programs;
-15 (d) Proven programs offered by innovative community partnerships
-16 designed to improve student learning and strengthen local communities.
-17 (3) Eligible uses of grants include, but are not limited to:
-18 (a) Continuing in-service and preservice training for educators
-19 with materials specifically developed to enable educators to teach
-20 essential academic learning requirements in a compelling and effective
-21 manner;
-22 (b) Proven, innovative programs that align the basic subject areas
-23 of the common school curriculum in chapter 28A.230 RCW with the
-24 essential academic learning requirements; the basic subject areas
-25 should be integrated by using environmental education, natural science,
-26 wildlife, forestry, agricultural, and natural environment curricula to
-27 meet the needs of various learning styles; and
-28 (c) Support and equipment needed for the implementation of the
-29 programs in this section.
-30 (4) Grants may only be disbursed to nonprofit organizations exempt
-31 from income tax under section 501(c) of the federal internal revenue
-32 code that can provide matching funds or in-kind services.
-33 (5) Grants may not be used for any partisan or political
-34 activities.
-Passed by the House March 13, 2003.
-Passed by the Senate April 8, 2003.
-Approved by the Governor April 16, 2003.
-Filed in Office of Secretary of State April 16, 2003.
-p. 3 1466-S.SL
+ 1 (b) Be currently certificated and actively employed in an
+ 2 educational staff associate position.
+ 3 (8) Public school classified employees appointed to the board must:
+ 4 (a) Have at least three years of experience in assisting in the
+ 5 instruction of students in a Washington public school; and
+ 6 (b) Be currently employed in a position that requires the employee
+ 7 to assist in the instruction of students.
+ 8 (9) Each major caucus of the house of representatives and the
+ 9 senate shall submit a list of at least one public school teacher.  In
+10 making the public school teacher appointments, the governor shall
+11 select one nominee from each list provided by each caucus.  The
+12 governor shall appoint the remaining members of the board from a list
+13 of qualified nominees submitted to the governor by organizations
+14 representative of the constituencies of the board, from applications
+15 from other qualified individuals, or from both nominees and applicants.
+16 (((9))) (10) All appointments to the board made by the governor
+17 shall be subject to confirmation by the senate.
+18 (((10))) (11) The governor shall appoint the members of the initial
+19 board no later than June 1, 2000.
+20 (((11))) (12) In appointing board members, the governor shall
+21 consider the diversity of the population of the state.
+22 (((12))) (13) Each member of the board shall be compensated in
+23 accordance with RCW 43.03.240 and shall be reimbursed for travel
+24 expenses incurred in carrying out the duties of the board in accordance
+25 with RCW 43.03.050 and 43.03.060.
+26 (((13))) (14) The governor may remove a member of the board for
+27 neglect of duty, misconduct, malfeasance or misfeasance in office, or
+28 for incompetency or unprofessional conduct as defined in chapter 18.130
+29 RCW.  In such a case, the governor shall file with the secretary of
+30 state a statement of the causes for and the order of removal from
+31 office, and the secretary of state shall send a certified copy of the
+32 statement of causes and order of removal to the last known post office
+33 address of the member.
+34 (((14))) (15) If a vacancy occurs on the board, the governor shall
+35 appoint a replacement member from the nominees as specified in
+36 subsection (((8))) (9) of this section to fill the remainder of the
+37 unexpired term.  When filling a vacancy of a member nominated by a
+p. 3 SB 6092.SL
+
+ 1 major caucus of the legislature, the governor shall select the new
+ 2 member from a list of at least one name submitted by the same caucus
+ 3 that provided the list from which the retiring member was appointed.
+ 4 (((15))) (16) Members of the board shall hire an executive director
+ 5 and an administrative assistant to reside in the office of the
+ 6 superintendent of public instruction for administrative purposes only.
+Passed by the Senate June 5, 2003.
+Passed by the House June 6, 2003.
+Approved by the Governor June 20, 2003.
+Filed in Office of Secretary of State June 20, 2003.
+SB 6092.SL p. 4
