@@ -1,0 +1,97 @@
+# c. Additional Short-term Parking Requirements.
+
+When one of the following uses is a Major Institution use, the following additional short-term parking requirements shall be met. Such requirements may be met by joint use of parking areas and facilities if the Director determines that the uses have different hours of operation according to subsection 23.54.020.G:
+
+1) Museum. One space for each 250 square feet of public floor area;
+
+2) Theater, Auditorium, or Assembly Hall. One space for each 200 square feet of audience assembly area not containing fixed seats, and one space for every 10 seats for floor area containing fixed seats;
+
+3) Spectator Sports Facility Containing Fewer than 20,000 Seats. One
+
+(Seattle 6-25)
+space for each 10 permanent seats and one space for each 100 square feet of spectator assembly area not containing fixed seats;
+
+4) Spectator Sports Facility Containing 20,000 or More Seats. One space for each 10 permanent seats and one bus space for each 300 permanent seats.
+
+d. Bicycle Parking. Bicycle parking meeting the development standards of subsections 23.54.015.K.2 through 23.54.015.K.6 and subsection 23.54.016.D.2 shall be provided in the following quantities:
+
+1) Medical Institutions. A number of spaces equal to two percent of employees, including doctors, present at peak hour;
+
+2) Educational Institutions. A number of spaces equal to 10 percent of the maximum students present at peak hour plus five percent of employees.
+
+If at the time of application for a master use permit, the applicant can demonstrate that the bicycle parking requirement is inappropriate for a particular institution because of topography, location, nature of the users of the institution or other reasons, the Director may modify the bicycle parking requirement.
+
+3. Parking Deficits. In addition to providing the minimum required parking for a new structure, five percent of any vehicular or bicycle parking deficit as determined by the minimum requirements of this subsection 23.54.016.B, existing on the effective date of the ordinance codified in this section, shall be supplied before issuance of a certificate of occupancy.
+
+C. Requirement for a Transportation Management Program
+
+1. When a Major Institution proposes parking in excess of 135 percent of the applicable minimum requirement for short-term parking spaces calculated pursuant to subsections 23.54.016.A and 23.54.016.B, or when a Major Institution prepares a master plan or applies for a master use permit for development that would provide 20 or more parking spaces or increase the Major Institution’s number of parking spaces by 20 or more above the level existing on May 2, 1990, a transportation management program shall be required or an existing transportation management program shall be reviewed and updated. The Director shall assess the traffic and parking impacts of the proposed development against the general goal of reducing the percentage of the Major Institution’s employees, staff, and/or students who commute in single-occupancy vehicles (SOV) during the peak period to 50 percent or less, excluding those employees or staff whose work regularly requires the use of a private vehicle during working hours.
+
+2. Transportation management programs are prepared and implemented in accordance with the Director’s Rule governing Transportation Management Programs. The Transportation Management Program shall be in effect upon Council adoption of the Major Institution master plan.
+
+3. If an institution has previously prepared a transportation management program, the Director, in consultation with the Director of Transportation shall review the Major Institution’s progress toward meeting stated goals. The Director shall then determine:
+
+a. That the existing program should be revised to correct deficiencies and/or address new or cumulative impacts; or
+
+b. That the application will not be approved until the Major Institution makes substantial progress toward meeting the goals of its existing program; or
+
+c. That a new program should be developed to address impacts associated with the application; or
+
+d. That the existing program does not need to be revised.
+
+4. Through the process of reviewing a new or updated transportation management program in conjunction with reviewing a master plan, the Council may approve in excess of 135 percent of the minimum requirements for long-term parking spaces, or may increase or decrease the required 50 percent SOV goal, based upon the Major Institution’s impacts on traffic and opportunities for alternative means of transportation. Factors to be considered shall include, but not be limited to:
+
+a. Proximity to a street with frequent transit service;
+
+b. Air quality conditions in the vicinity of the Major Institution;
+
+c. The absence of other nearby traffic generators and the level of existing and future traffic volumes in and through the surrounding area;
+
+d. The patterns and peaks of traffic generated by Major Institution uses and the availability or lack of on-street parking opportunities in the surrounding area;
+
+e. The impact of additional parking on the Major Institution site;
+
+f. The extent to which the scheduling of classes or work shifts reduces the transportation alternatives available to employ-
+
+(Seattle 6-25) 23-482
+ees or students or the presence of limited carpool opportunities due to the small number of employees; and
+
+g. The extent to which the Major Institution has demonstrated a commitment to SOV alternatives.
+
+5. The provision of short-term parking spaces in excess of 135 percent of the minimum requirements established in subsection 23.54.016.B.2 may be permitted by the Director through preparation or update of a Transportation Management Program. In evaluating whether to allow more than 135 percent of the minimum, the Director, in consultation with the Director of Transportation, shall consider evidence of parking demand and opportunities for alternative means of transportation. Factors to be considered shall include but are not necessarily limited to the criteria contained in subsection 23.54.015.D.1.b and the following:
+
+a. The nature of services provided by Major Institution uses which generate short-term parking demand; and
+
+b. The extent to which the Major Institution manages short-term parking to ensure its availability to meet short-term parking needs.
+
+Based on this review, the Director shall determine the amount of additional short-term parking to be permitted, if any.
+
+6. When an institution applies for a permit for development included in its master plan, it shall present evidence that it has made substantial progress toward the goals of its transportation management program as approved with a master plan, including the SOV goal. If substantial progress is not being made, as determined by the Director in consultation with the Seattle Department of Transportation and metropolitan King County, the Director may:
+
+a. Require the institution to take additional steps to comply with the transportation management program; and/or
+
+b. Require measures in addition to those in the transportation management program which encourage alternative means of transportation for the travel generated by the proposed new development; and/or
+
+c. Deny the permit if previous efforts have not resulted in sufficient progress toward meeting the SOV goals of the institution.
+
+D. Development Standards for Parking.
+
+1. Long-term Parking.
+
+a. Carpools and vanpools shall be given guaranteed spaces in a more convenient location to the Major Institution uses they serve than SOV spaces, and shall be charged substantially less than the prevailing parking rates for SOVs.
+
+b. There shall be a charge for all noncarpool/vanpool long-term parking spaces.
+
+2. Bicycle Parking.
+
+a. Required bicycle parking shall be in a convenient location, covered in the same proportion as auto parking spaces and provided free of charge.
+
+b. Bicycle rack designs shall accommodate locking of the bicycle frame and both wheels with chains, cables, or U-shaped bicycle locks to an immovable rack or stall.
+
+3. Joint use or shared use of parking areas and facilities shall be encouraged if approved by the Director according to the standards of Section 23.54.020 G.
+
+4. The location and design of off-street parking and access to off-street parking shall be regulated according to the general standards of Chapter 23.54 and the specific standards of the underlying zone in which the parking is located.
+
+(Ord. 125558, § 43, 2018; Ord. 123963, § 21, 2012; Ord. 123939, § 15, 2012; Ord. 122311, § 69, 2006; Ord. 121477 § 31, 2004; Ord. 118409 § 200, 1996; Ord. 118362 § 8, 1996; Ord. 115165 § 1, 1990; Ord. 115002, § 13, 1990; Ord. 113710 § 1, 1987; Ord. 113658 § 7, 1987; Ord. 113464 § 2, 1987; Ord. 113263 § 26, 1986; Ord. 112777 § 32, 1986.)
+
+Editor’s note—Ordinance 115002, which originally added Section 23.54.016 as subsection K of Section 23.54.015, on Major Institutions, was passed by the City Council on March 26, 1990. Ordinance 115165, which created Section 23.54.016 from Section 23.54.015 K, was passed by the Council on June 25, 1990.
