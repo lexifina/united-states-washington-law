@@ -1,128 +1,115 @@
-# Chapter 1, Laws of 2001: ANIMAL TRAPPING
+# Chapter 1, Laws of 2001: 57th Legislature
 
-INITIATIVE 713
-to the People
+CERTIFICATION OF ENROLLMENT
+SENATE BILL 6181
 Chapter 1, Laws of 2001
-ANIMAL TRAPPING
-EFFECTIVE DATE: 12/7/00
-Approved by the
-People of the State of Washington
-in the General Election on
-November 7, 2000
-ORIGINALLY FILED
-January 18, 2000
+57th Legislature
+2001 1st Special Session
+FERRY FARES
+EFFECTIVE DATE: 5/2/01
+Passed by the Senate April 30, 2001
+YEAS 44 NAYS 4
+ROSA FRANKLIN
+President of the Senate
+Passed by the House May 1, 2001
+YEAS 73 NAYS 21
+CLYDE BALLARD
+Speaker of the House of Representatives
+FRANK CHOPP
+Speaker of the House of Representatives
+CERTIFICATE
+I, Tony M. Cook, Secretary of the
+Senate of the State of Washington,
+do hereby certify that the attached
+is SENATE BILL 6181 as passed by
+the Senate and the House of
+Representatives on the dates hereon
+set forth.
+TONY M. COOK
+Secretary
+Approved May 2, 2001.
+GARY F. LOCKE
+Governor of the State of Washington
+FILED
+May 2, 2001 - 2:42 p.m.
 Secretary of State
 State of Washington
 
-AN ACT Relating to the humane treatment of wildlife and pets;1
-adding new sections to chapter 77.15 RCW; creating a new section; and2
-prescribing penalties.3
-BE IT ENACTED BY THE PEOPLE OF THE STATE OF WASHINGTON:4
-NEW SECTION. Sec. 1. The people of the state of Washington find5
-that this act is necessary in order to protect people and domestic pets6
-and to protect and conserve wildlife from the dangers of cruel and7
-indiscriminate steel-jawed leghold traps and poisons, and to encourage8
-the use of humane methods of trapping when trapping is necessary to9
-ensure public health and safety, protect livestock or property,10
-safeguard threatened and endangered species, or conduct field research11
-on wildlife.12
-NEW SECTION. Sec. 2. A new section is added to chapter 77.15 RCW13
-to read as follows:14
-The definitions in this section apply throughout sections 3 through15
-5 of this act.16
-(1) "Animal" means any nonhuman vertebrate.17
-1 713.SL
+_____________________________________________
+SENATE BILL 6181
+_____________________________________________
+Passed Legislature - 2001 1st Special Session
+State of Washington 57th Legislature 2001 1st Special Session
+By Senators B. Sheldon, Horn, Spanel, Haugen and Gardner
+Read first time . Referred to .
+AN ACT Relating to allowing Washington state ferry fares to be1
+increased in excess of the fiscal growth factor; amending RCW2
+47.60.326; and declaring an emergency.3
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
+Sec. 1. RCW 47.60.326 and 1999 c 94 s 27 are each amended to read5
+as follows:6
+(1) In order to maintain an adequate, fair, and economically sound7
+schedule of charges for the transportation of passengers, vehicles, and8
+commodities on the Washington state ferries, the department of9
+transportation each year shall conduct a full review of such charges.10
+(2) Prior to February 1st of each odd-numbered year the department11
+shall transmit to the transportation commission a report of its review12
+together with its recommendations for the revision of a schedule of13
+charges for the ensuing biennium. The commission on or before July 1st14
+of that year shall adopt as a rule, in the manner provided by the15
+Washington administrative procedure act, a schedule of charges for the16
+Washington state ferries for the ensuing biennium commencing July 1st.17
+The schedule may initially be adopted as an emergency rule if necessary18
+to take effect on, or as near as possible to, July 1st.19
+p. 1 SB 6181.SL
 
-(2) "Body-gripping trap" means a trap that grips an animal’s body1
-or body part. Body-gripping trap includes, but is not limited to,2
-steel-jawed leghold traps, padded-jaw leghold traps, Conibear traps,3
-neck snares, and nonstrangling foot snares. Cage and box traps,4
-suitcase-type live beaver traps, and common rat and mouse traps are not5
-considered body-gripping traps.6
-(3) "Person" means a human being and, where appropriate, a public7
-or private corporation, an unincorporated association, a partnership,8
-a government, or a governmental instrumentality.9
-(4) "Raw fur" means a pelt that has not been processed for purposes10
-of retail sale.11
-(5) "Animal problem" means any animal that threatens or damages12
-timber or private property or threatens or injures livestock or any13
-other domestic animal.14
-NEW SECTION. Sec. 3. A new section is added to chapter 77.15 RCW15
-to read as follows:16
-(1) It is unlawful to use or authorize the use of any steel-jawed17
-leghold trap, neck snare, or other body-gripping trap to capture any18
-mammal for recreation or commerce in fur.19
-(2) It is unlawful to knowingly buy, sell, barter, or otherwise20
-exchange, or offer to buy, sell, barter, or otherwise exchange the raw21
-fur of a mammal or a mammal that has been trapped in this state with a22
-steel-jawed leghold trap or any other body-gripping trap, whether or23
-not pursuant to permit.24
-(3) It is unlawful to use or authorize the use of any steel-jawed25
-leghold trap or any other body-gripping trap to capture any animal,26
-except as provided in subsections (4) and (5) of this section.27
-(4) Nothing in this section prohibits the use of a Conibear trap in28
-water, a padded leghold trap, or a nonstrangling type foot snare with29
-a special permit granted by director under (a) through (d) of this30
-subsection. Issuance of the special permits shall be governed by rules31
-adopted by the department and in accordance with the requirements of32
-this section. Every person granted a special permit to use a trap or33
-device listed in this subsection shall check the trap or device at34
-least every twenty-four hours.35
-(a) Nothing in this section prohibits the director, in consultation36
-with the department of social and health services or the United States37
-department of health and human services from granting a permit to use38
-713.SL 2
+(3) The department in making its review and formulating1
+recommendations and the commission in adopting a schedule of charges2
+may consider any of the following factors:3
+(a) The amount of subsidy available to the ferry system for4
+maintenance and operation;5
+(b) The time and distance of ferry runs;6
+(c) The maintenance and operation costs for ferry runs with a7
+proper adjustment for higher costs of operating outmoded or less8
+efficient equipment;9
+(d) The efficient distribution of traffic between cross-sound10
+routes;11
+(e) The desirability of reasonable commutation rates for persons12
+using the ferry system to commute daily to work;13
+(f) The effect of proposed fares in increasing walk-on and14
+vehicular passenger use;15
+(g) The effect of proposed fares in promoting all types of ferry16
+use during nonpeak periods;17
+(h) Such other factors as prudent managers of a major ferry system18
+would consider.19
+(4) If at any time during the biennium it appears that projected20
+revenues from the Puget Sound ferry operations account and any other21
+operating subsidy available to the Washington state ferries will be22
+less than the projected total cost of maintenance and operation of the23
+Washington state ferries for the biennium, the department shall24
+forthwith undertake a review of its schedule of charges to ascertain25
+whether or not the schedule of charges should be revised. The26
+department shall, upon completion of its review report, submit its27
+recommendation to the transportation commission which may in its sound28
+discretion revise the schedule of charges as required to meet necessary29
+maintenance and operation expenditures of the ferry system for the30
+biennium or may defer action until the regular annual review and31
+revision of ferry charges as provided in subsection (2) of this32
+section.33
+(5) The provisions of RCW 47.60.330 relating to public34
+participation shall apply to the process of revising ferry tolls under35
+this section.36
+(6) Under RCW 43.135.055, the transportation commission may37
+increase ferry tolls included in the schedule of charges adopted under38
+this section by a percentage that exceeds the fiscal growth factor.39
+SB 6181.SL p. 2
 
-traps listed in this subsection for the purpose of protecting people1
-from threats to their health and safety.2
-(b) Nothing in this section prohibits the director from granting a3
-special permit to use traps listed in this subsection to a person who4
-applies for such a permit in writing, and who establishes that there5
-exists on a property an animal problem that has not been and cannot be6
-reasonably abated by the use of nonlethal control tools, including but7
-not limited to guard animals, electric fencing, or box and cage traps,8
-or if such nonlethal means cannot be reasonably applied. Upon making9
-a finding in writing that the animal problem has not been and cannot be10
-reasonably abated by nonlethal control tools or if the tools cannot be11
-reasonably applied, the director may authorize the use, setting,12
-placing, or maintenance of the traps for a period not to exceed thirty13
-days.14
-(c) Nothing in this section prohibits the director from granting a15
-special permit to department employees or agents to use traps listed in16
-this subsection where the use of the traps is the only practical means17
-of protecting threatened or endangered species as designated under RCW18
-77.08.010.19
-(d) Nothing in this section prohibits the director from issuing a20
-permit to use traps listed in this subsection, excluding Conibear21
-traps, for the conduct of legitimate wildlife research.22
-(5) Nothing in this section prohibits the United States fish and23
-wildlife service, its employees or agents, from using a trap listed in24
-subsection (4) of this section where the fish and wildlife service25
-determines, in consultation with the director, that the use of such26
-traps is necessary to protect species listed as threatened or27
-endangered under the federal endangered species act (16 U.S.C. Sec.28
-1531 et seq.).29
-NEW SECTION. Sec. 4. A new section is added to chapter 77.15 RCW30
-to read as follows:31
-It is unlawful to poison or attempt to poison any animal using32
-sodium fluoroacetate, also known as compound 1080, or sodium cyanide.33
-NEW SECTION. Sec. 5. A new section is added to chapter 77.15 RCW34
-to read as follows:35
-Any person who violates section 3 or 4 of this act is guilty of a36
-gross misdemeanor. In addition to appropriate criminal penalties, the37
-3 713.SL
-
-director shall revoke the trapping license of any person convicted of1
-a violation of section 3 or 4 of this act. The director shall not2
-issue the violator a trapping license for a period of five years3
-following the revocation. Following a subsequent conviction for a4
-violation of section 3 or 4 of this act by the same person, the5
-director shall not issue a trapping license to the person at any time.6
-NEW SECTION. Sec. 6. If any provision of this act or its7
-application to any person or circumstance is held invalid, the8
-remainder of the act or the application of the provision to other9
-persons or circumstances is not affected.10
-Originally filed in Office of Secretary of State January 18, 2000.
-Approved by the People of the State of Washington in the General
-Election on November 7, 2000.
-713.SL 4
+NEW SECTION. Sec. 2. This act is necessary for the immediate1
+preservation of the public peace, health, or safety, or support of the2
+state government and its existing public institutions, and takes effect3
+immediately.4
+Passed the Senate April 30, 2001.
+Passed the House May 1, 2001.
+Approved by the Governor May 2, 2001.
+Filed in Office of Secretary of State May 2, 2001.
+p. 3 SB 6181.SL
