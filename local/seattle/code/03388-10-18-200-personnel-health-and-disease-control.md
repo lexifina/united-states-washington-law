@@ -1,0 +1,8 @@
+# 10.18.200 Personnel health and disease control.
+
+No person while affected with any disease in a communicable form, or while a carrier of such disease, or while afflicted with boils, infected wounds, sores, or an acute respiratory infection, shall work in any area of a frozen dairy foods plant or establishment in any capacity in which there is a likelihood of such person contaminating
+
+†Editor’s note—Ord. 94524 became effective March 2, 1966.
+food or food-contact surfaces with pathogenic organisms or transmitting disease to other individuals; and no person known or suspected of being affected with any such disease or condition shall be employed in such an area or capacity. If the manager or person in charge of the plant or establishment has reason to suspect that any employee has contracted any disease in a communicable form or has become a carrier of such disease, he shall notify the Health Officer immediately. It shall be the responsibility of anyone operating a frozen dairy foods plant or establishment to see that all employees have valid food and beverage service worker’s permits issued under Chapter 197, Laws of 1957, and the Rules and Regulations of the State Board of Health. It shall be unlawful for anyone to work in a frozen dairy foods plant or establishment without a valid food and beverage service worker’s permit. Such permits shall be issued by Public Health—Seattle & King County and signed by the local Health Officer or his authorized representative and all applicants for such a permit or renewal thereof shall pay to such department a fee in the sum of Two Dollars ($2.00).
+
+(Ord. 123668, § 1, 2011; Ord. 94524 § 10(part), 1966.)
