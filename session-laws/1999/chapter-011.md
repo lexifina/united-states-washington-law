@@ -1,24 +1,24 @@
 # Chapter 11, Laws of 1999: 56th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE SENATE BILL 5046
+SENATE BILL 5670
 Chapter 11, Laws of 1999
 56th Legislature
-1999 Regular Session
-MENTAL HEALTH EVALUATIONS--COURT DISAGREEMENT PROCEDURES
-EFFECTIVE DATE: 4/15/99
-Passed by the Senate February 17, 1999
-YEAS 49 NAYS 0
-BRAD OWEN
+1999 First Special Session
+WATER POLLUTION CONTROL
+EFFECTIVE DATE: 6/7/99
+Passed by the Senate May 19, 1999
+YEAS 45 NAYS 0
+R. LORRAINE WOJAHN
 President of the Senate
-Passed by the House April 6, 1999
-YEAS 92 NAYS 0
+Passed by the House May 19, 1999
+YEAS 93 NAYS 1
 CERTIFICATE
 I, Tony M. Cook, Secretary of the
 Senate of the State of Washington, do
 hereby certify that the attached is
-SUBSTITUTE SENATE BILL 5046 as passed
-by the Senate and the House of
+SENATE BILL 5670 as passed by the
+Senate and the House of
 Representatives on the dates hereon
 set forth.
 CLYDE BALLARD
@@ -29,95 +29,106 @@ Secretary
 FRANK CHOPP
 Speaker of the
 House of Representatives
-Approved April 15, 1999 FILED
-April 15, 1999 - 3:43 p.m.
+Approved June 7, 1999 FILED
+June 7, 1999 - 1:48 p.m.
 GARY LOCKE
 Governor of the State of Washington
 Secretary of State
 State of Washington
 
 _______________________________________________
-SUBSTITUTE SENATE BILL 5046
+SENATE BILL 5670
 _______________________________________________
-Passed Legislature - 1999 Regular Session
+Passed Legislature - 1999 First Special Session
 State of Washington 56th Legislature 1999 Regular Session
-By Senate Committee on Human Services & Corrections (originally
-sponsored by Senators Long, Hargrove and Costa)
-Read first time 01/29/1999.
-AN ACT Relating to creating an additional hearing procedure when1
-the court disagrees with the mental health evaluation conducted by a2
-professional person; amending RCW 71.05.235; providing an effective3
-date; and declaring an emergency.4
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
-Sec. 1. RCW 71.05.235 and 1998 c 297 s 18 are each amended to read6
-as follows:7
-(1) If an individual is referred to a county designated mental8
-health professional under RCW 10.77.090(1)(d)(iii)(A), the county9
-designated mental health professional shall examine the individual10
-within forty-eight hours. If the county designated mental health11
-professional determines it is not appropriate to detain the individual12
-or petition for a ninety-day less restrictive alternative under RCW13
-71.05.230(4), that decision shall be immediately presented to the14
-superior court for hearing. The court shall hold a hearing to consider15
-the decision of the county designated mental health professional not16
-later than the next judicial day. At the hearing the superior court17
-shall review the determination of the county designated mental health18
-professional and determine whether an order should be entered requiring19
-p. 1 SSB 5046.SL
+By Senators Snyder and Rasmussen
+Read first time 02/01/1999. Referred to Committee on Natural
+Resources, Parks & Recreation.
+AN ACT Relating to water pollution control; amending RCW 90.48.445;1
+and declaring an emergency.2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
+Sec. 1. RCW 90.48.445 and 1995 c 255 s 3 are each amended to read4
+as follows:5
+(1) The director shall issue or approve water quality permits for6
+use by federal, state, or local governmental agencies and licensed7
+applicators for the purpose of using, for aquatic noxious weed control,8
+herbicides and surfactants registered under state or federal pesticide9
+control laws, and for the purpose of experimental use of herbicides on10
+aquatic sites, as defined in 40 C.F.R. Sec. 172.3. The issuance of the11
+permits shall be subject only to compliance with: Federal and state12
+pesticide label requirements, the requirements of the federal13
+insecticide, fungicide, and rodenticide act, the Washington pesticide14
+control act, the Washington pesticide application act, and the state15
+environmental policy act((; and)), except that:16
+(a) When the director issues water quality permits for the purpose17
+of using glyphosate and surfactants registered by the department of18
+p. 1 SB 5670.SL
 
-the person to be evaluated at an evaluation and treatment facility. No1
-person referred to an evaluation and treatment facility may be held at2
-the facility longer than seventy-two hours.3
-(2) If an individual is placed in an evaluation and treatment4
-facility under RCW 10.77.090(1)(d)(iii)(B), a professional person shall5
-evaluate the individual for purposes of determining whether to file a6
-ninety-day inpatient or outpatient petition under chapter 71.05 RCW.7
-Immediately following completion of the evaluation, the professional8
-person shall file a petition or, if the recommendation of the9
-professional person is to release the individual, present his or her10
-recommendation to the court. The superior court shall review the11
-recommendation not later than the next judicial day. If the court12
-rejects the recommendation to unconditionally release the individual,13
-the court may order the individual detained at a designated evaluation14
-and treatment facility for not more than a seventy-two hour evaluation15
-and treatment period and direct the individual to appear at a surety16
-hearing before that court within seventy-two hours, or the court may17
-release the individual but direct the individual to appear at a surety18
-hearing set before that court within eleven days, at which time the19
-prosecutor may file a petition under this chapter for ninety-day20
-inpatient or outpatient treatment. If a petition is filed by the21
-prosecutor, the court may order that the person named in the petition22
-be detained at the evaluation and treatment facility that performed the23
-evaluation under this subsection or order the respondent to be in24
-outpatient treatment. If a petition is filed but the individual fails25
-to appear in court for the surety hearing, the court shall order that26
-a mental health professional or peace officer shall take such person or27
-cause such person to be taken into custody and placed in an evaluation28
-and treatment facility to be brought before the court the next judicial29
-day after detention. Upon the individual’s first appearance in court30
-after a petition has been filed, proceedings under RCW 71.05.310 and31
-71.05.320 shall commence. For an individual subject to this32
-subsection, the prosecutor or professional person may directly file a33
-petition for ninety-day inpatient or outpatient treatment and no34
-petition for initial detention or fourteen-day detention is required35
-before such a petition may be filed.36
-(3) If a county designated mental health professional or the37
-professional person and prosecuting attorney or attorney general, as38
-appropriate, stipulate that the individual does not present a39
-SSB 5046.SL p. 2
+agriculture to control spartina, as defined by RCW 17.26.020, the water1
+quality permits shall contain the following criteria:2
+(i) Spartina treatment shall occur between June 1st and October3
+31st of each year unless the department, the department of agriculture,4
+and the department of fish and wildlife agree to add additional dates5
+beyond this period, except that no aerial application shall be allowed6
+on July 4th or Labor Day and for ground application on those days the7
+applicator shall post signs at each corner of the treatment area;8
+(ii) The applicator shall take all reasonable precautions to9
+prevent the spraying of nontarget vegetation and nonvegetated areas;10
+(iii) A period of fourteen days between treatments is required11
+prior to re-treating the previously treated areas;12
+(iv) Aerial or ground broadcast application shall not be made when13
+the wind speed exceeds ten miles per hour; and14
+(v) An application shall not be made when a tidal regime leaves the15
+plants dry for less than four hours.16
+(b) The director shall issue water quality permits for the purpose17
+of using herbicides or surfactants registered by the department of18
+agriculture to control aquatic noxious weeds, other than spartina, and19
+the permit shall state that aerial and ground broadcast applications20
+may not be made when the wind speed exceeds ten miles per hour.21
+(c) The director shall issue water quality permits for the22
+experimental use of herbicides on aquatic sites, as defined in 4023
+C.F.R. Sec. 172.3, when the department of agriculture has issued an24
+experimental use permit, under the authority of RCW 15.58.405(3).25
+Because of the small geographic areas involved and the short duration26
+of herbicide application, water quality permits issued under this27
+subsection are not subject to state environmental policy act review.28
+(2) Applicable requirements established in an option or options29
+recommended for controlling the noxious weed by a final environmental30
+impact statement published under chapter 43.21C RCW by the department31
+prior to May 5, 1995, by the department of agriculture, or by the32
+department of agriculture jointly with other state agencies shall be33
+considered guidelines for the purpose of granting the permits issued34
+under this chapter. This section may not be construed as requiring the35
+preparation of a new environmental impact statement to replace a final36
+environmental impact statement published before May 5, 1995, but37
+instead shall authorize the department of agriculture, as lead agency38
+for the control of spartina under RCW 17.26.015, to supplement, amend,39
+SB 5670.SL p. 2
 
-likelihood of serious harm or is not gravely disabled, the hearing1
-under this section is not required and the individual, if in custody,2
-shall be released.3
-(4) The individual shall have the rights specified in RCW4
-71.05.250.5
-NEW SECTION. Sec. 2. This act is necessary for the immediate6
-preservation of the public peace, health, or safety, or support of the7
-state government and its existing public institutions, and takes effect8
-March 1, 1999, or upon approval by the governor, whichever occurs9
-later.10
-Passed the Senate February 17, 1999.
-Passed the House April 6, 1999.
-Approved by the Governor April 15, 1999.
-Filed in Office of Secretary of State April 15, 1999.
-p. 3 SSB 5046.SL
+or issue addenda to the final environmental impact statement published1
+before May 5, 1995, which may assess the environmental impact of the2
+application of stronger concentrations of active ingredients, altered3
+application patterns, or other changes as the department of agriculture4
+deems appropriate.5
+(((2))) (3) The director of ecology may not utilize this permit6
+authority to otherwise condition or burden weed control efforts.7
+Except for permits issued by the director under subsection (1)(c) of8
+this section, permits issued under this section are effective for five9
+years, unless a shorter duration is requested by the applicant. The10
+director’s authority to issue water quality modification permits for11
+activities other than the application of surfactants and approved12
+herbicides, to control aquatic noxious weeds or the experimental use of13
+herbicides used on aquatic sites, as defined in 40 C.F.R. Sec. 172.3,14
+is unaffected by this section.15
+(((3))) (4) As used in this section, "aquatic noxious weed" means16
+an aquatic weed on the state noxious weed list adopted under RCW17
+17.10.080.18
+NEW SECTION. Sec. 2. This act is necessary for the immediate19
+preservation of the public peace, health, or safety, or support of the20
+state government and its existing public institutions, and takes effect21
+immediately.22
+Passed the Senate May 19, 1999.
+Passed the House May 19, 1999.
+Approved by the Governor June 7, 1999.
+Filed in Office of Secretary of State June 7, 1999.
+p. 3 SB 5670.SL
