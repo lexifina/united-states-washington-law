@@ -1,295 +1,228 @@
 # Chapter 18, Laws of 2003: 58th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE HOUSE BILL 1271
+ENGROSSED SUBSTITUTE SENATE BILL 5908
 Chapter 18, Laws of 2003
 58th Legislature
-2003 Regular Session
-INTEROPERABILITY EXECUTIVE COMMITTEE
-EFFECTIVE DATE: 7/1/03
-Passed by the House March 14, 2003
-  Yeas 97  Nays 0  
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate April 8, 2003
-  Yeas 47  Nays 0  
+2003 1st Special Session
+HIGHER EDUCATION FACILITIES--CONSTRUCTION--BONDS
+EFFECTIVE DATE: 9/9/03
+Passed by the Senate June 5, 2003
+  YEAS 44  NAYS 2  
 BRAD OWEN
 President of the Senate
+Passed by the House June 6, 2003
+  YEAS 86  NAYS 8  
+FRANK CHOPP
+Speaker of the House of Representatives
   CERTIFICATE
-I, Cynthia Zehnder, Chief Clerk of
-the House of Representatives of
-the State of Washington, do hereby
+I, Milton H. Doumit, Jr.,
+Secretary of the Senate of the
+State of Washington, do hereby
 certify that the attached is
-SUBSTITUTE HOUSE BILL 1271 as
-passed by the House of
-Representatives and the Senate on
+ENGROSSED SUBSTITUTE SENATE BILL
+5908 as passed by the Senate and
+the House of Representatives on
 the dates hereon set forth.
-CYNTHIA ZEHNDER
-Chief Clerk
-Approved April 16, 2003.
-GARY F. LOCKE
+MILTON H. DOUMIT JR.
+Secretary
+Approved June 20, 2003.
+GARY LOCKE
 Governor of the State of Washington
   FILED
-April 16, 2003 - 4:06 p.m.
+June 20, 2003 - 2:25 p.m.
 Secretary of State
 State of Washington
 
 _____________________________________________
-SUBSTITUTE HOUSE BILL 1271
+ENGROSSED SUBSTITUTE SENATE BILL 5908
 _____________________________________________
-Passed Legislature - 2003 Regular Session
+Passed Legislature - 2003 1st Special Session
 State of Washington 58th Legislature 2003 Regular Session
-By House Committee on Technology, Telecommunications & Energy
-(originally sponsored by Representatives Anderson, Morris and Wood)
-READ FIRST TIME 03/04/03.  
- 1 AN ACT Relating to enhancing interoperability of the state's
- 2 emergency communication systems; amending RCW 43.105.041; reenacting
- 3 and amending RCW 43.105.020; adding new sections to chapter 43.105 RCW;
- 4 creating a new section; providing an effective date; and declaring an
- 5 emergency.
- 6 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 7 NEW SECTION.  Sec. 1.  It is the intent of the legislature to
- 8 ensure that the state's considerable investment in radio communications
- 9 facilities, and the radio spectrum that is licensed to government
-10 entities in the state, are managed in a way that promotes to the
-11 maximum extent the health and safety of the state's citizens and the
-12 economic efficiencies of coordinated planning, development, management,
-13 maintenance, accountability, and performance.  The legislature finds
-14 that such coordination is essential for disaster preparedness,
-15 emergency management, and public safety, and that such coordination
-16 will result in more cost-effective use of state resources and improved
-17 government services.
-p. 1 1271-S.SL
+By Senate Committee on Ways & Means (originally sponsored by
+Senators Zarelli, Rossi, Carlson, Kohl-Welles, Fairley, B. Sheldon,
+Keiser, McAuliffe, West and Winsley)
+READ FIRST TIME 04/17/03.  
+ 1 AN ACT Relating to capital construction of and bonding for
+ 2 facilities for institutions of higher education; and adding a new
+ 3 chapter to Title 28B RCW.
+ 4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 5 NEW SECTION.  Sec. 1.  SHORT TITLE.  This act shall be known as the
+ 6 building Washington's future act.
+ 7 NEW SECTION.  Sec. 2.  INTENT.  The state's institutions of higher
+ 8 education are a vital component of the future economic prosperity of
+ 9 our state.  In order to ensure that Washington continues to be able to
+10 provide a highly qualified work force that can attract businesses and
+11 support the economic vitality of the state, it is the intent of this
+12 bond act to provide new money for capital projects to help fulfill
+13 higher education needs across the state.
+14 This new source of funding for the critical capital needs of the
+15 state's institutions of higher education furthers the mission of higher
+16 education and is intended to enhance the abilities of those
+17 institutions, over the next six years, to fulfill their critical roles
+18 in maintaining and stimulating the state's economy.
+p. 1 ESSB 5908.SL
 
- 1 Sec. 2.  RCW 43.105.020 and 1999 c 285 s 1 and 1999 c 80 s 1 are
- 2 each reenacted and amended to read as follows:
- 3 As used in this chapter, unless the context indicates otherwise,
- 4 the following definitions shall apply:
- 5 (1) "Department" means the department of information services;
- 6 (2) "Board" means the information services board;
- 7 (3) "Committee" means the state interoperability executive
- 8 committee;
- 9 (4) "Local governments" includes all municipal and quasi municipal
-10 corporations and political subdivisions, and all agencies of such
-11 corporations and subdivisions authorized to contract separately;
-12 (((4))) (5) "Director" means the director of the department;
-13 (((5))) (6) "Purchased services" means services provided by a
-14 vendor to accomplish routine, continuing, and necessary functions.
-15 This term includes, but is not limited to, services acquired for
-16 equipment maintenance and repair, operation of a physical plant,
-17 security, computer hardware and software installation and maintenance,
-18 telecommunications installation and maintenance, data entry, keypunch
-19 services, programming services, and computer time-sharing;
-20 (((6))) (7) "Backbone network" means the shared high-density
-21 portions of the state's telecommunications transmission facilities.  It
-22 includes specially conditioned high-speed communications carrier lines,
-23 multiplexors, switches associated with such communications lines, and
-24 any equipment and software components necessary for management and
-25 control of the backbone network;
-26 (((7))) (8) "Telecommunications" means the transmission of
-27 information by wire, radio, optical cable, electromagnetic, or other
-28 means;
-29 (((8))) (9) "Information" includes, but is not limited to, data,
-30 text, voice, and video;
-31 (10) "Information processing" means the electronic capture,
-32 collection, storage, manipulation, transmission, retrieval, and
-33 presentation of information in the form of data, text, voice, or image
-34 and includes telecommunications and office automation functions;
-35 (((9))) (11) "Information services" means data processing,
-36 telecommunications, ((and)) office automation, and computerized
-37 information systems;
-1271-S.SL p. 2
+ 1 It is the intent of the legislature that this new source of funding
+ 2 not displace funding levels for the capital and operating budgets of
+ 3 the institutions of higher education.  It is instead intended that the
+ 4 new funding will allow the institutions, over the next three biennia,
+ 5 to use the current level of capital funding to provide for many of
+ 6 those urgent preservation, replacement, and maintenance needs that have
+ 7 been deferred.  This approach is designed to maintain or improve the
+ 8 current infrastructure of our institutions of higher education, and
+ 9 simultaneously to provide new instruction and research capacity to
+10 serve the increasing number of traditional college-aged students and
+11 those adults returning to college to update skills or retrain so that
+12 they can meet the demands of Washington's changing work force.  This
+13 new source of funding may also be used for major preservation projects
+14 that renovate, replace, or modernize facilities to enhance
+15 capacity/access by maintaining or improving the usefulness of existing
+16 space for important instruction and research programs.
+17 NEW SECTION.  Sec. 3.  DEFINITIONS.  The definitions in this
+18 section apply throughout this chapter unless the context clearly
+19 requires otherwise.
+20 (1) "Bonds" means bonds, notes, commercial paper, certificates of
+21 indebtedness, or other evidences of indebtedness of the state issued
+22 under this chapter.
+23 (2) "Institutions of higher education" means the University of
+24 Washington and Washington State University, Western Washington
+25 University at Bellingham, Central Washington University at Ellensburg,
+26 Eastern Washington University at Cheney, The Evergreen State College,
+27 and the community colleges and technical colleges as defined by RCW
+28 28B.50.030.
+29 (3) "Washington's future bonds" means all or any portion of the
+30 general obligation bonds authorized in section 4 of this act.
+31 NEW SECTION.  Sec. 4.  WASHINGTON'S FUTURE BONDS AUTHORIZED.  (1)
+32 For the purpose of providing needed capital improvements consisting of
+33 the predesign, design, acquisition, construction, modification,
+34 renovation, expansion, equipping, and other improvement of state
+35 buildings and facilities for the institutions of higher education, the
+36 state finance committee is authorized to issue general obligation bonds
+ESSB 5908.SL p. 2
 
- 1 (((10))) (12) "Equipment" means the machines, devices, and
- 2 transmission facilities used in information processing, such as
- 3 computers, word processors, terminals, telephones, ((and)) wireless
- 4 communications system facilities, cables, and any physical facility
- 5 necessary for the operation of such equipment;
- 6 (((11))) (13) "Information technology portfolio" or "portfolio"
- 7 means a strategic management process documenting relationships between
- 8 agency missions and information technology and telecommunications
- 9 investments;
-10 (((12))) (14) "Oversight" means a process of comprehensive risk
-11 analysis and management designed to ensure optimum use of information
-12 technology resources and telecommunications;
-13 (((13))) (15) "Proprietary software" means that software offered
-14 for sale or license;
-15 (((14))) (16) "Video telecommunications" means the electronic
-16 interconnection of two or more sites for the purpose of transmitting
-17 and/or receiving visual and associated audio information.  Video
-18 telecommunications shall not include existing public television
-19 broadcast stations as currently designated by the department of
-20 community, trade, and economic development under chapter 43.330 RCW;
-21 (((15))) (17) "K-20 educational network board" or "K-20 board"
-22 means the K-20 educational network board created in RCW 43.105.800;
-23 (((16))) (18) "K-20 network technical steering committee" or
-24 "committee" means the K-20 network technical steering committee created
-25 in RCW 43.105.810;
-26 (((17))) (19) "K-20 network" means the network established in RCW
-27 43.105.820;
-28 (((18))) (20) "Educational sectors" means those institutions of
-29 higher education, school districts, and educational service districts
-30 that use the network for distance education, data transmission, and
-31 other uses permitted by the K-20 board.
-32 Sec. 3.  RCW 43.105.041 and 1999 c 285 s 5 are each amended to read
-33 as follows:
-34 (1) The board shall have the following powers and duties related to
-35 information services:
-36 (a) To develop standards and procedures governing the acquisition
-p. 3 1271-S.SL
+ 1 of the state of Washington in the sum of seven hundred seventy-two
+ 2 million five hundred thousand dollars, or so much thereof as may be
+ 3 required, to finance all or a part of the cost of these projects and
+ 4 all costs incidental thereto.  The bonds issued under the authority of
+ 5 this section shall be known as Washington's future bonds.
+ 6 (2) Bonds authorized in this section shall be sold in the manner,
+ 7 at the time or times, in amounts, and at such prices as the state
+ 8 finance committee shall determine.
+ 9 (3) No bonds authorized in this section may be offered for sale
+10 without prior legislative appropriation of the net proceeds of the sale
+11 of the bonds.
+12 NEW SECTION.  Sec. 5.  BOND ISSUANCE--INTENT.  It is the intent of
+13 the legislature that the proceeds of new bonds authorized in this
+14 chapter will be appropriated in phases over three biennia, beginning
+15 with the 2003-2005 biennium, to provide additional funding for capital
+16 projects and facilities of the institutions of higher education above
+17 historical levels of funding.
+18 This chapter is not intended to limit the legislature's ability to
+19 appropriate bond proceeds if the full amount authorized in this chapter
+20 has not been appropriated after three biennia, and the authorization to
+21 issue bonds contained in this chapter does not expire until the full
+22 authorization has been appropriated and issued.
+23 NEW SECTION.  Sec. 6.  TERMS AND COVENANTS.  (1) The state finance
+24 committee is authorized to prescribe the form, terms, conditions, and
+25 covenants of the bonds provided for in this chapter, the time or times
+26 of sale of all or any portion of them, and the conditions and manner of
+27 their sale and issuance.
+28 (2) Bonds issued under this chapter shall state that they are a
+29 general obligation of the state of Washington, shall pledge the full
+30 faith and credit of the state to the payment of the principal thereof
+31 and the interest thereon, and shall contain an unconditional promise to
+32 pay the principal and interest as the same shall become due.
+33 NEW SECTION.  Sec. 7.  PROCEEDS.  (1) The proceeds from the sale of
+34 the bonds authorized in section 4 of this act shall be deposited in the
+p. 3 ESSB 5908.SL
 
- 1 and disposition of equipment, proprietary software and purchased
- 2 services, licensing of the radio spectrum by or on behalf of state
- 3 agencies, and confidentiality of computerized data;
- 4 (b) To purchase, lease, rent, or otherwise acquire, dispose of, and
- 5 maintain equipment, proprietary software, and purchased services, or to
- 6 delegate to other agencies and institutions of state government, under
- 7 appropriate standards, the authority to purchase, lease, rent, or
- 8 otherwise acquire, dispose of, and maintain equipment, proprietary
- 9 software, and purchased services:  PROVIDED, That, agencies and
-10 institutions of state government are expressly prohibited from
-11 acquiring or disposing of equipment, proprietary software, and
-12 purchased services without such delegation of authority.  The
-13 acquisition and disposition of equipment, proprietary software, and
-14 purchased services is exempt from RCW 43.19.1919 and, as provided in
-15 RCW 43.19.1901, from the provisions of RCW 43.19.190 through 43.19.200.
-16 This subsection (1)(b) does not apply to the legislative branch;
-17 (c) To develop statewide or interagency technical policies,
-18 standards, and procedures;
-19 (d) To review and approve standards and common specifications for
-20 new or expanded telecommunications networks proposed by agencies,
-21 public postsecondary education institutions, educational service
-22 districts, or statewide or regional providers of K-12 information
-23 technology services, and to assure the cost-effective development and
-24 incremental implementation of a statewide video telecommunications
-25 system to serve:  Public schools; educational service districts;
-26 vocational-technical institutes; community colleges; colleges and
-27 universities; state and local government; and the general public
-28 through public affairs programming;
-29 (e) To provide direction concerning strategic planning goals and
-30 objectives for the state.  The board shall seek input from the
-31 legislature and the judiciary;
-32 (f) To develop and implement a process for the resolution of
-33 appeals by:
-34 (i) Vendors concerning the conduct of an acquisition process by an
-35 agency or the department; or
-36 (ii) A customer agency concerning the provision of services by the
-37 department or by other state agency providers;
-1271-S.SL p. 4
+ 1 Gardner-Evans higher education construction account created in section
+ 2 13 of this act.
+ 3 (2) The proceeds shall be used exclusively for the purposes in
+ 4 section 4 of this act and for the payment of the expenses incurred in
+ 5 connection with the sale and issuance of the bonds.
+ 6 NEW SECTION.  Sec. 8.  The legislature intends to use the proceeds
+ 7 from the sale of bonds issued under this chapter for the following
+ 8 projects during the 2005-07 and 2007-09 biennia:
+ 9 (1) For the University of Washington:
+10 (a) Life sciences I building;
+11 (b) Bothell branch campus phase 2B;
+12 (2) For Washington State University:
+13 (a) Spokane Riverpoint campus - academic center building;
+14 (b) Pullman campus - Holland Library renovation;
+15 (c) Pullman campus - biotechnology/life sciences 1;
+16 (d) TriCities campus - bioproducts and sciences building; and
+17 (e) Intercollegiate College of Nursing, Spokane - nursing building
+18 at Riverpoint;
+19 (3) For Eastern Washington University:  Hargreaves Hall;
+20 (4) For Central Washington University:  Hogue technology;
+21 (5) For The Evergreen State College:
+22 (a) Daniel J. Evans building;
+23 (b) Communications building and theater expansion;
+24 (6) For Western Washington University:
+25 (a) Academic instructional center;
+26 (b) Parks Hall;
+27 (c) Performing Arts Center renovation;
+28 (7) For the community and technical college system:
+29 (a) Green River Community College science building;
+30 (b) Walla Walla Community College basic skills/computer lab;
+31 (c) Pierce College Puyallup, communication arts and allied health;
+32 or
+33 (8) For other projects that maintain or increase access to
+34 institutions of higher education.
+35 NEW SECTION.  Sec. 9.  PAYMENT PROCEDURES.  (1) The debt-limit
+ESSB 5908.SL p. 4
 
- 1 (g) To establish policies for the periodic review by the department
- 2 of agency performance which may include but are not limited to analysis
- 3 of:
- 4 (i) Planning, management, control, and use of information services;
- 5 (ii) Training and education; and
- 6 (iii) Project management;
- 7 (h) To set its meeting schedules and convene at scheduled times, or
- 8 meet at the request of a majority of its members, the chair, or the
- 9 director; and
-10 (i) To review and approve that portion of the department's budget
-11 requests that provides for support to the board.
-12 (2) Statewide technical standards to promote and facilitate
-13 electronic information sharing and access are an essential component of
-14 acceptable and reliable public access service and complement content-
-15 related standards designed to meet those goals.  The board shall:
-16 (a) Establish technical standards to facilitate electronic access
-17 to government information and interoperability of information systems,
-18 including wireless communications systems.  Local governments are
-19 strongly encouraged to follow the standards established by the board;
-20 and
-21 (b) Require agencies to consider electronic public access needs
-22 when planning new information systems or major upgrades of systems.
-23 In developing these standards, the board is encouraged to include
-24 the state library, state archives, and appropriate representatives of
-25 state and local government.
-26 (3)(a) The board, in consultation with the K-20 board, has the duty
-27 to govern, operate, and oversee the technical design, implementation,
-28 and operation of the K-20 network including, but not limited to, the
-29 following duties:  Establishment and implementation of K-20 network
-30 technical policy, including technical standards and conditions of use;
-31 review and approval of network design; procurement of shared network
-32 services and equipment; and resolving user/provider disputes concerning
-33 technical matters.  The board shall delegate general operational and
-34 technical oversight to the K-20 network technical steering committee as
-35 appropriate.
-36 (b) The board has the authority to adopt rules under chapter 34.05
-37 RCW to implement the provisions regarding the technical operations and
-38 conditions of use of the K-20 network.
-p. 5 1271-S.SL
+ 1 general fund bond retirement account shall be used for the payment of
+ 2 the principal of and interest on the bonds authorized in this chapter.
+ 3 (2) The state finance committee shall, on or before June 30th of
+ 4 each year, certify to the state treasurer the amount needed in the
+ 5 ensuing twelve months to meet the bond retirement and interest
+ 6 requirements on the bonds authorized in this chapter.
+ 7 (3) On each date on which any interest or principal and interest
+ 8 payment is due on bonds issued under this chapter, the state treasurer
+ 9 shall withdraw from any general state revenues received in the state
+10 treasury and deposit in the debt-limit general fund bond retirement
+11 account an amount equal to the amount certified by the state finance
+12 committee to be due on the payment date.
+13 (4) The owner and holder of each of the bonds or the trustee for
+14 the owner and holder of any of the bonds may by mandamus or other
+15 appropriate proceeding require the transfer and payment of funds as
+16 directed in this section.
+17 NEW SECTION.  Sec. 10.  BONDS--LEGAL INVESTMENT FOR PUBLIC FUNDS.
+18 The bonds authorized by this chapter shall constitute a legal
+19 investment for all state funds or for funds under state control and all
+20 funds of municipal corporations.
+21 NEW SECTION.  Sec. 11.  ADDITIONAL METHODS OF PAYING DEBT SERVICE
+22 AUTHORIZED.  The legislature may provide additional means for raising
+23 moneys for the payment of the principal of and interest on the bonds
+24 authorized under this chapter, and section 9 of this act shall not be
+25 deemed to provide an exclusive method for payment.
+26 NEW SECTION.  Sec. 12.  CHAPTER SUPPLEMENTAL.  This chapter
+27 provides a complete, additional, and alternative method for
+28 accomplishing the purposes of this chapter and is supplemental and
+29 additional to powers conferred by other laws.  The issuance of bonds
+30 under this chapter shall not be deemed to be the only method to fund
+31 projects under this chapter.
+32 NEW SECTION.  Sec. 13.  CREATION OF THE GARDNER-EVANS HIGHER
+33 EDUCATION CONSTRUCTION ACCOUNT.  The Gardner-Evans higher education
+34 construction account is created in the state treasury.  Proceeds from
+p. 5 ESSB 5908.SL
 
- 1 NEW SECTION.  Sec. 4.  A new section is added to chapter 43.105 RCW
- 2 to read as follows:
- 3 (1) The board shall appoint a state interoperability executive
- 4 committee, the membership of which must include, but not be limited to,
- 5 representatives of the military department, the Washington state
- 6 patrol, the department of transportation, the department of information
- 7 services, the department of natural resources, city and county
- 8 governments, state and local fire chiefs, police chiefs, and sheriffs,
- 9 and state and local emergency management directors.  The chair and
-10 legislative members of the board will serve as nonvoting ex officio
-11 members of the committee.  Voting membership may not exceed fifteen
-12 members.
-13 (2) The chair of the board shall appoint the chair of the committee
-14 from among the voting members of the committee.
-15 (3) The strategic interoperability executive committee has the
-16 following responsibilities:
-17 (a) Develop policies and make recommendations to the board for
-18 technical standards for state wireless radio communications systems,
-19 including emergency communications systems.  The standards must
-20 address, among other things, the interoperability of systems, taking
-21 into account both existing and future systems and technologies;
-22 (b) Coordinate and manage on behalf of the board the licensing and
-23 use of state-designated and state-licensed radio frequencies, including
-24 the spectrum used for public safety and emergency communications, and
-25 serve as the point of contact with the Federal Communications
-26 Commission on matters relating to allocation, use, and licensing of
-27 radio spectrum;
-28 (c) Seek support, including possible federal or other funding, for
-29 state-sponsored wireless communications systems;
-30 (d) Develop recommendations for legislation that may be required to
-31 promote interoperability of state wireless communications systems;
-32 (e) Foster cooperation and coordination among public safety and
-33 emergency response organizations;
-34 (f) Work with wireless communications groups and associations to
-35 ensure interoperability among all public safety and emergency response
-36 wireless communications systems; and
-37 (g) Perform such other duties as may be assigned by the board to
-38 promote interoperability of wireless communications systems.
-1271-S.SL p. 6
-
- 1 NEW SECTION.  Sec. 5.  A new section is added to chapter 43.105 RCW
- 2 to read as follows:
- 3 (1) The state interoperability executive committee shall take
- 4 inventory of and evaluate all state and local government-owned public
- 5 safety communications systems, and prepare a statewide public safety
- 6 communications plan.  The plan must set forth recommendations for
- 7 executive and legislative action to insure that public safety
- 8 communications systems can communicate with one another and conform to
- 9 federal law and regulations governing emergency communications systems
-10 and spectrum allocation.  The plan must include specific goals for
-11 improving interoperability of public safety communications systems and
-12 identifiable benchmarks for achieving those goals.
-13 (2) The committee shall present the inventory and plan required in
-14 subsection (1) of this section to the board and appropriate legislative
-15 committees as follows:
-16 (a) By December 31, 2003, an inventory of state government-operated
-17 public safety communications systems;
-18 (b) By July 31, 2004, an inventory of all public safety
-19 communications systems in the state;
-20 (c) By March 31, 2004, an interim statewide public safety
-21 communications plan; and
-22 (d) By December 31, 2004, a final statewide public safety
-23 communications plan.
-24 (3) The committee shall consult regularly with the joint
-25 legislative audit and review committee and the legislative evaluation
-26 and accounting program committee while developing the inventory and
-27 plan under this section.
-28 NEW SECTION.  Sec. 6.  This act is necessary for the immediate
-29 preservation of the public peace, health, or safety, or support of the
-30 state government and its existing public institutions, and takes effect
-31 July 1, 2003.
-Passed by the House March 14, 2003.
-Passed by the Senate April 8, 2003.
-Approved by the Governor April 16, 2003.
-Filed in Office of Secretary of State April 16, 2003.
-p. 7 1271-S.SL
+ 1 the bonds issued under section 4 of this act shall be deposited in the
+ 2 account.  The account shall be used for purposes of section 4 of this
+ 3 act.  Moneys in the account may be spent only after appropriation.
+ 4 NEW SECTION.  Sec. 14.  CAPTIONS NOT LAW.  Captions used in this
+ 5 act are not any part of the law.
+ 6 NEW SECTION.  Sec. 15.  If any provision of this act or its
+ 7 application to any person or circumstance is held invalid, the
+ 8 remainder of the act or the application of the provision to other
+ 9 persons or circumstances is not affected.
+10 NEW SECTION.  Sec. 16.  Sections 1 through 15 of this act
+11 constitute a new chapter in Title 28B RCW.
+Passed by the Senate June 5, 2003.
+Passed by the House June 6, 2003.
+Approved by the Governor June 20, 2003.
+Filed in Office of Secretary of State June 20, 2003.
+ESSB 5908.SL p. 6
