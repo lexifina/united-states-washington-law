@@ -1,26 +1,24 @@
-# Chapter 13, Laws of 1999: (partial veto)
+# Chapter 13, Laws of 1999: 56th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SECOND ENGROSSED SECOND SUBSTITUTE SENATE BILL 5595
+SUBSTITUTE SENATE BILL 5048
 Chapter 13, Laws of 1999
-(partial veto)
 56th Legislature
-1999 First Special Session
-SALMON RECOVERY FUNDING
-EFFECTIVE DATE: 7/1/99
-Passed by the Senate May 19, 1999
-YEAS 38 NAYS 9
-R. LORRAINE WOJAHN
+1999 Regular Session
+TECHNICAL CORRECTIONS TO CHAPTERS 10.77 AND 71.05 RCW
+EFFECTIVE DATE: 7/25/99
+Passed by the Senate March 9, 1999
+YEAS 49 NAYS 0
+BRAD OWEN
 President of the Senate
-Passed by the House May 18, 1999
-YEAS 91 NAYS 5
+Passed by the House April 6, 1999
+YEAS 92 NAYS 0
 CERTIFICATE
 I, Tony M. Cook, Secretary of the
 Senate of the State of Washington, do
 hereby certify that the attached is
-SECOND ENGROSSED SECOND SUBSTITUTE
-SENATE BILL 5595 as passed by the
-Senate and the House of
+SUBSTITUTE SENATE BILL 5048 as passed
+by the Senate and the House of
 Representatives on the dates hereon
 set forth.
 CLYDE BALLARD
@@ -31,1037 +29,523 @@ Secretary
 FRANK CHOPP
 Speaker of the
 House of Representatives
-Approved June 11, 1999, with the
-exception of sections 2, 7, 19, 20,
-22(3), 22(4), and 22(5), which are
-vetoed.
-FILED
-June 11, 1999 - 9:51 a.m.
+Approved April 15, 1999 FILED
+April 15, 1999 - 3:45 p.m.
 GARY LOCKE
 Governor of the State of Washington
 Secretary of State
 State of Washington
 
 _______________________________________________
-SECOND ENGROSSED SECOND SUBSTITUTE SENATE BILL 5595
+SUBSTITUTE SENATE BILL 5048
 _______________________________________________
-AS AMENDED BY THE HOUSE
-Passed Legislature - 1999 First Special Session
+Passed Legislature - 1999 Regular Session
 State of Washington 56th Legislature 1999 Regular Session
-By Senate Committee on Ways & Means (originally sponsored by Senators
-Jacobsen and Fraser)
-Read first time 03/05/99.
-AN ACT Relating to salmon recovery funding; amending RCW 75.46.005,1
-75.46.010, 75.46.040, 75.46.050, 75.46.060, 75.46.070, 75.46.100,2
-75.46.080, and 76.12.110; amending 1999 c 309 s 114 (uncodified);3
-amending 1999 c 309 s 129 (uncodified); amending 1999 c 309 s 3044
-(uncodified); adding new sections to chapter 75.46 RCW; adding a new5
-section to Title 79A RCW; creating a new section; repealing RCW6
-75.46.130; making appropriations; providing an effective date;7
-providing an expiration date; and declaring an emergency.8
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:9
-Sec. 1. RCW 75.46.005 and 1998 c 246 s 1 are each amended to read10
-as follows:11
-The legislature finds that repeated attempts to improve salmonid12
-fish runs throughout the state of Washington have failed to avert13
-listings of salmon and steelhead runs as threatened or endangered under14
-the federal endangered species act (16 U.S.C. Sec. 1531 et seq.).15
-These listings threaten the sport, commercial, and tribal fishing16
-industries as well as the economic well-being and vitality of vast17
-areas of the state. It is the intent of the legislature to begin18
-activities required for the recovery of salmon stocks as soon as19
-p. 1 2E2SSB 5595.SL
+By Senate Committee on Human Services & Corrections (originally
+sponsored by Senators Long and Hargrove)
+Read first time 01/29/1999.
+AN ACT Relating to technical corrections to chapters 10.77 and1
+71.05 RCW; amending RCW 10.77.010, 10.77.240, 10.77.940, 71.05.020,2
+71.05.245, 71.05.320, 71.05.425, and 71.05.940; reenacting RCW3
+71.05.640, 71.05.670, 71.05.680, and 71.05.690; and creating a new4
+section.5
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:6
+NEW SECTION. Sec. 1. The purpose of this act is to make technical7
+nonsubstantive changes to chapters 10.77 and 71.05 RCW. No provision8
+of this act shall be construed as a substantive change in the9
+provisions dealing with persons charged with crimes who are subject to10
+evaluation under chapter 10.77 or 71.05 RCW.11
+Sec. 2. RCW 10.77.010 and 1998 c 297 s 29 are each amended to read12
+as follows:13
+As used in this chapter:14
+(1) "County designated mental health professional" has the same15
+meaning as provided in RCW 71.05.020.16
+(2) A "criminally insane" person means any person who has been17
+acquitted of a crime charged by reason of insanity, and thereupon found18
+p. 1 SSB 5048.SL
 
-possible, although the legislature understands that successful recovery1
-efforts may not be realized for many years because of the life cycle of2
-salmon and the complex array of natural and human-caused problems they3
-face.4
-The legislature finds that it is in the interest of the citizens of5
-the state of Washington for the state to retain primary responsibility6
-for managing the natural resources of the state, rather than abdicate7
-those responsibilities to the federal government, and that the state8
-may best accomplish this objective by integrating local and regional9
-recovery activities into a state-wide plan that can make the most10
-effective use of provisions of federal laws allowing for a state lead11
-in salmon recovery. The legislature also finds that a state-wide12
-salmon recovery plan must be developed and implemented through an13
-active public involvement process in order to ensure public14
-participation in, and support for, salmon recovery . The legislature15
-also finds that there is a substantial link between the provisions of16
-the federal endangered species act and the federal clean water act (3317
-U.S.C. Sec. 1251 et seq.). The legislature further finds that habitat18
-restoration is a vital component of salmon recovery efforts.19
-Therefore, it is the intent of the legislature to specifically address20
-salmon habitat restoration in a coordinated manner and to develop a21
-structure that allows for the coordinated delivery of federal, state,22
-and local assistance to communities for habitat projects that will23
-assist in the recovery and enhancement of salmon stocks.24
-The legislature also finds that credible scientific review and25
-oversight is essential for any salmon recovery effort to be successful.26
-The legislature further finds that it is important to monitor the27
-overall health of the salmon resource to determine if recovery efforts28
-are providing expected returns. It is important to monitor salmon29
-habitat projects and salmon recovery activities to determine their30
-effectiveness in order to secure federal acceptance of the state’s31
-approach to salmon recovery. Adaptive management cannot exist without32
-monitoring. For these reasons, the legislature believes that a33
-coordinated and integrated monitoring process should be developed.34
-The legislature therefore finds that a coordinated framework for35
-responding to the salmon crisis is needed immediately. To that end,36
-the salmon recovery office should be created within the governor’s37
-office to provide overall coordination of the state’s response; an38
-independent science ((team)) panel is needed to provide scientific39
-2E2SSB 5595.SL p. 2
+to be a substantial danger to other persons or to present a substantial1
+likelihood of committing criminal acts jeopardizing public safety or2
+security unless kept under further control by the court or other3
+persons or institutions.4
+(3) "Department" means the state department of social and health5
+services.6
+(4) "Developmental disabilities professional" means a person who7
+has specialized training and three years of experience in directly8
+treating or working with persons with developmental disabilities and is9
+a psychiatrist or psychologist, or a social worker, and such other10
+developmental disabilities professionals as may be defined by rules11
+adopted by the secretary.12
+(5) "Developmental disability" means the condition defined in RCW13
+71A.10.020(((2))) (3).14
+(6) "((Expert or)) Professional person" means:15
+(a) A psychiatrist licensed as a physician and surgeon in this16
+state who has, in addition, completed three years of graduate training17
+in psychiatry in a program approved by the American medical association18
+or the American osteopathic association and is certified or eligible to19
+be certified by the American board of psychiatry and neurology or the20
+American osteopathic board of neurology and psychiatry;21
+(b) A psychologist licensed as a psychologist pursuant to chapter22
+18.83 RCW; or23
+(c) A social worker with a master’s or further advanced degree from24
+an accredited school of social work or a degree deemed equivalent under25
+rules adopted by the secretary.26
+(7) "Furlough" means an authorized leave of absence for a resident27
+of a state institution operated by the department designated for the28
+custody, care, and treatment of the criminally insane, consistent with29
+an order of conditional release from the court under this chapter,30
+without any requirement that the resident be accompanied by, or be in31
+the custody of, any law enforcement or institutional staff, while on32
+such unescorted leave.33
+(8) "Habilitative services" means those services provided by34
+program personnel to assist persons in acquiring and maintaining life35
+skills and in raising their levels of physical, mental, social, and36
+vocational functioning. Habilitative services include education,37
+training for employment, and therapy. The habilitative process shall38
+be undertaken with recognition of the risk to the public safety39
+SSB 5048.SL p. 2
 
-review and oversight; a coordinated state funding process should be1
-established through a salmon recovery funding board; the appropriate2
-local or tribal government should provide local leadership in3
-identifying and sequencing habitat ((restoration)) projects to be4
-funded by state agencies; habitat ((restoration)) projects should be5
-implemented without delay; and a strong locally based effort to restore6
-salmon habitat should be established by providing a framework to allow7
-citizen volunteers to work effectively.8
-*Sec. 2. RCW 75.46.010 and 1998 c 246 s 2 are each amended to read*Sec. 2. RCW 75.46.010 and 1998 c 246 s 2 are each amended to read*Sec. 2. RCW 75.46.010 and 1998 c 246 s 2 are each amended to read9
-as follows:as follows:as follows:10
-The definitions in this section apply throughout this chapterThe definitions in this section apply throughout this chapterThe definitions in this section apply throughout this chapter11
-unless the context clearly requires otherwise.unless the context clearly requires otherwise.unless the context clearly requires otherwise.12
-(1) "Adaptive management" means reliance on scientific methods to(1) "Adaptive management" means reliance on scientific methods to(1) "Adaptive management" means reliance on scientific methods to13
-test the results of actions taken so that the management and relatedtest the results of actions taken so that the management and relatedtest the results of actions taken so that the management and related14
-policy can be changed promptly and appropriately.policy can be changed promptly and appropriately.policy can be changed promptly and appropriately.15
-(2) "Board" means the salmon recovery funding board created in(2) "Board" means the salmon recovery funding board created in(2) "Board" means the salmon recovery funding board created in16
-section 3 of this act.section 3 of this act.section 3 of this act.17
-(3) "Critical pathways methodology" means a project scheduling and(3) "Critical pathways methodology" means a project scheduling and(3) "Critical pathways methodology" means a project scheduling and18
-management process for examining interactions between habitat projectsmanagement process for examining interactions between habitat projectsmanagement process for examining interactions between habitat projects19
-and salmonid species, prioritizing habitat projects, and assuringand salmonid species, prioritizing habitat projects, and assuringand salmonid species, prioritizing habitat projects, and assuring20
-positive benefits from habitat projects.positive benefits from habitat projects.positive benefits from habitat projects.21
-(((3))) (4) "Habitat project list" is the list of habitatprojects(((3))) (4) "Habitat project list" is the list of habitat projects(((3))) (4) "Habitat project list" is the list of habitat projects22
-resulting from the critical pathways methodology under RCW 75.46.070(2)resulting from the critical pathways methodology under RCW 75.46.070(2)resulting from the critical pathways methodology under RCW 75.46.070(2)23
-that shall receive consideration for funding by the salmon recoverythat shall receive consideration for funding by the salmon recoverythat shall receive consideration for funding by the salmon recovery24
-funding board. Each project on the list must have a written agreementfunding board. Each project on the list must have a written agreementfunding board. Each project on the list must have a written agreement25
-from the landowner on whose land the project will be implemented, andfrom the landowner on whose land the project will be implemented, andfrom the landowner on whose land the project will be implemented, and26
-must be based on the limiting factors analysis conducted in RCWmust be based on the limiting factors analysis conducted in RCWmust be based on the limiting factors analysis conducted in RCW27
-75.46.070 when completed.75.46.070 when completed.75.46.070 when completed.28
-(5) "Habitat projects" or "projects"include but are not limited to(5) "Habitat projects" or "projects" include but are not limited to(5) "Habitat projects" or "projects" include but are not limited to29
-habitat restoration projects, habitat protection projects, habitathabitat restoration projects, habitat protection projects, habitathabitat restoration projects, habitat protection projects, habitat30
-projects that improve water quality, habitat projects that protectprojects that improve water quality, habitat projects that protectprojects that improve water quality, habitat projects that protect31
-water quality, habitat-related mitigation projects, and habitat projectwater quality, habitat-related mitigation projects, and habitat projectwater quality, habitat-related mitigation projects, and habitat project32
-corrective maintenance and monitoring activities. Projects thatcorrective maintenance and monitoring activities. Projects thatcorrective maintenance and monitoring activities. Projects that33
-include the use of side channels, off-stream rearing enhancement,include the use of side channels, off-stream rearing enhancement,include the use of side channels, off-stream rearing enhancement,34
-improvement in overwintering habitat, or use of acclimation ponds shallimprovement in overwintering habitat, or use of acclimation ponds shallimprovement in overwintering habitat, or use of acclimation ponds shall35
-receive consideration for funding.receive consideration for funding.receive consideration for funding.36
-(((4))) (6) "Habitat work schedule" means those projects from the(((4))) (6) "Habitat work schedule" means those projects from the(((4))) (6) "Habitat work schedule" means those projects from the37
-habitat project list that will be implemented during the currenthabitat project list that will be implemented during the currenthabitat project list that will be implemented during the current38
-p. 3 2E2SSB 5595.SL
+presented by the individual being assisted as manifested by prior1
+charged criminal conduct.2
+(9) "History of one or more violent acts" means violent acts3
+committed during: (a) The ten-year period of time prior to the filing4
+of criminal charges; plus (b) the amount of time equal to time spent5
+during the ten-year period in a mental health facility or in6
+confinement as a result of a criminal conviction.7
+(10) "Incompetency" means a person lacks the capacity to understand8
+the nature of the proceedings against him or her or to assist in his or9
+her own defense as a result of mental disease or defect.10
+(11) "Indigent" means any person who is financially unable to11
+obtain counsel or other necessary expert or professional services12
+without causing substantial hardship to the person or his or her13
+family.14
+(12) "Individualized service plan" means a plan prepared by a15
+developmental disabilities professional with other professionals as a16
+team, for an individual with developmental disabilities, which shall17
+state:18
+(a) The nature of the person’s specific problems, prior charged19
+criminal behavior, and habilitation needs;20
+(b) The conditions and strategies necessary to achieve the purposes21
+of habilitation;22
+(c) The intermediate and long-range goals of the habilitation23
+program, with a projected timetable for the attainment;24
+(d) The rationale for using this plan of habilitation to achieve25
+those intermediate and long-range goals;26
+(e) The staff responsible for carrying out the plan;27
+(f) Where relevant in light of past criminal behavior and due28
+consideration for public safety, the criteria for proposed movement to29
+less-restrictive settings, criteria for proposed eventual discharge30
+from involuntary confinement, and a projected possible date for31
+discharge from involuntary confinement; and32
+(g) The type of residence immediately anticipated for the person33
+and possible future types of residences.34
+(13) "Secretary" means the secretary of the department of social35
+and health services or his or her designee.36
+(14) "Treatment" means any currently standardized medical or mental37
+health procedure including medication.38
+p. 3 SSB 5048.SL
 
-funding cycle. The schedule shall also include a list of the entitiesfunding cycle. The schedule shall also include a list of the entitiesfunding cycle. The schedule shall also include a list of the entities1
-and individuals implementing projects, the start date, duration,and individuals implementing projects, the start date, duration,and individuals implementing projects, the start date, duration,2
-estimated date of completion, estimated cost, and funding sources forestimated date of completion, estimated cost, and funding sources forestimated date of completion, estimated cost, and funding sources for3
-the projects.the projects.the projects.4
-(((5))) (7) "Limiting factors" means conditions that limit the(((5))) (7) "Limiting factors" means conditions that limit the(((5))) (7) "Limiting factors" means conditions that limit the5
-ability of habitat to fully sustain populations of salmon. ((Theseability of habitat to fully sustain populations of salmon. ((Theseability of habitat to fully sustain populations of salmon. ((These6
-factors are primarily fish passage barriers and degraded estuarinefactors are primarily fish passage barriers and degraded estuarinefactors are primarily fish passage barriers and degraded estuarine7
-areas, riparian corridors, stream channels, and wetlands.areas, riparian corridors, stream channels, and wetlands.areas, riparian corridors, stream channels, and wetlands.8
-(6))) (8) "Listed stocks" means salmon and trout stocks that are(6))) (8) "Listed stocks" means salmon and trout stocks that are(6))) (8) "Listed stocks" means salmon and trout stocks that are9
-listed or proposed for listing as threatened or endangered under thelisted or proposed for listing as threatened or endangered under thelisted or proposed for listing as threatened or endangered under the10
-federal endangered species act, 16 U.S.C. Sec. 1531 et seq.federal endangered species act, 16 U.S.C. Sec. 1531 et seq.federal endangered species act, 16 U.S.C. Sec. 1531 et seq.11
-(9) "Project sponsor" is a county, city, special district, tribal(9) "Project sponsor" is a county, city, special district, tribal(9) "Project sponsor" is a county, city, special district, tribal12
-government, state agency, a combination of such governments throughgovernment, state agency, a combination of such governments throughgovernment, state agency, a combination of such governments through13
-interlocal or interagency agreement((s provided under chapter 39.34interlocal or interagency agreement((s provided under chapter 39.34interlocal or interagency agreement((s provided under chapter 39.3414
-RCW)), a nonprofit organization, or one or more private citizens.RCW)), a nonprofit organization, or one or more private citizens.RCW)), a nonprofit organization, or one or more private citizens.15
-(((7))) (10) "Salmon" includes all species of the family Salmonidae(((7))) (10) "Salmon" includes all species of the family Salmonidae(((7))) (10) "Salmon" includes all species of the family Salmonidae16
-which are capable of self-sustaining, natural production except forwhich are capable of self-sustaining, natural production except forwhich are capable of self-sustaining, natural production except for17
-Atlantic salmon.Atlantic salmon.Atlantic salmon.18
-(11) "Salmon recovery activities" or "activities" includes but is(11) "Salmon recovery activities" or "activities" includes but is(11) "Salmon recovery activities" or "activities" includes but is19
-not limited to habitat protection or restoration activities by localnot limited to habitat protection or restoration activities by localnot limited to habitat protection or restoration activities by local20
-governments, tribes, other public entities, and private entities. Thegovernments, tribes, other public entities, and private entities. Thegovernments, tribes, other public entities, and private entities. The21
-activities must have as a principal purpose the protection andactivities must have as a principal purpose the protection andactivities must have as a principal purpose the protection and22
-restoration of salmonid populations. "Activities" may include:restoration of salmonid populations. "Activities" may include:restoration of salmonid populations. "Activities" may include:23
-Preparation of stream corridor guidelines, programmatic permitting, andPreparation of stream corridor guidelines, programmatic permitting, andPreparation of stream corridor guidelines, programmatic permitting, and24
-preparation of geographic information system protocols. "Activities"preparation of geographic information system protocols. "Activities"preparation of geographic information system protocols. "Activities"25
-do not include updates related to the growth management act.do not include updates related to the growth management act.do not include updates related to the growth management act.26
-(12) "Salmon recovery plan" means a state plan developed in(12) "Salmon recovery plan" means a state plan developed in(12) "Salmon recovery plan" means a state plan developed in27
-response to a proposed or actual listing under the federal endangeredresponse to a proposed or actual listing under the federal endangeredresponse to a proposed or actual listing under the federal endangered28
-species act that addresses limiting factors including, but not limitedspecies act that addresses limiting factors including, but not limitedspecies act that addresses limiting factors including, but not limited29
-to harvest, hatchery, hydropower, habitat, and other factors ofto harvest, hatchery, hydropower, habitat, and other factors ofto harvest, hatchery, hydropower, habitat, and other factors of30
-decline.decline.decline.31
-(((9))) (13) "Interagency team" or "team" means the interagency(((9))) (13) "Interagency team" or "team" means the interagency(((9))) (13) "Interagency team" or "team" means the interagency32
-review team created in RCW 75.46.080.review team created in RCW 75.46.080.review team created in RCW 75.46.080.33
-(14) "Tribe" or "tribes" means federally recognized Indian tribes.(14) "Tribe" or "tribes" means federally recognized Indian tribes.(14) "Tribe" or "tribes" means federally recognized Indian tribes.34
-(((10))) (15) "WRIA" means a water resource inventory area(((10))) (15) "WRIA" means a water resource inventory area(((10))) (15) "WRIA" means a water resource inventory area35
-established in chapter 173-500 WAC as it existed on January 1, 1997.established in chapter 173-500 WAC as it existed on January 1, 1997.established in chapter 173-500 WAC as it existed on January 1, 1997.36
-(((11))) (16) "Owner" means the person holding title to the land or(((11))) (16) "Owner" means the person holding title to the land or(((11))) (16) "Owner" means the person holding title to the land or37
-the person under contract with the owner to lease or manage the legalthe person under contract with the owner to lease or manage the legalthe person under contract with the owner to lease or manage the legal38
-owner’s property.owner’s property.owner’s property.39
-2E2SSB 5595.SL p. 4
+(15) "Violent act" means behavior that: (a)(i) Resulted in; (ii)1
+if completed as intended would have resulted in; or (iii) was2
+threatened to be carried out by a person who had the intent and3
+opportunity to carry out the threat and would have resulted in,4
+homicide, nonfatal injuries, or substantial damage to property; or (b)5
+recklessly creates an immediate risk of serious physical injury to6
+another person.7
+Sec. 3. RCW 10.77.240 and 1973 1st ex.s. c 117 s 24 are each8
+amended to read as follows:9
+Nothing in this chapter shall prohibit a person presently committed10
+from exercising a right presently available to him or herfor obtaining11
+release from confinement, including the right to petition for a writ of12
+habeas corpus.13
+Sec. 4. RCW 10.77.940 and 1989 c 420 s 17 are each amended to read14
+as follows:15
+The provisions of ((this act)) chapter 420, Laws of 1989 shall16
+apply equally to persons ((presently)) in the custody of the department17
+on May 13, 1989, who were found by a court to be not guilty by reason18
+of insanity or incompetent to stand trial, or who have been found to19
+have committed acts constituting a felony pursuant to RCW 71.05.280(3)20
+and present a substantial likelihood of repeating similar acts, and the21
+secretary shall cause such persons to be evaluated to ascertain if such22
+persons are developmentally disabled for placement in a program23
+specifically reserved for the treatment and training of persons with24
+developmental disabilities.25
+Sec. 5. RCW 71.05.020 and 1998 c 297 s 3 are each amended to read26
+as follows:27
+For the purposes of this chapter:28
+(1) "Antipsychotic medications" means that class of drugs primarily29
+used to treat serious manifestations of mental illness associated with30
+thought disorders, which includes, but is not limited to atypical31
+antipsychotic medications;32
+(2) "Attending staff" means any person on the staff of a public or33
+private agency having responsibility for the care and treatment of a34
+patient;35
+SSB 5048.SL p. 4
 
-(17) "SASSI" means the salmon and steelhead stock inventory report(17) "SASSI" means the salmon and steelhead stock inventory report(17) "SASSI" means the salmon and steelhead stock inventory report1
-and appendices.and appendices.and appendices.2
-(18) "SSHIAP" means the salmon and steelhead habitat inventory and(18) "SSHIAP" means the salmon and steelhead habitat inventory and(18) "SSHIAP" means the salmon and steelhead habitat inventory and3
-assessment project.assessment project.assessment project.4
-(19) "Technical review team" means the salmon recovery technical(19) "Technical review team" means the salmon recovery technical(19) "Technical review team" means the salmon recovery technical5
-review team created in section 7 of this act.review team created in section 7 of this act.review team created in section 7 of this act.6
-*Sec. 2 was vetoed. See message at end of chapter.7
-NEW SECTION. Sec. 3. A new section is added to chapter 75.46 RCW8
-to read as follows:9
-(1) The salmon recovery funding board is created consisting of ten10
-members.11
-(2) Five members of the board shall be voting members who are12
-appointed by the governor, subject to confirmation by the senate. One13
-of these voting members shall be a cabinet-level appointment as the14
-governor’s representative to the board. Board members who represent15
-the general public shall not have a financial or regulatory interest in16
-salmon recovery. The governor shall appoint one of the general public17
-members of the board as the chair. The voting members of the board18
-shall be appointed for terms of four years, except that two members19
-initially shall be appointed for terms of two years and three members20
-shall initially be appointed for terms of three years. In making the21
-appointments, the governor shall seek a board membership that22
-collectively provide the expertise necessary to provide strong fiscal23
-oversight of salmon recovery expenditures, and that provide extensive24
-knowledge of local government processes and functions and an25
-understanding of issues relevant to salmon recovery in Washington26
-state. The governor shall appoint at least three of the voting members27
-of the board no later than ninety days after the effective date of this28
-section. Vacant positions on the board shall be filled in the same29
-manner as the original appointments. The governor may remove members30
-of the board for good cause.31
-In addition to the five voting members of the board, the following32
-five state officials shall serve as ex officio nonvoting members of the33
-board: The director of the department of fish and wildlife, the34
-executive director of the conservation commission, the secretary of35
-transportation, the director of the department of ecology, and the36
-commissioner of public lands. The state officials serving in an ex37
-officio capacity may designate a representative of their respective38
-p. 5 2E2SSB 5595.SL
+(3) "County designated mental health professional" means a mental1
+health professional appointed by the county to perform the duties2
+specified in this chapter;3
+(4) "Custody" means involuntary detention under the provisions of4
+this chapter or chapter 10.77 RCW, uninterrupted by any period of5
+unconditional release from a facility providing involuntary care and6
+treatment;7
+(5) "Department" means the department of social and health8
+services;9
+(6) "Developmental disabilities professional" means a person who10
+has specialized training and three years of experience in directly11
+treating or working with persons with developmental disabilities and is12
+a psychiatrist, psychologist, or social worker, and such other13
+developmental disabilities professionals as may be defined by rules14
+adopted by the secretary;15
+(7) "Developmental disability" means that condition defined in RCW16
+71A.10.020(((2))) (3);17
+(8) "Evaluation and treatment facility" means any facility which18
+can provide directly, or by direct arrangement with other public or19
+private agencies, emergency evaluation and treatment, outpatient care,20
+and timely and appropriate inpatient care to persons suffering from a21
+mental disorder, and which is certified as such by the department. A22
+physically separate and separately operated portion of a state hospital23
+may be designated as an evaluation and treatment facility. A facility24
+which is part of, or operated by, the department or any federal agency25
+will not require certification. No correctional institution or26
+facility, or jail, shall be an evaluation and treatment facility within27
+the meaning of this chapter;28
+(9) "Gravely disabled" means a condition in which a person, as a29
+result of a mental disorder: (a) Is in danger of serious physical harm30
+resulting from a failure to provide for his or her essential human31
+needs of health or safety; or (b) manifests severe deterioration in32
+routine functioning evidenced by repeated and escalating loss of33
+cognitive or volitional control over his or her actions and is not34
+receiving such care as is essential for his or her health or safety;35
+(10) "Habilitative services" means those services provided by36
+program personnel to assist persons in acquiring and maintaining life37
+skills and in raising their levels of physical, mental, social, and38
+vocational functioning. Habilitative services include education,39
+p. 5 SSB 5048.SL
 
-agencies to serve on the board in their behalf. Such designations1
-shall be made in writing and in such manner as is specified by the2
-board.3
-(3) Staff support to the board shall be provided by the interagency4
-committee for outdoor recreation. For administrative purposes, the5
-board shall be located with the interagency committee for outdoor6
-recreation.7
-(4) Members of the board who do not represent state agencies shall8
-be compensated as provided by RCW 43.03.250. Members of the board9
-shall be reimbursed for travel expenses as provided by RCW 43.03.05010
-and 43.03.060.11
-NEW SECTION. Sec. 4. A new section is added to chapter 75.46 RCW12
-to read as follows:13
-(1) The board is responsible for making grants and loans for salmon14
-habitat projects and salmon recovery activities from the amounts15
-appropriated to the board for this purpose. To accomplish this purpose16
-the board may:17
-(a) Provide assistance to grant applicants regarding the procedures18
-and criteria for grant and loan awards;19
-(b) Make and execute all manner of contracts and agreements with20
-public and private parties as the board deems necessary, consistent21
-with the purposes of this chapter;22
-(c) Accept any gifts, grants, or loans of funds, property, or23
-financial or other aid in any form from any other source on any terms24
-that are not in conflict with this chapter;25
-(d) Adopt rules under chapter 34.05 RCW as necessary to carry out26
-the purposes of this chapter; and27
-(e) Do all acts and things necessary or convenient to carry out the28
-powers expressly granted or implied under this chapter.29
-(2) The interagency committee for outdoor recreation shall provide30
-all necessary grants and loans administration assistance to the board,31
-and shall distribute funds as provided by the board in section 5 of32
-this act.33
-NEW SECTION. Sec. 5. A new section is added to chapter 75.46 RCW34
-to read as follows:35
-(1) The board shall develop procedures and criteria for allocation36
-of funds for salmon habitat projects and salmon recovery activities on37
-2E2SSB 5595.SL p. 6
+training for employment, and therapy. The habilitative process shall1
+be undertaken with recognition of the risk to the public safety2
+presented by the individual being assisted as manifested by prior3
+charged criminal conduct;4
+(11) "History of one or more violent acts" refers to the period of5
+time ten years prior to the filing of a petition under this chapter,6
+excluding any time spent, but not any violent acts committed, in a7
+mental health facility or in confinement as a result of a criminal8
+conviction;9
+(12) "Individualized service plan" means a plan prepared by a10
+developmental disabilities professional with other professionals as a11
+team, for an individual with developmental disabilities, which shall12
+state:13
+(a) The nature of the person’s specific problems, prior charged14
+criminal behavior, and habilitation needs;15
+(b) The conditions and strategies necessary to achieve the purposes16
+of habilitation;17
+(c) The intermediate and long-range goals of the habilitation18
+program, with a projected timetable for the attainment;19
+(d) The rationale for using this plan of habilitation to achieve20
+those intermediate and long-range goals;21
+(e) The staff responsible for carrying out the plan;22
+(f) Where relevant in light of past criminal behavior and due23
+consideration for public safety, the criteria for proposed movement to24
+less-restrictive settings, criteria for proposed eventual discharge25
+from involuntary confinement, and a projected possible date for26
+discharge from involuntary confinement; and27
+(g) The type of residence immediately anticipated for the person28
+and possible future types of residences;29
+(13) "Judicial commitment" means a commitment by a court pursuant30
+to the provisions of this chapter;31
+(14) "Likelihood of serious harm" means:32
+(a) A substantial risk that: (i) Physical harm will be inflicted33
+by an individual upon his or her own person, as evidenced by threats or34
+attempts to commit suicide or inflict physical harm on oneself; (ii)35
+physical harm will be inflicted by an individual upon another, as36
+evidenced by behavior which has caused such harm or which places37
+another person or persons in reasonable fear of sustaining such harm;38
+or (iii) physical harm will be inflicted by an individual upon the39
+SSB 5048.SL p. 6
 
-a state-wide basis to address the highest priorities for salmon habitat1
-protection and restoration. To the extent practicable the board shall2
-adopt an annual allocation of funding. The allocation should address3
-both protection and restoration of habitat, and should recognize the4
-varying needs in each area of the state on an equitable basis. The5
-board has the discretion to partially fund, or to fund in phases,6
-salmon habitat projects. The board may annually establish a maximum7
-amount of funding available for any individual project, subject to8
-available funding. No projects required solely as a mitigation or a9
-condition of permitting are eligible for funding.10
-(2)(a) In evaluating, ranking, and awarding funds for projects and11
-activities the board shall give preference to projects that:12
-(i) Are based upon the limiting factors analysis identified under13
-RCW 75.46.070;14
-(ii) Provide a greater benefit to salmon recovery based upon the15
-stock status information contained in the department of fish and16
-wildlife salmonid stock inventory (SASSI), the salmon and steelhead17
-habitat inventory and assessment project (SSHIAP), and any comparable18
-science-based assessment when available;19
-(iii) Will benefit listed species and other fish species; and20
-(iv) Will preserve high quality salmonid habitat.21
-(b) In evaluating, ranking, and awarding funds for projects and22
-activities the board shall also give consideration to projects that:23
-(i) Are the most cost-effective;24
-(ii) Have the greatest matched or in-kind funding; and25
-(iii) Will be implemented by a sponsor with a successful record of26
-project implementation.27
-(3) The board may reject, but not add, projects from a habitat28
-project list submitted by a lead entity for funding.29
-(4) For fiscal year 2000, the board may authorize the interagency30
-review team to evaluate, rank, and make funding decisions for31
-categories of projects or activities or from funding sources provided32
-for categories of projects or activities. In delegating such authority33
-the board shall consider the review team’s staff resources, procedures,34
-and technical capacity to meet the purposes and objectives of this35
-chapter. The board shall maintain general oversight of the team’s36
-exercise of such authority.37
-(5) The board shall seek the guidance of the technical review team38
-to ensure that scientific principles and information are incorporated39
-p. 7 2E2SSB 5595.SL
+property of others, as evidenced by behavior which has caused1
+substantial loss or damage to the property of others; or2
+(b) The individual has threatened the physical safety of another3
+and has a history of one or more violent acts;4
+(15) "Mental disorder" means any organic, mental, or emotional5
+impairment which has substantial adverse effects on an individual’s6
+cognitive or volitional functions;7
+(16) "Mental health professional" means a psychiatrist,8
+psychologist, psychiatric nurse, or social worker, and such other9
+mental health professionals as may be defined by rules adopted by the10
+secretary pursuant to the provisions of this chapter;11
+(17) "Peace officer" means a law enforcement official of a public12
+agency or governmental unit, and includes persons specifically given13
+peace officer powers by any state law, local ordinance, or judicial14
+order of appointment;15
+(18) "Private agency" means any person, partnership, corporation,16
+or association that is not ((defined as)) a public agency, whether or17
+not financed in whole or in part by public funds, which constitutes an18
+evaluation and treatment facility or private institution, hospital, or19
+sanitarium, which is conducted for, or includes a department or ward20
+conducted for, the care and treatment of persons who are mentally ill;21
+(19) "Professional person" means a mental health professional and22
+shall also mean a physician, registered nurse, and such others as may23
+be defined by rules adopted by the secretary pursuant to the provisions24
+of this chapter;25
+(20) "Psychiatrist" means a person having a license as a physician26
+and surgeon in this state who has in addition completed three years of27
+graduate training in psychiatry in a program approved by the American28
+medical association or the American osteopathic association and is29
+certified or eligible to be certified by the American board of30
+psychiatry and neurology;31
+(21) "Psychologist" means a person who has been licensed as a32
+psychologist pursuant to chapter 18.83 RCW;33
+(22) "Public agency" means any evaluation and treatment facility or34
+institution, hospital, or sanitarium which is conducted for, or35
+includes a department or ward conducted for, the care and treatment of36
+persons who are mentally ill ((or deranged)); if the agency is operated37
+directly by, federal, state, county, or municipal government, or a38
+combination of such governments;39
+p. 7 SSB 5048.SL
 
-into the allocation standards and into proposed projects and1
-activities. If the technical review team determines that a habitat2
-project list complies with the critical pathways methodology under RCW3
-75.46.070, it shall provide substantial weight to the list’s project4
-priorities when making determinations among applications for funding of5
-projects within the area covered by the list.6
-(6) The board shall establish criteria for determining when block7
-grants may be made to a lead entity or other recognized regional8
-recovery entity consistent with one or more habitat project lists9
-developed for that region. Where a lead entity has been established10
-pursuant to RCW 75.46.060, the board may provide grants to the lead11
-entity to assist in carrying out lead entity functions under this12
-chapter, subject to available funding. The board shall determine an13
-equitable minimum amount of funds for each region, and shall distribute14
-the remainder of funds on a competitive basis.15
-(7) The board may waive or modify portions of the allocation16
-procedures and standards adopted under this section in the award of17
-grants or loans to conform to legislative appropriations directing an18
-alternative award procedure or when the funds to be awarded are from19
-federal or other sources requiring other allocation procedures or20
-standards as a condition of the board’s receipt of the funds. The21
-board shall develop an integrated process to manage the allocation of22
-funding from federal and state sources to minimize delays in the award23
-of funding while recognizing the differences in state and legislative24
-appropriation timing.25
-NEW SECTION. Sec. 6. A new section is added to chapter 75.46 RCW26
-to read as follows:27
-(1) Habitat project lists shall be submitted to the salmon recovery28
-funding board for funding by January 1st and July 1st of each year29
-beginning in 2000. The board shall provide the legislature with a list30
-of the proposed projects and a list of the projects funded by October31
-1st of each year beginning in 2000 for informational purposes.32
-(2) The interagency committee for outdoor recreation shall track33
-all funds allocated for salmon habitat projects and salmon recovery34
-activities on behalf of the board, including both funds allocated by35
-the board and funds allocated by other state or federal agencies for36
-salmon recovery or water quality improvement.37
-2E2SSB 5595.SL p. 8
+(23) "Resource management services" has the meaning given in1
+chapter 71.24 RCW;2
+(24) "Secretary" means the secretary of the department of social3
+and health services, or his or her designee;4
+(25) "Social worker" means a person with a master’s or further5
+advanced degree from an accredited school of social work or a degree6
+deemed equivalent under rules adopted by the secretary;7
+(26) "Violent act" means behavior that resulted in homicide,8
+attempted suicide, nonfatal injuries, or substantial damage to9
+property.10
+Sec. 6. RCW 71.05.245 and 1998 c 297 s 14 are each amended to read11
+as follows:12
+In making a determination of whether there is a likelihood of13
+serious harm in a hearing conducted under RCW 71.05.240 or 71.05.320,14
+the court shall give great weight to any evidence before the court15
+regarding whether the person has: (1) A recent history of one or more16
+violent acts; or (2) a recent history of one or more commitments under17
+this chapter or its equivalent provisions under the laws of another18
+state which were based on a likelihood of serious harm. The existence19
+of prior violent acts or commitments under this chapter or its20
+equivalent shall not be the sole basis for determining whether a person21
+presents a likelihood of serious harm.22
+For the purposes of this section "recent" refers to the period of23
+time not exceeding three years prior to the current hearing.24
+Sec. 7. RCW 71.05.320 and 1997 c 112 s 26 are each amended to read25
+as follows:26
+(1) If the court or jury finds that grounds set forth in RCW27
+71.05.280 have been proven and that the best interests of the person or28
+others will not be served by a less restrictive treatment which is an29
+alternative to detention, the court shall remand him or her to the30
+custody of the department or to a facility certified for ninety day31
+treatment by the department for a further period of intensive treatment32
+not to exceed ninety days from the date of judgment: PROVIDED, That if33
+the grounds set forth in RCW 71.05.280(3) are the basis of commitment,34
+then the period of treatment may be up to but not exceed one hundred35
+eighty days from the date of judgment in a facility certified for one36
+hundred eighty day treatment by the department. If the committed37
+SSB 5048.SL p. 8
 
-(3) Beginning in December 2000, the board shall provide a biennial1
-report to the governor and the legislature on salmon recovery2
-expenditures. This report shall be coordinated with the state of the3
-salmon report required under RCW 75.46.030.4
-*NEW SECTION. Sec. 7. A new section is added to chapter 75.46 RCW*NEW SECTION. Sec. 7. A new section is added to chapter 75.46 RCW*NEW SECTION. Sec. 7. A new section is added to chapter 75.46 RCW5
-to read as follows:to read as follows:to read as follows:6
-(1) The salmon recovery technical review team is created. The(1) The salmon recovery technical review team is created. The(1) The salmon recovery technical review team is created. The7
-technical review team is composed of no less than five members selectedtechnical review team is composed of no less than five members selectedtechnical review team is composed of no less than five members selected8
-by the director of fish and wildlife. The director shall ensure thatby the director of fish and wildlife. The director shall ensure thatby the director of fish and wildlife. The director shall ensure that9
-lead scientists representing state, tribal, federal, and locallead scientists representing state, tribal, federal, and locallead scientists representing state, tribal, federal, and local10
-government interests are represented on the technical review team, andgovernment interests are represented on the technical review team, andgovernment interests are represented on the technical review team, and11
-shall include members representing the private sector. Members of theshall include members representing the private sector. Members of theshall include members representing the private sector. Members of the12
-technical review team shall have an educational and professionaltechnical review team shall have an educational and professionaltechnical review team shall have an educational and professional13
-scientific background in salmonids, salmonid habitat, or relatedscientific background in salmonids, salmonid habitat, or relatedscientific background in salmonids, salmonid habitat, or related14
-fields. The members of the technical review team shall not serve anyfields. The members of the technical review team shall not serve anyfields. The members of the technical review team shall not serve any15
-fixed term. The numbers of members of the technical review team may befixed term. The numbers of members of the technical review team may befixed term. The numbers of members of the technical review team may be16
-increased or decreased depending on the need for scientific expertise,increased or decreased depending on the need for scientific expertise,increased or decreased depending on the need for scientific expertise,17
-but the technical review team must always consist of at least fivebut the technical review team must always consist of at least fivebut the technical review team must always consist of at least five18
-members. Administrative support for the technical review team ismembers. Administrative support for the technical review team ismembers. Administrative support for the technical review team is19
-provided by the department of fish and wildlife. Assignments andprovided by the department of fish and wildlife. Assignments andprovided by the department of fish and wildlife. Assignments and20
-direction to the technical review team shall be made by the chair ofdirection to the technical review team shall be made by the chair ofdirection to the technical review team shall be made by the chair of21
-the technical review team. The chair of the technical review teamthe technical review team. The chair of the technical review teamthe technical review team. The chair of the technical review team22
-shall be designated by the members of the team.shall be designated by the members of the team.shall be designated by the members of the team.23
-(2) The technical review team is responsible for receiving habitat(2) The technical review team is responsible for receiving habitat(2) The technical review team is responsible for receiving habitat24
-project lists submitted by lead entities under RCW 75.46.060, forproject lists submitted by lead entities under RCW 75.46.060, forproject lists submitted by lead entities under RCW 75.46.060, for25
-screening and ranking projects on such lists, for providing its rankingscreening and ranking projects on such lists, for providing its rankingscreening and ranking projects on such lists, for providing its ranking26
-of projects, within categories on a statewide basis, to the board, andof projects, within categories on a statewide basis, to the board, andof projects, within categories on a statewide basis, to the board, and27
-determining whether the critical pathways methodology under RCWdetermining whether the critical pathways methodology under RCWdetermining whether the critical pathways methodology under RCW28
-75.46.070 has been complied with in the development and ranking of75.46.070 has been complied with in the development and ranking of75.46.070 has been complied with in the development and ranking of29
-projects on the habitat project list. The technical review team shallprojects on the habitat project list. The technical review team shallprojects on the habitat project list. The technical review team shall30
-review and rank the projects submitted from across the state forreview and rank the projects submitted from across the state forreview and rank the projects submitted from across the state for31
-funding, organize pertinent information, and provide the board with itsfunding, organize pertinent information, and provide the board with itsfunding, organize pertinent information, and provide the board with its32
-findings. The technical review team shall make an active effort tofindings. The technical review team shall make an active effort tofindings. The technical review team shall make an active effort to33
-communicate the criteria for reviewing and ranking projects with thecommunicate the criteria for reviewing and ranking projects with thecommunicate the criteria for reviewing and ranking projects with the34
-lead entities. The technical review team shall make informationlead entities. The technical review team shall make informationlead entities. The technical review team shall make information35
-available to lead entities regarding deficiencies in projects thatavailable to lead entities regarding deficiencies in projects thatavailable to lead entities regarding deficiencies in projects that36
-result in their low ranking in the review process. The technicalresult in their low ranking in the review process. The technicalresult in their low ranking in the review process. The technical37
-review team may not remove a project from a habitat project list.review team may not remove a project from a habitat project list.review team may not remove a project from a habitat project list.38
-p. 9 2E2SSB 5595.SL
+person is developmentally disabled and has been determined incompetent1
+pursuant to RCW 10.77.090(((3))) (4) , and the best interests of the2
+person or others will not be served by a less-restrictive treatment3
+which is an alternative to detention, the court shall remand him or her4
+to the custody of the department or to a facility certified for one5
+hundred eighty-day treatment by the department. When appropriate and6
+subject to available funds, treatment and training of such persons must7
+be provided in a program specifically reserved for the treatment and8
+training of developmentally disabled persons. A person so committed9
+shall receive habilitation services pursuant to an individualized10
+service plan specifically developed to treat the behavior which was the11
+subject of the criminal proceedings. The treatment program shall be12
+administered by developmental disabilities professionals and others13
+trained specifically in the needs of developmentally disabled persons.14
+The department may limit admissions to this specialized program in15
+order to ensure that expenditures for services do not exceed amounts16
+appropriated by the legislature and allocated by the department for17
+such services. The department may establish admission priorities in18
+the event that the number of eligible persons exceeds the limits set by19
+the department. An order for treatment less restrictive than20
+involuntary detention may include conditions, and if such conditions21
+are not adhered to, the designated mental health professional or22
+developmental disabilities professional may order the person23
+apprehended under the terms and conditions of RCW 71.05.340.24
+If the court or jury finds that grounds set forth in RCW 71.05.28025
+have been proven, but finds that treatment less restrictive than26
+detention will be in the best interest of the person or others, then27
+the court shall remand him or her to the custody of the department or28
+to a facility certified for ninety day treatment by the department or29
+to a less restrictive alternative for a further period of less30
+restrictive treatment not to exceed ninety days from the date of31
+judgment: PROVIDED, That if the grounds set forth in RCW 71.05.280(3)32
+are the basis of commitment, then the period of treatment may be up to33
+but not exceed one hundred eighty days from the date of judgment.34
+(2) The person shall be released from involuntary treatment at the35
+expiration of the period of commitment imposed under subsection (1) of36
+this section unless the superintendent or professional person in charge37
+of the facility in which he or she is confined, or in the event of a38
+less restrictive alternative, the designated mental health professional39
+p. 9 SSB 5048.SL
 
-(3) The technical review team is also responsible for working in(3) The technical review team is also responsible for working in(3) The technical review team is also responsible for working in1
-conjunction with the independent science panel to develop standardizedconjunction with the independent science panel to develop standardizedconjunction with the independent science panel to develop standardized2
-monitoring indicators and data quality guidelines for habitat projectsmonitoring indicators and data quality guidelines for habitat projectsmonitoring indicators and data quality guidelines for habitat projects3
-and salmon recovery activities across the state, and for recommendingand salmon recovery activities across the state, and for recommendingand salmon recovery activities across the state, and for recommending4
-criteria for the systematic and periodic evaluation of monitoring datacriteria for the systematic and periodic evaluation of monitoring datacriteria for the systematic and periodic evaluation of monitoring data5
-to help ensure the effectiveness of the state’s salmon recoveryto help ensure the effectiveness of the state’s salmon recoveryto help ensure the effectiveness of the state’s salmon recovery6
-efforts.efforts.efforts.7
-*Sec. 7 was vetoed. See message at end of chapter.8
-Sec. 8. RCW 75.46.040 and 1998 c 246 s 5 are each amended to read9
-as follows:10
-(1) The salmon recovery office is created within the office of the11
-governor to coordinate state strategy to allow for salmon recovery to12
-healthy sustainable population levels with productive commercial and13
-recreational fisheries. The primary purpose of the office is to14
-coordinate and assist in the development of salmon recovery plans for15
-evolutionarily significant units, and submit those plans to the16
-appropriate tribal governments and federal agencies ((in response to17
-the federal endangered species act)) as an integral part of a state-18
-wide strategy developed consistent with the guiding principles and19
-procedures under section 9 of this act. The governor’s salmon recovery20
-office may also:21
-(a) Act as liaison to local governments, the state congressional22
-delegation, the United States congress, federally recognized tribes,23
-and the federal executive branch agencies for issues related to the24
-state’s endangered species act salmon recovery plans; and25
-(b) Provide the biennial state of the salmon report to the26
-legislature pursuant to RCW 75.46.030.27
-(2) This section expires June 30, 2006.28
-NEW SECTION. Sec. 9. A new section is added to chapter 75.46 RCW29
-to read as follows:30
-(1) By September 1, 1999, the governor, with the assistance of the31
-salmon recovery office, shall submit a state-wide salmon recovery32
-strategy to the appropriate federal agencies administering the federal33
-endangered species act.34
-(2) The governor and the salmon recovery office shall be guided by35
-the following considerations in developing the strategy:36
-2E2SSB 5595.SL p. 10
+or developmental disabilities professional, files a new petition for1
+involuntary treatment on the grounds that the committed person;2
+(a) During the current period of court ordered treatment: (i) Has3
+threatened, attempted, or inflicted physical harm upon the person of4
+another, or substantial damage upon the property of another, and (ii)5
+as a result of mental disorder or developmental disability presents a6
+likelihood of serious harm; or7
+(b) Was taken into custody as a result of conduct in which he or8
+she attempted or inflicted serious physical harm upon the person of9
+another, and continues to present, as a result of mental disorder or10
+developmental disability a likelihood of serious harm; or11
+(c) Is in custody pursuant to RCW 71.05.280(3) and as a result of12
+mental disorder or developmental disability presents a substantial13
+likelihood of repeating similar acts considering the charged criminal14
+behavior, life history, progress in treatment, and the public safety;15
+or16
+(d) Continues to be gravely disabled.17
+If the conduct required to be proven in (b) and (c) of this18
+subsection was found by a judge or jury in a prior trial under this19
+chapter, it shall not be necessary to reprove that element. Such new20
+petition for involuntary treatment shall be filed and heard in the21
+superior court of the county of the facility which is filing the new22
+petition for involuntary treatment unless good cause is shown for a23
+change of venue. The cost of the proceedings shall be borne by the24
+state.25
+The hearing shall be held as provided in RCW 71.05.310, and if the26
+court or jury finds that the grounds for additional confinement as set27
+forth in this subsection are present, the court may order the committed28
+person returned for an additional period of treatment not to exceed one29
+hundred eighty days from the date of judgment. At the end of the one30
+hundred eighty day period of commitment, the committed person shall be31
+released unless a petition for another one hundred eighty day period of32
+continued treatment is filed and heard in the same manner as provided33
+in this subsection. Successive one hundred eighty day commitments are34
+permissible on the same grounds and pursuant to the same procedures as35
+the original one hundred eighty day commitment.36
+(3) No person committed as provided in this section may be detained37
+unless a valid order of commitment is in effect. No order of38
+commitment can exceed one hundred eighty days in length.39
+SSB 5048.SL p. 10
 
-(a) The strategy should identify state-wide initiatives and1
-responsibilities with regional and local watershed initiatives as the2
-principal mechanism for implementing the strategy;3
-(b) The strategy should emphasize collaborative, incentive-based4
-approaches;5
-(c) The strategy should address all factors limiting the recovery6
-of Washington’s listed salmon stocks, including habitat and water7
-quality degradation, harvest and hatchery management, inadequate8
-streamflows, and other barriers to fish passage. Where other limiting9
-factors are beyond the state’s jurisdictional authorities to respond10
-to, such as some natural predators and high seas fishing, the strategy11
-shall include the state’s requests for federal action to effectively12
-address these factors;13
-(d) The strategy should identify immediate actions necessary to14
-prevent extinction of a listed salmon stock, establish performance15
-measures to determine if restoration efforts are working, recommend16
-effective monitoring and data management, and recommend to the17
-legislature clear and certain measures to be implemented if performance18
-goals are not met;19
-(e) The strategy shall rely on the best scientific information20
-available and provide for incorporation of new information as it is21
-obtained;22
-(f) The strategy should seek a fair allocation of the burdens and23
-costs upon economic and social sectors of the state whose activities24
-may contribute to limiting the recovery of salmon; and25
-(g) The strategy should seek clear measures and procedures from the26
-appropriate federal agencies for removing Washington’s salmon stocks27
-from listing under the federal act.28
-(3) Beginning on September 1, 2000, the strategy shall be updated29
-through an active public involvement process, including early and30
-meaningful opportunity for public comment. In obtaining public31
-comment, the salmon recovery office shall hold public meetings32
-throughout the state and shall encourage regional and local recovery33
-planning efforts to similarly ensure an active public involvement34
-process.35
-(4) This section shall apply prospectively only and not36
-retroactively. Nothing in this section shall be construed to37
-invalidate actions taken in recovery planning at the local, regional,38
-or state level prior to the effective date of this section.39
-p. 11 2E2SSB 5595.SL
-
-Sec. 10. RCW 75.46.050 and 1998 c 246 s 6 are each amended to read1
+Sec. 8. RCW 71.05.425 and 1994 c 129 s 9 are each amended to read1
 as follows:2
-(1) The governor shall request the national academy of sciences,3
-the American fisheries society, or a comparable institution to screen4
-candidates to serve as members on the independent science panel. The5
-institution that conducts the screening of the candidates shall submit6
-a list of the nine most qualified candidates to the governor, the7
-speaker of the house of representatives, and the majority leader of the8
-senate. The candidates shall reflect expertise in habitat requirements9
-of salmon, protection and restoration of salmon populations, artificial10
-propagation of salmon, hydrology, or geomorphology.11
-(2) The speaker of the house of representatives and the majority12
-leader in the senate ((shall)) may each remove one name from the13
-nomination list. The governor shall consult with tribal14
-representatives and the governor shall appoint five scientists from the15
-remaining names on the nomination list.16
-(3) The members of the independent science panel shall serve four-17
-year terms. Vacant positions on the panel shall be filled in the same18
-manner as the original appointments. Members shall serve no more than19
-two full terms. The independent science panel members shall elect the20
-chair of the panel among themselves every two years. ((The members of21
-the independent science panel shall be compensated as provided in RCW22
-43.03.250 and reimbursed for travel expenses in accordance with RCW23
-43.03.050 and 43.03.060.)) Based upon available funding, the governor’s24
-salmon recovery office may contract for services with members of the25
-independent science panel for compensation under chapter 39.29 RCW.26
-(4) The independent science panel shall be governed by generally27
-accepted guidelines and practices governing the activities of28
-independent science boards such as the national academy of sciences.29
-The purpose of the independent science panel is to help ensure that30
-sound science is used in salmon recovery efforts. The governor’s31
-salmon recovery office shall request review of salmon recovery plans by32
-the science review panel. The science ((review)) panel does not have33
-the authority to review individual projects or habitat project lists34
-developed under RCW 75.46.060, 75.46.070, and 75.46.080 or to make35
-policy decisions. The panel shall periodically submit its findings and36
-recommendations under this subsection to the legislature and the37
-governor.38
-2E2SSB 5595.SL p. 12
+(1)(a) Except as provided in subsection (2) of this section, at the3
+earliest possible date, and in no event later than thirty days before4
+conditional release, final discharge, authorized leave under RCW5
+71.05.325(2), or transfer to a less-restrictive facility than a state6
+mental hospital, the superintendent shall send written notice of7
+conditional release, final discharge, authorized leave, or transfer of8
+a person committed under RCW 71.05.280(3) or 71.05.320(2)(c) following9
+dismissal of a sex, violent, or felony harassment offense pursuant to10
+RCW 10.77.090(((3))) (4) to the following:11
+(i) The chief of police of the city, if any, in which the person12
+will reside; and13
+(ii) The sheriff of the county in which the person will reside.14
+(b) The same notice as required by (a) of this subsection shall be15
+sent to the following, if such notice has been requested in writing16
+about a specific person committed under RCW 71.05.280(3) or17
+71.05.320(2)(c) following dismissal of a sex, violent, or felony18
+harassment offense pursuant to RCW 10.77.090(((3))) (4):19
+(i) The victim of the sex, violent, or felony harassment offense20
+that was dismissed pursuant to RCW 10.77.090(((3))) (4) preceding21
+commitment under RCW 71.05.280(3) or 71.05.320(2)(c) or the victim’s22
+next of kin if the crime was a homicide;23
+(ii) Any witnesses who testified against the person in any court24
+proceedings; and25
+(iii) Any person specified in writing by the prosecuting attorney.26
+Information regarding victims, next of kin, or witnesses requesting the27
+notice, information regarding any other person specified in writing by28
+the prosecuting attorney to receive the notice, and the notice are29
+confidential and shall not be available to the person committed under30
+this chapter.31
+(c) The thirty-day notice requirements contained in this subsection32
+shall not apply to emergency medical furloughs.33
+(d) The existence of the notice requirements in this subsection34
+will not require any extension of the release date in the event the35
+release plan changes after notification.36
+(2) If a person committed under RCW 71.05.280(3) or 71.05.320(2)(c)37
+following dismissal of a sex, violent, or felony harassment offense38
+pursuant to RCW 10.77.090(((3))) (4)escapes, the superintendent shall39
+p. 11 SSB 5048.SL
 
-(5) The independent science panel ((shall submit its findings to1
-the legislature and the governor)), in conjunction with the technical2
-review team, shall recommend standardized monitoring indicators and3
-data quality guidelines for use by entities involved in habitat4
-projects and salmon recovery activities across the state.5
-(6) The independent science panel, in conjunction with the6
-technical review team, shall also recommend criteria for the systematic7
-and periodic evaluation of monitoring data in order for the state to be8
-able to answer critical questions about the effectiveness of the9
-state’s salmon recovery efforts.10
-(7) The recommendations on monitoring as required in this section11
-shall be provided in a report to the governor and to the legislature by12
-the independent science panel, in conjunction with the salmon recovery13
-office, no later than December 31, 2000. The report shall also include14
-recommendations on the level of effort needed to sustain monitoring of15
-salmon projects and other recovery efforts, and any other16
-recommendations on monitoring deemed important by the independent17
-science panel and the technical review team. The report may be18
-included in the biennial state of the salmon report required under RCW19
-75.46.030.20
-Sec. 11. RCW 75.46.060 and 1998 c 246 s 7 are each amended to read21
-as follows:22
-(1)(a) Counties, cities, and tribal governments must jointly23
-designate, by ((official)) resolution or by letters of support , the24
-area for which a habitat ((restoration)) project list is to be25
-developed and the lead entity that is to be responsible for submitting26
-the habitat ((restoration)) project list. No project included on a27
-habitat ((restoration)) project list shall be considered mandatory in28
-nature and no private landowner may be forced or coerced into29
-participation in any respect. The lead entity may be a county, city,30
-conservation district, special district, tribal government, or other31
-entity.32
-(b) The lead entity shall establish a committee that consists of33
-representative interests of counties, cities, conservation districts,34
-tribes, environmental groups, business interests, landowners, citizens,35
-volunteer groups, regional fish enhancement groups, and other36
-((restoration)) habitat interests. The purpose of the committee is to37
-provide a citizen-based evaluation of the projects proposed to promote38
-p. 13 2E2SSB 5595.SL
-
-salmon habitat ((restoration)). The ((interagency)) technical review1
-team may provide the lead entity with organizational models that may be2
-used in establishing the committees.3
-(c) The committee shall compile a list of habitat ((restoration))4
-projects, establish priorities for individual projects, define the5
-sequence for project implementation, and submit these activities as the6
-habitat ((restoration)) project list. The committee shall also7
-identify potential federal, state, local, and private funding sources.8
-(2) The area covered by the habitat project list must be based, at9
-a minimum, on a WRIA, combination of WRIAs, ((an evolutionarily10
-significant unit,)) or any other area as agreed to by the counties,11
-cities, and tribes in resolutions or in letters of supportmeeting the12
-requirements of this subsection. Preference will be given to projects13
-in an area that contain a salmon species that is listed or proposed for14
-listing under the federal endangered species act.15
-(3) The lead entity shall submit the habitat project list to the16
-technical review team in accordance with procedures adopted by the17
-board.18
-Sec. 12. RCW 75.46.070 and 1998 c 246 s 8 are each amended to read19
-as follows:20
-(1) Critical pathways methodology shall be used to develop a21
-habitat project list and a habitat work schedule that ensures salmon22
-((restoration activities)) habitat projects will be prioritized and23
-implemented in a logical sequential manner that produces habitat24
-capable of sustaining healthy populations of salmon.25
-(2) The critical pathways methodology shall:26
-(a) Include a limiting factors analysis for salmon in streams,27
-rivers, tributaries, estuaries, and subbasins in the region. The28
-technical advisory group shall have responsibility for the limiting29
-factors analysis;30
-(b) Identify local habitat projects that sponsors are willing to31
-undertake. The projects identified must have a written agreement from32
-the landowner on which the project is to be implemented. Project33
-sponsors shall have the lead responsibility for this task;34
-(c) Identify how projects will be monitored and evaluated. The35
-project sponsor, in consultation with the technical advisory group and36
-the appropriate landowner, shall have responsibility for this task;37
-((and))38
-2E2SSB 5595.SL p. 14
-
-(d) Include a review of monitoring data, evaluate project1
-performance, and make recommendations to the committee established2
-under RCW 75.46.060 and to the technical review team. The technical3
-advisory group has responsibility for this task; and4
-(e) Describe the adaptive management strategy that will be used.5
-The committee established under RCW 75.46.060 shall have responsibility6
-for this task. If a committee has not been formed, the technical7
-advisory group shall have the responsibility for this task.8
-(3) The habitat work ((list)) schedule shall include all projects9
-developed pursuant to subsection (2) of this section ((as well as)),10
-and shall identify and coordinate with any other salmon habitat11
-((restoration)) project implemented in the region, including habitat12
-preservation projects funded through the Washington wildlife and13
-recreation program, the conservation reserve enhancement program, and14
-other conservancy programs. The habitat work ((list)) schedule shall15
-also include the start date, duration, estimated date of completion,16
-estimated cost, and, if appropriate, the affected salmonid species of17
-each project. Each schedule shall be updated on an annual basis to18
-depict new activities.19
-NEW SECTION. Sec. 13. A new section is added to chapter 75.46 RCW20
-to read as follows:21
-State salmon monitoring data provided by lead entities, regional22
-fisheries enhancement groups, and others shall be included in the data23
-base of SASSI and SSHIAP. Information pertaining to habitat24
-preservation projects funded through the Washington wildlife and25
-recreation program, the conservation reserve enhancement program, and26
-other conservancy programs related to salmon habitat shall be included27
-in the SSHIAP data base.28
-Sec. 14. RCW 75.46.100 and 1998 c 246 s 11 are each amended to29
+immediately notify, by the most reasonable and expedient means1
+available, the chief of police of the city and the sheriff of the2
+county in which the person resided immediately before the person’s3
+arrest. If previously requested, the superintendent shall also notify4
+the witnesses and the victim of the sex, violent, or felony harassment5
+offense that was dismissed pursuant to RCW 10.77.090(((3))) (4)6
+preceding commitment under RCW 71.05.280(3) or 71.05.320(2) or the7
+victim’s next of kin if the crime was a homicide. In addition, the8
+secretary shall also notify appropriate parties pursuant to RCW9
+71.05.410. If the person is recaptured, the superintendent shall send10
+notice to the persons designated in this subsection as soon as possible11
+but in no event later than two working days after the department learns12
+of such recapture.13
+(3) If the victim, the victim’s next of kin, or any witness is14
+under the age of sixteen, the notice required by this section shall be15
+sent to the parent or legal guardian of the child.16
+(4) The superintendent shall send the notices required by this17
+chapter to the last address provided to the department by the18
+requesting party. The requesting party shall furnish the department19
+with a current address.20
+(5) For purposes of this section the following terms have the21
+following meanings:22
+(a) "Violent offense" means a violent offense under RCW 9.94A.030;23
+(b) "Sex offense" means a sex offense under RCW 9.94A.030;24
+(c) "Next of kin" means a person’s spouse, parents, siblings, and25
+children;26
+(d) "Felony harassment offense" means a crime of harassment as27
+defined in RCW 9A.46.060 that is a felony.28
+Sec. 9. RCW 71.05.640 and 1989 c 205 s 14 are each reenacted to29
 read as follows:30
-The sea grant program at the University of Washington is authorized31
-to provide technical assistance to volunteer groups and other project32
-sponsors in designing and ((performing)) implementing habitat33
-((restoration)) projects that address the limiting factors analysis34
-((of regional habitat work plans)) required under RCW 75.46.070. The35
-cost for such assistance may be covered on a fee-for-service basis.36
-p. 15 2E2SSB 5595.SL
+(1) Procedures shall be established by resource management services31
+to provide reasonable and timely access to individual treatment32
+records. However, access may not be denied at any time to records of33
+all medications and somatic treatments received by the individual.34
+(2) Following discharge, the individual shall have a right to a35
+complete record of all medications and somatic treatments prescribed36
+during admission or commitment and to a copy of the discharge summary37
+SSB 5048.SL p. 12
 
-Sec. 15. RCW 75.46.080 and 1998 c 246 s 9 are each amended to read1
-as follows:2
-(1) Representatives from the conservation commission, the3
-department of transportation, the department of natural resources, the4
-department of ecology, and the department of fish and wildlife shall5
-establish an interagency review team. ((Except as provided in6
-subsection (6) of this section,)) H abitat restoration project lists7
-shall be submitted to the interagency review team by January 1st and8
-July 1st of each year ((beginning in 1999)). The purpose of the team9
-is to assist the salmon recovery funding board in developing procedures10
-and standards for state-wide funding allocation, and to assist the11
-board in reviewing funding applications to identify the highest12
-priority projects and activities for funding.13
-(2) ((If no lead entity has been formed under RCW 75.46.060, the14
-interagency review team shall rank, prioritize, and dispense funds for15
-habitat restoration projects by giving preference to the projects that:16
-(a) Provide a greater benefit to salmon recovery;17
-(b) Will be implemented in a more critical area;18
-(c) Are the most cost-effective;19
-(d) Have the greatest matched, or in-kind funding; and20
-(e) Will be implemented by a sponsor with a successful record of21
-project implementation.22
-(3))) If a lead entity established under RCW 75.46.060 has been23
-formed, the interagency review team shall evaluate habitat project24
-lists ((and may remove, but not add, projects from a habitat project25
-list.26
-(4) The interagency review team shall provide a summary of funding27
-for habitat restoration project lists to the governor and to the28
-legislature by December 1st of each year)) developed pursuant to RCW29
-75.46.060 and submitted to the board for consideration for funding.30
-The team shall advise the board on whether the list for the area31
-complies with the list development procedures and critical path32
-methodology provided by RCW 75.46.060 and 75.46.070. When the board33
-determines the list to comply with those requirements it shall accord34
-substantial weight to the list’s project priorities when making35
-determinations among applications for funding of projects and36
-activities within the area covered by the list. Projects that include37
-use of side channels, off-stream rearing enhancement, improvement in38
-2E2SSB 5595.SL p. 16
+prepared at the time of his or her discharge. A reasonable and uniform1
+charge for reproduction may be assessed.2
+(3) Treatment records may be modified prior to inspection to3
+protect the confidentiality of other patients or the names of any other4
+persons referred to in the record who gave information on the condition5
+that his or her identity remain confidential. Entire documents may not6
+be withheld to protect such confidentiality.7
+(4) At the time of discharge all individuals shall be informed by8
+resource management services of their rights as provided in RCW9
+71.05.610 through 71.05.690.10
+Sec. 10. RCW 71.05.670 and 1990 c 3 s 115 are each reenacted to11
+read as follows:12
+Except as provided in RCW 4.24.550, any person, including the state13
+or any political subdivision of the state, violating RCW 71.05.61014
+through 71.05.690 shall be subject to the provisions of RCW 71.05.440.15
+Sec. 11. RCW 71.05.680 and 1989 c 205 s 18 are each reenacted to16
+read as follows:17
+Any person who requests or obtains confidential information18
+pursuant to RCW 71.05.610 through 71.05.690 under false pretenses shall19
+be guilty of a gross misdemeanor.20
+Sec. 12. RCW 71.05.690 and 1989 c 205 s 19 are each reenacted to21
+read as follows:22
+The department shall adopt rules to implement RCW 71.05.610 through23
+71.05.680.24
+Sec. 13. RCW 71.05.940 and 1989 c 420 s 18 are each amended to25
+read as follows:26
+The provisions of ((this act)) chapter 420, Laws of 1989 shall27
+apply equally to persons ((presently)) in the custody of the department28
+on May 13, 1989, who were found by a court to be not guilty by reason29
+of insanity or incompetent to stand trial, or who have been found to30
+have committed acts constituting a felony pursuant to RCW 71.05.280(3)31
+and present a substantial likelihood of repeating similar acts, and the32
+secretary shall cause such persons to be evaluated to ascertain if such33
+persons are developmentally disabled for placement in a program34
+p. 13 SSB 5048.SL
 
-overwintering habitat, or use of acclimation ponds shall receive1
-consideration for funding.2
-(((5))) (3) The ((interagency review team)) board may annually3
-establish a maximum amount of funding available for any individual4
-project, subject to available funding. ((The interagency review team5
-shall attempt to assure a geographical balance in assigning priorities6
-to projects.7
-(6) For fiscal year 1998, the department of fish and wildlife, the8
-conservation commission, and the department of transportation may9
-authorize, subject to appropriations, expenditures for projects that10
-have been developed to restore salmon habitat before completion of the11
-project lists required in RCW 75.46.060(2).12
-(7))) (4) Where a lead entity has been established pursuant to RCW13
-75.46.060, the ((interagency review team)) boardmay provide ((block))14
-grants to the lead entity to assist in carrying out lead entity15
-functions under this chapter, subject to available funding.16
-(5) The interagency review team shall review, rank, and approve17
-projects submitted for funding until January 1, 2000.18
-(6) This section expires July 1, 2000.19
-NEW SECTION. Sec. 16. A new section is added to chapter 75.46 RCW20
-to read as follows:21
-The salmon recovery account is created in the state treasury. To22
-the account shall be deposited such funds as the legislature directs or23
-appropriates to the account. Moneys in the account may be spent only24
-after appropriation. Expenditures from the account may be used for25
-salmon recovery.26
-NEW SECTION. Sec. 17. A new section is added to Title 79A RCW to27
-read as follows:28
-The interagency committee for outdoor recreation shall provide29
-necessary grants and loan administration support to the salmon recovery30
-funding board as provided in section 4 of this act. The committee31
-shall also be responsible for tracking salmon recovery expenditures32
-under section 6 of this act. The committee shall provide all necessary33
-administrative support to the board, and the board shall be located34
-with the committee. The committee shall coordinate its activities35
-under this section with the salmon recovery technical review team36
-p. 17 2E2SSB 5595.SL
-
-created in section 7 of this act and provide necessary information to1
-the salmon recovery office.2
-Sec. 18. RCW 76.12.110 and 1998 c 347 s 55 are each amended to3
-read as follows:4
-There is created a forest development account in the state5
-treasury. The state treasurer shall keep an account of all sums6
-deposited therein and expended or withdrawn therefrom. Any sums placed7
-in the account shall be pledged for the purpose of paying interest and8
-principal on the bonds issued by the department, and for the purchase9
-of land for growing timber. Any bonds issued shall constitute a first10
-and prior claim and lien against the account for the payment of11
-principal and interest. No sums for the above purposes shall be12
-withdrawn or paid out of the account except upon approval of the13
-department.14
-Appropriations may be made by the legislature from the forest15
-development account to the department for the purpose of carrying on16
-the activities of the department on state forest lands, lands managed17
-on a sustained yield basis as provided for in RCW 79.68.040, and for18
-reimbursement of expenditures that have been made or may be made from19
-the resource management cost account in the management of state forest20
-lands. ((For the 1997-99 fiscal biennium, moneys from the account21
-shall be distributed as directed in the omnibus appropriations act to22
-the beneficiaries of the revenues derived from state forest lands.23
-Funds that accrue to the state from such a distribution shall be24
-deposited into the salmon recovery account, hereby created in the state25
-treasury. Funds appropriated from the salmon recovery account shall be26
-used for efforts to restore endangered anadromous fish stocks.))27
-*Sec. 19. 1999 c 309 s 114 (uncodified) is amended to read as*Sec. 19. 1999 c 309 s 114 (uncodified) is amended to read as*Sec. 19. 1999 c 309 s 114 (uncodified) is amended to read as28
-follows:follows:follows:29
-FOR THE OFFICE OF THE GOVERNORFOR THE OFFICE OF THE GOVERNORFOR THE OFFICE OF THE GOVERNOR30
-General Fund--State Appropriation (FY 2000)...$ ((5,762,000))General Fund--State Appropriation (FY 2000)...$ ((5,762,000))General Fund--State Appropriation (FY 2000)...$ ((5,762,000))31
-5,700,0005,700,0005,700,00032
-General Fund--State Appropriation (FY 2001)...$ ((5,720,000))General Fund--State Appropriation (FY 2001)...$ ((5,720,000))General Fund--State Appropriation (FY 2001)...$ ((5,720,000))33
-5,657,0005,657,0005,657,00034
-General Fund--Federal Appropriation.......$ 674,000General Fund--Federal Appropriation.......$ 674,000General Fund--Federal Appropriation.......$ 674,00035
-Water Quality Account--State Appropriation ...$ 700,000Water Quality Account--State Appropriation ...$ 700,000Water Quality Account--State Appropriation ...$ 700,00036
-TOTAL APPROPRIATION .........$ ((12,856,000))TOTAL APPROPRIATION .........$ ((12,856,000))TOTAL APPROPRIATION .........$ ((12,856,000))37
-2E2SSB 5595.SL p. 18
-
-12,731,00012,731,00012,731,0001
-The appropriations in this section are subject to the followingThe appropriations in this section are subject to the followingThe appropriations in this section are subject to the following2
-conditions and limitations:conditions and limitations:conditions and limitations:3
-(1) $1,612,000 of the general fund--state appropriation for fiscal(1) $1,612,000 of the general fund--state appropriation for fiscal(1) $1,612,000 of the general fund--state appropriation for fiscal4
-year 2000, $1,588,000 of the general fund--state appropriation foryear 2000, $1,588,000 of the general fund--state appropriation foryear 2000, $1,588,000 of the general fund--state appropriation for5
-fiscal year 2001, $700,000 of the water quality account appropriation,fiscal year 2001, $700,000 of the water quality account appropriation,fiscal year 2001, $700,000 of the water quality account appropriation,6
-and $209,000 of the general fund--federal appropriation are providedand $209,000 of the general fund--federal appropriation are providedand $209,000 of the general fund--federal appropriation are provided7
-solely for the implementation of the Puget Sound work plan and agencysolely for the implementation of the Puget Sound work plan and agencysolely for the implementation of the Puget Sound work plan and agency8
-action items PSAT-01 through PSAT-05.action items PSAT-01 through PSAT-05.action items PSAT-01 through PSAT-05.9
-(2) $465,000 of the general fund--federal appropriation and(2) $465,000 of the general fund--federal appropriation and(2) $465,000 of the general fund--federal appropriation and10
-$200,000 of the general fund--state appropriation are provided solely$200,000 of the general fund--state appropriation are provided solely$200,000 of the general fund--state appropriation are provided solely11
-for the salmon recovery office to meet its responsibilities for thefor the salmon recovery office to meet its responsibilities for thefor the salmon recovery office to meet its responsibilities for the12
-state-wide salmon recovery strategy. Of this amount: (a) $200,000 ofstate-wide salmon recovery strategy. Of this amount: (a) $200,000 ofstate-wide salmon recovery strategy. Of this amount: (a) $200,000 of13
-the general fund--state appropriation is provided for the operation ofthe general fund--state appropriation is provided for the operation ofthe general fund--state appropriation is provided for the operation of14
-the independent science panel; and (b) $465,000 of the general fund--the independent science panel; and (b) $465,000 of the general fund--the independent science panel; and (b) $465,000 of the general fund--15
-federal appropriation is provided for the salmon recovery office stafffederal appropriation is provided for the salmon recovery office stafffederal appropriation is provided for the salmon recovery office staff16
-to support local salmon recovery planning efforts. $232,500 of theto support local salmon recovery planning efforts. $232,500 of theto support local salmon recovery planning efforts. $232,500 of the17
-general fund--federal appropriation in this subsection may be expendedgeneral fund--federal appropriation in this subsection may be expendedgeneral fund--federal appropriation in this subsection may be expended18
-in each fiscal year of the biennium only if the state receives greaterin each fiscal year of the biennium only if the state receives greaterin each fiscal year of the biennium only if the state receives greater19
-than $25,000,000 from the federal government for salmon recoverythan $25,000,000 from the federal government for salmon recoverythan $25,000,000 from the federal government for salmon recovery20
-activities in that fiscal year. Funds authorized for expenditure inactivities in that fiscal year. Funds authorized for expenditure inactivities in that fiscal year. Funds authorized for expenditure in21
-fiscal year 2000 may be expended in fiscal year 2001.fiscal year 2000 may be expended in fiscal year 2001.fiscal year 2000 may be expended in fiscal year 2001.22
-(((3) $62,000 of the fiscal year 2000 general fund--state(((3) $62,000 of the fiscal year 2000 general fund--state(((3) $62,000 of the fiscal year 2000 general fund--state23
-appropriation and $63,000 of the fiscal year 2001 general fund--stateappropriation and $63,000 of the fiscal year 2001 general fund--stateappropriation and $63,000 of the fiscal year 2001 general fund--state24
-appropriation are provided solely to implement Second Substitute Senateappropriation are provided solely to implement Second Substitute Senateappropriation are provided solely to implement Second Substitute Senate25
-Bill No. 5595 or Engrossed Substitute House Bill No. 2079, establishingBill No. 5595 or Engrossed Substitute House Bill No. 2079, establishingBill No. 5595 or Engrossed Substitute House Bill No. 2079, establishing26
-the salmon recovery funding board in the office of the governor. Ifthe salmon recovery funding board in the office of the governor. Ifthe salmon recovery funding board in the office of the governor. If27
-legislation establishing the board is not enacted by June 30, 1999, thelegislation establishing the board is not enacted by June 30, 1999, thelegislation establishing the board is not enacted by June 30, 1999, the28
-amounts provided in this subsection shall lapse.))amounts provided in this subsection shall lapse.))amounts provided in this subsection shall lapse.))29
-*Sec. 19 was vetoed. See message at end of chapter.30
-*Sec. 20. 1999 c 309 s 129 (uncodified) is amended to read as*Sec. 20. 1999 c 309 s 129 (uncodified) is amended to read as*Sec. 20. 1999 c 309 s 129 (uncodified) is amended to read as31
-follows:follows:follows:32
-FOR THE OFFICE OF FINANCIAL MANAGEMENTFOR THE OFFICE OF FINANCIAL MANAGEMENTFOR THE OFFICE OF FINANCIAL MANAGEMENT33
-General Fund--State Appropriation (FY 2000)...$ ((12,791,000))General Fund--State Appropriation (FY 2000)...$ ((12,791,000))General Fund--State Appropriation (FY 2000)...$ ((12,791,000))34
-12,716,00012,716,00012,716,00035
-General Fund--State Appropriation (FY 2001)...$ ((11,855,000))General Fund--State Appropriation (FY 2001)...$ ((11,855,000))General Fund--State Appropriation (FY 2001)...$ ((11,855,000))36
-11,780,00011,780,00011,780,00037
-p. 19 2E2SSB 5595.SL
-
-General Fund--Federal Appropriation.......$ 23,340,000General Fund--Federal Appropriation.......$ 23,340,000General Fund--Federal Appropriation.......$ 23,340,0001
-General Fund--Private/Local Appropriation....$ 500,000General Fund--Private/Local Appropriation....$ 500,000General Fund--Private/Local Appropriation....$ 500,0002
-TOTAL APPROPRIATION .........$ ((48,486,000))TOTAL APPROPRIATION .........$ ((48,486,000))TOTAL APPROPRIATION .........$ ((48,486,000))3
-48,336,00048,336,00048,336,0004
-The appropriations in this section are subject to the followingThe appropriations in this section are subject to the followingThe appropriations in this section are subject to the following5
-conditions and limitations:conditions and limitations:conditions and limitations:6
-(1) $50,000 of the general fund--state appropriation for fiscal(1) $50,000 of the general fund--state appropriation for fiscal(1) $50,000 of the general fund--state appropriation for fiscal7
-year 2000 is provided solely to evaluate and promote the use by stateyear 2000 is provided solely to evaluate and promote the use by stateyear 2000 is provided solely to evaluate and promote the use by state8
-and local agencies of the training facilities at the Hanfordand local agencies of the training facilities at the Hanfordand local agencies of the training facilities at the Hanford9
-reservation.reservation.reservation.10
-(2) Funding in this section provides for a feasibility study to(2) Funding in this section provides for a feasibility study to(2) Funding in this section provides for a feasibility study to11
-collect Washington enrollment data on distance learning programscollect Washington enrollment data on distance learning programscollect Washington enrollment data on distance learning programs12
-sponsored by in-state and out-of-state private institutions insponsored by in-state and out-of-state private institutions insponsored by in-state and out-of-state private institutions in13
-cooperation with the higher education coordinating board and the statecooperation with the higher education coordinating board and the statecooperation with the higher education coordinating board and the state14
-board for community and technical colleges. Findings shall beboard for community and technical colleges. Findings shall beboard for community and technical colleges. Findings shall be15
-submitted to the appropriate committees of the legislature by Januarysubmitted to the appropriate committees of the legislature by Januarysubmitted to the appropriate committees of the legislature by January16
-2000.2000.2000.17
-(3) (($75,000 of the fiscal year 2000 general fund--state(3) (($75,000 of the fiscal year 2000 general fund--state(3) (($75,000 of the fiscal year 2000 general fund--state18
-appropriation and $75,000 of the fiscal year 2001 general fund--stateappropriation and $75,000 of the fiscal year 2001 general fund--stateappropriation and $75,000 of the fiscal year 2001 general fund--state19
-appropriation are provided solely to track and administer state andappropriation are provided solely to track and administer state andappropriation are provided solely to track and administer state and20
-federal funding for salmon recovery allocated by the salmon recoveryfederal funding for salmon recovery allocated by the salmon recoveryfederal funding for salmon recovery allocated by the salmon recovery21
-funding board established under Second Substitute Senate Bill No. 5595funding board established under Second Substitute Senate Bill No. 5595funding board established under Second Substitute Senate Bill No. 559522
-or Engrossed Substitute House Bill No. 2079.or Engrossed Substitute House Bill No. 2079.or Engrossed Substitute House Bill No. 2079.23
-(4))) The office of financial management, in collaboration with the(4))) The office of financial management, in collaboration with the(4))) The office of financial management, in collaboration with the24
-institutions of higher education, the higher education coordinatinginstitutions of higher education, the higher education coordinatinginstitutions of higher education, the higher education coordinating25
-board, and the state board for community and technical colleges, shallboard, and the state board for community and technical colleges, shallboard, and the state board for community and technical colleges, shall26
-modify state information systems in order to provide consistent data onmodify state information systems in order to provide consistent data onmodify state information systems in order to provide consistent data on27
-students engaged in distance learning. Higher education institutionsstudents engaged in distance learning. Higher education institutionsstudents engaged in distance learning. Higher education institutions28
-shall provide enrollment information in support of this effort.shall provide enrollment information in support of this effort.shall provide enrollment information in support of this effort.29
-Reporting on the numbers and categories of students enrolled inReporting on the numbers and categories of students enrolled inReporting on the numbers and categories of students enrolled in30
-distance learning by class level and institutions shall begin by falldistance learning by class level and institutions shall begin by falldistance learning by class level and institutions shall begin by fall31
-term, 2000. Washington independent institutions of higher educationterm, 2000. Washington independent institutions of higher educationterm, 2000. Washington independent institutions of higher education32
-are encouraged to participate in this process and to provide distanceare encouraged to participate in this process and to provide distanceare encouraged to participate in this process and to provide distance33
-learner enrollment data.learner enrollment data.learner enrollment data.34
-(((5))) (4) $1,000,000 of the general fund--state appropriation and(((5))) (4) $1,000,000 of the general fund--state appropriation and(((5))) (4) $1,000,000 of the general fund--state appropriation and35
-$500,000 of the general fund--private/local appropriation are provided$500,000 of the general fund--private/local appropriation are provided$500,000 of the general fund--private/local appropriation are provided36
-solely for the commission on early learning. One-half of the amountsolely for the commission on early learning. One-half of the amountsolely for the commission on early learning. One-half of the amount37
-2E2SSB 5595.SL p. 20
-
-provided from the general fund--state shall not be expended unlessprovided from the general fund--state shall not be expended unlessprovided from the general fund--state shall not be expended unless1
-matched by an equal amount from private sources.matched by an equal amount from private sources.matched by an equal amount from private sources.2
-*Sec. 20 was vetoed. See message at end of chapter.3
-Sec. 21. 1999 c 309 s 304 (uncodified) is amended to read as4
-follows:5
-FOR THE INTERAGENCY COMMITTEE FOR OUTDOOR RECREATION6
-General Fund--State Appropriation (FY 2000) ..... $ 137,0007
-General Fund--State Appropriation (FY 2001) ..... $ 138,0008
-Firearms Range Account--State Appropriation..... $ 34,0009
-Recreation Resources Account--State Appropriation . . $ 2,370,00010
-Recreation Resources Account--Federal Appropriation . $ 11,00011
-NOVA Program Account--State Appropriation...... $ 604,00012
-TOTAL APPROPRIATION ........... $((3,019,000))13
-3,294,00014
-The appropriations in this section are subject to the following15
-condition and limitation: $137,000 of the fiscal year 2000 general16
-fund--state appropriation and $138,000 of the fiscal year 2001 general17
-fund--state appropriation are provided solely to implement Second18
-Substitute Senate Bill No. 5595 or Engrossed Substitute House Bill No.19
-2079 (salmon recovery). If legislation establishing the board is not20
-enacted by June 30, 1999, the amounts provided in this subsection shall21
-lapse.22
-*NEW SECTION. Sec. 22. FOR THE INTERAGENCY COMMITTEE FOR OUTDOOR23
-RECREATION24
-Salmon Recovery Grants Program (00-2-001)25
-The appropriations in this section are subject to the following26
-conditions and limitations:27
-(1) The entire $119,928,000 appropriation is provided solely to the28
-salmon recovery funding board to provide grants to local governments,29
-state agencies, tribes, conservation districts, private landowners, and30
-nonprofit entities for salmon recovery activities pursuant to chapter31
-. . . (House Bill No. 2079), Laws of 1999 sp. sess. or chapter . . .32
-(Senate Bill No. 5595), Laws of 1999 sp. sess. If neither chapter33
-. . . (House Bill No. 2079), Laws of 1999 sp. sess. nor chapter...34
-p. 21 2E2SSB 5595.SL
-
-(Senate Bill No. 5595), Laws of 1999 are enacted by June 30, 1999, the1
-amount provided in this section shall lapse.2
-(2) Up to $19,650,000 of the general fund--federal appropriation is3
-provided for grants to local governments for salmon recovery in4
-accordance with a grant from the department of interior, United States5
-fish and wildlife service received in December 1998.6
-(3) $6,200,000 of the state building construction account,(3) $6,200,000 of the state building construction account,(3) $6,200,000 of the state building construction account,7
-$14,380,000 of the salmon recovery account, and $55,238,000 of the$14,380,000 of the salmon recovery account, and $55,238,000 of the$14,380,000 of the salmon recovery account, and $55,238,000 of the8
-general fund--federal appropriation shall be distributed by the salmongeneral fund--federal appropriation shall be distributed by the salmongeneral fund--federal appropriation shall be distributed by the salmon9
-recovery funding board within the following categories:recovery funding board within the following categories:recovery funding board within the following categories:10
-(a) A minimum of twenty-four percent shall be provided for fish(a) A minimum of twenty-four percent shall be provided for fish(a) A minimum of twenty-four percent shall be provided for fish11
-passage barrier correction and fish screens to protect fish;passage barrier correction and fish screens to protect fish;passage barrier correction and fish screens to protect fish;12
-(b) A minimum of thirty-eight percent shall be provided for habitat(b) A minimum of thirty-eight percent shall be provided for habitat(b) A minimum of thirty-eight percent shall be provided for habitat13
-projects;projects;projects;14
-(c) A minimum of thirty-eight percent shall be provided to purchase(c) A minimum of thirty-eight percent shall be provided to purchase(c) A minimum of thirty-eight percent shall be provided to purchase15
-riparian easements to restore and to protect environmentally sensitiveriparian easements to restore and to protect environmentally sensitiveriparian easements to restore and to protect environmentally sensitive16
-land in riparian areas to protect water quality and improve salmon andland in riparian areas to protect water quality and improve salmon andland in riparian areas to protect water quality and improve salmon and17
-steelhead habitat. The salmon recovery funding board shall adopt rulessteelhead habitat. The salmon recovery funding board shall adopt rulessteelhead habitat. The salmon recovery funding board shall adopt rules18
-for the implementation of this subsection consistent with thefor the implementation of this subsection consistent with thefor the implementation of this subsection consistent with the19
-requirements of the conservation reserve enhancement program, exceptrequirements of the conservation reserve enhancement program, exceptrequirements of the conservation reserve enhancement program, except20
-the eligibility is not limited to agricultural lands and contracts maythe eligibility is not limited to agricultural lands and contracts maythe eligibility is not limited to agricultural lands and contracts may21
-exceed fifteen years in duration. It is the intent of the legislatureexceed fifteen years in duration. It is the intent of the legislatureexceed fifteen years in duration. It is the intent of the legislature22
-that this appropriation will be used primarily for landowners that dothat this appropriation will be used primarily for landowners that dothat this appropriation will be used primarily for landowners that do23
-not qualify for the federal conservation reserve enhancement program.not qualify for the federal conservation reserve enhancement program.not qualify for the federal conservation reserve enhancement program.24
-The appropriation in this subsection shall not be used for fee simpleThe appropriation in this subsection shall not be used for fee simpleThe appropriation in this subsection shall not be used for fee simple25
-land acquisition.land acquisition.land acquisition.26
-(4) $9,930,000 of the salmon recovery account appropriation is(4) $9,930,000 of the salmon recovery account appropriation is(4) $9,930,000 of the salmon recovery account appropriation is27
-provided solely for planning and engineering activities. Theprovided solely for planning and engineering activities. Theprovided solely for planning and engineering activities. The28
-appropriation in this subsection shall be distributed as follows:appropriation in this subsection shall be distributed as follows:appropriation in this subsection shall be distributed as follows:29
-(a) $2,100,000 shall be available for grants to cities and counties(a) $2,100,000 shall be available for grants to cities and counties(a) $2,100,000 shall be available for grants to cities and counties30
-for the protection of critical areas using nonregulatory programs;for the protection of critical areas using nonregulatory programs;for the protection of critical areas using nonregulatory programs;31
-(b) $500,000 for the southwest Washington salmon recovery region;(b) $500,000 for the southwest Washington salmon recovery region;(b) $500,000 for the southwest Washington salmon recovery region;32
-(c) $1,500,000 for the people for salmon nonprofit organization;(c) $1,500,000 for the people for salmon nonprofit organization;(c) $1,500,000 for the people for salmon nonprofit organization;33
-(d) $830,000 for conservation district activities to implement the(d) $830,000 for conservation district activities to implement the(d) $830,000 for conservation district activities to implement the34
-Puget Sound plan;Puget Sound plan;Puget Sound plan;35
-(e) $1,000,000 for monitoring salmon restoration projects and(e) $1,000,000 for monitoring salmon restoration projects and(e) $1,000,000 for monitoring salmon restoration projects and36
-activities;activities;activities;37
-2E2SSB 5595.SL p. 22
-
-(f) $400,000 for technical assistance to landowners to implement(f) $400,000 for technical assistance to landowners to implement(f) $400,000 for technical assistance to landowners to implement1
-the natural resources conservation service field office technical guidethe natural resources conservation service field office technical guidethe natural resources conservation service field office technical guide2
-standards;standards;standards;3
-(g) $800,000 for the development of stream corridor guidelines for(g) $800,000 for the development of stream corridor guidelines for(g) $800,000 for the development of stream corridor guidelines for4
-salmon recovery and habitat restoration;salmon recovery and habitat restoration;salmon recovery and habitat restoration;5
-(h) $1,100,000 for contracted engineering services for habitat(h) $1,100,000 for contracted engineering services for habitat(h) $1,100,000 for contracted engineering services for habitat6
-projects; andprojects; andprojects; and7
-(i) $1,700,000 for salmonid screening, habitat enhancement, and(i) $1,700,000 for salmonid screening, habitat enhancement, and(i) $1,700,000 for salmonid screening, habitat enhancement, and8
-restoration program.restoration program.restoration program.9
-(5) $6,530,000 of the salmon recovery account and up to $8,000,000(5) $6,530,000 of the salmon recovery account and up to $8,000,000(5) $6,530,000 of the salmon recovery account and up to $8,000,00010
-the general fund--federal appropriation is provided for salmon recoverythe general fund--federal appropriation is provided for salmon recoverythe general fund--federal appropriation is provided for salmon recovery11
-efforts. The appropriation in this subsection shall be distributed asefforts. The appropriation in this subsection shall be distributed asefforts. The appropriation in this subsection shall be distributed as12
-follows:follows:follows:13
-(a) $50,000 of the salmon recovery account is for developing(a) $50,000 of the salmon recovery account is for developing(a) $50,000 of the salmon recovery account is for developing14
-selective harvesting techniques and equipment;selective harvesting techniques and equipment;selective harvesting techniques and equipment;15
-(b) $150,000 of the salmon recovery account is for developing and(b) $150,000 of the salmon recovery account is for developing and(b) $150,000 of the salmon recovery account is for developing and16
-implementing methods for reducing the by-catch of salmon and otherimplementing methods for reducing the by-catch of salmon and otherimplementing methods for reducing the by-catch of salmon and other17
-endangered or threatened species;endangered or threatened species;endangered or threatened species;18
-(c) $6,330,000 of the salmon recovery account is for the jobs for(c) $6,330,000 of the salmon recovery account is for the jobs for(c) $6,330,000 of the salmon recovery account is for the jobs for19
-the environment program; andthe environment program; andthe environment program; and20
-(d) Up to $8,000,000 of the general fund--federal appropriation is(d) Up to $8,000,000 of the general fund--federal appropriation is(d) Up to $8,000,000 of the general fund--federal appropriation is21
-for commercial license buy-back.for commercial license buy-back.for commercial license buy-back.22
-(i) If federal grants for salmon recovery efforts are equal to or(i) If federal grants for salmon recovery efforts are equal to or(i) If federal grants for salmon recovery efforts are equal to or23
-less than $50,000,000 during the 1999-01 fiscal biennium, thenless than $50,000,000 during the 1999-01 fiscal biennium, thenless than $50,000,000 during the 1999-01 fiscal biennium, then24
-$4,000,000 may be expended for the purpose of this subsection.$4,000,000 may be expended for the purpose of this subsection.$4,000,000 may be expended for the purpose of this subsection.25
-(ii) If federal grants for salmon recovery efforts are more than(ii) If federal grants for salmon recovery efforts are more than(ii) If federal grants for salmon recovery efforts are more than26
-$50,000,000 during the 1999-01 fiscal biennium, then up to $8,000,000$50,000,000 during the 1999-01 fiscal biennium, then up to $8,000,000$50,000,000 during the 1999-01 fiscal biennium, then up to $8,000,00027
-may be expended for the purposes of this subsection.may be expended for the purposes of this subsection.may be expended for the purposes of this subsection.28
-(iii) The amount in this subsection is provided solely to buy back(iii) The amount in this subsection is provided solely to buy back(iii) The amount in this subsection is provided solely to buy back29
-commercial licenses for Washington-based commercial salmon fishers whocommercial licenses for Washington-based commercial salmon fishers whocommercial licenses for Washington-based commercial salmon fishers who30
-fish in Washington or Alaska and who directly target or incidentallyfish in Washington or Alaska and who directly target or incidentallyfish in Washington or Alaska and who directly target or incidentally31
-catch a threatened or endangered salmon species. Any expenditure fromcatch a threatened or endangered salmon species. Any expenditure fromcatch a threatened or endangered salmon species. Any expenditure from32
-the amount in this subsection used in connection with a license buy-the amount in this subsection used in connection with a license buy-the amount in this subsection used in connection with a license buy-33
-back program in another state must be matched by an equal amount ofback program in another state must be matched by an equal amount ofback program in another state must be matched by an equal amount of34
-non-Washington state sources. Washington-based Alaska trollers’non-Washington state sources. Washington-based Alaska trollers’non-Washington state sources. Washington-based Alaska trollers’35
-licenses may be bought back only if the state or states buying thelicenses may be bought back only if the state or states buying thelicenses may be bought back only if the state or states buying the36
-license affirms that at least seventy-five percent of the seller’slicense affirms that at least seventy-five percent of the seller’slicense affirms that at least seventy-five percent of the seller’s37
-historic catch is allowed to pass through Alaskan waters. The amounthistoric catch is allowed to pass through Alaskan waters. The amounthistoric catch is allowed to pass through Alaskan waters. The amount38
-in this subsection may also be used as grants for programs that combinein this subsection may also be used as grants for programs that combinein this subsection may also be used as grants for programs that combine39
-p. 23 2E2SSB 5595.SL
-
-license buy-back with programs that facilitate the funding of alicense buy-back with programs that facilitate the funding of alicense buy-back with programs that facilitate the funding of a1
-conversion to selective fishing methods.conversion to selective fishing methods.conversion to selective fishing methods.2
-(6) A final list of projects funded with appropriations from this3
-section shall be submitted to the office of financial management and4
-the legislature by June 30th of each year.5
-Appropriation:6
-General Fund--Federal............$ 82,888,0007
-State Building Construction Account--8
-State ................$ 6,200,0009
-Salmon Recovery Account...........$ 30,840,00010
--------------11
-Subtotal Appropriation........$ 119,928,00012
-Prior Biennia (Expenditures) ........$ 013
-Future Biennia (Projected Costs) ......$ 014
--------------15
-TOTAL ................$ 119,928,00016
-*Sec. 22 was partially vetoed. See message at end of chapter.17
-NEW SECTION. Sec. 23. RCW 75.46.130 (Appropriated funds) and 199818
-c 246 s 17 are each repealed.19
-NEW SECTION. Sec. 24. If any provision of this act or its20
-application to any person or circumstance is held invalid, the21
-remainder of the act or the application of the provision to other22
-persons or circumstances is not affected.23
-NEW SECTION. Sec. 25. This act is necessary for the immediate24
-preservation of the public peace, health, or safety, or support of the25
-state government and its existing public institutions, and takes effect26
-July 1, 1999.27
-Passed the Senate May 19, 1999.
-Passed the House May 18, 1999.
-Approved by the Governor June 11, 1999, with the exception of
-certain items that were vetoed.
-Filed in Office of Secretary of State June 11, 1999.
-2E2SSB 5595.SL p. 24
-
-Note: Governor’s explanation of partial veto is as follows:1
-"I am returning herewith, without my approval as to sections 2, 7,2
-19, 20, 22(3), 22(4), and 22(5), Second Engrossed Second Substitute3
-Senate Bill No. 5595 entitled:4
-"AN ACT Relating to salmon recovery funding;"5
-Second Engrossed Second Substitute Senate Bill No. 5595 establishes6
-a Salmon Recovery Funding Board (Board) to oversee $119,928,000 in7
-state and federal money dedicated to salmon recovery. The primary8
-purposes of this legislation are to promote public oversight of funding9
-for salmon recovery and to provide a coordinated state funding process.10
-Taxpayers, the federal government, and the Legislature demand and11
-deserve greater accountability for the large sums of money we currently12
-spend and will spend in the future on salmon recovery activities in our13
-state. The Legislature has chosen to create the Board to oversee the14
-selection of science-based salmon recovery projects and to make certain15
-that the taxpayers’ money is wisely spent. Clearly, the best projects16
-are those that will bring back or protect the most fish.17
-A strong Board consisting of knowledgeable and concerned citizens18
-from across our state is essential to the success of our statewide19
-efforts to restore salmon runs. This legislation appropriately endows20
-the Board with the broad powers necessary to oversee allocation of the21
-salmon funding and to ensure that projects get done on time, stay22
-within budget and achieve results for salmon.23
-In section 22 of this bill, however, the Legislature would have24
-defeated the purpose of the Board by taking away its real authority and25
-responsibility. Section 22 would have specifically allocated every26
-single dollar of the salmon recovery money. Such allocation is27
-contrary to giving the Board the responsibility to approve and finance28
-those projects that will have the largest beneficial impact. This29
-detailed itemization of appropriations and projects makes it almost30
-superfluous to have a Board. It is our responsibility to make certain31
-that there is strict accountability for the chosen projects and the32
-money spent on them. Only a strong Board, with the authority and33
-discretion, can do this. Further, after personally consulting with34
-members of our congressional delegation - from both partie s-Ia m35
-convinced that our receipt of federal funds to restore salmon in our36
-state would be placed in serious jeopardy without these vetoes.37
-Members of our congressional delegation and local groups committed to38
-salmon recovery have great expressed concern about our ability to have39
-an effective salmon recovery plan if every dollar is pre-allocated.40
-For these reasons, I am compelled to veto several sections of41
-2E2SSB 5595 as follows:42
-Section 2 of the bill would have added new, important and necessary43
-definitions to the salmon recovery statutes. However, one change would44
-have prohibited funding updates related to the Growth Management Act,45
-which are necessary components of salmon recovery and should not be46
-excluded from funding.47
-Section 7 of the bill would create a Technical Review Team (Team)48
-to establish funding criteria and policies, and to review requests for49
-p. 25 2E2SSB 5595.SL
-
-funding grants on behalf of the Board. Under section 7, the Team would1
-be appointed by the Director of the Department of Fish and Wildlife and2
-be staffed by that department. However, the Board is staffed by the3
-Interagency Committee for Outdoor Recreation (IAC), and the IAC is to4
-administer contracts approved by the Board. The Team would be a new5
-scientific review group when we already have at least two other salmon6
-recovery science entities. I agree that the function of the Team is7
-essential to the success of salmon recovery projects, and that we8
-should fully utilize the scientific and other expertise in the9
-Department of Fish and Wildlife. But the scientific review and all10
-other parts of our salmon recovery need to be part of a unified11
-structure. Accordingly, I am requesting the director of the IAC, in12
-consultation with the Director of the Department of Fish and Wildlife13
-and the chair of the Board, to examine all of the various scientific14
-and technical review groups, with the goal of recommending a15
-comprehensive streamlined mechanism to handle the scientific aspects of16
-salmon recovery. Additionally, I request a recommendation of an17
-appropriate project review structure within the IAC and a report back18
-to me on both tasks by July 15, 1999.19
-Sections 19 and 20 of this legislation would have removed funding20
-for the Governor’s Office and the Office of Financial Management21
-related to the implementation of this act. My office and OFM have22
-fundamental responsibilities related to salmon recovery and,23
-accordingly, I have vetoed these sections to retain their funding.24
-Section 22 of the bill would provide a full and detailed allocation25
-of how each of the $119,928,000 in state and federal funding for salmon26
-recovery is to be spent. Many of the projects are worthwhile and I27
-will request that the Board consider and give appropriate deference to28
-the allocation provisions in section 22. However, we must preserve the29
-Board’s authority to make fundamental decisions about how state and30
-federal salmon recovery money is to be spent, to ensure the recovery31
-and preservation of our wild salmon.32
-For these reasons, I have vetoed sections 2, 7, 19, 20, 22(3),33
-22(4), and 22(5) of Second Engrossed Second Substitute Senate Bill No.34
-5595.35
-With the exception of sections 2, 7, 19, 20, 22(3), 22(4), and36
-22(5), Second Engrossed Second Substitute Senate Bill No. 5595 is37
-approved."38
-2E2SSB 5595.SL p. 26
+specifically reserved for the treatment and training of persons with1
+developmental disabilities.2
+Passed the Senate March 9, 1999.
+Passed the House April 6, 1999.
+Approved by the Governor April 15, 1999.
+Filed in Office of Secretary of State April 15, 1999.
+SSB 5048.SL p. 14
