@@ -1,117 +1,99 @@
 # Chapter 6, Laws of 2003: 58th Legislature
 
 CERTIFICATION OF ENROLLMENT
-HOUSE BILL 1280
+SUBSTITUTE HOUSE BILL 1693
 Chapter 6, Laws of 2003
 58th Legislature
-2003 Regular Session
-UNIVERSITIES--FINANCING CONTRACTS
-EFFECTIVE DATE: 7/27/03
-Passed by the House February 12, 2003
-  Yeas 97  Nays 0  
+2003 1st Special Session
+DIRECT CARE COMPONENT RATE ALLOCATION
+EFFECTIVE DATE: 9/9/03
+Passed by the House June 5, 2003
+  Yeas 92  Nays 0  
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate March 11, 2003
-  Yeas 48  Nays 1  
+Passed by the Senate June 4, 2003
+  Yeas 47  Nays 2  
 BRAD OWEN
 President of the Senate
   CERTIFICATE
 I, Cynthia Zehnder, Chief Clerk of
 the House of Representatives of
 the State of Washington, do hereby
-certify that the attached is HOUSE
-BILL 1280 as passed by the House
-of Representatives and the Senate
-on the dates hereon set forth.
+certify that the attached is
+SUBSTITUTE HOUSE BILL 1693 as
+passed by the House of
+Representatives and the Senate on
+the dates hereon set forth.
 CYNTHIA ZEHNDER
 Chief Clerk
-Approved March 19, 2003.
-GARY F. LOCKE
+Approved June 20, 2003.
+GARY LOCKE
 Governor of the State of Washington
   FILED
-March 19, 2003 - 1:12 p.m.
+June 20, 2003 - 2:13 p.m.
 Secretary of State
 State of Washington
 
 _____________________________________________
-HOUSE BILL 1280
+SUBSTITUTE HOUSE BILL 1693
 _____________________________________________
-Passed Legislature - 2003 Regular Session
+Passed Legislature - 2003 1st Special Session
 State of Washington 58th Legislature 2003 Regular Session
-By Representatives Murray, Alexander and Dunshee; by request of
-University of Washington
-Read first time 01/22/2003.  Referred to Committee on Capital Budget.
- 1 AN ACT Relating to financing contracts for research facilities or
- 2 equipment of state universities; and amending RCW 28B.10.022 and
- 3 39.94.040.
- 4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 5 Sec. 1.  RCW 28B.10.022 and 2002 c 151 s 5 are each amended to read
- 6 as follows:
- 7 (1) The boards of regents of the state universities and the boards
- 8 of trustees of the regional universities, The Evergreen State College,
- 9 and the state board for community and technical colleges, are severally
-10 authorized to enter into financing contracts as provided in chapter
-11 39.94 RCW.  Except as provided in ((this section)) subsection 2 of this
-12 section, financing contracts shall be subject to the approval of the
-13 state finance committee.  ((Except for facilities financed under
-14 chapter 28B.140 RCW,))
-15 (2) The board of regents of a state university may enter into
-16 financing contracts which are payable solely from and secured by all or
-17 any component of the fees and revenues of the university derived from
-18 its ownership and operation of its facilities not subject to
-19 appropriation by the legislature and not constituting "general state
-p. 1 1280.SL
+By House Committee on Appropriations (originally sponsored by
+Representatives Cody, Skinner, Clibborn and Morrell; by request of
+Department of Social and Health Services)
+READ FIRST TIME 03/04/03.  
+ 1 AN ACT Relating to direct care component rate allocation; and
+ 2 amending RCW 74.46.508.
+ 3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 4 Sec. 1.  RCW 74.46.508 and 1999 c 181 s 2 are each amended to read
+ 5 as follows:
+ 6 (1)(((a))) The department is authorized to increase the direct care
+ 7 component rate allocation calculated under RCW 74.46.506(5) for
+ 8 residents who have unmet exceptional care needs as determined by the
+ 9 department in rule.  The department may, by rule, establish criteria,
+10 patient categories, and methods of exceptional care payment.
+11 (((b) The department shall submit a report to the health care and
+12 fiscal committees of the legislature by December 12, 2002, that
+13 addresses:
+14 (i) The number of individuals on whose behalf exceptional care
+15 payments have been made under this section, their diagnosis, and the
+16 amount of the payments; and
+17 (ii) An assessment as to whether the availability of exceptional
+18 care payments resulted in more expedient placement of residents into
+19 nursing homes and fewer and/or shorter hospitalizations.))
+p. 1 SHB 1693.SL
 
- 1 revenues," as defined in Article VIII, section 1 of the state
- 2 Constitution, without the prior approval of the state finance
- 3 committee.
- 4 (3) Except for financing contracts for facilities or equipment
- 5 described under chapter 28B.140 RCW, the board of regents shall notify
- 6 the state finance committee at least sixty days prior to entering into
- 7 such contract and provide information relating to such contract as
- 8 requested by the state finance committee.
- 9 Sec. 2.  RCW 39.94.040 and 2002 c 151 s 6 are each amended to read
-10 as follows:
-11 (1) Except as provided in RCW 28B.10.022 ((and chapter 28B.140
-12 RCW)), the state may not enter into any financing contract for itself
-13 if the aggregate principal amount payable thereunder is greater than an
-14 amount to be established from time to time by the state finance
-15 committee or participate in a program providing for the issuance of
-16 certificates of participation, including any contract for credit
-17 enhancement, without the prior approval of the state finance committee.
-18 Except as provided in RCW 28B.10.022, the state finance committee shall
-19 approve the form of all financing contracts or a standard format for
-20 all financing contracts.  The state finance committee also may:
-21 (a) Consolidate existing or potential financing contracts into
-22 master financing contracts with respect to property acquired by one or
-23 more agencies, departments, instrumentalities of the state, the state
-24 board for community and technical colleges, or a state institution of
-25 higher learning; or to be acquired by an other agency;
-26 (b) Approve programs providing for the issuance of certificates of
-27 participation in master financing contracts for the state or for other
-28 agencies;
-29 (c) Enter into agreements with trustees relating to master
-30 financing contracts; and
-31 (d) Make appropriate rules for the performance of its duties under
-32 this chapter.
-33 (2) In the performance of its duties under this chapter, the state
-34 finance committee may consult with representatives from the department
-35 of general administration, the office of financial management, and the
-36 department of information services.
-1280.SL p. 2
-
- 1 (3) With the approval of the state finance committee, the state
- 2 also may enter into agreements with trustees relating to financing
- 3 contracts and the issuance of certificates of participation.
- 4 (4) Except for financing contracts for real property used for the
- 5 purposes described under chapter 28B.140 RCW, the state may not enter
- 6 into any financing contract for real property of the state without
- 7 prior approval of the legislature.
- 8 (5) The state may not enter into any financing contract on behalf
- 9 of an other agency without the approval of such a financing contract by
-10 the governing body of the other agency.
-Passed by the House February 12, 2003.
-Passed by the Senate March 11, 2003.
-Approved by the Governor March 19, 2003.
-Filed in Office of Secretary of State March 19, 2003.
-p. 3 1280.SL
+ 1 (2)(((a))) The department ((shall)) may by ((January 1, 2000)) July
+ 2 1, 2003, adopt rules and implement a system of exceptional care
+ 3 payments for therapy care.
+ 4 (((i))) (a) Payments may be made on behalf of facility residents
+ 5 who are under age sixty-five, not eligible for medicare, and can
+ 6 achieve significant progress in their functional status if provided
+ 7 with intensive therapy care services.
+ 8 (((ii) Payment under this subsection is limited to no more than
+ 9 twelve facilities that have demonstrated excellence in therapy care,
+10 based upon criteria defined by rule.  A facility accredited by the
+11 commission for accreditation of rehabilitation facilities (CARF) shall
+12 be deemed to meet the criteria for demonstrated excellence in therapy
+13 care.  However, CARF accreditation is not required for payment under
+14 this subsection.
+15 (iii))) (b) Payments may be made only after approval of a
+16 rehabilitation plan of care for each resident on whose behalf a payment
+17 is made under this subsection, and each resident's progress must be
+18 periodically monitored.
+19 (((b) The department shall submit a report to the health care and
+20 fiscal committees of the legislature by December 12, 2002, that
+21 addresses:
+22 (i) The number of individuals on whose behalf therapy payments were
+23 made under this section, and the amount of the payments; and
+24 (ii) An assessment as to whether the availability of exceptional
+25 care payments for therapy care resulted in substantial progress in
+26 residents' functional status, more expedient placement of residents
+27 into less expensive settings, or other long-term cost savings.
+28 (3) This section expires June 30, 2003.))
+Passed by the House June 5, 2003.
+Passed by the Senate June 4, 2003.
+Approved by the Governor June 20, 2003.
+Filed in Office of Secretary of State June 20, 2003.
+SHB 1693.SL p. 2
