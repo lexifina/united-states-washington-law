@@ -1,18 +1,18 @@
 # Chapter 5, Laws of 2003: 58th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED HOUSE BILL 1977
+SECOND ENGROSSED SECOND SUBSTITUTE HOUSE BILL 1338
 Chapter 5, Laws of 2003
 58th Legislature
-2003 Regular Session
-TAXATION--SERVICES
-EFFECTIVE DATE: 3/18/03
-Passed by the House March 13, 2003
-  Yeas 86  Nays 10  
+2003 1st Special Session
+MUNICIPAL WATER SUPPLY--EFFICIENCY REQUIREMENTS
+EFFECTIVE DATE: 9/9/03
+Passed by the House June 5, 2003
+  Yeas 83  Nays 14  
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate March 14, 2003
-  Yeas 49  Nays 0  
+Passed by the Senate June 10, 2003
+  Yeas 33  Nays 11  
 BRAD OWEN
 President of the Senate
   CERTIFICATE
@@ -20,580 +20,749 @@ I, Cynthia Zehnder, Chief Clerk of
 the House of Representatives of
 the State of Washington, do hereby
 certify that the attached is
-ENGROSSED HOUSE BILL 1977 as
-passed by the House of
-Representatives and the Senate on
-the dates hereon set forth.
+SECOND ENGROSSED SECOND SUBSTITUTE
+HOUSE BILL 1338 as passed by the
+House of Representatives and the
+Senate on the dates hereon set
+forth.
 CYNTHIA ZEHNDER
 Chief Clerk
-Approved March 18, 2003.
-GARY F. LOCKE
+Approved June 20, 2003.
+GARY LOCKE
 Governor of the State of Washington
   FILED
-March 18, 2003 - 3:57 p.m.
+June 20, 2003 - 2:12 p.m.
 Secretary of State
 State of Washington
 
 _____________________________________________
-ENGROSSED HOUSE BILL 1977
+SECOND ENGROSSED SECOND SUBSTITUTE HOUSE BILL 1338
 _____________________________________________
-Passed Legislature - 2003 Regular Session
+Passed Legislature - 2003 1st Special Session
 State of Washington 58th Legislature 2003 Regular Session
-By Representatives Grant, DeBolt, Orcutt and Roach
-Read first time 02/18/2003.  Referred to Committee on Finance.
- 1 AN ACT Relating to clarifying the intentions of Senate Bill No.
- 2 6835, chapter 367, Laws of 2002; amending RCW 82.12.010, 82.12.020,
- 3 82.12.0254, 82.12.0255, 82.12.02565, 82.12.02567, 82.12.0259,
- 4 82.12.0277, 82.12.0279, 82.12.0315, 82.12.02595, 82.12.810, 82.12.820,
- 5 82.12.840, 82.12.890, 82.12.900, and 82.12.0251; adding a new section
- 6 to chapter 82.12 RCW; creating a new section; repealing RCW 82.12.0252;
- 7 and declaring an emergency.
+By House Committee on Appropriations (originally sponsored by
+Representatives Linville, Kirby, Lantz, Rockefeller, Shabro, Jarrett,
+Grant, Quall, Hunt, Delvin, Wallace, Woods, Benson, Morris and
+Conway; by request of Governor Locke)
+READ FIRST TIME 03/10/03.  
+ 1 AN ACT Relating to certainty and flexibility of municipal water
+ 2 rights and efficient use of water; amending RCW 90.03.015, 90.03.260,
+ 3 90.03.386, 90.03.330, 90.48.495, 90.48.112, 90.46.120, and 70.119A.110;
+ 4 adding new sections to chapter 90.03 RCW; adding a new section to
+ 5 chapter 70.119A RCW; adding a new section to chapter 43.20 RCW; adding
+ 6 a new section to chapter 90.82 RCW; and adding a new section to chapter
+ 7 90.54 RCW.
  8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 9 Sec. 1.  RCW 82.12.010 and 2002 c 367 s 3 are each amended to read
+ 9 Sec. 1.  RCW 90.03.015 and 1987 c 109 s 65 are each amended to read
 10 as follows:
-11 For the purposes of this chapter:
-12 (1)(a) "Value of the article used" shall mean the consideration,
-13 whether money, credit, rights, or other property except trade-in
-14 property of like kind, expressed in terms of money, paid or given or
-15 contracted to be paid or given by the purchaser to the seller for the
-16 article of tangible personal property, the use of which is taxable
-17 under this chapter.  The term includes the amount of any freight,
-p. 1 1977.SL
+11 ((As used in this chapter:))  The definitions in this section apply
+12 throughout this chapter unless the context clearly requires otherwise.
+13 (1) "Department" means the department of ecology((;)).
+14 (2) "Director" means the director of ecology((; and)).
+15 (3) "Municipal water supplier" means an entity that supplies water
+16 for municipal water supply purposes.
+17 (4) "Municipal water supply purposes" means a beneficial use of
+18 water:  (a) For residential purposes through fifteen or more
+19 residential service connections or for providing residential use of
+p. 1 2E2SHB 1338.SL
 
- 1 delivery, or other like transportation charge paid or given by the
- 2 purchaser to the seller with respect to the purchase of such article.
- 3 The term also includes, in addition to the consideration paid or given
- 4 or contracted to be paid or given, the amount of any tariff or duty
- 5 paid with respect to the importation of the article used.  In case the
- 6 article used is acquired by lease or by gift or is extracted, produced,
- 7 or manufactured by the person using the same or is sold under
- 8 conditions wherein the purchase price does not represent the true value
- 9 thereof, the value of the article used shall be determined as nearly as
-10 possible according to the retail selling price at place of use of
-11 similar products of like quality and character under such rules as the
-12 department of revenue may prescribe.
-13 (b) In case the articles used are acquired by bailment, the value
-14 of the use of the articles so used shall be in an amount representing
-15 a reasonable rental for the use of the articles so bailed, determined
-16 as nearly as possible according to the value of such use at the places
-17 of use of similar products of like quality and character under such
-18 rules as the department of revenue may prescribe.  In case any such
-19 articles of tangible personal property are used in respect to the
-20 construction, repairing, decorating, or improving of, and which become
-21 or are to become an ingredient or component of, new or existing
-22 buildings or other structures under, upon, or above real property of or
-23 for the United States, any instrumentality thereof, or a county or city
-24 housing authority created pursuant to chapter 35.82 RCW, including the
-25 installing or attaching of any such articles therein or thereto,
-26 whether or not such personal property becomes a part of the realty by
-27 virtue of installation, then the value of the use of such articles so
-28 used shall be determined according to the retail selling price of such
-29 articles, or in the absence of such a selling price, as nearly as
-30 possible according to the retail selling price at place of use of
-31 similar products of like quality and character or, in the absence of
-32 either of these selling price measures, such value may be determined
-33 upon a cost basis, in any event under such rules as the department of
-34 revenue may prescribe.
-35 (c) In the case of articles owned by a user engaged in business
-36 outside the state which are brought into the state for no more than one
-37 hundred eighty days in any period of three hundred sixty-five
-38 consecutive days and which are temporarily used for business purposes
-1977.SL p. 2
+ 1 water for a nonresidential population that is, on average, at least
+ 2 twenty-five people for at least sixty days a year; (b) for governmental
+ 3 or governmental proprietary purposes by a city, town, public utility
+ 4 district, county, sewer district, or water district; or (c) indirectly
+ 5 for the purposes in (a) or (b) of this subsection through the delivery
+ 6 of treated or raw water to a public water system for such use.  If
+ 7 water is beneficially used under a water right for the purposes listed
+ 8 in (a), (b), or (c) of this subsection, any other beneficial use of
+ 9 water under the right generally associated with the use of water within
+10 a municipality is also for "municipal water supply purposes,"
+11 including, but not limited to, beneficial use for commercial,
+12 industrial, irrigation of parks and open spaces, institutional,
+13 landscaping, fire flow, water system maintenance and repair, or related
+14 purposes.  If a governmental entity holds a water right that is for the
+15 purposes listed in (a), (b), or (c) of this subsection, its use of
+16 water or its delivery of water for any other beneficial use generally
+17 associated with the use of water within a municipality is also for
+18 "municipal water supply purposes," including, but not limited to,
+19 beneficial use for commercial, industrial, irrigation of parks and open
+20 spaces, institutional, landscaping, fire flow, water system maintenance
+21 and repair, or related purposes.
+22 (5) "Person" means any firm, association, water users' association,
+23 corporation, irrigation district, or municipal corporation, as well as
+24 an individual.
+25 NEW SECTION.  Sec. 2.  A new section is added to chapter 90.03 RCW
+26 to read as follows:
+27 Beneficial uses of water under a municipal water supply purposes
+28 water right may include water withdrawn or diverted under such a right
+29 and used for:
+30 (1) Uses that benefit fish and wildlife, water quality, or other
+31 instream resources or related habitat values; or
+32 (2) Uses that are needed to implement environmental obligations
+33 called for by a watershed plan approved under chapter 90.82 RCW, or a
+34 comprehensive watershed plan adopted under RCW 90.54.040(1) after the
+35 effective date of this section, a federally approved habitat
+36 conservation plan prepared in response to the listing of a species as
+37 being endangered or threatened under the federal endangered species
+2E2SHB 1338.SL p. 2
 
- 1 by the person in this state, the value of the article used shall be an
- 2 amount representing a reasonable rental for the use of the articles,
- 3 unless the person has paid tax under this chapter or chapter 82.08 RCW
- 4 upon the full value of the article used, as defined in (a) of this
- 5 subsection.
- 6 (d) In the case of articles manufactured or produced by the user
- 7 and used in the manufacture or production of products sold or to be
- 8 sold to the department of defense of the United States, the value of
- 9 the articles used shall be determined according to the value of the
-10 ingredients of such articles.
-11 (e) In the case of an article manufactured or produced for purposes
-12 of serving as a prototype for the development of a new or improved
-13 product, the value of the article used shall be determined by:  (i) The
-14 retail selling price of such new or improved product when first offered
-15 for sale; or (ii) the value of materials incorporated into the
-16 prototype in cases in which the new or improved product is not offered
-17 for sale.
-18 (f) In the case of an article purchased with a direct pay permit
-19 under RCW 82.32.087, the value of the article used shall be determined
-20 by the retail selling price, as defined in RCW 82.08.010, of such
-21 article if but for the use of the direct pay permit the transaction
-22 would have been subject to sales tax;
-23 (2) "Value of the service used" means the consideration, whether
-24 money, credit, rights, or other property, expressed in terms of money,
-25 paid or given or contracted to be paid or given by the purchaser to the
-26 seller for the service, the use of which is taxable under this chapter.
-27 If the service is received by gift or under conditions wherein the
-28 purchase price does not represent the true value thereof, the value of
-29 the service used shall be determined as nearly as possible according to
-30 the retail selling price at place of use of similar services of like
-31 quality and character under rules the department of revenue may
-32 prescribe;
-33 (3) "Use," "used," "using," or "put to use" shall have their
-34 ordinary meaning, and shall mean:
-35 (a) With respect to tangible personal property, the first act
-36 within this state by which the taxpayer takes or assumes dominion or
-37 control over the article of tangible personal property (as a consumer),
-p. 3 1977.SL
+ 1 act, 16 U.S.C. Sec. 1531 et seq., a hydropower license of the federal
+ 2 energy regulatory commission, or a comprehensive irrigation district
+ 3 management plan.
+ 4 NEW SECTION.  Sec. 3.  A new section is added to chapter 90.03 RCW
+ 5 to read as follows:
+ 6 When requested by a municipal water supplier or when processing a
+ 7 change or amendment to the right, the department shall amend the water
+ 8 right documents and related records to ensure that water rights that
+ 9 are for municipal water supply purposes, as defined in RCW 90.03.015,
+10 are correctly identified as being for municipal water supply purposes.
+11 This section authorizes a water right or portion of a water right held
+12 or acquired by a municipal water supplier that is for municipal water
+13 supply purposes as defined in RCW 90.03.015 to be identified as being
+14 a water right for municipal water supply purposes.  However, it does
+15 not authorize any other water right or other portion of a right held or
+16 acquired by a municipal water supplier to be so identified without the
+17 approval of a change or transfer of the right or portion of the right
+18 for such a purpose.
+19 Sec. 4.  RCW 90.03.260 and 1987 c 109 s 84 are each amended to read
+20 as follows:
+21 (1) Each application for permit to appropriate water shall set
+22 forth the name and post office address of the applicant, the source of
+23 water supply, the nature and amount of the proposed use, the time
+24 during which water will be required each year, the location and
+25 description of the proposed ditch, canal, or other work, the time
+26 within which the completion of the construction and the time for the
+27 complete application of the water to the proposed use.
+28 (2) If for agricultural purposes, ((it)) the application shall give
+29 the legal subdivision of the land and the acreage to be irrigated, as
+30 near as may be, and the amount of water expressed in acre feet to be
+31 supplied per season.  If for power purposes, it shall give the nature
+32 of the works by means of which the power is to be developed, the head
+33 and amount of water to be utilized, and the uses to which the power is
+34 to be applied.
+35 (3) If for construction of a reservoir, ((it)) the application
+p. 3 2E2SHB 1338.SL
 
- 1 and include installation, storage, withdrawal from storage,
- 2 distribution, or any other act preparatory to subsequent actual use or
- 3 consumption within this state; and
- 4 (b) With respect to a service defined in RCW 82.04.050(2)(a), the
- 5 first act within this state after the service has been performed by
- 6 which the taxpayer takes or assumes dominion or control over the
- 7 article of tangible personal property upon which the service was
- 8 performed (as a consumer), and include installation, storage,
- 9 withdrawal from storage, distribution, or any other act preparatory to
-10 subsequent actual use or consumption of the article within this state;
-11 (4) "Taxpayer" and "purchaser" include all persons included within
-12 the meaning of the word "buyer" and the word "consumer" as defined in
-13 chapters 82.04 and 82.08 RCW;
-14 (5) "Retailer" means every seller as defined in RCW 82.08.010 and
-15 every person engaged in the business of selling tangible personal
-16 property at retail and every person required to collect from purchasers
-17 the tax imposed under this chapter;
-18 (6) The meaning ascribed to words and phrases in chapters 82.04 and
-19 82.08 RCW, insofar as applicable, shall have full force and effect with
-20 respect to taxes imposed under the provisions of this chapter.
-21 "Consumer," in addition to the meaning ascribed to it in chapters 82.04
-22 and 82.08 RCW insofar as applicable, shall also mean any person who
-23 distributes or displays, or causes to be distributed or displayed, any
-24 article of tangible personal property, except newspapers, the primary
-25 purpose of which is to promote the sale of products or services.  With
-26 respect to property distributed to persons within this state by a
-27 consumer as defined in this subsection (6), the use of the property
-28 shall be deemed to be by such consumer.
-29 Sec. 2.  RCW 82.12.020 and 2002 c 367 s 4 are each amended to read
-30 as follows:
-31 (1) There is hereby levied and there shall be collected from every
-32 person in this state a tax or excise for the privilege of using within
-33 this state as a consumer:  (a) Any article of tangible personal
-34 property purchased at retail, or acquired by lease, gift, repossession,
-35 or bailment, or extracted or produced or manufactured by the person so
-36 using the same, or otherwise furnished to a person engaged in any
-37 business taxable under RCW 82.04.280 (2) or (7); or (b) any canned
-1977.SL p. 4
+ 1 shall give the height of the dam, the capacity of the reservoir, and
+ 2 the uses to be made of the impounded waters.
+ 3 (4) If for community or multiple domestic water supply, the
+ 4 application shall give the projected number of service connections
+ 5 sought to be served.  However, for a municipal water supplier that has
+ 6 an approved water system plan under chapter 43.20 RCW or an approval
+ 7 from the department of health to serve a specified number of service
+ 8 connections, the service connection figure in the application or any
+ 9 subsequent water right document is not an attribute limiting exercise
+10 of the water right as long as the number of service connections to be
+11 served under the right is consistent with the approved water system
+12 plan or specified number.
+13 (5) If for municipal water supply, ((it)) the application shall
+14 give the present population to be served, and, as near as may be
+15 estimated, the future requirement of the municipality.  However, for a
+16 municipal water supplier that has an approved water system plan under
+17 chapter 43.20 RCW or an approval from the department of health to serve
+18 a specified number of service connections, the population figures in
+19 the application or any subsequent water right document are not an
+20 attribute limiting exercise of the water right as long as the
+21 population to be provided water under the right is consistent with the
+22 approved water system plan or specified number.
+23 (6) If for mining purposes, ((it)) the application shall give the
+24 nature of the mines to be served and the method of supplying and
+25 utilizing the water; also their location by legal subdivisions.
+26 (7) All applications shall be accompanied by such maps and
+27 drawings, in duplicate, and such other data, as may be required by the
+28 department, and such accompanying data shall be considered as a part of
+29 the application.
+30 Sec. 5.  RCW 90.03.386 and 1991 c 350 s 2 are each amended to read
+31 as follows:
+32 (1) Within service areas established pursuant to chapter((s)) 43.20
+33 ((and)) or 70.116 RCW, the department of ecology and the department of
+34 health shall coordinate approval procedures to ensure compliance and
+35 consistency with the approved water system plan or small water system
+36 management program.
+2E2SHB 1338.SL p. 4
 
- 1 software, regardless of the method of delivery, but excluding canned
- 2 software that is either provided free of charge or is provided for
- 3 temporary use in viewing information, or both.
- 4 (2) This tax shall apply to the use of every service defined as a
- 5 retail sale in RCW 82.04.050 (2)(a) or (3)(a) and the use of every
- 6 article of tangible personal property, including property acquired at
- 7 a casual or isolated sale, and including byproducts used by the
- 8 manufacturer thereof, except as hereinafter provided, irrespective of
- 9 whether the article or similar articles are manufactured or are
-10 available for purchase within this state.
-11 (3) The provisions of this chapter do not apply in respect to the
-12 use of any article of tangible personal property or service taxable
-13 under RCW 82.04.050(2)(a) or (3)(a) purchased at retail or acquired by
-14 lease, gift, or bailment if the sale to, or the use by, the present
-15 user or his bailor or donor has already been subjected to the tax under
-16 chapter 82.08 RCW or this chapter and the tax has been paid by the
-17 present user or by his bailor or donor.
-18 (4) Except as provided in ((RCW 82.12.0252)) this section, payment
-19 by one purchaser or user of tangible personal property or service of
-20 the tax imposed by chapter 82.08 or 82.12 RCW shall not have the effect
-21 of exempting any other purchaser or user of the same property or
-22 service from the taxes imposed by such chapters.  If the sale to, or
-23 the use by, the present user or his or her bailor or donor has already
-24 been subjected to the tax under chapter 82.08 RCW or this chapter and
-25 the tax has been paid by the present user or by his or her bailor or
-26 donor; or in respect to the use of property acquired by bailment and
-27 the tax has once been paid based on reasonable rental as determined by
-28 RCW 82.12.060 measured by the value of the article at time of first use
-29 multiplied by the tax rate imposed by chapter 82.08 RCW or this chapter
-30 as of the time of first use; or in respect to the use of any article of
-31 tangible personal property acquired by bailment, if the property was
-32 acquired by a previous bailee from the same bailor for use in the same
-33 general activity and the original bailment was prior to June 9, 1961,
-34 the tax imposed by this chapter does not apply.
-35 (((4))) (5) The tax shall be levied and collected in an amount
-36 equal to the value of the article used or value of the service used by
-37 the taxpayer multiplied by the rate in effect for the retail sales tax
-38 under RCW 82.08.020.
-p. 5 1977.SL
+ 1 (2) The effect of the department of health's approval of a planning
+ 2 or engineering document that describes a municipal water supplier's
+ 3 service area under chapter 43.20 RCW, or the local legislative
+ 4 authority's approval of service area boundaries in accordance with
+ 5 procedures adopted pursuant to chapter 70.116 RCW, is that the place of
+ 6 use of a surface water right or ground water right used by the supplier
+ 7 includes any portion of the approved service area that was not
+ 8 previously within the place of use for the water right if the supplier
+ 9 is in compliance with the terms of the water system plan or small water
+10 system management program, including those regarding water
+11 conservation, and the alteration of the place of use is not
+12 inconsistent, regarding an area added to the place of use, with:  Any
+13 comprehensive plans or development regulations adopted under chapter
+14 36.70A RCW; any other applicable comprehensive plan, land use plan, or
+15 development regulation adopted by a city, town, or county; or any
+16 watershed plan approved under chapter 90.82 RCW, or a comprehensive
+17 watershed plan adopted under RCW 90.54.040(1) after the effective date
+18 of this section, if such a watershed plan has been approved for the
+19 area.
+20 (3) A municipal water supplier must implement cost-effective water
+21 conservation in accordance with the requirements of section 7 of this
+22 act as part of its approved water system plan or small water system
+23 management program.  In preparing its regular water system plan update,
+24 a municipal water supplier with one thousand or more service
+25 connections must describe:  (a) The projects, technologies, and other
+26 cost-effective measures that comprise its water conservation program;
+27 (b) improvements in the efficiency of water system use resulting from
+28 implementation of its conservation program over the previous six years;
+29 and (c) projected effects of delaying the use of existing inchoate
+30 rights over the next six years through the addition of further cost-
+31 effective water conservation measures before it may divert or withdraw
+32 further amounts of its inchoate right for beneficial use.  When
+33 establishing or extending a surface or ground water right construction
+34 schedule under RCW 90.03.320, the department must take into
+35 consideration the public water system's use of conserved water.
+36 Sec. 6.  RCW 90.03.330 and 1987 c 109 s 89 are each amended to read
+37 as follows:
+p. 5 2E2SHB 1338.SL
 
- 1 Sec. 3.  RCW 82.12.0254 and 1998 c 311 s 7 are each amended to read
- 2 as follows:
- 3 (1) The provisions of this chapter shall not apply in respect to
- 4 the use of any airplane, locomotive, railroad car, or watercraft used
- 5 primarily in conducting interstate or foreign commerce by transporting
- 6 therein or therewith property and persons for hire or used primarily in
- 7 commercial deep sea fishing operations outside the territorial waters
- 8 of the state, and in respect to use of tangible personal property which
- 9 becomes a component part of any such airplane, locomotive, railroad
-10 car, or watercraft((, and)) in the course of repairing, cleaning,
-11 altering, or improving the same; also the use of labor and services
-12 rendered in respect to such repairing, cleaning, altering, or
-13 improving.
-14 (2) The provisions of this chapter shall not apply in respect to
-15 the use by a nonresident of this state of any motor vehicle or trailer
-16 used exclusively in transporting persons or property across the
-17 boundaries of this state and in intrastate operations incidental
-18 thereto when such motor vehicle or trailer is registered and licensed
-19 in a foreign state and in respect to the use by a nonresident of this
-20 state of any motor vehicle or trailer so registered and licensed and
-21 used within this state for a period not exceeding fifteen consecutive
-22 days under such rules as the department of revenue shall adopt:
-23 PROVIDED, That under circumstances determined to be justifiable by the
-24 department of revenue a second fifteen day period may be authorized
-25 consecutive with the first fifteen day period; and for the purposes of
-26 this exemption the term "nonresident" as used herein, shall include a
-27 user who has one or more places of business in this state as well as in
-28 one or more other states, but the exemption for nonresidents shall
-29 apply only to those vehicles which are most frequently dispatched,
-30 garaged, serviced, maintained, and operated from the user's place of
-31 business in another state((; and)).
-32 (3) The provisions of this chapter shall not apply in respect to
-33 the use by the holder of a carrier permit issued by the Interstate
-34 Commerce Commission or its successor agency of any motor vehicle or
-35 trailer whether owned by or leased with or without driver to the permit
-36 holder and used in substantial part in the normal and ordinary course
-37 of the user's business for transporting therein persons or property for
-38 hire across the boundaries of this state; and in respect to the use of
-1977.SL p. 6
+ 1 (1) Upon a showing satisfactory to the department that any
+ 2 appropriation has been perfected in accordance with the provisions of
+ 3 this chapter, it shall be the duty of the department to issue to the
+ 4 applicant a certificate stating such facts in a form to be prescribed
+ 5 by ((him)) the director, and such certificate shall thereupon be
+ 6 recorded with the department.  Any original water right certificate
+ 7 issued, as provided by this chapter, shall be recorded with the
+ 8 department and thereafter, at the expense of the party receiving the
+ 9 same, be transmitted by the department ((transmitted)) to the county
+10 auditor of the county or counties where the distributing system or any
+11 part thereof is located, and be recorded in the office of such county
+12 auditor, and thereafter be transmitted to the owner thereof.
+13 (2) Except as provided for the issuance of certificates under RCW
+14 90.03.240 and for the issuance of certificates following the approval
+15 of a change, transfer, or amendment under RCW 90.03.380 or 90.44.100,
+16 the department shall not revoke or diminish a certificate for a surface
+17 or ground water right for municipal water supply purposes as defined in
+18 RCW 90.03.015 unless the certificate was issued with ministerial errors
+19 or was obtained through misrepresentation.  The department may adjust
+20 such a certificate under this subsection if ministerial errors are
+21 discovered, but only to the extent necessary to correct the ministerial
+22 errors.  The department may diminish the right represented by such a
+23 certificate if the certificate was obtained through a misrepresentation
+24 on the part of the applicant or permit holder, but only to the extent
+25 of the misrepresentation.  The authority provided by this subsection
+26 does not include revoking, diminishing, or adjusting a certificate
+27 based on any change in policy regarding the issuance of such
+28 certificates that has occurred since the certificate was issued.  This
+29 subsection may not be construed as providing any authority to the
+30 department to revoke, diminish, or adjust any other water right.
+31 (3) This subsection applies to the water right represented by a
+32 water right certificate issued prior to the effective date of this
+33 section for municipal water supply purposes as defined in RCW 90.03.015
+34 where the certificate was issued based on an administrative policy for
+35 issuing such certificates once works for diverting or withdrawing and
+36 distributing water for municipal supply purposes were constructed
+37 rather than after the water had been placed to actual beneficial use.
+38 Such a water right is a right in good standing.
+2E2SHB 1338.SL p. 6
 
- 1 any motor vehicle or trailer while being operated under the authority
- 2 of a one-transit permit issued by the director of licensing pursuant to
- 3 RCW 46.16.160 and moving upon the highways from the point of delivery
- 4 in this state to a point outside this state; and in respect to the use
- 5 of tangible personal property which becomes a component part of any
- 6 motor vehicle or trailer used by the holder of a carrier permit issued
- 7 by the Interstate Commerce Commission or its successor agency
- 8 authorizing transportation by motor vehicle across the boundaries of
- 9 this state whether such motor vehicle or trailer is owned by or leased
-10 with or without driver to the permit holder, in the course of
-11 repairing, cleaning, altering, or improving the same; also the use of
-12 labor and services rendered in respect to such repairing, cleaning,
-13 altering, or improving.
-14 Sec. 4.  RCW 82.12.0255 and 1980 c 37 s 55 are each amended to read
-15 as follows:
-16 The provisions of this chapter shall not apply in respect to the
-17 use of any article of tangible personal property or service which the
-18 state is prohibited from taxing under the Constitution of the state or
-19 under the Constitution or laws of the United States.
-20 Sec. 5.  RCW 82.12.02565 and 1999 c 211 s 6 are each amended to
-21 read as follows:
-22 The provisions of this chapter shall not apply in respect to the
-23 use by a manufacturer or processor for hire of machinery and equipment
-24 used directly in a manufacturing operation or research and development
-25 operation ((or)), to the use by a person engaged in testing for a
-26 manufacturer or processor for hire of machinery and equipment used
-27 directly in a testing operation, or to the use of labor and services
-28 rendered in respect to installing, repairing, cleaning, altering, or
-29 improving the machinery and equipment.
-30 Sec. 6.  RCW 82.12.02567 and 2001 c 213 s 2 are each amended to
-31 read as follows:
-32 (1) The provisions of this chapter shall not apply with respect to
-33 machinery and equipment used directly in generating not less than two
-34 hundred watts of electricity using wind, sun, or landfill gas as the
-p. 7 1977.SL
+ 1 (4) After the effective date of this section, the department must
+ 2 issue a new certificate under subsection (1) of this section for a
+ 3 water right represented by a water right permit only for the perfected
+ 4 portion of a water right as demonstrated through actual beneficial use
+ 5 of water.
+ 6 NEW SECTION.  Sec. 7.  A new section is added to chapter 70.119A
+ 7 RCW to read as follows:
+ 8 (1) It is the intent of the legislature that the department
+ 9 establish water use efficiency requirements designed to ensure
+10 efficient use of water while maintaining water system financial
+11 viability, improving affordability of supplies, and enhancing system
+12 reliability.
+13 (2) The requirements of this section shall apply to all municipal
+14 water suppliers and shall be tailored to be appropriate to system size,
+15 forecasted system demand, and system supply characteristics.
+16 (3) For the purposes of this section:
+17 (a) Water use efficiency includes conservation planning
+18 requirements, water distribution system leakage standards, and water
+19 conservation performance reporting requirements; and
+20 (b) "Municipal water supplier" and "municipal water supply
+21 purposes" have the meanings provided by RCW 90.03.015.
+22 (4) To accomplish the purposes of this section, the department
+23 shall adopt rules necessary to implement this section by December 31,
+24 2005.  The department shall:
+25 (a) Develop conservation planning requirements that ensure
+26 municipal water suppliers are:  (i) Implementing programs to integrate
+27 conservation with water system operation and management; and (ii)
+28 identifying how to appropriately fund and implement conservation
+29 activities.  Requirements shall apply to the conservation element of
+30 water system plans and small water system management programs developed
+31 pursuant to chapter 43.20 RCW.  In establishing the conservation
+32 planning requirements the department shall review the current
+33 department conservation planning guidelines and include those elements
+34 that are appropriate for rule.  Conservation planning requirements
+35 shall include but not be limited to:
+36 (A) Selection of cost-effective measures to achieve a system's
+p. 7 2E2SHB 1338.SL
 
- 1 principal source of power, or to the use of labor and services rendered
- 2 in respect to installing such machinery and equipment.
- 3 (2) The definitions in RCW 82.08.02567 apply to this section.
- 4 (3) This section expires June 30, 2009.
- 5 Sec. 7.  RCW 82.12.0259 and 1980 c 37 s 59 are each amended to read
- 6 as follows:
- 7 The provisions of this chapter shall not apply in respect to the
- 8 use of tangible personal property or the use of services defined in RCW
- 9 82.04.050(2)(a) by corporations which have been incorporated under any
-10 act of the congress of the United States and whose principal purposes
-11 are to furnish volunteer aid to members of the armed forces of the
-12 United States and also to carry on a system of national and
-13 international relief and to apply the same in mitigating the sufferings
-14 caused by pestilence, famine, fire, flood, and other national
-15 calamities and to devise and carry on measures for preventing the same.
-16 Sec. 8.  RCW 82.12.0277 and 2001 c 75 s 2 are each amended to read
-17 as follows:
-18 The provisions of this chapter shall not apply in respect to the
-19 use of insulin; prosthetic devices and the components thereof; dental
-20 appliances, devices, restorations, and substitutes, and the components
-21 thereof, including but not limited to full and partial dentures,
-22 crowns, inlays, fillings, braces, and retainers; orthotic devices
-23 prescribed for an individual by a person licensed under chapters 18.22,
-24 18.25, 18.57, or 18.71 RCW; hearing instruments dispensed or fitted by
-25 a person licensed or certified under chapter 18.35 RCW, and the
-26 components thereof; medicines of mineral, animal, and botanical origin
-27 prescribed, administered, dispensed, or used in the treatment of an
-28 individual by a person licensed under chapter 18.36A RCW; ostomic
-29 items; and medically prescribed oxygen, including, but not limited to,
-30 oxygen concentrator systems, oxygen enricher systems, liquid oxygen
-31 systems, and gaseous, bottled oxygen systems prescribed for an
-32 individual by a person licensed under chapter 18.57 or 18.71 RCW for
-33 use in the medical treatment of that individual.  In addition, the
-34 provisions of this chapter shall not apply in respect to the use of
-35 labor and services rendered in respect to the repairing, cleaning,
-36 altering, or improving of any of the items exempted under this section.
-1977.SL p. 8
+ 1 water conservation objectives.  Requirements shall allow the municipal
+ 2 water supplier to select and schedule implementation of the best
+ 3 methods for achieving its conservation objectives;
+ 4 (B) Evaluation of the feasibility of adopting and implementing
+ 5 water delivery rate structures that encourage water conservation;
+ 6 (C) Evaluation of each system's water distribution system leakage
+ 7 and, if necessary, identification of steps necessary for achieving
+ 8 water distribution system leakage standards developed under (b) of this
+ 9 subsection;
+10 (D) Collection and reporting of water consumption and source
+11 production and/or water purchase data.  Data collection and reporting
+12 requirements shall be sufficient to identify water use patterns among
+13 utility customer classes, where applicable, and evaluate the
+14 effectiveness of each system's conservation program.  Requirements,
+15 including reporting frequency, shall be appropriate to system size and
+16 complexity.  Reports shall be available to the public; and
+17 (E) Establishment of minimum requirements for water demand forecast
+18 methodologies such that demand forecasts prepared by municipal water
+19 suppliers are sufficient for use in determining reasonably anticipated
+20 future water needs;
+21 (b) Develop water distribution system leakage standards to ensure
+22 that municipal water suppliers are taking appropriate steps to reduce
+23 water system leakage rates or are maintaining their water distribution
+24 systems in a condition that results in leakage rates in compliance with
+25 the standards.  Limits shall be developed in terms of percentage of
+26 total water produced and/or purchased and shall not be lower than ten
+27 percent.  The department may consider alternatives to the percentage of
+28 total water supplied where alternatives provide a better evaluation of
+29 the water system's leakage performance.  The department shall institute
+30 a graduated system of requirements based on levels of water system
+31 leakage.  A municipal water supplier shall select one or more control
+32 methods appropriate for addressing leakage in its water system;
+33 (c) Establish minimum requirements for water conservation
+34 performance reporting to assure that municipal water suppliers are
+35 regularly evaluating and reporting their water conservation
+36 performance.  The objective of setting conservation goals is to enhance
+37 the efficient use of water by the water system customers.  Performance
+38 reporting shall include:
+2E2SHB 1338.SL p. 8
 
- 1 Sec. 9.  RCW 82.12.0279 and 1980 c 37 s 77 are each amended to read
- 2 as follows:
- 3 The provisions of this chapter shall not apply in respect to the
- 4 use of ferry vessels of the state of Washington or of local
- 5 governmental units in the state of Washington in transporting
- 6 pedestrian or vehicular traffic within and outside the territorial
- 7 waters of the state ((and)), in respect to the use of tangible personal
- 8 property which becomes a component part of any such ferry vessel, and
- 9 in respect to the use of labor and services rendered in respect to
-10 improving such ferry vessels.
-11 Sec. 10.  RCW 82.12.0315 and 1995 2nd sp.s. c 5 s 2 are each
-12 amended to read as follows:
-13 (1) The provisions of this chapter shall not apply in respect to
-14 the use of:
-15 (a) Production equipment rented to a motion picture or video
-16 production business;
-17 (b) Production equipment acquired and used by a motion picture or
-18 video production business in another state, if the acquisition and use
-19 occurred more than ninety days before the time the motion picture or
-20 video production business entered this state; and
-21 (c) Production services that are within the scope of RCW
-22 82.04.050(2)(a) and are sold to a motion picture or video production
-23 business.
-24 (2) As used in this section, "production equipment," "production
-25 services," and "motion picture or video production business" have the
-26 meanings given in RCW 82.08.0315.
-27 (3) The exemption provided for in this section shall not apply to
-28 the use of production equipment rented to, or production equipment or
-29 production services that are within the scope of RCW 82.04.050(2)(a)
-30 acquired and used by, a motion picture or video production business
-31 that is engaged, to any degree, in the production of erotic material,
-32 as defined in RCW 9.68.050.
-33 Sec. 11.  RCW 82.12.02595 and 1998 c 182 s 1 are each amended to
+ 1 (i) Requirements that municipal water suppliers adopt and achieve
+ 2 water conservation goals.  The elected governing board or governing
+ 3 body of the water system shall set water conservation goals for the
+ 4 system.  In setting water conservation goals the water supplier may
+ 5 consider historic conservation performance and conservation investment,
+ 6 customer base demographics, regional climate variations, forecasted
+ 7 demand and system supply characteristics, system financial viability,
+ 8 system reliability, and affordability of water rates.  Conservation
+ 9 goals shall be established by the municipal water supplier in an open
+10 public forum;
+11 (ii) Requirements that the municipal water supplier adopt schedules
+12 for implementing conservation program elements and achieving
+13 conservation goals to ensure that progress is being made toward adopted
+14 conservation goals;
+15 (iii) A reporting system for regular reviews of conservation
+16 performance against adopted goals.  Performance reports shall be
+17 available to customers and the public.  Requirements, including
+18 reporting frequency, shall be appropriate to system size and
+19 complexity;
+20 (iv) Requirements that any system not meeting its water
+21 conservation goals shall develop a plan for modifying its conservation
+22 program to achieve its goals along with procedures for reporting
+23 performance to the department;
+24 (v) If a municipal water supplier determines that further
+25 reductions in consumption are not reasonably achievable, it shall
+26 identify how current consumption levels will be maintained;
+27 (d) Adopt rules that, to the maximum extent practical, utilize
+28 existing mechanisms and simplified procedures in order to minimize the
+29 cost and complexity of implementation and to avoid placing unreasonable
+30 financial burden on smaller municipal systems.
+31 (5) The department shall establish an advisory committee to assist
+32 the department in developing rules for water use efficiency.  The
+33 advisory committee shall include representatives from public water
+34 system customers, environmental interest groups, business interest
+35 groups, a representative cross-section of municipal water suppliers, a
+36 water utility conservation professional, tribal governments, the
+37 department of ecology, and any other members determined necessary by
+38 the department.  The department may use the water supply advisory
+p. 9 2E2SHB 1338.SL
+
+ 1 committee created pursuant to RCW 70.119A.160 augmented with additional
+ 2 participants as necessary to comply with this subsection to assist the
+ 3 department in developing rules.
+ 4 (6) The department shall provide technical assistance upon request
+ 5 to municipal water suppliers and local governments regarding water
+ 6 conservation, which may include development of best management
+ 7 practices for water conservation programs, conservation landscape
+ 8 ordinances, conservation rate structures for public water systems, and
+ 9 general public education programs on water conservation.
+10 (7) To ensure compliance with this section, the department shall
+11 establish a compliance process that incorporates a graduated approach
+12 employing the full range of compliance mechanisms available to the
+13 department.
+14 (8) Prior to completion of rule making required in subsection (4)
+15 of this section, municipal water suppliers shall continue to meet the
+16 existing conservation requirements of the department and shall continue
+17 to implement their current water conservation programs.
+18 NEW SECTION.  Sec. 8.  A new section is added to chapter 43.20 RCW
+19 to read as follows:
+20 In approving the water system plan of a public water system, the
+21 department shall ensure that water service to be provided by the system
+22 under the plan for any new industrial, commercial, or residential use
+23 is consistent with the requirements of any comprehensive plans or
+24 development regulations adopted under chapter 36.70A RCW or any other
+25 applicable comprehensive plan, land use plan, or development regulation
+26 adopted by a city, town, or county for the service area.  A municipal
+27 water supplier, as defined in RCW 90.03.015, has a duty to provide
+28 retail water service within its retail service area if:  (1) Its
+29 service can be available in a timely and reasonable manner; (2) the
+30 municipal water supplier has sufficient water rights to provide the
+31 service; (3) the municipal water supplier has sufficient capacity to
+32 serve the water in a safe and reliable manner as determined by the
+33 department of health; and (4) it is consistent with the requirements of
+34 any comprehensive plans or development regulations adopted under
+35 chapter 36.70A RCW or any other applicable comprehensive plan, land use
+36 plan, or development regulation adopted by a city, town, or county for
+2E2SHB 1338.SL p. 10
+
+ 1 the service area and, for water service by the water utility of a city
+ 2 or town, with the utility service extension ordinances of the city or
+ 3 town.
+ 4 NEW SECTION.  Sec. 9.  A new section is added to chapter 90.82 RCW
+ 5 to read as follows:
+ 6 (1) The timelines and interim milestones in a detailed
+ 7 implementation plan required by section 3, chapter . . . (Engrossed
+ 8 Second Substitute House Bill No. 1336), Laws of 2003 must address the
+ 9 planned future use of existing water rights for municipal water supply
+10 purposes, as defined in RCW 90.03.015, that are inchoate, including how
+11 these rights will be used to meet the projected future needs identified
+12 in the watershed plan, and how the use of these rights will be
+13 addressed when implementing instream flow strategies identified in the
+14 watershed plan.
+15 (2) The watershed planning unit or other authorized lead agency
+16 shall ensure that holders of water rights for municipal water supply
+17 purposes not currently in use are asked to participate in defining the
+18 timelines and interim milestones to be included in the detailed
+19 implementation plan.
+20 (3) The department of health shall annually compile a list of water
+21 system plans and plan updates to be reviewed by the department during
+22 the coming year and shall consult with the departments of community,
+23 trade, and economic development, ecology, and fish and wildlife to:
+24 (a) Identify watersheds where further coordination is needed between
+25 water system planning and local watershed planning under this chapter;
+26 and (b) develop a work plan for conducting the necessary coordination.
+27 NEW SECTION.  Sec. 10.  A new section is added to chapter 90.54 RCW
+28 to read as follows:
+29 The department shall prioritize the expenditure of funds and other
+30 resources for programs related to streamflow restoration in watersheds
+31 where the exercise of inchoate water rights may have a larger effect on
+32 streamflows and other water uses.
+33 Sec. 11.  RCW 90.48.495 and 1989 c 348 s 10 are each amended to
 34 read as follows:
-35 (1) This chapter does not apply to the use by a nonprofit
-36 charitable organization or state or local governmental entity of any
-p. 9 1977.SL
+35 The department of ecology shall require sewer plans to include a
+p. 11 2E2SHB 1338.SL
 
- 1 item of tangible personal property that has been donated to the
- 2 nonprofit charitable organization or state or local governmental
- 3 entity, or to the subsequent use of the property by a person to whom
- 4 the property is donated or bailed in furtherance of the purpose for
- 5 which the property was originally donated.
- 6 (2) This chapter does not apply to the donation of tangible
- 7 personal property without intervening use to a nonprofit charitable
- 8 organization, or to the incorporation of tangible personal property
- 9 without intervening use into real or personal property of or for a
-10 nonprofit charitable organization in the course of installing,
-11 repairing, cleaning, altering, imprinting, improving, constructing, or
-12 decorating the real or personal property for no charge.
-13 (3) This chapter does not apply to the use by a nonprofit
-14 charitable organization of labor and services rendered in respect to
-15 installing, repairing, cleaning, altering, imprinting, or improving
-16 personal property provided to the charitable organization at no charge,
-17 or to the donation of such services.
-18 Sec. 12.  RCW 82.12.810 and 1997 c 368 s 3 are each amended to read
-19 as follows:
-20 (1) For the purposes of this section, "air pollution control
-21 facilities" mean any treatment works, control devices and disposal
-22 systems, machinery, equipment, structures, property, property
-23 improvements, and accessories, that are installed or acquired for the
-24 primary purpose of reducing, controlling, or disposing of industrial
-25 waste that, if released to the outdoor atmosphere, could cause air
-26 pollution, or that are required to meet regulatory requirements
-27 applicable to their construction, installation, or operation.
-28 (2) The provisions of this chapter do not apply in respect to:
-29 (a) The use of air pollution control facilities installed and used
-30 by a light and power business, as defined in RCW 82.16.010, in
-31 generating electric power; or
-32 (b) The use of labor and services performed in respect to the
-33 installing of air pollution control facilities.
-34 (3) The exemption provided under this section applies only to air
-35 pollution control facilities that are:
-36 (a) Constructed or installed after May 15, 1997, and used in a
-1977.SL p. 10
+ 1 discussion of water conservation measures considered or underway that
+ 2 would reduce flows to the sewerage system and an analysis of their
+ 3 anticipated impact on public sewer service and treatment capacity.
+ 4 Sec. 12.  RCW 90.48.112 and 1997 c 444 s 9 are each amended to read
+ 5 as follows:
+ 6 The evaluation of any plans submitted under RCW 90.48.110 must
+ 7 include consideration of opportunities for the use of reclaimed water
+ 8 as defined in RCW 90.46.010.  Wastewater plans submitted under RCW
+ 9 90.48.110 must include a statement describing how applicable
+10 reclamation and reuse elements will be coordinated as required under
+11 RCW 90.46.120(2).
+12 Sec. 13.  RCW 90.46.120 and 1997 c 444 s 1 are each amended to read
+13 as follows:
+14 (1) The owner of a wastewater treatment facility that is reclaiming
+15 water with a permit issued under this chapter has the exclusive right
+16 to any reclaimed water generated by the wastewater treatment facility.
+17 Use and distribution of the reclaimed water by the owner of the
+18 wastewater treatment facility is exempt from the permit requirements of
+19 RCW 90.03.250 and 90.44.060.  Revenues derived from the reclaimed water
+20 facility shall be used only to offset the cost of operation of the
+21 wastewater utility fund or other applicable source of system-wide
+22 funding.
+23 (2) If the proposed use or uses of reclaimed water are intended to
+24 augment or replace potable water supplies or create the potential for
+25 the development of additional potable water supplies, such use or uses
+26 shall be considered in the development of the regional water supply
+27 plan or plans addressing potable water supply service by multiple water
+28 purveyors.  The owner of a wastewater treatment facility that proposes
+29 to reclaim water shall be included as a participant in the development
+30 of such regional water supply plan or plans.
+31 (3) Where opportunities for the use of reclaimed water exist within
+32 the period of time addressed by a water supply plan or coordinated
+33 water system plan developed under chapter 43.20 or 70.116 RCW, these
+34 plans must be developed and coordinated to ensure that opportunities
+35 for reclaimed water are evaluated.  The requirements of this subsection
+2E2SHB 1338.SL p. 12
 
- 1 thermal electric generation facility placed in operation after December
- 2 31, 1969, and before July 1, 1975; and
- 3 (b) Constructed or installed to meet applicable regulatory
- 4 requirements established under state or federal law, including the
- 5 Washington clean air act, chapter 70.94 RCW.
- 6 (4) This section does not apply to the use of tangible personal
- 7 property for maintenance or repairs of the pollution control equipment
- 8 or to labor and services performed in respect to such maintenance or
- 9 repairs.
-10 (5) If production of electricity at a thermal electric generation
-11 facility for any calendar year after 2002 and before 2023 falls below
-12 a twenty percent annual capacity factor for the generation facility,
-13 all or a portion of the tax previously exempted under this section in
-14 respect to construction or installation of air pollution control
-15 facilities at the generation facility shall be due according to the
-16 schedule provided in RCW 82.08.810(5).
-17 (6) RCW 82.32.393 applies to this section.
-18 Sec. 13.  RCW 82.12.820 and 2000 c 103 s 9 are each amended to read
-19 as follows:
-20 (1) Wholesalers or third-party warehousers who own or operate
-21 warehouses or grain elevators, and retailers who own or operate
-22 distribution centers, and who have paid the tax levied under RCW
-23 82.12.020 on:
-24 (a) Material-handling equipment and racking equipment and labor and
-25 services rendered in respect to installing, repairing, cleaning,
-26 altering, or improving the equipment; or
-27 (b) Materials incorporated in the construction of a warehouse or
-28 grain elevator, are eligible for an exemption on tax paid in the form
-29 of a remittance or credit against tax owed.  The amount of the
-30 remittance or credit is computed under subsection (2) of this section
-31 and is based on the state share of use tax.
-32 (2)(a) A person claiming an exemption from state tax in the form of
-33 a remittance under this section must pay the tax imposed by RCW
-34 82.12.020 to the department.  The person may then apply to the
-35 department for remittance of all or part of the tax paid under RCW
-36 82.12.020.  For grain elevators with bushel capacity of one million but
-37 less than two million, the remittance is equal to fifty percent of the
-p. 11 1977.SL
+ 1 (3) do not apply to water system plans developed under chapter 43.20
+ 2 RCW for utilities serving less than one thousand service connections.
+ 3 NEW SECTION.  Sec. 14.  A new section is added to chapter 90.03 RCW
+ 4 to read as follows:
+ 5 (1) An unperfected surface water right for municipal water supply
+ 6 purposes or a portion thereof held by a municipal water supplier may be
+ 7 changed or transferred in the same manner as provided by RCW 90.03.380
+ 8 for any purpose if:
+ 9 (a) The supplier is in compliance with the terms of an approved
+10 water system plan or small water system management program under
+11 chapter 43.20 or 70.116 RCW that applies to the supplier, including
+12 those regarding water conservation;
+13 (b) Instream flows have been established by rule for the water
+14 resource inventory area, as established in chapter 173-500 WAC as it
+15 exists on the effective date of this section, that is the source of the
+16 water for the transfer or change;
+17 (c) A watershed plan has been approved for the water resource
+18 inventory area referred to in (b) of this subsection under chapter
+19 90.82 RCW and a detailed implementation plan has been completed that
+20 satisfies the requirements of section 3, chapter . . ., Laws of 2003
+21 (section 3, Engrossed Second Substitute House Bill No. 1336) or a
+22 watershed plan has been adopted after the effective date of this
+23 section for that water resource inventory area under RCW 90.54.040(1)
+24 and a detailed implementation plan has been completed that satisfies
+25 the requirements of section 3, chapter . . ., Laws of 2003 (section 3,
+26 Engrossed Second Substitute House Bill No. 1336); and
+27 (d) Stream flows that satisfy the instream flows referred to in (b)
+28 of this subsection are met or the milestones for satisfying those
+29 instream flows required under (c) of this subsection are being met.
+30 (2) If the criteria listed in subsection (1)(a) through (d) of this
+31 section are not satisfied, an unperfected surface water right for
+32 municipal water supply purposes or a portion thereof held by a
+33 municipal water supplier may nonetheless be changed or transferred in
+34 the same manner as provided by RCW 90.03.380 if the change or transfer
+35 is:
+36 (a) To provide water for an instream flow requirement that has been
+37 established by the department by rule;
+p. 13 2E2SHB 1338.SL
 
- 1 amount of tax paid.  For warehouses with square footage of two hundred
- 2 thousand and for grain elevators with bushel capacity of two million or
- 3 more, the remittance is equal to one hundred percent of the amount of
- 4 tax paid for qualifying construction materials, and fifty percent of
- 5 the amount of tax paid for qualifying material-handling equipment and
- 6 racking equipment.
- 7 (b) The department shall determine eligibility under this section
- 8 based on information provided by the buyer and through audit and other
- 9 administrative records.  The buyer shall on a quarterly basis submit an
-10 information sheet, in a form and manner as required by the department
-11 by rule, specifying the amount of exempted tax claimed and the
-12 qualifying purchases or acquisitions for which the exemption is
-13 claimed.  The buyer shall retain, in adequate detail to enable the
-14 department to determine whether the equipment or construction meets the
-15 criteria under this section:  Invoices; proof of tax paid; documents
-16 describing the material-handling equipment and racking equipment;
-17 location and size of warehouses, if applicable; and construction
-18 invoices and documents.
-19 (c) The department shall on a quarterly basis remit or credit
-20 exempted amounts to qualifying persons who submitted applications
-21 during the previous quarter.
-22 (3) Warehouse, grain elevators, and material-handling equipment and
-23 racking equipment for which an exemption, credit, or deferral has been
-24 or is being received under chapter 82.60, 82.61, 82.62, or 82.63 RCW or
-25 RCW 82.08.02565 or 82.12.02565 are not eligible for any remittance
-26 under this section.  Materials incorporated in warehouses and grain
-27 elevators upon which construction was initiated prior to May 20, 1997,
-28 are not eligible for a remittance under this section.
-29 (4) The lessor or owner of the warehouse or grain elevator is not
-30 eligible for a remittance or credit under this section unless the
-31 underlying ownership of the warehouse or grain elevator and
-32 material-handling equipment and racking equipment vests exclusively in
-33 the same person, or unless the lessor by written contract agrees to
-34 pass the economic benefit of the exemption to the lessee in the form of
-35 reduced rent payments.
-36 (5) The definitions in RCW 82.08.820 apply to this section.
-1977.SL p. 12
+ 1 (b) Subject to stream flow protection or restoration requirements
+ 2 contained in:  A federally approved habitat conservation plan under the
+ 3 federal endangered species act, 16 U.S.C. Sec. 1531 et seq., a
+ 4 hydropower license of the federal energy regulatory commission, or a
+ 5 watershed agreement established under section 16 of this act;
+ 6 (c) For a water right that is subject to instream flow requirements
+ 7 or agreements with the department and the change or transfer is also
+ 8 subject to those instream flow requirements or agreements; or
+ 9 (d) For resolving or alleviating a public health or safety
+10 emergency caused by a failing public water supply system currently
+11 providing potable water to existing users, as such a system is
+12 described in section 15 of this act, and if the change, transfer, or
+13 amendment is for correcting the actual or anticipated cause or causes
+14 of the public water system failure.  Inadequate water rights for a
+15 public water system to serve existing hookups or to accommodate future
+16 population growth or other future uses do not constitute a public
+17 health or safety emergency.
+18 (3) If the recipient of water under a change or transfer authorized
+19 by subsection (1) of this section is a water supply system, the
+20 receiving system must also be in compliance with the terms of an
+21 approved water system plan or small water system management program
+22 under chapter 43.20 or 70.116 RCW that applies to the system, including
+23 those regarding water conservation.
+24 (4) The department must provide notice to affected tribes of any
+25 transfer or change proposed under this section.
+26 NEW SECTION.  Sec. 15.  A new section is added to chapter 90.03 RCW
+27 to read as follows:
+28 To be considered a failing public water system for the purposes of
+29 section 14 of this act, the department of health, in consultation with
+30 the department and the local health authority, must make a
+31 determination that the system meets one or more of the following
+32 conditions:
+33 (1) A public water system has failed, or is in danger of failing
+34 within two years, to meet state board of health standards for the
+35 delivery of potable water to existing users in adequate quantity or
+36 quality to meet basic human drinking, cooking, and sanitation needs or
+37 to provide adequate fire protection flows;
+2E2SHB 1338.SL p. 14
 
- 1 Sec.14.  RCW 82.12.840 and 2000 c 40 s 3 are each amended to read
- 2 as follows:
- 3 (1) The provisions of this chapter do not apply in respect to the
- 4 use of machinery and equipment, and to services rendered in respect to
- 5 installing, repairing, cleaning, altering, or improving of eligible
- 6 machinery and equipment, or tangible personal property that becomes an
- 7 ingredient or component of eligible machinery and equipment used more
- 8 than half of the time:
- 9 (a) For gathering, densifying, processing, handling, storing,
-10 transporting, or incorporating straw or straw-based products that will
-11 result in a reduction in field burning of cereal grains and field and
-12 turf grass grown for seed; or
-13 (b) To decrease air emissions resulting from field burning of
-14 cereal grains and field and turf grass grown for seed.
-15 (2) A person taking the exemption under this section must keep
-16 records necessary for the department to verify eligibility under this
-17 section.
-18 (3) The department of ecology shall provide the department with the
-19 information necessary for the department to administer this section.
-20 (4) This section expires January 1, 2006.
-21 Sec. 15.  RCW 82.12.890 and 2001 2nd sp.s. c 18 s 3 are each
-22 amended to read as follows:
-23 The provisions of this chapter do not apply with respect to the use
-24 by an eligible person of tangible personal property that becomes an
-25 ingredient or component of dairy nutrient management equipment and
-26 facilities, as defined in RCW 82.08.890, or to labor and services
-27 rendered in respect to repairing, cleaning, altering, or improving
-28 eligible tangible personal property.  The equipment and facilities must
-29 be used exclusively for activities necessary to maintain a dairy
-30 management plan as required under chapter 90.64 RCW.  This exemption
-31 applies to the use of tangible personal property or labor and services
-32 made after the dairy nutrient management plan is certified under
-33 chapter 90.64 RCW.  The exemption certificate and recordkeeping
-34 requirements of RCW 82.08.890 apply to this section.
-35 Sec. 16.  RCW 82.12.900 and 2001 2nd sp.s. c 18 s 5 are each
-36 amended to read as follows:
-p. 13 1977.SL
+ 1 (2) The current water source has failed or will fail so that the
+ 2 public water system is or will become incapable of exercising its
+ 3 existing water rights to meet existing needs for drinking, cooking, and
+ 4 sanitation purposes after all reasonable conservation efforts have been
+ 5 implemented; or
+ 6 (3) A change in source is required to meet drinking water quality
+ 7 standards and avoid unreasonable treatment costs, or the state
+ 8 department of health determines that the existing source of supply is
+ 9 unacceptable for human use.
+10 NEW SECTION.  Sec. 16.  A new section is added to chapter 90.03 RCW
+11 to read as follows:
+12 (1) On a pilot project basis, the department may enter into a
+13 watershed agreement with one or more municipal water suppliers in water
+14 resource inventory area number one to meet the objectives established
+15 in a water resource management program approved or being developed
+16 under chapter 90.82 RCW with the consent of the initiating governments
+17 of the water resource inventory area.  The term of an agreement may not
+18 exceed ten years, but the agreement may be renewed or amended upon
+19 agreement of the parties.
+20 (2) A watershed agreement must be consistent with:
+21 (a) Growth management plans developed under chapter 36.70A RCW
+22 where these plans are adopted and in effect;
+23 (b) Water supply plans and small water system management programs
+24 approved under chapter 43.20 or 70.116 RCW;
+25 (c) Coordinated water supply plans approved under chapter 70.116
+26 RCW; and
+27 (d) Water use efficiency and conservation requirements and
+28 standards established by the state department of health or such
+29 requirements and standards as are provided in an approved watershed
+30 plan, whichever are the more stringent.
+31 (3) A watershed agreement must:
+32 (a) Require the public water system operated by the participating
+33 municipal water supplier to meet obligations under the watershed plan;
+34 (b) Establish performance measures and timelines for measures to be
+35 completed;
+36 (c) Provide for monitoring of stream flows and metering of water
+37 use as needed to ensure that the terms of the agreement are met; and
+p. 15 2E2SHB 1338.SL
 
- 1 The provisions of this chapter do not apply with respect to the use
- 2 of anaerobic digesters ((or)), tangible personal property that becomes
- 3 an ingredient or component of anaerobic digesters ((to treat primarily
- 4 dairy manure)), or the use of services rendered in respect to
- 5 installing, repairing, cleaning, altering, or improving eligible
- 6 tangible personal property by an eligible person establishing or
- 7 operating an anaerobic digester, as defined in RCW 82.08.900.  The
- 8 anaerobic digester must be used primarily to treat dairy manure.
- 9 NEW SECTION.  Sec. 17.  A new section is added to chapter 82.12 RCW
-10 to read as follows:
-11 The provisions of this chapter do not apply with respect to the use
-12 by municipal corporations, the state, and all political subdivisions
-13 thereof of tangible personal property consumed and/or of labor and
-14 services as defined in RCW 82.04.050(2)(a) rendered in respect to
-15 contracts for watershed protection and/or flood prevention.  This
-16 exemption is limited to that portion of the selling price that is
-17 reimbursed by the United States government according to the provisions
-18 of the watershed protection and flood prevention act (68 Stat. 666; 16
-19 U.S.C. Sec. 101 et seq.).
-20 Sec. 18.  RCW 82.12.0251 and 1997 c 301 s 1 are each amended to
-21 read as follows:
-22 The provisions of this chapter shall not apply in respect to the
-23 use:
-24 (1) Of any article of tangible personal property, and services that
-25 were rendered in respect to such property, brought into the state of
-26 Washington by a nonresident thereof for his or her use or enjoyment
-27 while temporarily within the state of Washington unless such property
-28 is used in conducting a nontransitory business activity within the
-29 state of Washington; ((or in respect to the use))
-30 (2) By a nonresident of Washington of a motor vehicle or trailer
-31 which is registered or licensed under the laws of the state of his or
-32 her residence, and which is not required to be registered or licensed
-33 under the laws of Washington, including motor vehicles or trailers
-34 exempt pursuant to a declaration issued by the department of licensing
-35 under RCW 46.85.060, and services rendered outside the state of
-36 Washington in respect to such property; ((or in respect to the use))
-1977.SL p. 14
+ 1 (d) Require annual reports from the water users regarding
+ 2 performance under the agreement.
+ 3 (4) As needed to implement watershed agreement activities, the
+ 4 department may provide or receive funding, or both, under its existing
+ 5 authorities.
+ 6 (5) The department must provide opportunity for public review of a
+ 7 proposed agreement before it is executed.  The department must make
+ 8 proposed and executed watershed agreements and annual reports available
+ 9 on the department's internet web site.
+10 (6) The department must consult with affected local governments and
+11 the state departments of health and fish and wildlife before executing
+12 an agreement.
+13 (7) Before executing a watershed agreement, the department must
+14 conduct a government-to-government consultation with affected tribal
+15 governments.  The municipal water suppliers operating the public water
+16 systems that are proposing to enter into the agreements must be invited
+17 to participate in the consultations.  During these consultations, the
+18 department and the municipal water suppliers shall explore the
+19 potential interest of the tribal governments or governments in
+20 participating in the agreement.
+21 (8) Any person aggrieved by the department's failure to satisfy the
+22 requirements in subsection (3) of this section as embodied in the
+23 department's decision to enter into a watershed agreement under this
+24 section may, within thirty days of the execution of such an agreement,
+25 appeal the department's decision to the pollution control hearings
+26 board under chapter 43.21B RCW.
+27 (9) Any projects implemented by a municipal water system under the
+28 terms of an agreement reached under this section may be continued and
+29 maintained by the municipal water system after the agreement expires or
+30 is terminated as long as the conditions of the agreement under which
+31 they were implemented continue to be met.
+32 (10) Before December 31, 2003, and December 31, 2004, the
+33 department must report to the appropriate committees of the legislature
+34 the results of the pilot project provided for in this section.  Based
+35 on the experience of the pilot project, the department must offer any
+36 suggested changes in law that would improve, facilitate, and maximize
+37 the implementation of watershed plans adopted under this chapter.
+2E2SHB 1338.SL p. 16
 
- 1 (3) Of household goods, personal effects, and private motor
- 2 vehicles, ((not including motor homes)) and services rendered in
- 3 respect to such property, by a bona fide resident of Washington, or
- 4 nonresident members of the armed forces who are stationed in Washington
- 5 pursuant to military orders, if such articles and services were
- 6 acquired and used by such person in another state while a bona fide
- 7 resident thereof and such acquisition and use occurred more than ninety
- 8 days prior to the time he or she entered Washington.  For purposes of
- 9 this subsection, private motor vehicles does not include motor homes.
-10 (4) For purposes of this section, "state" means a state of the
-11 United States, any political subdivision thereof, the District of
-12 Columbia, and any foreign country or political subdivision thereof, and
-13 "services" means services defined as retail sales in RCW
-14 82.04.050(2)(a).
-15 NEW SECTION.  Sec. 19.  RCW 82.12.0252 (Exemptions--Use of tangible
-16 personal property upon which tax has been paid--Use of tangible
-17 personal property acquired by a previous bailee from same bailor before
-18 June 9, 1961) and 1980 c 37 s 52 are each repealed.
-19 NEW SECTION.  Sec. 20.  The legislature finds that in the enactment
-20 of chapter 367, Laws of 2002, some use tax exemptions were not updated
-21 to reflect the change in taxability regarding services.  It is the
-22 legislature's intent to correct this omission by amending the various
-23 use tax exemptions so that services exempt from the sales tax are also
-24 exempt from the use tax.  Sections 1 through 19 of this act apply
-25 retroactively to June 1, 2002.  The department of revenue shall refund
-26 any use taxes paid and forgive use taxes unpaid as a result of the
-27 omission.
-28 NEW SECTION.  Sec. 21.  This act is necessary for the immediate
-29 preservation of the public peace, health, or safety, or support of the
-30 state government and its existing public institutions, and takes effect
-31 immediately.
-Passed by the House March 13, 2003.
-Passed by the Senate March 14, 2003.
-Approved by the Governor March 18, 2003.
-Filed in Office of Secretary of State March 18, 2003.
-p. 15 1977.SL
+ 1 NEW SECTION.  Sec. 17.  A new section is added to chapter 90.03 RCW
+ 2 to read as follows:
+ 3 The department may not enter into new watershed agreements under
+ 4 section 16 of this act after July 1, 2008.  This section does not apply
+ 5 to the renewal of agreements in effect prior to that date.
+ 6 Sec. 18.  RCW 70.119A.110 and 1991 c 304 s 5 are each amended to
+ 7 read as follows:
+ 8 (1) No person may operate a group A public water system unless the
+ 9 person first submits an application to the department and receives an
+10 operating permit as provided in this section.  A new application must
+11 be submitted upon any change in ownership of the system.  Any person
+12 operating a public water system on July 28, 1991, may continue to
+13 operate the system until the department takes final action, including
+14 any time necessary for a hearing under subsection (3) of this section,
+15 on a permit application submitted by the person operating the system
+16 under the rules adopted by the department to implement this section.
+17 (2) The department may require that each application include the
+18 information that is reasonable and necessary to determine that the
+19 system complies with applicable standards and requirements of the
+20 federal safe drinking water act, state law, and rules adopted by the
+21 department or by the state board of health.
+22 (3) Following its review of the application, its supporting
+23 material, and any information received by the department in its
+24 investigation of the application, the department shall issue or deny
+25 the operating permit.  The department shall act on initial permit
+26 applications as expeditiously as possible, and shall in all cases
+27 either grant or deny the application within one hundred twenty days of
+28 receipt of the application or of any supplemental information required
+29 to complete the application.  The applicant for a permit shall be
+30 entitled to file an appeal in accordance with chapter 34.05 RCW if the
+31 department denies the initial or subsequent applications or imposes
+32 conditions or requirements upon the operator.  Any operator of a public
+33 water system that requests a hearing may continue to operate the system
+34 until a decision is issued after the hearing.
+35 (4) At the time of initial permit application or at the time of
+36 permit renewal the department may impose such permit conditions,
+p. 17 2E2SHB 1338.SL
+
+ 1 requirements for system improvements, and compliance schedules as it
+ 2 determines are reasonable and necessary to ensure that the system will
+ 3 provide a safe and reliable water supply to its users.
+ 4 (5) Operating permits shall be issued for a term of one year, and
+ 5 shall be renewed annually, unless the operator fails to apply for a new
+ 6 permit or the department finds good cause to deny the application for
+ 7 renewal.
+ 8 (6) Each application shall be accompanied by an annual fee as
+ 9 follows:
+10 (a) The annual fee for public water supply systems serving fifteen
+11 to forty-nine service connections shall be twenty-five dollars.
+12 (b) The annual fee for public water supply systems serving fifty to
+13 three thousand three hundred thirty-three service connections shall be
+14 based on a uniform per service connection fee of one dollar and fifty
+15 cents per service connection.
+16 (c) The annual fee for public water supply systems serving three
+17 thousand three hundred thirty-four to fifty-three thousand three
+18 hundred thirty-three service connections shall be based on a uniform
+19 per service connection fee of one dollar and fifty cents per service
+20 connection plus ten cents for each service connection in excess of
+21 three thousand three hundred thirty-three service connections.
+22 (d) The annual fee for public water supply systems serving fifty-
+23 three thousand three hundred thirty-four or more service connections
+24 shall be ten thousand dollars.
+25 (e) In addition to the fees under (a) through (d) of this
+26 subsection, the department may charge an additional one-time fee of
+27 five dollars for each service connection in a new water system.
+28 (f) Until June 30, 2007, in addition to the fees under (a) through
+29 (e) of this subsection, the department may charge municipal water
+30 suppliers, as defined in RCW 90.03.015, an additional annual fee
+31 equivalent to twenty-five cents for each residential service connection
+32 for the purpose of funding the water conservation activities in section
+33 7 of this act.
+34 (7) The department may phase-in the implementation for any group of
+35 systems provided the schedule for implementation is established by
+36 rule.  Prior to implementing the operating permit requirement on water
+37 systems having less than five hundred service connections, the
+38 department shall form a committee composed of persons operating these
+2E2SHB 1338.SL p. 18
+
+ 1 systems.  The committee shall be composed of the department of health,
+ 2 two operators of water systems having under one hundred connections,
+ 3 two operators of water systems having between one hundred and two
+ 4 hundred service connections, two operators of water systems having
+ 5 between two hundred and three hundred service connections, two
+ 6 operators of water systems having between three hundred and four
+ 7 hundred service connections, two operators of water systems having
+ 8 between four hundred and five hundred service connections, and two
+ 9 county public health officials.  The members shall be chosen from
+10 different geographic regions of the state.  This committee shall
+11 develop draft rules to implement this section.  The draft rules will
+12 then be subject to the rule-making procedures in accordance with
+13 chapter 34.05 RCW.
+14 (8) The department shall notify existing public water systems of
+15 the requirements of RCW 70.119A.030, 70.119A.060, and this section at
+16 least one hundred twenty days prior to the date that an application for
+17 a permit is required pursuant to RCW 70.119A.030, 70.119A.060, and this
+18 section.
+19 (9) The department shall issue one operating permit to any approved
+20 satellite system management agency.  Operating permit fees for approved
+21 satellite system management agencies shall be one dollar per connection
+22 per year for the total number of connections under the management of
+23 the approved satellite agency.  The department shall define by rule the
+24 meaning of the term "satellite system management agency."  If a
+25 statutory definition of this term exists, then the department shall
+26 adopt by rule a definition consistent with the statutory definition.
+27 (10) For purposes of this section, "group A public water system"
+28 and "system" mean those water systems with fifteen or more service
+29 connections, regardless of the number of people; or a system serving an
+30 average of twenty-five or more people per day for sixty or more days
+31 within a calendar year, regardless of the number of service
+32 connections.
+33 NEW SECTION.  Sec. 19.  If any provision of this act or its
+34 application to any person or circumstance is held invalid, the
+35 remainder of the act or the application of the provision to other
+p. 19 2E2SHB 1338.SL
+
+ 1 persons or circumstances is not affected.
+Passed by the House June 5, 2003.
+Passed by the Senate June 10, 2003.
+Approved by the Governor June 20, 2003.
+Filed in Office of Secretary of State June 20, 2003.
+2E2SHB 1338.SL p. 20
