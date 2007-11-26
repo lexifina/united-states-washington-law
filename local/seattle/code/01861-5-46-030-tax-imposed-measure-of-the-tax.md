@@ -1,0 +1,30 @@
+# 5.46.030 Tax imposed—Measure of the tax
+
+A. For all periods from January 1, 2008 through December 31, 2015, a square footage business tax for the act or privilege of engaging in business activities within the city is hereby levied upon and shall be collected from every person that leases, owns, occupies or otherwise maintains an office or place of business within the city. The tax shall be measured by the number of square feet of business floor space and other floor space for each office or place of business leased, owned, occupied or otherwise maintained within the city during the reporting period. No person shall owe square footage business tax for engaging in business activities within the city after December 31, 2015 and this Chapter 5.46 shall be limited to determining and collecting the square footage business tax due for persons engaging in business activities within the city prior to December 31, 2015.
+
+B. The amount of the tax due shall be equal to the sum of the number of square feet of business floor space for each office or place of business leased, owned, occupied or otherwise maintained within the city multiplied by the rate of $0.39 quarterly ($1.56 annually), and the number of square feet of other floor space for each office or place of business leased, owned, occupied or otherwise maintained within the city multiplied by the rate of $0.13 quarterly ($0.52 annually). The Director will adjust the square footage business tax rate annually for inflation as follows: the tax rate for a year will be equal to the tax rate for the previous year increased (or decreased) by the percentage change in the annual Seattle-Tacoma-Bremerton, WA consumer price index for all urban consumers (CPI-U) for the previous year.
+
+C. Persons with more than one office or place of business must include all business floor space and other floor space for all locations. When a person rents space to another person, the person occupying the rental space is responsible for the square footage business tax on that rental space only if the renter has exclusive right of possession in the space as against the landlord. Space rented for the storage of goods in a warehouse where no walls separate the goods, and where the exclusive right of possession in the space is not held by the person to whom the space is rented, shall be included in the other floor space of the person that operates the warehouse business, and not by the business renting the warehouse space.
+
+D. Persons whose business floor space, other floor space, or period of occupancy changes during a reporting period shall prorate the business floor space or other floor space for the reporting period. A change in the period of occupancy during the reporting period shall be prorated using a ratio of the number of days of occupancy during the reporting period compared to the total number of days within the reporting period. If the amount of business floor space or other floor space changes during the reporting period, floor space for the period shall be computed as a weighted average of the rentable space occupied during different segments of the reporting period. Weighting will be based upon the percentage of the reporting period that a given amount of space was leased, owned, occupied, or otherwise maintained within the city.
+
+E. Any person required to pay the square footage business tax imposed in this chapter that also pays the business license tax as imposed in Section 5.45.050 may take a credit against the square footage business tax computed as follows:
+
+1. The credit is equal to the square footage business tax owed for the reporting period multiplied by the ratio of adjusted gross income derived from the Seattle business location(s) for the reporting period to the total gross income derived from the Seattle business location(s) for the reporting period.
+
+2. For the purpose of this section, "total gross income derived from the Seattle business location(s)" is equal to the total gross income derived from the business activities rendered by, generated from, or attributable to the place(s) of business located within the City.
+
+3. For the purpose of this section, "adjusted gross income derived from the Seattle business location(s)" shall include total gross income derived from the Seattle business location(s) less:
+
+(a) income derived from the sales of tangible personal property and retail services by the Seattle business location(s) delivered to a location within the State of Washington where no local jurisdiction imposes an eligible gross receipts tax; and
+
+(b) the gross income of the Seattle business location(s) subject to the business license tax under subsection 5.45.050.F as determined by Section 5.45.060 through Section 5.45.080 less the gross income of the Seattle business location(s) subject to the business li-
+
+(Seattle 9-17) 5-58
+cense tax under subsection 5.45.050.F as determined by Section 5.45.060 through Section 5.45.080 less the gross income of the Seattle business location(s) subject to the business license tax under subsection 5.45.050.F as determined by Section 5.45.060 through Section 5.45.076 and Section 5.45.081.
+
+When the change in income calculated in subsection 3(b) is a negative number, the amount so calculated shall reduce the amount calculated in subsection 3(a); however, if the sum of the totals calculated under subsections 3(a) and 3(b) is a negative number, then the adjusted gross income derived from the Seattle business location(s) shall be equal to the total gross income derived from the Seattle business location(s).
+
+4. In computing the tax credit, any gross receipts from manufacturing, extracting, and printing, and also subject to a selling tax (such as retailing and wholesaling) according to the Multiple Activity Tax Credit (Section 5.45.070), shall be included in the gross income and the adjusted gross income only once.
+
+(Ord. 125211, § 7, 2016; Ord. 124910, § 1, 2015; Ord. 123704, § 8, 2011; Ord. 123239, § 7, 2010; Ord. 123063, § 12, 2009; Ord. 122564, § 1, 11-26-07)
