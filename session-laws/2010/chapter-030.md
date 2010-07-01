@@ -1,18 +1,18 @@
 # Chapter 30, Laws of 2010: 61st Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SECOND SUBSTITUTE HOUSE BILL 2956
+SUBSTITUTE HOUSE BILL 2704
 Chapter 30, Laws of 2010
 61st Legislature
-2010 1st Special Session
-HOSPITALS--SAFETY NET ASSESSMENT
-EFFECTIVE DATE: 04/27/10
-Passed by the House April 10, 2010
-  Yeas 65  Nays 31  
+2010 Regular Session
+MAIN STREET PROGRAM--TRANSFER
+EFFECTIVE DATE: 07/01/10
+Passed by the House February 15, 2010
+  Yeas 91  Nays 7  
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate April 10, 2010
-  Yeas 26  Nays 15  
+Passed by the Senate March 2, 2010
+  Yeas 45  Nays 0  
 BRAD OWEN
 President of the Senate
   CERTIFICATE
@@ -20,1317 +20,198 @@ I, Barbara Baker, Chief Clerk of
 the House of Representatives of
 the State of Washington, do hereby
 certify  that  the  attached  is
-ENGROSSED SECOND SUBSTITUTE HOUSE
-BILL 2956 as passed by the House of
+SUBSTITUTE  HOUSE  BILL  2704  as
+passed  by  the  House  of
 Representatives and the Senate on
 the dates hereon set forth.
 BARBARA BAKER
 Chief Clerk
-Approved April 27, 2010, 2:13 p.m.
+Approved March 12, 2010, 2:00 p.m.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-April 28, 2010
+March 12, 2010
 Secretary of State
 State of Washington
 
 _____________________________________________
-ENGROSSED SECOND SUBSTITUTE HOUSE BILL 2956
+SUBSTITUTE HOUSE BILL 2704
 _____________________________________________
-AS AMENDED BY THE SENATE
-Passed Legislature - 2010 1st Special Session
+Passed Legislature - 2010 Regular Session
 State of Washington 61st Legislature 2010 Regular Session
-By  House Ways & Means (originally sponsored by Representatives
-Pettigrew, Williams, and Maxwell; by request of Governor Gregoire)
-READ FIRST TIME 03/01/10.
- 1 AN ACT Relating to a hospital safety net assessment for increased
- 2 hospital payments to improve health care access for the citizens of
- 3 Washington; amending 2009 c 564 s 209 (uncodified); reenacting and
- 4 amending RCW 43.84.092; adding a new section to chapter 70.47 RCW;
- 5 adding a new chapter to Title 74 RCW; creating a new section; providing
- 6 an expiration date; and declaring an emergency.
- 7 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 8 NEW SECTION.  Sec. 1.  PURPOSE, FINDINGS, AND INTENT.  (1) The
- 9 purpose of this chapter is to provide for a safety net assessment on
-10 certain Washington hospitals, which will be used solely to augment
-11 funding from all other sources and thereby obtain additional funds to
-12 restore recent reductions and to support additional payments to
-13 hospitals for medicaid services.
-14 (2) The legislature finds that:
-15 (a) Washington hospitals, working with the department of social and
-16 health services, have proposed a hospital safety net assessment to
-17 generate additional state and federal funding for the medicaid program,
-18 which will be used to partially restore recent inpatient and outpatient
-p. 1 E2SHB 2956.SL
+By House State Government & Tribal Affairs (originally sponsored by
+Representatives Takko, Hinkle, Appleton, Haler, Rolfes, Van De Wege,
+Quall, Warnick, and Morris)
+READ FIRST TIME 01/28/10.
+ 1 AN ACT Relating to transferring the Washington main street program
+ 2 to the department of archaeology and historic preservation; amending
+ 3 RCW 35.100.020, 43.360.010, and 82.73.050; reenacting and amending RCW
+ 4 82.73.010; creating new sections; and providing an effective date.
+ 5 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 6 NEW SECTION.  Sec. 1.  Many of Washington's communities use the
+ 7 main street program to address issues facing their older traditional
+ 8 commercial districts.  The main street program is a preservation-based
+ 9 economic development program that assists communities in implementing
+10 a locally driven downtown revitalization effort.  However, the main
+11 street program is broader than merely preserving a community's
+12 downtown, it is the revitalization of that community's downtown.
+13 Downtown revitalization creates jobs and puts people to work.  Downtown
+14 revitalization attracts new businesses and offers local investment
+15 opportunities.  New and expanding downtown businesses generate
+16 increased sales tax and attract export dollars to the community.
+17 Therefore, the legislature finds that the movement of the main street
+18 program from the department of commerce to the department of
+p. 1 SHB 2704.SL
 
- 1 reductions in hospital reimbursement rates and provide for an increase
- 2 in hospital payments; and
- 3 (b) The hospital safety net assessment and hospital safety net
- 4 assessment fund created in this chapter allows the state to generate
- 5 additional federal financial participation for the medicaid program and
- 6 provides for increased reimbursement to hospitals.
- 7 (3) In adopting this chapter, it is the intent of the legislature:
- 8 (a) To impose a hospital safety net assessment to be used solely
- 9 for the purposes specified in this chapter;
-10 (b) That funds generated by the assessment shall be used solely to
-11 augment all other funding sources and not as a substitute for any other
-12 funds;
-13 (c) That the total amount assessed not exceed the amount needed, in
-14 combination with all other available funds, to support the
-15 reimbursement rates and other payments authorized by this chapter; and
-16 (d) To condition the assessment on receiving federal approval for
-17 receipt of additional federal financial participation and on
-18 continuation of other funding sufficient to maintain hospital inpatient
-19 and outpatient reimbursement rates and small rural disproportionate
-20 share payments at least at the levels in effect on July 1, 2009.
-21 NEW SECTION.  Sec. 2.  DEFINITIONS.  The definitions in this
-22 section apply throughout this chapter unless the context clearly
-23 requires otherwise.
-24 (1) "Certified public expenditure hospital" means a hospital
-25 participating in the department's certified public expenditure payment
-26 program as described in WAC 388-550-4650 or successor rule.
-27 (2) "Critical access hospital" means a hospital as described in RCW
-28 74.09.5225.
-29 (3) "Department" means the department of social and health
-30 services.
-31 (4) "Fund" means the hospital safety net assessment fund
-32 established under section 3 of this act.
-33 (5) "Hospital" means a facility licensed under chapter 70.41 RCW.
-34 (6) "Long-term acute care hospital" means a hospital which has an
-35 average inpatient length of stay of greater than twenty-five days as
-36 determined by the department of health.
-E2SHB 2956.SL p. 2
+ 1 archaeology and historic preservation is designed to provide for both
+ 2 the preservation of a community's downtown and economic development for
+ 3 that community.
+ 4 Sec. 2.  RCW 35.100.020 and 2002 c 79 s 2 are each amended to read
+ 5 as follows:
+ 6 The definitions in this section apply throughout this chapter
+ 7 unless the context clearly requires otherwise.
+ 8 (1) "Local retail sales and use tax" means the tax levied by a city
+ 9 or town under RCW 82.14.030, excluding that portion which a county is
+10 entitled to receive under RCW 82.14.030.
+11 (2) "Local retail sales and use tax increment revenue" means that
+12 portion of the local retail sales and use tax collected in each year
+13 upon any retail sale or any use of an article of tangible personal
+14 property within a downtown or neighborhood commercial district that is
+15 in excess of the amount of local retail sales and use tax collected on
+16 sales or uses within the downtown or neighborhood commercial district
+17 in the year preceding.
+18 (3) "Downtown or neighborhood commercial district" means (a) an
+19 area or areas designated by the legislative authority of a city or town
+20 with a population over one hundred thousand and that are typically
+21 limited to the pedestrian core area or the central commercial district
+22 and compact business districts that serve specific neighborhoods within
+23 the city or town; or (b) commercial areas designated as main street
+24 areas by the ((office of trade and economic development)) department of
+25 archaeology and historic preservation.
+26 (4) "Community revitalization project" means:
+27 (a) Health and safety improvements authorized to be publicly
+28 financed under chapter 35.80 or 35.81 RCW;
+29 (b) Publicly owned or leased facilities within the jurisdiction of
+30 a local government which the sponsor has authority to provide; and
+31 (c) Expenditure for any of the following purposes:
+32 (i) Providing environmental analysis, professional management,
+33 planning, and promotion within a downtown or neighborhood commercial
+34 district including the management and promotion of retail trade
+35 activities in the district;
+36 (ii) Providing maintenance and security for common or public areas
+37 in the downtown or neighborhood commercial district;
+SHB 2704.SL p. 2
 
- 1 (7) "Managed care organization" means an organization having a
- 2 certificate of authority or certificate of registration from the office
- 3 of the insurance commissioner that contracts with the department under
- 4 a comprehensive risk contract to provide prepaid health care services
- 5 to eligible clients under the department's medicaid managed care
- 6 programs, including the healthy options program.
- 7 (8) "Medicaid" means the medical assistance program as established
- 8 in Title XIX of the social security act and as administered in the
- 9 state of Washington by the department of social and health services.
-10 (9) "Medicare cost report" means the medicare cost report, form
-11 2552-96, or successor document.
-12 (10) "Nonmedicare hospital inpatient day" means total hospital
-13 inpatient days less medicare inpatient days, including medicare days
-14 reported for medicare managed care plans, as reported on the medicare
-15 cost report, form 2552-96, or successor forms, excluding all skilled
-16 and nonskilled nursing facility days, skilled and nonskilled swing bed
-17 days, nursery days, observation bed days, hospice days, home health
-18 agency days, and other days not typically associated with an acute care
-19 inpatient hospital stay.
-20 (11) "Prospective payment system hospital" means a hospital
-21 reimbursed for inpatient and outpatient services provided to medicaid
-22 beneficiaries under the inpatient prospective payment system and the
-23 outpatient prospective payment system as defined in WAC 388-550-1050.
-24 For purposes of this chapter, prospective payment system hospital does
-25 not include a hospital participating in the certified public
-26 expenditure program or a bordering city hospital located outside of the
-27 state of Washington and in one of the bordering cities listed in WAC
-28 388-501-0175 or successor regulation.
-29 (12) "Psychiatric hospital" means a hospital facility licensed as
-30 a psychiatric hospital under chapter 71.12 RCW.
-31 (13) "Regional support network" has the same meaning as provided in
-32 RCW 71.24.025.
-33 (14)  "Rehabilitation  hospital"  means  a  medicare-certified
-34 freestanding inpatient rehabilitation facility.
-35 (15) "Secretary" means the secretary of the department of social
-36 and health services.
-37 (16) "Small rural disproportionate share hospital payment" means a
-p. 3 E2SHB 2956.SL
+ 1 (iii) Historic preservation activities authorized under RCW
+ 2 35.21.395; or
+ 3 (iv) Project design and planning, land acquisition, site
+ 4 preparation, construction, reconstruction, rehabilitation, improvement,
+ 5 operation, and installation of a public facility; the costs of
+ 6 financing, including interest during construction, legal and other
+ 7 professional services, taxes, and insurance; the costs of complying
+ 8 with this chapter and other applicable law; and the administrative
+ 9 costs reasonably necessary and related to these costs.
+10 Sec. 3.  RCW 43.360.010 and 2009 c 565 s 44 are each amended to
+11 read as follows:
+12 The definitions in this section apply throughout this chapter
+13 unless the context clearly requires otherwise.
+14 (1) "Area" means a geographic area within a local government that
+15 is described by a closed perimeter boundary.
+16 (2) "Department" means the department of ((commerce)) archaeology
+17 and historic preservation.
+18 (3) "Director" means the director of the department ((of
+19 commerce)).
+20      (4) "Local government" means a city, code city, or town.
+21 (5) "Qualified levels of participation" means a local downtown or
+22 neighborhood commercial district revitalization program that has been
+23 designated by the department.
+24 Sec. 4.  RCW 82.73.010 and 2009 c 565 s  55 are each reenacted and
+25 amended to read as follows:
+26 Unless the context clearly requires otherwise, the definitions in
+27 this section apply throughout this chapter.
+28 (1) "Applicant" means a person applying for a tax credit under this
+29 chapter.
+30 (2) "Contribution" means cash contributions.
+31 (3) "Department" means the department of revenue.
+32 (4) "Main street trust fund" means the ((department of commerce's))
+33 Washington main street trust fund account under RCW 43.360.050.
+34 (5) "Person" has the meaning given in RCW 82.04.030.
+35 (6) "Program" means a nonprofit organization under internal revenue
+36 code sections 501(c)(3) or 501(c)(6), with the sole mission of
+p. 3 SHB 2704.SL
 
- 1 payment made in accordance with WAC 388-550-5200 or subsequently filed
- 2 regulation.
- 3 NEW SECTION.  Sec. 3.  HOSPITAL SAFETY NET ASSESSMENT FUND.  (1) A
- 4 dedicated fund is hereby established within the state treasury to be
- 5 known as the hospital safety net assessment fund.  The purpose and use
- 6 of the fund shall be to receive and disburse funds, together with
- 7 accrued interest, in accordance with this chapter.  Moneys in the fund,
- 8 including interest earned, shall not be used or disbursed for any
- 9 purposes other than those specified in this chapter.  Any amounts
-10 expended from the fund that are later recouped by the department on
-11 audit or otherwise shall be returned to the fund.
-12 (a) Any unexpended balance in the fund at the end of a fiscal
-13 biennium shall carry over into the following biennium and shall be
-14 applied to reduce the amount of the assessment under section 6(1)(c) of
-15 this act.
-16 (b) Any amounts remaining in the fund on July 1, 2013, shall be
-17 used to make increased payments in accordance with sections 10 and 13
-18 of this act for any outstanding claims  with dates of service prior to
-19 July 1, 2013.  Any amounts remaining in the fund after such increased
-20 payments are made shall be refunded to hospitals, pro rata according to
-21 the amount paid by the hospital, subject to the limitations of federal
-22 law.
-23 (2) All assessments, interest, and penalties collected by the
-24 department under sections 4 and 6 of  this act shall be deposited into
-25 the fund.
-26 (3) Disbursements from the fund may be made only as follows:
-27 (a) Subject to appropriations and the continued availability of
-28 other funds in an amount sufficient to maintain the level of medicaid
-29 hospital rates in effect on July 1, 2009;
-30 (b) Upon certification by the secretary that the conditions set
-31 forth in section 17(1) of this act have been met with respect to the
-32 assessments imposed under section 4 (1) and (2) of this act, the
-33 payments provided under section 9 of this act, payments provided under
-34 section 13(2) of this act, and any initial payments under sections 11
-35 and 12 of this act, funds shall be disbursed in the amount necessary to
-36 make the payments specified in those sections;
-E2SHB 2956.SL p. 4
+ 1 revitalizing a downtown or neighborhood commercial district area, that
+ 2 is designated by the department of ((commerce)) archaeology and
+ 3 historic preservation as described in RCW 43.360.010 through
+ 4 43.360.050.
+ 5 Sec. 5.  RCW 82.73.050 and 2005 c 514 s 906 are each amended to
+ 6 read as follows:
+ 7 The department of ((community, trade, and economic development))
+ 8 archaeology and historic preservation shall provide information to the
+ 9 department to administer this chapter, including a list of designated
+10 programs that shall be updated as necessary.
+11 NEW SECTION.  Sec. 6.  (1) All powers, duties, and functions of the
+12 department of commerce pertaining to the Washington main street program
+13 are transferred to the department of archaeology and historic
+14 preservation.
+15 (2)(a) All reports, documents, surveys, books, records, files,
+16 papers, or written material in the possession of the department of
+17 commerce pertaining to the powers, functions, and duties transferred
+18 shall be delivered to the custody of the department of archaeology and
+19 historic preservation.  All cabinets, furniture, office equipment,
+20 motor vehicles, and other tangible property employed by the department
+21 of commerce in carrying out the powers, functions, and duties
+22 transferred shall be made available to the department of archaeology
+23 and historic preservation.  All funds, credits, or other assets held in
+24 connection with the powers, functions, and duties transferred shall be
+25 assigned to the department of archaeology and historic preservation.
+26 (b) Any appropriations made to the department of commerce for
+27 carrying out the powers, functions, and duties transferred shall, on
+28 the effective date of this section, be transferred and credited to the
+29 department of archaeology and historic preservation.
+30 (c) Whenever any question arises as to the transfer of any
+31 personnel, funds, books, documents, records, papers, files, equipment,
+32 or other tangible property used or held  in the exercise of the powers
+33 and the performance of the duties and functions transferred, the
+34 director of financial management shall make a determination as to the
+35 proper allocation and certify the same to the state agencies concerned.
+SHB 2704.SL p. 4
 
- 1 (c) Upon certification by the secretary that the conditions set
- 2 forth in section 17(1) of this act have been met with respect to the
- 3 assessments imposed under section 4(3) of this act and the payments
- 4 provided under sections 10 and 14 of this act, payments made subsequent
- 5 to the initial payments under sections 11 and 12 of this act, and
- 6 payments under section 13(3) of this act, funds shall be disbursed
- 7 periodically as necessary to make the payments as specified in those
- 8 sections;
- 9 (d) To refund erroneous or excessive payments made by hospitals
-10 pursuant to this chapter;
-11 (e) The sum of forty-nine million three hundred thousand dollars
-12 per biennium may be expended in lieu of state general fund payments to
-13 hospitals.  An additional sum of seventeen million five hundred
-14 thousand dollars for the 2009-2011 fiscal biennium may be expended in
-15 lieu of state general fund payments to hospitals if additional federal
-16 financial participation under section 5001 of P.L. No. 111-5 is
-17 extended beyond December 31, 2010;
-18 (f) The sum of one million dollars per biennium may be disbursed
-19 for payment of administrative expenses incurred by the department in
-20 performing the activities authorized by this chapter;
-21 (g) To repay the federal government for any excess payments made to
-22 hospitals from the fund if the assessments or payment increases set
-23 forth in this chapter are deemed out of compliance with federal
-24 statutes and regulations and all appeals have been exhausted.  In such
-25 a case, the department may require hospitals receiving excess payments
-26 to refund the payments in question to the fund.  The state in turn
-27 shall return funds to the federal government in the same proportion as
-28 the original financing.  If a hospital is unable to refund payments,
-29 the state shall develop a payment plan and/or deduct moneys from future
-30 medicaid payments.
-31 NEW SECTION.  Sec. 4.  ASSESSMENTS.  (1) An assessment is imposed
-32 as set forth in this subsection effective after the date when the
-33 applicable conditions under section 17(1) of this act have been
-34 satisfied through June 30, 2013, for the purpose of funding restoration
-35 of reimbursement rates under sections 9(1) and 13(2)(a) of this act and
-36 funding payments made subsequent to the initial payments under sections
-37 11 and 12 of this act.  Payments under this subsection are due and
-p. 5 E2SHB 2956.SL
-
- 1 payable on the first day of each calendar quarter after the department
- 2 sends notice of assessment to affected hospitals.  However, the initial
- 3 assessment is not due and payable less than thirty calendar days after
- 4 notice of the amount due has been provided to affected hospitals.
- 5 (a) For the period beginning on the date the applicable conditions
- 6 under section 17(1) of this act are met through December 31, 2010:
- 7 (i) Each prospective payment system hospital shall pay an
- 8 assessment of thirty-two dollars for each annual nonmedicare hospital
- 9 inpatient day, multiplied by the number of days in the assessment
-10 period divided by three hundred sixty-five.
-11 (ii) Each critical access hospital shall pay an assessment of ten
-12 dollars for each annual nonmedicare hospital inpatient day, multiplied
-13 by the number of days in the assessment period divided by three hundred
-14 sixty-five.
-15 (b) For the period beginning on January 1, 2011, and ending on June
-16 30, 2011:
-17 (i) Each prospective payment system hospital shall pay an
-18 assessment of forty dollars for each annual nonmedicare hospital
-19 inpatient day, multiplied by the number of days in the assessment
-20 period divided by three hundred sixty-five.
-21 (ii) Each critical access hospital shall pay an assessment of ten
-22 dollars for each annual nonmedicare hospital inpatient day, multiplied
-23 by the number of days in the assessment period divided by three hundred
-24 sixty-five.
-25 (c) For the period beginning July 1, 2011, through June 30, 2013:
-26 (i) Each prospective payment system hospital shall pay an
-27 assessment of forty-four dollars for each annual nonmedicare hospital
-28 inpatient day, multiplied by the number of days in the assessment
-29 period divided by three hundred sixty-five.
-30 (ii) Each critical access hospital shall pay an assessment of ten
-31 dollars for each annual nonmedicare hospital inpatient day, multiplied
-32 by the number of days in the assessment period divided by three hundred
-33 sixty-five.
-34 (d)(i) For purposes of (a) and (b) of this subsection, the
-35 department shall determine each hospital's annual nonmedicare hospital
-36 inpatient days by summing the total reported nonmedicare inpatient days
-37 for each hospital that is not exempt from the assessment as described
-38 in section 5 of this act for the relevant state fiscal year 2008
-E2SHB 2956.SL p. 6
-
- 1 portions included in the hospital's fiscal year end reports 2007 and/or
- 2 2008 cost reports.  The department shall use nonmedicare hospital
- 3 inpatient day data for each hospital taken from the centers for
- 4 medicare and medicaid services' hospital 2552-96 cost report data file
- 5 as of November 30, 2009, or equivalent data collected by the
- 6 department.
- 7 (ii) For purposes of (c) of this subsection, the department shall
- 8 determine each hospital's annual nonmedicare hospital inpatient days by
- 9 summing the total reported nonmedicare hospital inpatient days for each
-10 hospital that is not exempt from the assessment under section 5 of this
-11 act, taken from the most recent publicly available hospital 2552-96
-12 cost report data file or successor data file available through the
-13 centers for medicare and medicaid services, as of a date to be
-14 determined by the department.  If cost report data are unavailable from
-15 the foregoing source for any hospital subject to the assessment, the
-16 department shall collect such information directly from the hospital.
-17 (2) An assessment is imposed in the amounts set forth in this
-18 section for the purpose of funding the restoration of the rates under
-19 sections 9(2) and 13(2)(b) of this act and funding the initial payments
-20 under sections 11 and 12 of this act, which shall be due and payable
-21 within thirty calendar days after the department has transmitted a
-22 notice of assessment to hospitals.  Such notice shall be transmitted
-23 immediately upon determination by the secretary that the applicable
-24 conditions established by section 17(1) of this act have been met.
-25 (a) Prospective payment system hospitals.
-26 (i) Each prospective payment system hospital shall pay an
-27 assessment of thirty dollars for each annual nonmedicare hospital
-28 inpatient day up to sixty thousand per year, multiplied by a ratio, the
-29 numerator of which is the number of days between June 30, 2009, and the
-30 day after the applicable conditions established by section 17(1) of
-31 this act have been met and the denominator of which is three hundred
-32 sixty-five.
-33 (ii) Each prospective payment system hospital shall pay an
-34 assessment of one dollar for each annual nonmedicare hospital inpatient
-35 day over and above sixty thousand per year, multiplied by a ratio, the
-36 numerator of which is the number of days between June 30, 2009, and the
-37 day after the applicable conditions established by section 17(1) of
-p. 7 E2SHB 2956.SL
-
- 1 this act have been met and the denominator of which is three hundred
- 2 sixty-five.
- 3 (b) Each critical access hospital shall pay an assessment of ten
- 4 dollars for each annual nonmedicare hospital inpatient day, multiplied
- 5 by a ratio, the numerator of which is the number of days between June
- 6 30, 2009, and the day after the applicable conditions established by
- 7 section 17(1) of this act have been met and the denominator of which is
- 8 three hundred sixty-five.
- 9 (c) For purposes of this subsection, the department shall determine
-10 each hospital's annual nonmedicare hospital inpatient days by summing
-11 the total reported nonmedicare inpatient days for each hospital that is
-12 not exempt from the assessment as described in section 5 of this act
-13 for the relevant state fiscal year 2008 portions included in the
-14 hospital's fiscal year end reports 2007 and/or 2008 cost reports.  The
-15 department shall use nonmedicare hospital inpatient day data for each
-16 hospital taken from the centers for medicare and medicaid services'
-17 hospital 2552-96 cost report data file as of November 30, 2009, or
-18 equivalent data collected by the department.
-19 (3) An assessment is imposed as set forth in this subsection for
-20 the period February 1, 2010, through June 30, 2013, for the purpose of
-21 funding increased hospital payments under sections 10 and 13(3) of this
-22 act, which shall be due and payable on the first day of each calendar
-23 quarter after the department has sent notice of the assessment to each
-24 affected hospital, provided that the initial assessment shall be
-25 transmitted only after the secretary has determined that the applicable
-26 conditions established by section 17(1) of this act have been satisfied
-27 and shall be payable no less than thirty calendar days after the
-28 department sends notice of the amount due to affected hospitals.  The
-29 initial assessment shall include the full amount due from February 1,
-30 2010, through the date of the notice.
-31 (a) For the period February 1, 2010, through December 31, 2010:
-32 (i) Prospective payment system hospitals.
-33 (A) Each prospective payment system hospital shall pay an
-34 assessment of one hundred nineteen dollars for each annual nonmedicare
-35 hospital inpatient day up to sixty thousand per year, multiplied by the
-36 number of days in the assessment period divided by three hundred sixty-
-37 five.
-E2SHB 2956.SL p. 8
-
- 1 (B) Each prospective payment system hospital shall pay an
- 2 assessment of five dollars for each annual nonmedicare hospital
- 3 inpatient day over and above sixty thousand per year, multiplied by the
- 4 number of days in the assessment period divided by three hundred sixty-
- 5 five.
- 6 (ii) Each psychiatric hospital and each rehabilitation hospital
- 7 shall pay an assessment of thirty-one dollars for each annual
- 8 nonmedicare hospital inpatient day, multiplied by the number of days in
- 9 the assessment period divided by three hundred sixty-five.
-10 (b) For the period beginning on January 1, 2011, and ending on June
-11 30, 2011:
-12 (i) Prospective payment system hospitals.
-13 (A) Each prospective payment system hospital shall pay an
-14 assessment of one hundred fifty dollars for each annual nonmedicare
-15 inpatient day up to sixty thousand per year, multiplied by the number
-16 of days in the assessment period divided by three hundred sixty-five.
-17 (B) Each prospective payment system hospital shall pay an
-18 assessment of six dollars for each annual nonmedicare inpatient day
-19 over and above sixty thousand per year, multiplied by the number of
-20 days in the assessment period divided by three hundred sixty-five.  The
-21 department may adjust the assessment or the number of nonmedicare
-22 hospital inpatient days used to calculate the assessment amount if
-23 necessary to maintain compliance with federal statutes and regulations
-24 related to medicaid program health care-related taxes.
-25 (ii) Each psychiatric hospital and each rehabilitation hospital
-26 shall pay an assessment of thirty-nine dollars for each annual
-27 nonmedicare hospital inpatient day, multiplied by the number of days in
-28 the assessment period divided by three hundred sixty-five.
-29 (c) For the period beginning July 1, 2011, through June 30, 2013:
-30 (i) Prospective payment system hospitals.
-31 (A) Each prospective payment system hospital shall pay an
-32 assessment of one hundred fifty-six dollars for each annual nonmedicare
-33 hospital inpatient day up to sixty thousand per year, multiplied by the
-34 number of days in the assessment period divided by three hundred sixty-
-35 five.
-36 (B) Each prospective payment system hospital shall pay an
-37 assessment of six dollars for each annual nonmedicare inpatient day
-38 over and above sixty thousand per year, multiplied by the number of
-p. 9 E2SHB 2956.SL
-
- 1 days in the assessment period divided by three hundred sixty-five.  The
- 2 department may adjust the assessment or the number of nonmedicare
- 3 hospital inpatient days if necessary to maintain compliance with
- 4 federal statutes and regulations related to medicaid program health
- 5 care-related taxes.
- 6 (ii) Each psychiatric hospital and each rehabilitation hospital
- 7 shall pay an assessment of thirty-nine dollars for each annual
- 8 nonmedicare inpatient day, multiplied by the number of days in the
- 9 assessment period divided by three hundred sixty-five.
-10 (d)(i) For purposes of (a) and (b) of this subsection, the
-11 department shall determine each hospital's annual nonmedicare hospital
-12 inpatient days by summing the total reported nonmedicare inpatient days
-13 for each hospital that is not exempt from the assessment as described
-14 in section 5 of this act for the relevant state fiscal year 2008
-15 portions included in the hospital's fiscal year end reports 2007 and/or
-16 2008 cost reports.  The department shall use nonmedicare hospital
-17 inpatient day data for each hospital taken from the centers for
-18 medicare and medicaid services' hospital 2552-96 cost report data file
-19 as of November 30, 2009, or equivalent data collected by the
-20 department.
-21 (ii) For purposes of (c) of this subsection, the department shall
-22 determine each hospital's annual nonmedicare hospital inpatient days by
-23 summing the total reported nonmedicare hospital inpatient days for each
-24 hospital that is not exempt from the assessment under section 5 of this
-25 act, taken from the most recent publicly available hospital 2552-96
-26 cost report data file or successor data file available through the
-27 centers for medicare and medicaid services, as of a date to be
-28 determined by the department.  If cost report data are unavailable from
-29 the foregoing source for any hospital subject to the assessment, the
-30 department shall collect such information directly from the hospital.
-31 (4) Notwithstanding the provisions of section 8 of this act,
-32 nothing in this act is intended to prohibit a hospital from including
-33 assessment amounts paid in accordance with this section on their
-34 medicare and medicaid cost reports.
-35 NEW SECTION.  Sec. 5.  EXEMPTIONS.  The following hospitals are
-36 exempt from any assessment under this chapter provided that if and to
-37 the extent any exemption is held invalid by a court of competent
-E2SHB 2956.SL p. 10
-
- 1 jurisdiction or by the centers for medicare and medicaid services,
- 2 hospitals previously exempted shall be liable for assessments due after
- 3 the date of final invalidation:
- 4 (1) Hospitals owned or operated by an agency of federal or state
- 5 government, including but not limited to western state hospital and
- 6 eastern state hospital;
- 7 (2) Washington public hospitals that participate in the certified
- 8 public expenditure program;
- 9 (3) Hospitals that do not charge directly or indirectly for
-10 hospital services; and
-11 (4) Long-term acute care hospitals.
-12 NEW SECTION.  Sec. 6.  ADMINISTRATION AND COLLECTION.  (1) The
-13 department, in cooperation with the office of financial management,
-14 shall develop rules for determining the amount to be assessed to
-15 individual hospitals, notifying individual hospitals of the assessed
-16 amount, and collecting the amounts due.  Such rule making shall
-17 specifically include provision for:
-18 (a) Transmittal of quarterly notices of assessment by the
-19 department to each hospital informing the hospital of its nonmedicare
-20 hospital inpatient days and the assessment amount due and payable.
-21 Such quarterly notices shall be sent to each hospital at least thirty
-22 calendar days prior to the due date for the quarterly assessment
-23 payment.
-24 (b) Interest on delinquent assessments at the rate specified in RCW
-25 82.32.050.
-26 (c) Adjustment of the assessment amounts as follows:
-27 (i) For each fiscal year beginning July 1, 2010, the assessment
-28 amounts under section 4 (1) and (3) of this act may be adjusted as
-29 follows:
-30 (A) If sufficient other funds for hospitals, excluding any
-31 extension of section 5001 of P.L. No. 111-5, are available to support
-32 the reimbursement rates and other payments under section 9, 10, 11, 12,
-33 or 13 of this act without utilizing the full assessment authorized
-34 under section 4 (1) or (3) of this act, the department shall reduce the
-35 amount of the assessment for prospective payment system, psychiatric,
-36 and rehabilitation hospitals proportionately to the minimum level
-37 necessary to support those reimbursement rates and other payments.
-p. 11 E2SHB 2956.SL
-
- 1 (B) Provided that none of the conditions set forth in section 17(2)
- 2 of this act have occurred, if the department's forecasts indicate that
- 3 the assessment amounts under section 4 (1) and (3) of this act,
- 4 together with all other available funds, are not sufficient to support
- 5 the reimbursement rates and other payments under section 9, 10, 11, 12,
- 6 or 13 of this act, the department shall increase the assessment rates
- 7 for prospective payment system, psychiatric, and rehabilitation
- 8 hospitals proportionately to the amount necessary to support those
- 9 reimbursement rates and other payments, plus a contingency factor up to
-10 ten percent of the total assessment amount.
-11 (C) Any positive balance remaining in the fund at the end of the
-12 fiscal year shall be applied to reduce the assessment amount for the
-13 subsequent fiscal year.
-14 (ii) Any adjustment to the assessment amounts pursuant to this
-15 subsection, and the data supporting such adjustment, including but not
-16 limited to relevant data listed in subsection (2) of this section, must
-17 be submitted to the Washington state hospital association for review
-18 and comment at least sixty calendar days prior to implementation of
-19 such adjusted assessment amounts.  Any review and comment provided by
-20 the Washington state hospital association shall not limit the ability
-21 of the Washington state hospital association or its members to
-22 challenge an adjustment or other action by the department that is not
-23 made in accordance with this chapter.
-24 (2) By November 30th of each year, the department shall provide the
-25 following data to the Washington state hospital association:
-26 (a) The fund balance;
-27 (b) The amount of assessment paid by each hospital;
-28 (c) The annual medicaid fee-for-service payments for inpatient
-29 hospital services and outpatient hospital services; and
-30 (d) The medicaid healthy options inpatient and outpatient payments
-31 as reported by all hospitals to the department on disproportionate
-32 share hospital applications.  The department shall amend the
-33 disproportionate share hospital application and reporting instructions
-34 as needed to ensure that the foregoing data is reported by all
-35 hospitals as needed in order to comply with this subsection (2)(d).
-36 (3) The department shall determine the number of nonmedicare
-37 hospital inpatient days for each hospital for each assessment period.
-E2SHB 2956.SL p. 12
-
- 1 (4) To the extent necessary, the department shall amend the
- 2 contracts between the managed care organizations and the department and
- 3 between regional support networks and the department to incorporate the
- 4 provisions of section 13 of this act.  The department shall pursue
- 5 amendments to the contracts as soon as possible after the effective
- 6 date of this act.  The amendments to the contracts shall, among other
- 7 provisions, provide for increased payment rates to managed care
- 8 organizations in accordance with section 13 of this act.
- 9 NEW SECTION.  Sec. 7.  LOCAL ASSESSMENTS OR TAXES NOT AUTHORIZED.
-10 Nothing in this chapter shall be construed to authorize any unit of
-11 local government to impose a tax or assessment on hospitals, including
-12 but not limited to a tax or assessment measured by a hospital's income,
-13 earnings, bed days, or other similar measures.
-14 NEW SECTION.  Sec. 8.  ASSESSMENT PART OF OPERATING OVERHEAD.  The
-15 incidence and burden of assessments imposed under this chapter shall be
-16 on hospitals and the expense associated with the assessments shall
-17 constitute a part of the operating overhead of hospitals.  Hospitals
-18 shall not increase charges or billings to patients or third-party
-19 payers as a result of the assessments under this chapter.  The
-20 department may require hospitals to submit certified statements by
-21 their chief financial officers or equivalent officials attesting that
-22 they have not increased charges or billings as a result of the
-23 assessments.
-24 NEW SECTION.  Sec. 9.  RESTORATION OF JUNE 30, 2009, REIMBURSEMENT
-25 RATES.  Upon satisfaction of the applicable conditions set forth in
-26 section 17(1) of this act, the department shall:
-27 (1) Restore medicaid inpatient and outpatient reimbursement rates
-28 to levels as if the four percent medicaid inpatient and outpatient rate
-29 reductions did not occur on July 1, 2009; and
-30 (2) Recalculate the amount payable to each hospital that submitted
-31 an  otherwise  allowable  claim  for  inpatient  and  outpatient
-32 medicaid-covered services rendered from and after July 1, 2009, up to
-33 and including the date when the applicable conditions under section
-34 17(1) of this act have been satisfied, as if the four percent medicaid
-35 inpatient and outpatient rate reductions did not occur effective July
-p. 13 E2SHB 2956.SL
-
- 1 1, 2009, and, within sixty calendar days after the date upon which the
- 2 applicable conditions set forth in section 17(1) of this act have been
- 3 satisfied, remit the difference to each hospital.
- 4 NEW SECTION.  Sec. 10.  INCREASED HOSPITAL PAYMENTS.   (1) Upon
- 5 satisfaction of the applicable conditions set forth in section 17(1) of
- 6 this act and for services rendered on or after February 1, 2010, the
- 7 department shall increase the medicaid inpatient and outpatient
- 8 fee-for-service hospital reimbursement rates in effect on June 30,
- 9 2009, by the percentages specified below:
-10 (a) Prospective payment system hospitals:
-11 (i) Inpatient psychiatric services:  Thirteen percent;
-12 (ii) Inpatient services:  Thirteen percent;
-13 (iii) Outpatient services:  Thirty-six and eighty-three one-
-14 hundredths percent.
-15 (b) Harborview medical center and University of Washington medical
-16 center:
-17 (i) Inpatient psychiatric services:  Three percent;
-18 (ii) Inpatient services:  Three percent;
-19 (iii) Outpatient services:  Twenty-one percent.
-20 (c) Rehabilitation hospitals:
-21 (i) Inpatient services:  Thirteen percent;
-22 (ii) Outpatient services:  Thirty-six and eighty-three one-
-23 hundredths percent;
-24 (d) Psychiatric hospitals:
-25 (i) Inpatient psychiatric services:  Thirteen percent;
-26 (ii) Inpatient services:  Thirteen percent.
-27 (2) For claims processed for services rendered on or after February
-28 1, 2010, but prior to satisfaction of the applicable conditions
-29 specified in section 17(1) of this act, the department shall, within
-30 sixty calendar days after satisfaction of those conditions, calculate
-31 the amount payable to hospitals in accordance with this section and
-32 remit the difference to each hospital that has submitted an otherwise
-33 allowable claim for payment for such services.
-34 (3) By December 1, 2012, the department will submit a study to the
-35 legislature with recommendations on the amount of the assessments
-36 necessary to continue to support hospital payments for the 2013-2015
-37 biennium.  The evaluation will assess medicaid hospital payments
-E2SHB 2956.SL p. 14
-
- 1 relative to medicaid hospital costs.  The study should address current
- 2 federal law, including any changes on scope of medicaid coverage,
- 3 provisions related to provider taxes, and impacts of federal health
- 4 care reform legislation.  The study should also address the state's
- 5 economic forecast.  Based on the forecast, the department should
- 6 recommend the amount of assessment needed to support future hospital
- 7 payments and the departmental administrative expenses.  Recommendations
- 8 should be developed with the fiscal committees of the legislature,
- 9 office of financial management, and the Washington state hospital
-10 association.
-11 NEW SECTION.  Sec. 11.  CRITICAL ACCESS HOSPITAL PAYMENTS.  Upon
-12 satisfaction of the applicable conditions set forth in section 17(1) of
-13 this act, the department shall pay critical access hospitals that do
-14 not qualify for or receive a small rural disproportionate share payment
-15 in the subject state fiscal year an access payment of fifty dollars for
-16 each medicaid inpatient day, exclusive of days on which a swing bed is
-17 used for subacute care, from and after July 1, 2009.  Initial payments
-18 to hospitals, covering the period from July  1, 2009, to the date when
-19 the applicable conditions under section 17(1) of this act are
-20 satisfied, shall be made within sixty calendar days after such
-21 conditions are satisfied.  Subsequent payments shall be made to
-22 critical access hospitals on an annual basis at the time that
-23 disproportionate share eligibility and payment for the state fiscal
-24 year are established.  These payments shall be in addition to any other
-25 amount payable with respect to services provided by critical access
-26 hospitals and shall not reduce any other payments to critical access
-27 hospitals.
-28 NEW SECTION.  Sec. 12.  DISPROPORTIONATE SHARE HOSPITAL PAYMENTS.
-29 Upon satisfaction of the applicable conditions set forth in section
-30 17(1) of this act, small rural disproportionate share payments shall be
-31 increased to one hundred twenty percent of the level in effect as of
-32 June 30, 2009, for the period from and after July 1, 2009, until July
-33 1, 2013.  Initial payments, covering the period from July 1, 2009, to
-34 the date when the applicable conditions under section 17(1) of this act
-35 are satisfied, shall be made within sixty calendar days after those
-p. 15 E2SHB 2956.SL
-
- 1 conditions are satisfied.  Subsequent payments shall be made directly
- 2 to hospitals by the department on a periodic basis.
- 3 NEW SECTION.  Sec. 13.  INCREASED MANAGED CARE PAYMENTS AND
- 4 CORRESPONDING PAYMENTS TO HOSPITALS.  Subject to the applicable
- 5 conditions set forth in section 17(1) of this act, the department
- 6 shall:
- 7 (1) Amend medicaid-managed care and regional support network
- 8 contracts as necessary in order to ensure compliance with this chapter;
- 9 (2) With respect to the inpatient and outpatient rates established
-10 by section 9 of this act:
-11 (a) Upon satisfaction of the applicable conditions under section
-12 17(1) of this act, increase payments to managed care organizations and
-13 regional support networks as necessary to ensure that hospitals are
-14 reimbursed in accordance with section 9(1) of this act for services
-15 rendered from and after the date when applicable conditions under
-16 section 17(1) of this act have been satisfied, and pay an additional
-17 amount equal to the estimated amount of additional state taxes on
-18 managed care organizations or regional support networks due as a result
-19 of the payments under this section, and require managed care
-20 organizations and regional support networks to make payments to each
-21 hospital in accordance with section 9 of this act.  The increased
-22 payments made to hospitals pursuant to this subsection shall be in
-23 addition to any other amounts payable to hospitals by managed care
-24 organizations or regional support networks and shall not affect any
-25 other payments to hospitals;
-26 (b) Within sixty calendar days after satisfaction of the applicable
-27 conditions under section 17(1) of this act, calculate the additional
-28 amount due to each hospital to pay claims submitted for inpatient and
-29 outpatient medicaid-covered services rendered from and after July 1,
-30 2009, through the date when the applicable conditions under section
-31 17(1) of this act have been satisfied,  based on the rates required by
-32 section 9(2) of this act, make payments to managed care organizations
-33 and regional support networks in amounts sufficient to pay the
-34 additional amounts due to each hospital plus an additional amount equal
-35 to the estimated amount of additional state taxes on managed care
-36 organizations or regional support networks due as a result of the
-37 payments under this subsection, and require managed care organizations
-E2SHB 2956.SL p. 16
-
- 1 and regional support networks to make payments to each hospital in
- 2 accordance with the department's calculations within forty-five
- 3 calendar days after the department disburses funds for those purposes.
- 4 (3) With respect to the inpatient and outpatient hospital rates
- 5 established by section 10 of this act:
- 6 (a) Upon satisfaction of the applicable conditions under section
- 7 17(1) of this act, increase payments to managed care organizations and
- 8 regional support networks as necessary to ensure that hospitals are
- 9 reimbursed in accordance with section 10 of this act, and pay an
-10 additional amount equal to the estimated amount of additional state
-11 taxes on managed care organizations or regional support networks due as
-12 a result of the payments under this section;
-13 (b) Require managed care organizations and regional support
-14 networks to reimburse hospitals for hospital inpatient and outpatient
-15 services rendered after the date that the applicable conditions under
-16 section 17(1) of this act are satisfied at rates no lower than the
-17 combined rates established by sections 9 and 10 of this act;
-18 (c) Within sixty calendar days after satisfaction of the applicable
-19 conditions under section 17(1) of this act, calculate the additional
-20 amount due to each hospital to pay claims submitted for inpatient and
-21 outpatient medicaid-covered services rendered from and after February
-22 1, 2010, through the date when the applicable conditions under section
-23 17(1) of this act are satisfied based on the rates required by section
-24 10 of this act, make payments to managed care organizations and
-25 regional support networks in amounts sufficient to pay the additional
-26 amounts due to each hospital plus an additional amount equal to the
-27 estimated amount of additional state taxes on managed care
-28 organizations or regional support networks, and require managed care
-29 organizations and regional support networks to make payments to each
-30 hospital in accordance with the department's calculations within forty-
-31 five calendar days after the department disburses funds for those
-32 purposes;
-33 (d) Require managed care organizations that contract with health
-34 care organizations that provide, directly or by contract, health care
-35 services on a prepaid or capitated basis to make payments to health
-36 care organizations for any of the hospital payments that the managed
-37 care organizations would have been required to pay to hospitals under
-38 this section if the managed care organizations did not contract with
-p. 17 E2SHB 2956.SL
-
- 1 those health care organizations, and require the managed care
- 2 organizations to require those health care organizations to make
- 3 equivalent payments to the hospitals that would have received payments
- 4 under this section if the managed care organizations did not contract
- 5 with the health care organizations;
- 6 (4) The department shall ensure that the increases to the medicaid
- 7 fee schedules as described in section 10 of this act are included in
- 8 the development of healthy options premiums.
- 9 (5) The department may require managed care organizations and
-10 regional support networks to demonstrate compliance with this section.
-11 NEW SECTION.  Sec. 14.  QUALITY INCENTIVE PAYMENTS.  (1) The
-12 department, in collaboration with the health care authority, the
-13 department of health, the department of labor and industries, the
-14 Washington state hospital association, the Puget Sound health alliance,
-15 and the forum, a collaboration of health carriers, physicians, and
-16 hospitals in Washington state, shall design a system of hospital
-17 quality incentive payments.  The design of the system shall be
-18 submitted to the relevant policy and fiscal committees of the
-19 legislature by December 15, 2010.  The system shall be based upon the
-20 following principles:
-21 (a) Evidence-based treatment and processes shall be used to improve
-22 health care outcomes for hospital patients;
-23 (b) Effective purchasing strategies to improve the quality of
-24 health care services should involve the use of common quality
-25 improvement measures by public and private health care purchasers,
-26 while recognizing that some measures may not be appropriate for
-27 application to specialty pediatric, psychiatric, or rehabilitation
-28 hospitals;
-29 (c) Quality measures chosen for the system should be consistent
-30 with the standards that have been developed by national quality
-31 improvement organizations, such as the national quality forum, the
-32 federal centers for medicare and medicaid services, or the federal
-33 agency for healthcare research and quality.  New reporting burdens to
-34 hospitals should be minimized by giving priority to measures hospitals
-35 are currently required to report to governmental agencies, such as the
-36 hospital compare measures collected by the federal centers for medicare
-37 and medicaid services;
-E2SHB 2956.SL p. 18
-
- 1 (d) Benchmarks for each quality improvement measure should be set
- 2 at levels that are feasible for hospitals to achieve, yet represent
- 3 real improvements in quality and performance for a majority of
- 4 hospitals in Washington state; and
- 5 (e) Hospital performance and incentive payments should be designed
- 6 in a manner such that all noncritical access hospitals in Washington
- 7 are able to receive the incentive payments if performance is at or
- 8 above the benchmark score set in the system established under this
- 9 section.
-10 (2) Upon satisfaction of the applicable conditions set forth in
-11 section 17(1) of this act, and for state fiscal year 2013 and each
-12 fiscal year thereafter, assessments may be increased to support an
-13 additional one percent increase in inpatient hospital rates for
-14 noncritical access hospitals that meet the quality incentive benchmarks
-15 established under this section.
-16 NEW SECTION.  Sec. 15.  A new section is added to chapter 70.47 RCW
-17 to read as follows:
-18 The increases in inpatient and outpatient reimbursement rates
-19 included in chapter 74.--- RCW (the new chapter created in section 23
-20 of this act) shall not be reflected in hospital payment rates for
-21 services provided to basic health enrollees under this chapter.
-22 NEW SECTION.  Sec. 16.  MULTIHOSPITAL LOCATIONS, NEW HOSPITALS, AND
-23 CHANGES IN OWNERSHIP.  (1) If an entity owns or operates more than one
-24 hospital subject to assessment under this chapter, the entity shall pay
-25 the assessment for each hospital separately.  However, if the entity
-26 operates multiple hospitals under a single medicaid provider number, it
-27 may pay the assessment for the hospitals in the aggregate.
-28 (2) Notwithstanding any other provision of this chapter, if a
-29 hospital subject to the assessment imposed under this chapter ceases to
-30 conduct hospital operations throughout a state fiscal year, the
-31 assessment for the quarter in which the cessation occurs shall be
-32 adjusted by multiplying the assessment computed under section 4 (1) and
-33 (3) of this act by a fraction, the numerator of which is the number of
-34 days during the year which the hospital conducts, operates, or
-35 maintains the hospital and the denominator of which is three hundred
-p. 19 E2SHB 2956.SL
-
- 1 sixty-five.  Immediately prior to ceasing to conduct, operate, or
- 2 maintain a hospital, the hospital shall pay the adjusted assessment for
- 3 the fiscal year to the extent not previously paid.
- 4 (3) Notwithstanding any other provision of this chapter, in the
- 5 case of a hospital that commences conducting, operating, or maintaining
- 6 a hospital that is not exempt from payment of the assessment under
- 7 section 5 of this act and that did not conduct, operate, or maintain
- 8 such hospital throughout the cost reporting year used to determine the
- 9 assessment amount, the assessment for that hospital shall be computed
-10 on the basis of the actual number of nonmedicare inpatient days
-11 reported to the department by the hospital on a quarterly basis.  The
-12 hospital shall be eligible to receive increased payments under this
-13 chapter beginning on the date it commences hospital operations.
-14 (4) Notwithstanding any other provision of this chapter, if a
-15 hospital previously subject to assessment is sold or transferred to
-16 another entity and remains subject to assessment, the assessment for
-17 that hospital shall be computed based upon the cost report data
-18 previously submitted by that hospital.  The assessment shall be
-19 allocated between the transferor and transferee based on the number of
-20 days within the assessment period that each owned, operated, or
-21 maintained the hospital.
-22 NEW  SECTION.  Sec.  17.  CONDITIONS.  (1)  The  assessment,
-23 collection, and disbursement of funds under this chapter shall be
-24 conditional upon:
-25 (a) Withdrawal of those aspects of any pending state plan
-26 amendments previously submitted to the centers for medicare and
-27 medicaid services that are inconsistent with this chapter, specifically
-28 any pending state plan amendment related to the four percent rate
-29 reductions for inpatient and outpatient hospital rates and elimination
-30 of the small rural disproportionate share hospital payment program as
-31 implemented July 1, 2009;
-32 (b) Approval by the centers for medicare and medicaid services of
-33 any state plan amendments or waiver requests that are necessary in
-34 order to implement the applicable sections of this chapter;
-35 (c) To the extent necessary, amendment of contracts between the
-36 department and managed care organizations in order to implement this
-37 chapter; and
-E2SHB 2956.SL p. 20
-
- 1 (d) Certification by the office of financial management that
- 2 appropriations have been adopted that fully support the rates
- 3 established in this chapter for the upcoming fiscal year.
- 4 (2) This chapter does not take effect or ceases to be imposed, and
- 5 any moneys remaining in the fund shall be refunded to hospitals in
- 6 proportion to the amounts paid by such hospitals, if and to the extent
- 7 that:
- 8 (a) An appellate court or the centers for medicare and medicaid
- 9 services makes a final determination that any element of this chapter,
-10 other than section 11 of this act, cannot be validly implemented;
-11 (b) Medicaid inpatient or outpatient reimbursement rates for
-12 hospitals are reduced below the combined rates established by sections
-13 9 and 10 of this act;
-14 (c) Except for payments to the University of Washington medical
-15 center and harborview medical center, payments to hospitals required
-16 under sections 9, 10, 12, and 13 of this act are not eligible for
-17 federal matching funds;
-18 (d) Other funding available for the medicaid program is not
-19 sufficient to maintain medicaid inpatient and outpatient reimbursement
-20 rates at the levels set in sections 9, 10, and 12 of this act; or
-21 (e) The fund is used as a substitute for or to supplant other
-22 funds, except as authorized by section 3(3)(e) of this act.
-23 NEW SECTION.  Sec. 18.  SEVERABILITY.  (1) The provisions of this
-24 chapter are not severable:  If the conditions set forth in section
-25 17(1) of this act are not satisfied or if any of the circumstances set
-26 forth in section 17(2) of this act should occur, this entire chapter
-27 shall have no effect from that point forward, except that if the
-28 payment under section 11 of this act, or the application thereof to any
-29 hospital or circumstances does not receive approval by the centers for
-30 medicare and medicaid services as described in section 17(1)(b) of this
-31 act or is determined to be unconstitutional or otherwise invalid, the
-32 other provisions of this chapter or its application to hospitals or
-33 circumstances other than those to which it is held invalid shall not be
-34 affected thereby.
-35 (2) In the event that any portion  of this chapter shall have been
-36 validly implemented and the entire chapter is later rendered
-p. 21 E2SHB 2956.SL
-
- 1 ineffective under this section, prior assessments and payments under
- 2 the validly implemented portions shall not be affected.
- 3 (3) In the event that the payment under section 11 of this act, or
- 4 the application thereof to any hospital or circumstances does not
- 5 receive approval by the centers for medicare and medicaid services as
- 6 described in section 17(1)(b) of this act or is determined to be
- 7 unconstitutional or otherwise invalid, the amount of the assessment
- 8 shall be adjusted under section 6(1)(c) of this act.
- 9 Sec. 19.  2009 c 564 s 209 (uncodified) is amended to read as
-10 follows:
-11 FOR THE DEPARTMENT OF SOCIAL AND HEALTH SERVICES--MEDICAL ASSISTANCE
-12 PROGRAM
-13 General Fund--State Appropriation (FY 2010) . . . . . . $1,597,387,000
-14 General Fund--State Appropriation (FY 2011) . . . . . . $1,984,797,000
-15 General Fund--Federal Appropriation . . . . . . . . . . $5,210,672,000
-16 General Fund--Private/Local Appropriation . . . . . . . . .$12,903,000
-17 Emergency Medical Services and Trauma Care Systems
-18 Trust Account--State Appropriation . . . . . . . . . . $15,076,000
-19 Tobacco Prevention and Control Account--
-20 State Appropriation . . . . . . . . . . . . . . . . . . $3,766,000
-21 TOTAL APPROPRIATION . . . . . . . . . . . . . . $8,824,601,000
-22 The appropriations in this section are subject to the following
-23 conditions and limitations:
-24 (1) Based on quarterly expenditure reports and caseload forecasts,
-25 if the department estimates that expenditures for the medical
-26 assistance program will exceed the appropriations, the department shall
-27 take steps including but not limited to reduction of rates or
-28 elimination of optional services to reduce expenditures so that total
-29 program costs do not exceed the annual appropriation authority.
-30 (2) In determining financial eligibility for medicaid-funded
-31 services, the department is authorized to disregard recoveries by
-32 Holocaust survivors of insurance proceeds or other assets, as defined
-33 in RCW 48.104.030.
-34 (3) The legislature affirms that it is in the state's interest for
-35 Harborview medical center to remain an economically viable component of
-36 the state's health care system.
-E2SHB 2956.SL p. 22
-
- 1 (4) When a person is ineligible for medicaid solely by reason of
- 2 residence in an institution for mental diseases, the department shall
- 3 provide the person with the same benefits as he or she would receive if
- 4 eligible for medicaid, using state-only funds to the extent necessary.
- 5 (5) In accordance with RCW 74.46.625, $6,000,000 of the general
- 6 fund--federal appropriation is provided solely for supplemental
- 7 payments to nursing homes operated by public hospital districts.  The
- 8 public hospital district shall be responsible for providing the
- 9 required nonfederal match for the supplemental payment, and the
-10 payments shall not exceed the maximum allowable under federal rules.
-11 It is the legislature's intent that the payments shall be supplemental
-12 to and shall not in any way offset or reduce the payments calculated
-13 and provided in accordance with part E of chapter 74.46 RCW.  It is the
-14 legislature's further intent that costs otherwise allowable for rate-
-15 setting and settlement against payments under chapter 74.46 RCW shall
-16 not be disallowed solely because such costs have been paid by revenues
-17 retained by the nursing home from these supplemental payments.  The
-18 supplemental payments are subject to retrospective interim and final
-19 cost settlements based on the nursing homes' as-filed and final
-20 medicare cost reports.  The timing of the interim and final cost
-21 settlements shall be at the department's discretion.  During either the
-22 interim cost settlement or the final cost settlement, the department
-23 shall recoup from the public hospital districts the supplemental
-24 payments that exceed the medicaid cost limit and/or the medicare upper
-25 payment limit.  The department shall apply federal rules for
-26 identifying the eligible incurred medicaid costs and the medicare upper
-27 payment limit.
-28 (6) $1,110,000 of the general fund--federal appropriation and
-29 $1,105,000 of the general fund--state appropriation for fiscal year
-30 2011 are provided solely for grants to rural hospitals.  The department
-31 shall distribute the funds under a formula that provides a relatively
-32 larger share of the available funding to hospitals that (a) serve a
-33 disproportionate share of low-income and medically indigent patients,
-34 and (b) have relatively smaller net financial margins, to the extent
-35 allowed by the federal medicaid program.
-36 (7) $9,818,000 of the general fund--state appropriation for fiscal
-37 year 2011, and $9,865,000 of the general fund--federal appropriation
-38 are provided solely for grants to nonrural hospitals.  The department
-p. 23 E2SHB 2956.SL
-
- 1 shall distribute the funds under a formula that provides a relatively
- 2 larger share of the available funding to hospitals that (a) serve a
- 3 disproportionate share of low-income and medically indigent patients,
- 4 and (b) have relatively smaller net financial margins, to the extent
- 5 allowed by the federal medicaid program.
- 6 (8) The department shall continue the inpatient hospital certified
- 7 public expenditures program for the 2009-11 biennium.  The program
- 8 shall apply to all public hospitals, including those owned or operated
- 9 by the state, except those classified as critical access hospitals or
-10 state psychiatric institutions.  The department shall submit reports to
-11 the governor and legislature by November 1, 2009, and by November 1,
-12 2010, that evaluate whether savings continue to exceed costs for this
-13 program.  If the certified public expenditures (CPE) program in its
-14 current form is no longer cost-effective to maintain, the department
-15 shall submit a report to the governor and legislature detailing
-16 cost-effective alternative uses of local, state, and federal resources
-17 as a replacement for this program.  During fiscal year 2010 and fiscal
-18 year 2011, hospitals in the program shall be paid and shall retain one
-19 hundred percent of the federal portion of the allowable hospital cost
-20 for each medicaid inpatient fee-for-service claim payable by medical
-21 assistance and one hundred percent of the federal portion of the
-22 maximum disproportionate share hospital payment allowable under federal
-23 regulations.  Inpatient medicaid payments shall be established using an
-24 allowable methodology that approximates the cost of claims submitted by
-25 the hospitals.  Payments made to each hospital in the program in each
-26 fiscal year of the biennium shall be compared to a baseline amount.
-27 The baseline amount will be determined by the total of (a) the
-28 inpatient claim payment amounts that would have been paid during the
-29 fiscal year had the hospital not been in the CPE program based on the
-30 reimbursement rates developed, implemented, and consistent with
-31 policies approved in the 2009-11 biennial operating appropriations act
-32 (chapter 564, Laws of 2009) and in effect on July 1, 2009, (b) one-half
-33 of the indigent assistance disproportionate share hospital payment
-34 amounts paid to and retained by each hospital during fiscal year 2005,
-35 and (c) all of the other disproportionate share hospital payment
-36 amounts paid to and retained by each hospital during fiscal year 2005
-37 to the extent the same disproportionate share hospital programs exist
-38 in the 2009-11 biennium.  If payments during the fiscal year exceed the
-E2SHB 2956.SL p. 24
-
- 1 hospital's baseline amount, no additional payments will be made to the
- 2 hospital except the federal portion of allowable disproportionate share
- 3 hospital payments for which the hospital can certify allowable match.
- 4 If payments during the fiscal year are less than the baseline amount,
- 5 the hospital will be paid a state grant equal to the difference between
- 6 payments during the fiscal year and the applicable baseline amount.
- 7 Payment of the state grant shall be made in the applicable fiscal year
- 8 and distributed in monthly payments.  The grants will be recalculated
- 9 and redistributed as the baseline is updated during the fiscal year.
-10 The grant payments are subject to an interim settlement within eleven
-11 months after the end of the fiscal year.  A  final settlement shall be
-12 performed.  To the extent that either settlement determines that a
-13 hospital has received funds in excess of what it would have received as
-14 described in this subsection, the hospital must repay the excess
-15 amounts to the state when requested.  $6,570,000 of the general fund--
-16 state appropriation for fiscal year 2010, which is appropriated in
-17 section 204(1) of this act, and $1,500,000 of the general fund--state
-18 appropriation for fiscal year 2011, which is appropriated in section
-19 204(1) of this act, are provided solely for state grants for the
-20 participating hospitals.  Sufficient amounts are appropriated in this
-21 section for the remaining state grants for the participating hospitals.
-22 CPE hospitals will receive the inpatient and outpatient reimbursement
-23 rate restorations in section 9 and rate increases in section 10(1)(b)
-24 of Engrossed Second Substitute House Bill No. 2956 (hospital safety net
-25 assessment) funded through the hospital safety net assessment fund
-26 rather than through the baseline mechanism specified in this section.
-27 (9) The department is authorized to use funds appropriated in this
-28 section to purchase goods and supplies through direct contracting with
-29 vendors when the department determines it is cost-effective to do so.
-30 (10) Sufficient amounts are appropriated in this section for the
-31 department to continue podiatry services for medicaid-eligible adults.
-32 (11) Sufficient amounts are appropriated in this section for the
-33 department to provide an adult dental benefit that is at least
-34 equivalent to the benefit provided in the 2003-05 biennium.
-35 (12) $93,000 of the general fund--state appropriation for fiscal
-36 year 2010 and $93,000 of the general fund--federal appropriation are
-37 provided solely for the department to pursue a federal Medicaid waiver
-p. 25 E2SHB 2956.SL
-
- 1 pursuant to Second Substitute Senate Bill No. 5945 (Washington health
- 2 partnership plan).  If the bill is not enacted by June 30, 2009, the
- 3 amounts provided in this subsection shall lapse.
- 4 (13) The department shall require managed health care systems that
- 5 have contracts with the department to serve medical assistance clients
- 6 to limit any reimbursements or payments the systems make to providers
- 7 not employed by or under contract with the systems to no more than the
- 8 medical assistance rates paid by the department to providers for
- 9 comparable services rendered to clients in the fee-for-service delivery
-10 system.
-11 (14) Appropriations in this section are sufficient for the
-12 department to continue to fund family planning nurses in the community
-13 services offices.
-14 (15) The department, in coordination with stakeholders, will
-15 conduct an analysis of potential savings in utilization of home
-16 dialysis.  The department shall present its findings to the appropriate
-17 house of representatives and senate committees by December 2010.
-18 (16) A maximum of $166,875,000 of the general fund--state
-19 appropriation  and  $38,389,000  of  the  general  fund--federal
-20 appropriation may be expended in the fiscal biennium for the general
-21 assistance-unemployable medical program, and these amounts are provided
-22 solely for this program.  Of these amounts, $10,749,000 of the general
-23 fund--state appropriation for fiscal year 2010 and $10,892,000 of the
-24 general fund--federal appropriation are provided solely for payments to
-25 hospitals for providing outpatient services to low income patients who
-26 are recipients of general assistance-unemployable.  Pursuant to RCW
-27 74.09.035, the department shall not expend for the general assistance
-28 medical care services program any amounts in excess of the amounts
-29 provided in this subsection.
-30 (17) If the department determines that it is feasible within the
-31 amounts provided in subsection (16) of this section, and without the
-32 loss of federal disproportionate share hospital funds, the department
-33 shall contract with the carrier currently operating a managed care
-34 pilot project for the provision of medical care services to general
-35 assistance-unemployable clients.  Mental health services shall be
-36 included in the services provided through the managed care system.  If
-37 the department determines that it is feasible, effective October 1,
-38 2009, in addition to serving clients in the pilot counties, the carrier
-E2SHB 2956.SL p. 26
-
- 1 shall expand managed care services to clients residing in at least the
- 2 following counties:  Spokane, Yakima, Chelan, Kitsap, and Cowlitz.  If
- 3 the department determines that it is feasible, the carrier shall
- 4 complete implementation into the remaining counties.   Total per person
- 5 costs to the state, including outpatient and inpatient services and any
- 6 additional costs due to stop loss agreements, shall not exceed the per
- 7 capita payments projected for the general assistance-unemployable
- 8 eligibility category, by fiscal year, in the February 2009 medical
- 9 assistance expenditures forecast.  The department, in collaboration
-10 with the carrier, shall seek to improve the transition rate of general
-11 assistance clients to the federal supplemental security income program.
-12 (18) The department shall evaluate the impact of the use of a
-13 managed care delivery and financing system on state costs and outcomes
-14 for general assistance medical clients.  Outcomes measured shall
-15 include state costs, utilization, changes in mental health status and
-16 symptoms, and involvement in the criminal justice system.
-17 (19) The department shall report to the governor and the fiscal
-18 committees of the legislature by June 1, 2010, on its progress toward
-19 achieving a twenty percentage point increase in the generic
-20 prescription drug utilization rate.
-21 (20) State funds shall not be used by hospitals for advertising
-22 purposes.
-23 (21) The department shall seek a medicaid state plan amendment to
-24 create a professional services supplemental payment program for
-25 University of Washington medicine professional providers no later than
-26 July 1, 2009.  The department shall apply federal rules for identifying
-27 the shortfall between current fee-for-service medicaid payments to
-28 participating providers and the applicable federal upper payment limit.
-29 Participating providers shall be solely responsible for providing the
-30 local funds required to obtain federal matching funds. Any incremental
-31 costs incurred by the department in the development, implementation,
-32 and maintenance of this program will be the responsibility of the
-33 participating providers.  Participating providers will retain the full
-34 amount of supplemental payments provided under this program, net of any
-35 potential costs for any related audits or litigation brought against
-36 the state.  The department shall report to the governor and the
-37 legislative fiscal committees on the prospects for expansion of the
-38 program to other qualifying providers as soon as feasibility is
-p. 27 E2SHB 2956.SL
-
- 1 determined but no later than December 31, 2009.  The report will
- 2 outline estimated impacts on the participating providers, the
- 3 procedures necessary to comply with federal guidelines, and the
- 4 administrative resource requirements necessary to implement the
- 5 program.  The department will create a process for expansion of the
- 6 program to other qualifying providers as soon as it is determined
- 7 feasible by both the department and providers but no later than June
- 8 30, 2010.
- 9 (22) $9,350,000 of the general fund--state appropriation for fiscal
-10 year 2010, $8,313,000 of the general fund--state appropriation for
-11 fiscal year 2011, and $20,371,000 of the general fund--federal
-12 appropriation are provided solely for development and implementation of
-13 a replacement system for the existing medicaid management information
-14 system.  The amounts provided in this subsection are conditioned on the
-15 department satisfying the requirements of section 902 of this act.
-16 (23) $506,000 of the general fund--state appropriation for fiscal
-17 year 2011 and $657,000 of the general fund--federal appropriation are
-18 provided solely for the implementation of Second Substitute House Bill
-19 No. 1373 (children's mental health).  If the bill is not enacted by
-20 June 30, 2009, the amounts provided in this subsection shall lapse.
-21 (24) Pursuant to 42 U.S.C. Sec. 1396(a)(25), the department shall
-22 pursue insurance claims on behalf of medicaid children served through
-23 its in-home medically intensive child program under WAC 388-551-3000.
-24 The department shall report to the Legislature by December 31, 2009, on
-25 the results of its efforts to recover such claims.
-26 (25) The department may, on a case-by-case basis and in the best
-27 interests of the child, set payment rates for medically intensive home
-28 care services to promote access to home care as an alternative to
-29 hospitalization.  Expenditures related to these increased payments
-30 shall not exceed the amount the department would otherwise pay for
-31 hospitalization for the child receiving medically intensive home care
-32 services.
-33 (26)  $425,000 of the general fund--state appropriation for fiscal
-34 year 2010, $425,000 of the general fund--state appropriation for fiscal
-35 year 2011, and $1,580,000 of the general fund--federal appropriation
-36 are provided solely to continue children's health coverage outreach and
-37 education efforts under RCW 74.09.470.  These efforts shall rely on
-38 existing relationships and systems developed with local public health
-E2SHB 2956.SL p. 28
-
- 1 agencies, health care providers, public schools, the women, infants,
- 2 and children program, the early childhood education and assistance
- 3 program, child care providers, newborn visiting nurses, and other
- 4 community-based organizations.  The department shall seek public-
- 5 private partnerships and federal funds that are or may become available
- 6 to provide on-going support for outreach and education efforts under
- 7 the federal children's health insurance program reauthorization act of
- 8 2009.
- 9 (27) The department, in conjunction with the office of financial
-10 management, shall ((reduce outpatient and inpatient hospital rates
-11 and)) implement a prorated inpatient payment policy.  ((In determining
-12 the level of reductions needed, the department shall include in its
-13 calculations services paid under fee-for-service, managed care, and
-14 certified public expenditure payment methods; but reductions shall not
-15 apply to payments for psychiatric inpatient services or payments to
-16 critical access hospitals.))
-17 (28) The department will pursue a competitive procurement process
-18 for antihemophilic products, emphasizing evidence-based medicine and
-19 protection of patient access without significant disruption in
-20 treatment.
-21 (29) The department will pursue several strategies towards reducing
-22 pharmacy expenditures including but not limited to increasing generic
-23 prescription drug utilization by 20 percentage points and promoting
-24 increased utilization of the existing mail-order pharmacy program.
-25 (30) The department shall reduce reimbursement for over-the-counter
-26 medications while maintaining reimbursement for those over-the-counter
-27 medications that can replace more costly prescription medications.
-28 (31) The department shall seek public-private partnerships and
-29 federal funds that are or may become available to implement health
-30 information technology projects under the federal American recovery and
-31 reinvestment act of 2009.
-32 (32) The department shall target funding for maternity support
-33 services towards pregnant women with factors that lead to higher rates
-34 of poor birth outcomes, including hypertension, a preterm or low birth
-35 weight birth in the most recent previous birth, a cognitive deficit or
-36 developmental disability, substance abuse, severe mental illness,
-37 unhealthy weight or failure to gain weight, tobacco use, or African
-38 American or Native American race.
-p. 29 E2SHB 2956.SL
-
- 1 (33) The department shall direct graduate medical education funds
- 2 to programs that focus on primary care training.
- 3 (34) $79,000 of the general fund--state appropriation for fiscal
- 4 year 2010 and $53,000 of the general fund--federal appropriation are
- 5 provided solely to implement Substitute House Bill No. 1845 (medical
- 6 support obligations).
- 7 (35) $63,000 of the general fund--state appropriation for fiscal
- 8 year 2010, $583,000 of the general fund--state appropriation for fiscal
- 9 year 2011, and $864,000 of the general fund--federal appropriation are
-10 provided solely to implement Engrossed House Bill No. 2194
-11 (extraordinary medical placement for offenders).  The department shall
-12 work in partnership with the department of corrections to identify
-13 services and find placements for offenders who are released through the
-14 extraordinary medical placement program.  The department shall
-15 collaborate with the department of corrections to identify and track
-16 cost savings to the department of corrections, including medical cost
-17 savings, and to identify and track expenditures incurred by the aging
-18 and disability services program for community services and by the
-19 medical assistance program for medical expenses.  A joint report
-20 regarding the identified savings and expenditures shall be provided to
-21 the office of financial management and the appropriate fiscal
-22 committees of the legislature by November 30, 2010.  If this bill is
-23 not enacted by June 30, 2009, the amounts provided in this subsection
-24 shall lapse.
-25 (36) Sufficient amounts are provided in this section to provide
-26 full benefit dual eligible beneficiaries with medicare part D
-27 prescription drug copayment coverage in accordance with RCW 74.09.520.
-28 Sec. 20.  RCW 43.84.092 and 2009 c 479 s 31, 2009 c 472 s 5, and
-29 2009 c 451 s 8 are each reenacted and amended to read as follows:
-30 (1) All earnings of investments of surplus balances in the state
-31 treasury shall be deposited to the treasury income account, which
-32 account is hereby established in the state treasury.
-33 (2) The treasury income account shall be utilized to pay or receive
-34 funds associated with federal programs as required by the federal cash
-35 management improvement act of 1990.  The treasury income account is
-36 subject in all respects to chapter 43.88 RCW, but no appropriation is
-37 required for refunds or allocations of interest earnings required by
-E2SHB 2956.SL p. 30
-
- 1 the cash management improvement act.  Refunds of interest to the
- 2 federal treasury required under the cash management improvement act
- 3 fall under RCW 43.88.180 and shall not require appropriation.  The
- 4 office of financial management shall determine the amounts due to or
- 5 from the federal government pursuant to the cash management improvement
- 6 act.  The office of financial management may direct transfers of funds
- 7 between accounts as deemed necessary to implement the provisions of the
- 8 cash management improvement act, and this subsection.  Refunds or
- 9 allocations shall occur prior to the distributions of earnings set
-10 forth in subsection (4) of this section.
-11 (3) Except for the provisions of RCW 43.84.160, the treasury income
-12 account may be utilized for the payment of purchased banking services
-13 on behalf of treasury funds including, but not limited to, depository,
-14 safekeeping, and disbursement functions for the state treasury and
-15 affected state agencies.  The treasury income account is subject in all
-16 respects to chapter 43.88 RCW, but no appropriation is required for
-17 payments to financial institutions.  Payments shall occur prior to
-18 distribution of earnings set forth in subsection (4) of this section.
-19 (4) Monthly, the state treasurer shall distribute the earnings
-20 credited to the treasury income account.  The state treasurer shall
-21 credit the general fund with all the earnings credited to the treasury
-22 income account except:
-23 The following accounts and funds shall receive their proportionate
-24 share of earnings based upon each account's and fund's average daily
-25 balance for the period:  The aeronautics account, the aircraft search
-26 and rescue account, the budget stabilization account, the capitol
-27 building construction account, the Cedar River channel construction and
-28 operation account, the Central Washington University capital projects
-29 account,  the  charitable,  educational,  penal  and  reformatory
-30 institutions account, the cleanup settlement account, the Columbia
-31 river basin water supply development account, the common school
-32 construction fund, the county arterial preservation account, the county
-33 criminal justice assistance account, the county sales and use tax
-34 equalization account, the data processing building construction
-35 account, the deferred compensation administrative account, the deferred
-36 compensation principal account, the department of licensing services
-37 account, the department of retirement systems expense account, the
-38 developmental disabilities community trust account, the drinking water
-p. 31 E2SHB 2956.SL
-
- 1 assistance account, the drinking water assistance administrative
- 2 account, the drinking water assistance repayment account, the Eastern
- 3 Washington University capital projects account, the education
- 4 construction fund, the education legacy trust account, the election
- 5 account, the energy freedom account, the energy recovery act account,
- 6 the essential rail assistance account, The Evergreen State College
- 7 capital projects account, the federal forest revolving account, the
- 8 ferry bond retirement fund, the freight congestion relief account, the
- 9 freight mobility investment account, the freight mobility multimodal
-10 account, the grade crossing protective fund, the public health services
-11 account, the health system capacity account, the personal health
-12 services account, the high capacity transportation account, the state
-13 higher  education  construction  account,  the  higher  education
-14 construction account, the highway bond retirement fund, the highway
-15 infrastructure account, the highway safety account, the high occupancy
-16 toll lanes operations account, the hospital safety net assessment fund,
-17 the industrial insurance premium refund account, the judges' retirement
-18 account, the judicial retirement administrative account, the judicial
-19 retirement principal account, the local leasehold excise tax account,
-20 the local real estate excise tax account,  the local sales and use tax
-21 account, the medical aid account, the mobile home park relocation fund,
-22 the motor vehicle fund, the motorcycle safety education account, the
-23 multimodal transportation account, the municipal criminal justice
-24 assistance account, the municipal sales and use tax equalization
-25 account, the natural resources deposit account, the oyster reserve land
-26 account, the pension funding stabilization account, the perpetual
-27 surveillance and maintenance account, the public employees' retirement
-28 system plan 1 account, the public employees' retirement system combined
-29 plan 2 and plan 3 account, the public facilities construction loan
-30 revolving account beginning July 1, 2004, the public health
-31 supplemental account, the public transportation systems account, the
-32 public works assistance account, the Puget Sound capital construction
-33 account, the Puget Sound ferry operations account, the Puyallup tribal
-34 settlement account, the real estate appraiser commission account, the
-35 recreational vehicle account, the regional mobility grant program
-36 account, the resource management cost account, the rural arterial trust
-37 account, the rural Washington loan fund, the site closure account, the
-38 small city pavement and sidewalk account, the special category C
-E2SHB 2956.SL p. 32
-
- 1 account, the special wildlife account, the state employees' insurance
- 2 account, the state employees' insurance reserve account, the state
- 3 investment board expense account, the state investment board commingled
- 4 trust fund accounts, the state patrol highway account, the state route
- 5 number 520 corridor account, the supplemental pension account, the
- 6 Tacoma Narrows toll bridge account, the teachers' retirement system
- 7 plan 1 account, the teachers' retirement system combined plan 2 and
- 8 plan 3 account, the tobacco prevention and control account, the tobacco
- 9 settlement account, the transportation 2003 account (nickel account),
-10 the transportation equipment fund, the transportation fund, the
-11 transportation improvement account, the transportation improvement
-12 board bond retirement account, the transportation infrastructure
-13 account, the transportation partnership account, the traumatic brain
-14 injury account, the tuition recovery trust fund, the University of
-15 Washington bond retirement fund, the University of Washington building
-16 account, the urban arterial trust account, the volunteer firefighters'
-17 and reserve officers' relief and pension principal fund, the volunteer
-18 firefighters' and reserve officers' administrative fund, the Washington
-19 fruit express account, the Washington judicial retirement system
-20 account, the Washington law enforcement officers' and firefighters'
-21 system plan 1 retirement account, the Washington law enforcement
-22 officers' and firefighters' system plan 2 retirement account, the
-23 Washington public safety employees' plan 2 retirement account, the
-24 Washington school employees' retirement system combined plan 2 and 3
-25 account, the Washington state health insurance pool account, the
-26 Washington state patrol retirement account, the Washington State
-27 University building account, the Washington State University bond
-28 retirement fund, the water pollution control revolving fund, and the
-29 Western Washington University capital projects account.  Earnings
-30 derived from investing balances of the agricultural permanent fund, the
-31 normal school permanent fund, the permanent common school fund, the
-32 scientific permanent fund, and the state university permanent fund
-33 shall be allocated to their respective beneficiary accounts.  All
-34 earnings to be distributed under this subsection (4) shall first be
-35 reduced by the allocation to the state treasurer's service fund
-36 pursuant to RCW 43.08.190.
-37 (5) In conformance with Article II, section 37 of the state
-p. 33 E2SHB 2956.SL
-
- 1 Constitution, no treasury accounts or funds shall be allocated earnings
- 2 without the specific affirmative directive of this section.
- 3 NEW SECTION.  Sec. 21.  EXPIRATION.  This chapter expires July 1,
- 4 2013.
- 5 NEW SECTION.  Sec. 22.  Upon expiration of chapter 74.-- RCW (the
- 6 new chapter created in section 24 of this act), inpatient and
- 7 outpatient hospital reimbursement rates shall return to a rate
- 8 structure as if the four percent medicaid inpatient and outpatient rate
- 9 reductions did not occur on July 1, 2009, or as otherwise specified in
-10 the 2013-15 biennial operating appropriations act.
-11 NEW SECTION.  Sec. 23.  EMERGENCY.  This act is necessary for the
-12 immediate preservation of the public peace, health, or safety, or
-13 support of the state government and its existing public institutions,
-14 and takes effect immediately.
-15 NEW SECTION.  Sec. 24.  NEW CHAPTER.  Sections 1 through 14, 16
-16 through 18, and 21 of this act constitute a new chapter in Title 74
-17 RCW.
-Passed by the House April 10, 2010.
-Passed by the Senate April 10, 2010.
-Approved by the Governor April 27, 2010.
-Filed in Office of Secretary of State April 28, 2010.
-E2SHB 2956.SL p. 34
+ 1 (3) All employees of the department of commerce engaged in
+ 2 performing the powers, functions, and duties transferred are
+ 3 transferred to the jurisdiction of the department of archaeology and
+ 4 historic preservation.  All employees classified under chapter 41.06
+ 5 RCW, the state civil service law, are assigned to the department of
+ 6 archaeology and historic preservation to perform their usual duties
+ 7 upon the same terms as formerly, without any loss of rights, subject to
+ 8 any action that may be appropriate thereafter in accordance with the
+ 9 laws and rules governing state civil service.
+10 (4) All rules and all pending business before the department of
+11 commerce pertaining to the powers, functions, and duties transferred
+12 shall be continued and acted upon by the department of archaeology and
+13 historic preservation.  All existing contracts and obligations shall
+14 remain in full force and shall be performed by the department of
+15 archaeology and historic preservation.
+16 (5) The transfer of the powers, duties, functions, and personnel of
+17 the department of commerce shall not affect the validity of any act
+18 performed before the effective date of this section.
+19 (6) If apportionments of budgeted funds are required because of the
+20 transfers directed by this section, the director of financial
+21 management shall certify the apportionments to the agencies affected,
+22 the state auditor, and the state treasurer.  Each of these shall make
+23 the appropriate transfer and adjustments in funds and appropriation
+24 accounts and equipment records in accordance with the certification.
+25 (7) All classified employees of the department of commerce assigned
+26 to the department of archaeology and historic preservation under this
+27 section whose positions are within an existing bargaining unit
+28 description at the department of archaeology and historic preservation
+29 shall become a part of the existing bargaining unit at the department
+30 of archaeology and historic preservation and shall be considered an
+31 appropriate inclusion or modification of the existing bargaining unit,
+32 if any, under the provisions of chapter 41.80 RCW.
+33 NEW SECTION.  Sec. 7.  This act takes effect July 1, 2010.
+Passed by the House February 15, 2010.
+Passed by the Senate March 2, 2010.
+Approved by the Governor March 12, 2010.
+Filed in Office of Secretary of State March 12, 2010.
+p. 5 SHB 2704.SL
