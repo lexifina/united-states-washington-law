@@ -1,281 +1,479 @@
 # Chapter 6, Laws of 2010: 61st Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE SENATE BILL 5046
+ENGROSSED SUBSTITUTE HOUSE BILL 2753
 Chapter 6, Laws of 2010
 61st Legislature
-2010 Regular Session
-SYMPHONY MUSICIANS--COLLECTIVE BARGAINING
-EFFECTIVE DATE: 06/10/10
-Passed by the Senate February 15, 2010
-  YEAS 30  NAYS 17  
-BRAD OWEN
-President of the Senate
-Passed by the House February 28, 2010
-  YEAS 60  NAYS 36  
+2010 1st Special Session
+WASHINGTON WORKS HOUSING PROGRAM
+EFFECTIVE DATE: 07/13/10
+Passed by the House March 22, 2010
+  Yeas 71  Nays 22  
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate March 20, 2010
+  Yeas 29  Nays 11  
+BRAD OWEN
+President of the Senate
   CERTIFICATE
-I, Thomas Hoemann, Secretary of
-the  Senate  of  the  State  of
-Washington, do hereby certify that
-the attached is SUBSTITUTE SENATE
-BILL 5046 as passed by the Senate
-and the House of Representatives
-on the dates hereon set forth.
-THOMAS HOEMANN
-Secretary
-Approved March 10, 2010, 2:14 p.m.
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of
+the State of Washington, do hereby
+certify  that  the  attached  is
+ENGROSSED SUBSTITUTE HOUSE BILL
+2753 as passed by the House of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved March 26, 2010, 11:02 a.m.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-March 10, 2010
+March 26, 2010
 Secretary of State
 State of Washington
 
 _____________________________________________
-SUBSTITUTE SENATE BILL 5046
+ENGROSSED SUBSTITUTE HOUSE BILL 2753
 _____________________________________________
-Passed Legislature - 2010 Regular Session
+AS AMENDED BY THE SENATE
+Passed Legislature - 2010 1st Special Session
 State of Washington 61st Legislature 2010 Regular Session
-By Senate Labor, Commerce & Consumer Protection (originally sponsored
-by Senators Kohl-Welles, Keiser, Kline, and Franklin)
-READ FIRST TIME 01/27/10.
- 1 AN ACT Relating to placing symphony musicians under the
- 2 jurisdiction of the public employment relations commission for purposes
- 3 of collective bargaining; and adding a new chapter to Title 49 RCW.
- 4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 5 NEW SECTION.  Sec. 1.  The definitions in this section apply
- 6 throughout this chapter unless the context clearly requires otherwise.
- 7 (1) "Bargaining representative" means any lawful organization which
- 8 represents symphony musicians in their employment relations with their
- 9 employers.
-10 (2) "Collective bargaining" means the performance of the mutual
-11 obligations of the employer and the exclusive bargaining representative
-12 to meet at reasonable times, to confer and negotiate in good faith, and
-13 to execute a written agreement with respect to grievance procedures and
-14 collective negotiations on personnel matters, including wages, hours,
-15 and working conditions, which may be peculiar to an appropriate
-16 bargaining unit of such employer, except that by such obligation
-17 neither party shall be compelled to agree to a proposal or be required
-18 to make a concession unless otherwise provided in this chapter.
-19 (3) "Commission" means the public employment relations commission.
-p. 1 SSB 5046.SL
+By  House Capital Budget (originally sponsored by Representatives
+Orwall, Springer, Maxwell, Jacks, Nelson, Simpson, Conway, Ormsby,
+Chase, and Santos)
+READ FIRST TIME 01/25/10.
+ 1 AN ACT Relating to the creation of a workforce housing program;
+ 2 amending RCW 43.180.160, 39.86.100, 39.86.120, 39.86.130, 39.86.140,
+ 3 39.86.150, 39.86.170, and 39.86.190; reenacting and amending RCW
+ 4 39.86.110; adding a new section to chapter 39.86 RCW; creating a new
+ 5 section; and repealing RCW 39.86.200.
+ 6 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 7 NEW SECTION.  Sec. 1.  This act may be known and cited as the
+ 8 Washington works housing act of 2010.
+ 9 Sec. 2.  RCW 43.180.160 and 2009 c 291 s 1 are each amended to read
+10 as follows:
+11 (1) The total amount of outstanding indebtedness of the commission
+12 may not exceed six billion dollars at any time.  The calculation of
+13 outstanding indebtedness shall include the initial principal amount of
+14 an issue and shall not include interest that is either currently
+15 payable or that accrues as a part of the face amount of an issue
+16 payable at maturity or earlier redemption.  Outstanding indebtedness
+17 shall not include notes or bonds as to which the obligation of the
+p. 1 ESHB 2753.SL
 
- 1 (4)(a) "Employer" means a symphony orchestra with a gross annual
- 2 revenue of more than three hundred thousand dollars that does not meet
- 3 the jurisdictional standards of the national labor relations board, and
- 4 includes any person acting as an agent of an employer, directly or
- 5 indirectly.
- 6 (b) In determining whether any person is acting as an "agent" of
- 7 another person so as to make such  other person responsible for his or
- 8 her acts, the question of whether the specific acts performed were
- 9 actually authorized or subsequently ratified shall not be controlling.
-10 (5) "Executive director" means the executive director of the
-11 commission.
-12 (6) "Labor dispute" includes any controversy concerning terms,
-13 tenure, or conditions of employment, or concerning the association of
-14 representation of persons in negotiating, fixing, maintaining,
-15 changing, or seeking to arrange terms or conditions of employment,
-16 regardless of whether the disputants stand in the proximate relation of
-17 employer and symphony musician employee.  In the event of a dispute
-18 between an employer and an exclusive bargaining representative over the
-19 matters that are terms and conditions of employment, the commission
-20 shall decide which items are mandatory subjects for bargaining.
-21 (7) "Labor organization" means an organization of any kind, or an
-22 agency or employee representation committee or plan, in which symphony
-23 musicians participate and which exists for the primary purpose of
-24 dealing with employers concerning grievances, labor disputes, wages,
-25 rates of pay, hours of employment, or conditions of employment.
-26 (8) "Person" includes one or more individuals, labor organizations,
-27 partnerships, associations, corporations, legal representatives,
-28 trustees in bankruptcy, or receivers.
-29 (9) "Unfair labor practice" means any activity listed in sections
-30 13 and 14 of this act.
-31 NEW SECTION.  Sec. 2.  No employer, or other person, shall directly
-32 or indirectly, interfere with, restrain, coerce, or discriminate
-33 against any symphony musician or group of symphony musicians in the
-34 free exercise of their right to organize and designate bargaining
-35 representatives of their own choosing for the purpose of collective
-36 bargaining, or in the free exercise of any other right under this
-37 chapter.
-SSB 5046.SL p. 2
+ 1 commission has been satisfied and discharged by refunding or for which
+ 2 payment has been provided by reserves or otherwise.
+ 3 (2)(a) The Washington works housing program is created to increase
+ 4 opportunities for nonprofit organizations and public agencies to
+ 5 purchase, acquire, build, and own real property to be used for
+ 6 affordable housing for low and moderate-income households. The
+ 7 Washington works housing program is intended to provide access to new
+ 8 funding mechanisms and build long-term community equity by increasing
+ 9 the stock of permanently affordable housing owned by nonprofit
+10 organizations and public agencies.
+11 (b) The Washington works housing program is intended to provide
+12 these opportunities for public agencies and nonprofit organizations,
+13 including those materially participating as a managing member or
+14 general partner of a partnership, limited liability company, or
+15 equivalent organization, through the issuance of tax exempt or taxable
+16 revenue bonds issued by the commission in conjunction with a subsidy
+17 necessary to make bond issues to finance affordable housing properties
+18 financially feasible.  The program is intended to provide financing for
+19 affordable housing that will meet the following income and rent
+20 restrictions during the period of initial bond indebtedness and
+21 thereafter:
+22 (c) During the period of initial bond indebtedness under the
+23 program, the owner of the property must meet one of the following
+24 requirements:  A minimum of twenty percent of the units will be
+25 occupied by households earning less than fifty percent of area median
+26 income and an additional thirty-one percent of the units will be
+27 occupied by persons earning less than eighty percent of area median
+28 income; or forty percent of the units will be occupied by households
+29 earning less than sixty percent of area median income and an additional
+30 eleven percent of the units will be occupied by households earning less
+31 than eighty percent of area median income.
+32 (d) After the initial bond indebtedness is retired, the rents
+33 charged for units in the project will  be adjusted to be sufficient to
+34 pay reasonable operation and maintenance expenses, including necessary
+35 capital needs, and to make reasonable deposits into a reserve account
+36 with the intent of providing affordable housing to very low or low-
+37 income households for the remaining useful life of the property.  The
+38 reasonableness of the rent levels must be periodically approved by the
+ESHB 2753.SL p. 2
 
- 1 NEW SECTION.  Sec. 3.  If an employer and its symphony musician
- 2 employees are in disagreement as to the selection of a bargaining
- 3 representative the commission shall be invited to intervene as is
- 4 provided in sections 4 through 7 of this act.
- 5 NEW SECTION.  Sec. 4.  The commission, upon reasonable notice,
- 6 shall decide in each application for certification as an exclusive
- 7 bargaining representative, the unit appropriate for the purpose of
- 8 collective bargaining.  In determining, modifying, or combining the
- 9 bargaining unit, the commission shall consider the duties, skills, and
-10 working conditions of the symphony musicians; the history of collective
-11 bargaining  by  the  symphony  musicians  and  their  bargaining
-12 representatives; the extent of organization among the symphony
-13 musicians; and the desire of the symphony musicians.  The commission
-14 shall determine the bargaining representative by:  (1) Comparison of
-15 signatures on organization bargaining authorization cards; or (2)
-16 conducting an election specifically therefor.
-17 NEW SECTION.  Sec. 5.  If the commission elects to conduct an
-18 election to ascertain the exclusive bargaining representative, and upon
-19 the request of a prospective bargaining representative showing written
-20 proof of at least thirty percent representation of the symphony
-21 musicians within the unit, the commission shall hold an election by
-22 secret ballot to determine the issue.  The ballot shall contain the
-23 name of the bargaining representative and of any other bargaining
-24 representative showing written proof of at least ten percent
-25 representation of the symphony musicians within the unit, together with
-26 a choice for any symphony musician to designate that he or she does not
-27 desire to be represented by any bargaining agent.  Where more than one
-28 organization is on the ballot and neither of the three or more choices
-29 receives a majority vote of valid ballots cast, a run-off election
-30 shall be held.  The run-off ballot shall contain the two choices which
-31 received the largest and second-largest number of votes.  No question
-32 concerning representation may be raised within one year of a
-33 certification or attempted certification.  Where there is a valid
-34 collective  bargaining  agreement  in  effect,  no  question  of
-35 representation may be raised except during the period not more than
-36 ninety nor less than sixty days prior to the expiration date of the
-p. 3 SSB 5046.SL
+ 1 commission based on information provided by the owner of the property
+ 2 about  income,  expenses,  and  necessary  reserve  levels.  The
+ 3 determination of the commission regarding the reasonableness of the
+ 4 rent levels will be final.
+ 5 (e) The commission will enter into a recorded regulatory agreement
+ 6 with the borrower at the time of the issuance of bonds under the
+ 7 program for the purpose of ensuring that the property will meet the
+ 8 income and rent restrictions established in this section.  The
+ 9 commission may charge such compliance fees as necessary to ensure
+10 enforcement of the income and rent restrictions during the useful life
+11 of the property.
+12 (3) One billion dollars of the outstanding indebtedness of the
+13 commission is for the primary purpose of implementing the Washington
+14 works housing program.
+15 (4) If no subsidies are available to make the program in subsection
+16 (2) of this section feasible; then the commission may pass a resolution
+17 stating these facts and authorize the use of a portion of the one
+18 billion dollars of indebtedness intended for the program to support its
+19 other bond programs until such time as the one billion dollars is
+20 exhausted or subsidies are available to make the program feasible.
+21 Sec. 3.  RCW 39.86.100 and 2001 c 330 s 1 are each amended to read
+22 as follows:
+23 The federal ((tax reform act)) internal revenue code of 1986, as
+24 amended imposes ((an annual)) ceilings on the aggregate amount of
+25 ((federally tax-exempt private activity)) certain types of bonds,
+26 including tax-exempt private activity bonds ((for housing, student
+27 loans, exempt facilities, small issue industrial, redevelopment, and
+28 certain public utility projects)) and other types, that may be issued
+29 during any calendar year by or on behalf of states and their political
+30 subdivisions.  ((In 2001, the ceiling will be increased to sixty-two
+31 dollars and fifty cents per capita and in 2002 the ceiling will be
+32 increased to seventy-five dollars per capita, to be indexed annually,
+33 for 2003 and every year thereafter.  However, a study by the department
+34 of community development indicates that the dollar amount of the state
+35 ceiling is considerably less than the anticipated dollar amount for
+36 which issuers would need an allocation from the state ceiling.))  The
+37 ((tax reform act of 1986)) code provides a formula for allocating the
+p. 3 ESHB 2753.SL
 
- 1 agreement.  Any agreement which contains a provision for automatic
- 2 renewal or extension of the agreement shall not be a valid agreement;
- 3 nor shall any agreement be valid if it provides for a term of existence
- 4 for more than three years.
- 5 NEW SECTION.  Sec. 6.  The bargaining representative which has been
- 6 determined to represent a majority of the symphony musicians in a
- 7 bargaining unit shall be certified by the commission as the exclusive
- 8 bargaining representative of, and shall be required to represent, all
- 9 the symphony musicians within the unit without regard to membership in
-10 the  bargaining representative.  However, any symphony musician at any
-11 time may present his or her grievance to the employer and have such
-12 grievance adjusted without the intervention of the exclusive bargaining
-13 representative, if the adjustment is not inconsistent with the terms of
-14 a collective bargaining agreement then in effect, and if the exclusive
-15 bargaining representative has been given reasonable opportunity to be
-16 present at any initial meeting called for the resolution of the
-17 grievance.
-18 NEW SECTION.  Sec. 7.  The commission may adopt rules necessary to
-19 administer this chapter in conformity with the intent and purpose of
-20 this chapter and consistent with the best standards of labor-management
-21 relations.
-22 NEW SECTION.  Sec. 8.  An employer may engage in collective
-23 bargaining with the exclusive bargaining representative and no employer
-24 may refuse to engage in collective bargaining with the exclusive
-25 bargaining representative.  Upon the failure of the employer and the
-26 exclusive bargaining representative to conclude a collective bargaining
-27 agreement, any matter in dispute may be submitted by either party to
-28 the commission.  If an employer implements its last and best offer
-29 where there is no contract settlement, allegations that either party is
-30 violating the terms of the implemented offer are subject to grievance
-31 arbitration procedures if and as such procedures are set forth in the
-32 implemented offer, or, if not in the implemented offer, if and as such
-33 procedures are set forth in the parties' last contract.
-SSB 5046.SL p. 4
+ 1 annual tax-exempt private activity bond ceiling among various issuers
+ 2 of private activity bonds for housing, student loans, exempt
+ 3 facilities, and redevelopment projects within a state, but permits each
+ 4 state to enact a different allocation method that is appropriate to
+ 5 that state's needs.  In addition, congress might, from time to time,
+ 6 amend the code by authorizing state ceilings on additional types of
+ 7 bonds.  The purpose of this chapter is to provide a flexible and
+ 8 efficient method of allocating the annual state ceiling in Washington
+ 9 in a manner that recognizes the need of the state and its political
+10 subdivisions to finance activities or projects that satisfy a
+11 substantial public purpose.
+12 Sec. 4.  RCW 39.86.110 and 2009 c 565 s  23 are each reenacted and
+13 amended to read as follows:
+14 The definitions in this section apply throughout this chapter
+15 unless the context clearly requires otherwise.
+16 (1) "Agency" means the department of commerce.
+17 (2) (("Board" means the community economic revitalization board
+18 established under chapter 43.160 RCW.
+19 (3))) "Bond use category" means:  (a) Any of the following
+20 categories of bonds which are subject to the annual state tax-exempt
+21 private activity bond ceiling:  (((a))) (i) Housing, (((b))) (ii)
+22 student loans, (((c))) (iii) small issue, (((d))) (iv) exempt facility,
+23 (((e))) (v) redevelopment, (((f) public utility; and (g))) and (vi)
+24 remainder; and (b) any other categories of bonds described in the code
+25 for which there is a separate ceiling, with the exception of bonds
+26 designated solely for school district purposes.
+27 (((4))) (3) "Bonds" means bonds, notes, or other obligations of an
+28 issuer.
+29 (((5))) (4) "Carryforward" is an allocation or reallocation of the
+30 state ceiling which is carried from one calendar year to a later year,
+31 in accordance with the code.
+32 (((6))) (5) "Code" means the federal internal revenue code of 1986
+33 ((as it exists on May 8, 1987.  It also means the code as amended after
+34 May 8, 1987, but only if the amendments are approved by the agency
+35 under RCW 39.86.180)), as amended.
+36 (((7))) (6) "Director" means the director of the agency or the
+37 director's designee.
+ESHB 2753.SL p. 4
 
- 1 NEW SECTION.  Sec. 9.  Upon the written authorization of any
- 2 symphony musician within the bargaining unit and after the
- 3 certification or recognition of the bargaining representative, the
- 4 employer must deduct from the pay of the symphony musician the monthly
- 5 amount of dues as certified by the secretary of the exclusive
- 6 bargaining representative and must  transmit the dues to the treasurer
- 7 of the exclusive bargaining representative.
- 8 NEW SECTION.  Sec. 10.  A collective bargaining agreement may:
- 9 (1) Contain union security provisions.  However, nothing in this
-10 section authorizes a closed shop provision.  Agreements involving union
-11 security provisions must safeguard the right of nonassociation of
-12 employees based on bona fide religious tenets or teachings of a church
-13 or religious body of which the symphony musician is a member.  The
-14 symphony musician must pay an amount of money equivalent to regular
-15 union dues and initiation fee to a nonreligious charity or to another
-16 charitable organization mutually agreed upon by the symphony musician
-17 affected and the bargaining representative to which the symphony
-18 musician would otherwise pay the dues and initiation fee.  The symphony
-19 musician must furnish written proof that the payment has been made.  If
-20 the symphony musician and the bargaining representative do not reach
-21 agreement on this matter, the commission must designate the charitable
-22 organization;
-23 (2) Provide for binding arbitration of a labor dispute arising from
-24 the application or the interpretation of the matters contained in a
-25 collective bargaining agreement.
-26 NEW SECTION.  Sec. 11.  (1) After the termination date of a
-27 collective bargaining agreement, all of the terms and conditions
-28 specified in the collective bargaining agreement remain in effect until
-29 the effective date of a subsequent agreement, not to exceed one year
-30 from the termination date stated in the agreement.  Thereafter, the
-31 employer may unilaterally implement according to law.
-32 (2) This section does not apply to provisions of a collective
-33 bargaining agreement which both parties agree to exclude from the
-34 provisions of subsection (1) of this section and to provisions within
-35 the collective bargaining agreement with separate and specific
-36 termination dates.
-p. 5 SSB 5046.SL
+ 1 (((8))) (7) "Exempt facility" means the bond use category which
+ 2 includes all bonds which are exempt facility bonds as described in the
+ 3 code, except those for qualified residential rental projects.
+ 4 (((9))) (8) "Firm and convincing evidence" means documentation that
+ 5 satisfies the director that the issuer is committed to the prompt
+ 6 financing of, and will issue ((tax exempt)) bonds for, the project or
+ 7 program for which it requests an allocation from the state ceiling.
+ 8 (((10))) (9) "Housing" means the bond use category which includes:
+ 9 (a) Mortgage revenue bonds and mortgage credit certificates as
+10 described in the code; and (b) exempt facility bonds for qualified
+11 residential rental projects as described in the code.
+12 (((11))) (10) "Initial allocation" means the portion or dollar
+13 value of the annual state tax-exempt private activity bond ceiling
+14 which initially in each calendar year is allocated to a bond use
+15 category for the issuance of private activity bonds, in accordance with
+16 RCW 39.86.120.
+17 (((12)))  (11)  "Issuer"  means  the  state,  any  agency  or
+18 instrumentality of the state, any political subdivision, or any other
+19 entity authorized to issue ((private activity)) bonds under state law.
+20 (12) "Original allocation" means any allocation of bond authority
+21 by a mandatory formula in the code, except for the initial allocations
+22 of the annual state ceiling on tax-exempt private activity bonds.
+23 (13) "Private activity bonds" means obligations that are private
+24 activity bonds as defined in the code or bonds for purposes described
+25 in section 1317(25) of the ((tax reform act)) federal internal revenue
+26 code of 1986, as amended.
+27 (14) "Program" means the activities for which housing bonds ((or
+28 student loan bonds)) may be issued.
+29 (15) (("Public utility" means the bond use category which includes
+30 those bonds described in section 1317(25) of the tax reform act of
+31 1986.
+32 (16))) "Redevelopment" means the bond use category which includes
+33 qualified redevelopment bonds as described in the code.
+34 (((17))) (16) "Remainder" means that portion of the annual state
+35 tax-exempt private activity bond ceiling remaining after initial
+36 allocations are made under RCW 39.86.120 for any other bond use
+37 category.
+p. 5 ESHB 2753.SL
 
- 1 (3) This section shall not apply to collective bargaining
- 2 agreements in effect or being bargained on the effective date of this
- 3 section.
- 4 NEW SECTION.  Sec. 12.  In addition to any other method for
- 5 selecting arbitrators, the parties may request the commission to
- 6 appoint a qualified person who may be an employee of the commission to
- 7 act as an arbitrator to assist in the resolution of a labor dispute
- 8 between the employer and the bargaining representative arising from the
- 9 application of the matters contained in a collective bargaining
-10 agreement.  The arbitrator must conduct the arbitration of the dispute
-11 in a manner as provided for in the collective bargaining agreement.
-12 The commission may not collect any fees or charges from the  employer
-13 or the bargaining representative for services performed by the
-14 commission under this chapter.  The provisions of chapter 49.08 RCW do
-15 not apply to this chapter.
-16 NEW SECTION.  Sec. 13.  It is an unfair labor practice for an
-17 employer:
-18 (1) To interfere with, restrain, or coerce symphony musicians in
-19 the exercise of their rights guaranteed by this chapter;
-20 (2) To control, dominate, or interfere with a bargaining
-21 representative;
-22 (3) To discriminate against a symphony musician who has filed an
-23 unfair labor practice charge or who has given testimony under this
-24 chapter;
-25 (4) To refuse to engage in collective bargaining.
-26 NEW SECTION.  Sec. 14.  It is an unfair labor practice for a
-27 bargaining representative:
-28 (1) To interfere with, restrain, or coerce employees in the
-29 exercise of their rights guaranteed by this chapter;
-30 (2) To induce the employer to commit an unfair labor practice;
-31 (3) To discriminate against a symphony musician who has filed an
-32 unfair labor practice charge or who has given testimony under this
-33 chapter;
-34 (4) To refuse to engage in collective bargaining.
-SSB 5046.SL p. 6
+ 1 (((18))) (17) "Small issue" means the bond use category which
+ 2 includes all industrial development bonds that constitute qualified
+ 3 small issue bonds, as described in the code.
+ 4 (((19))) (18) "State" means the state of Washington.
+ 5 (((20))) (19) "State ceiling" means the volume limitation for each
+ 6 calendar year on ((tax-exempt private activity)) specific bond((s))
+ 7 types, including tax-exempt private activity bonds and other bonds, as
+ 8 imposed by the code.
+ 9 (((21))) (20) "Student loans" means the bond use category which
+10 includes qualified student loan bonds as described in the code.
+11 NEW SECTION.  Sec. 5.  A new section is added to chapter 39.86 RCW
+12 to read as follows:
+13 Original allocations or any reallocations of state bond ceilings
+14 other than the tax-exempt private activity bond ceiling must be
+15 determined by formula as provided in the code, or by department rule if
+16 no formula is provided in the code.
+17 Sec. 6.  RCW 39.86.120 and 2001 c 330 s 2 are each amended to read
+18 as follows:
+19 (1) Except as provided in subsections (2) and (4) of this section,
+20 the initial allocation of the state ceiling  shall be for each year as
+21 follows:
+22
+23
+24
+25
+BOND USE
+CATEGORY ((2001
+2002 and
+THEREAFTER
+ALTERNATIVE
+ALLOCATION))
+2010 and
+THEREAFTER
+26 Housing ((27.5% 30.0%)) 32.0%
+27 Small Issue ((24.5% 24.0%)) 25.0%
+28 Exempt Facility ((19.5% 19.0%)) 20.0%
+29 Student Loans ((14.5% 14.0%)) 15.0%
+30 Public Utility ((10.0% 10.0%)) 0.0%
+31
+32
+Remainder and
+  Redevelopment ((4.0% 3.0%)) 8.0%
+33 (2) Initial allocations may be modified by the agency only to
+34 reflect an issuer's carryforward amount.  Any reduction of the initial
+ESHB 2753.SL p. 6
 
- 1 NEW SECTION.  Sec. 15.  (1) The commission must prevent unfair
- 2 labor practices and issue appropriate remedial orders.  However, a
- 3 complaint may not be processed for an unfair labor practice occurring
- 4 more than six months before the filing of the complaint with the
- 5 commission.
- 6 (2) If the commission determines that a person has engaged in or is
- 7 engaging in an unfair labor practice, the commission must issue and
- 8 serve upon the person an order requiring the person to cease and desist
- 9 from the unfair labor practice.  The commission may take action to
-10 carry out the purposes and policy of this chapter, including requiring
-11 the person to pay damages and reinstate employees.
-12 (3) The commission may petition the superior court for the county
-13 in which the main office of the employer is located or in which the
-14 person who has engaged or is engaging in the unfair labor practice
-15 resides or transacts business, for the enforcement of its order and for
-16 appropriate temporary relief.
-17 NEW SECTION.  Sec. 16.  Actions taken by or on behalf of the
-18 commission shall be pursuant to chapter 34.05 RCW, or rules adopted in
-19 accordance with chapter 34.05 RCW, and the right of judicial review
-20 provided by chapter 34.05 RCW is applicable to all actions and rules.
-21 NEW SECTION.  Sec. 17.  If any provision of this act or its
-22 application to any person or circumstance is held invalid, the
-23 remainder of the act or the application of the provision to other
-24 persons or circumstances is not affected.
-25 NEW SECTION.  Sec. 18.  Sections 1 through 17 of this act
-26 constitute a new chapter in Title 49 RCW.
-Passed by the Senate February 15, 2010.
-Passed by the House February 28, 2010.
-Approved by the Governor March 10, 2010.
-Filed in Office of Secretary of State March 10, 2010.
-p. 7 SSB 5046.SL
+ 1 allocation shall be added to the remainder and be available for
+ 2 allocation or reallocation.
+ 3 (3) The remainder shall be allocated by the agency among one or
+ 4 more issuers from any bond use category with regard to the criteria
+ 5 specified in RCW 39.86.130.
+ 6 (4) Should any bond use category no longer be subject to the state
+ 7 ceiling due to federal or state provisions of law, the agency shall
+ 8 divide the amount of that initial allocation among the remaining
+ 9 categories as necessary or appropriate with regard to the criteria
+10 specified in RCW 39.86.130.  ((Upon the earlier of:  (a) Exhaustion of
+11 the seven hundred fifty million dollar authority under I.R.C. 1317(25),
+12 or any new federal legislation increasing the amount of authority, or
+13 creating additional authority; or (b) waiver of the authority described
+14 under (a) of this subsection due to alternative federal authority that
+15 does not use a state volume cap, then the alternative allocation
+16 schedule in subsection (1) of this section will be used.))
+17 (5)(a) Prior to ((September 1)) July 1st of each calendar year, any
+18 available portion of an initial allocation may be allocated or
+19 reallocated only to an issuer within the same bond use category, except
+20 that the remainder category, or portions thereof, may be allocated at
+21 any time to any bond use category.
+22 (b) Beginning ((September 1)) July 1st of each calendar year, the
+23 agency may allocate or reallocate any available portion of the state
+24 ceiling to any bond use category with regard to the criteria specified
+25 in RCW 39.86.130.
+26 Sec. 7.  RCW 39.86.130 and 1987 c 297 s 4 are each amended to read
+27 as follows:
+28 (1) In granting an allocation, reallocation, or carryforward of the
+29 state ceiling as provided in this chapter, the agency shall consider
+30 existing state priorities and other such criteria, including but not
+31 limited to, the following criteria:
+32 (a) Need of issuers to issue ((private activity)) bonds within a
+33 bond use category subject to a state ceiling;
+34 (b) Amount of the state ceiling available;
+35 (c) Public benefit and purpose to be satisfied, including economic
+36 development, educational opportunity, and public health, safety, or
+37 welfare;
+p. 7 ESHB 2753.SL
+
+ 1 (d) Cost or availability of alternative methods of financing for
+ 2 the project or program; and
+ 3 (e) Certainty of using the allocation which is being requested.
+ 4 (2) In determining whether to allocate an amount of the state
+ 5 ceiling to an issuer within any bond use category, the agency shall
+ 6 consider, but is not limited to, the following criteria for each of the
+ 7 bond use categories:
+ 8 (a) Housing:  Criteria which comply with RCW 43.180.200.
+ 9 (b) Student loans:  Criteria which comply with the applicable
+10 provisions of Title 28B RCW and rules adopted by the higher education
+11 coordinating board or applicable state agency dealing with student
+12 financial aid.
+13 (c) Small issue:  ((Recommendation by the board regarding how the
+14 amount of the state ceiling set aside for the small issue bond use
+15 category shall be allocated among issuers.))  Factors which may
+16 include:
+17 (i) The number of employment opportunities the project is likely to
+18 create or retain in relation to the amount of the bond issuance;
+19 (ii) The level of unemployment existing in the geographic area
+20 likely to be affected by the project;
+21 (iii) A commitment to providing employment opportunities to low-
+22 income persons in cooperation with the employment security department;
+23 (iv) Geographic distribution of projects;
+24 (v) The number of persons who will benefit from the project;
+25 (vi) Consistency with criteria identified in subsection (1) of this
+26 section; and
+27 (vii) Order in which requests were received((; and
+28 (viii) Requirements of the board's umbrella bond program)).
+29 (d) Exempt facility or redevelopment:  Factors which may include:
+30 (i) State issuance needs;
+31 (ii) Consistency with criteria identified in subsection (1) of this
+32 section;
+33 (iii) Order in which requests were received;
+34 (iv) The proportionate number of persons in relationship to the
+35 size of the community who will benefit from the project; and
+36 (v) The unique timing and issuance needs of large scale projects
+37 that may require allocations in more than one year.
+38 (e) Public utility:  Factors which may include:
+ESHB 2753.SL p. 8
+
+ 1 (i) Consistency with criteria identified in subsection (1) of this
+ 2 section; and
+ 3 (ii) Timing needs for issuance of bonds over a multi-year period.
+ 4 Sec. 8.  RCW 39.86.140 and 1987 c 297 s 5 are each amended to read
+ 5 as follows:
+ 6 (1) No issuer may receive an allocation of the state ceiling
+ 7 without a certificate of approval from the agency.
+ 8 (2)(((a))) For each state ceiling allocation request, an issuer
+ 9 shall submit to the agency, no sooner than ninety days prior to the
+10 beginning of a calendar year for which an allocation of the state
+11 ceiling is being requested, a form identifying:
+12 (((i))) (a) The amount of the allocation sought;
+13 (((ii))) (b) The bond use category from which the allocation sought
+14 would be made;
+15 (((iii))) (c) The project or program for which the allocation is
+16 requested;
+17 (((iv))) (d) The financing schedule for which the allocation is
+18 needed; and
+19 (((v))) (e) Any other such information required by the agency,
+20 including information which corresponds to the allocation criteria of
+21 RCW 39.86.130.
+22 (((b) Nothing in (a) of this subsection precludes a public utility
+23 issuer from filing and the agency from considering a request at such
+24 times as may be appropriate in order to meet the criteria set forth in
+25 RCW 39.86.130(2)(e)(ii).))
+26 (3) The agency may approve or deny an allocation for all or a
+27 portion of the issuer's request.  Any denied request, however, shall
+28 remain on file with the agency for  the remainder of the calendar year
+29 and shall be considered for receiving any allocation, reallocation, or
+30 carryforward of unused portions of the state ceiling during that
+31 period.
+32 (4) After receiving an allocation request, the agency shall mail to
+33 the requesting issuer a written certificate of approval or notice of
+34 denial for an allocation amount, by a date no later than the latest of
+35 the following:
+36 (a) ((Forty-five days from May 8, 1987;
+p. 9 ESHB 2753.SL
+
+ 1 (b))) February 1st of the calendar year((, other than 1987,)) for
+ 2 which the request is made;
+ 3 (((c))) (b) Fifteen days from the date the agency receives an
+ 4 allocation request; or
+ 5 (((d))) (c) Fifteen days from the date the agency receives a
+ 6 recommendation by the board with regard to a small issue allocation
+ 7 request, should the board choose to review individual requests.
+ 8 (5)(a) For requests of the state ceiling of any calendar year, the
+ 9 following applies to all bond use categories except housing and student
+10 loans:
+11 (i) Except for housing and student loans, any allocations granted
+12 prior to April 1st, for which bonds have not been issued by ((September
+13 1)) July 1st of the same calendar year, shall revert to  the agency on
+14 ((September 1)) July 1st of the same calendar year for reallocation
+15 unless an extension or carryforward is granted;
+16 (ii) Except for housing and student loans, any allocations granted
+17 on or after April 1st, for which bonds have not been issued by
+18 ((December 15)) October 15th of the same calendar year, shall revert to
+19 the agency on ((December 15)) October 15th of the same calendar year
+20 for reallocation unless an extension or carryforward is granted.
+21 (b) For each calendar year, any housing or student loan
+22 allocations, for which bonds have not been issued by December 15th of
+23 the same calendar year, shall revert to the agency on December 15th of
+24 the same calendar year for reallocation unless an extension or
+25 carryforward is granted.
+26 (6) An extension of the deadlines provided by subsection (5) of
+27 this section may be granted by the agency for the approved allocation
+28 amount or a portion thereof, based on:
+29 (a) Firm and convincing evidence that the bonds will be issued
+30 before the end of the calendar year if the extension is granted; and
+31 (b) Any other criteria the agency deems appropriate.
+32 (7) If an issuer determines that bonds subject to the state ceiling
+33 will not be issued for the project  or program for which an allocation
+34 was granted, the issuer shall promptly notify the agency in writing so
+35 that the allocation may be canceled and the amount may be available for
+36 reallocation.
+37 (8) Bonds subject to the state ceiling may be issued only to
+ESHB 2753.SL p. 10
+
+ 1 finance the project or program for which a certificate of approval is
+ 2 granted.
+ 3 (9) Within three business days of the date that bonds for which an
+ 4 allocation of the state ceiling is granted have been delivered to the
+ 5 original purchasers, the issuer shall mail to the agency a written
+ 6 notification of the bond issuance.  In accordance with chapter 39.44
+ 7 RCW, the issuer shall also complete bond issuance information on the
+ 8 form provided by the agency.
+ 9 (10) If the total amount of ((tax-exempt)) bonds issued under the
+10 authority of a state ceiling for a project or program is less than the
+11 amount allocated, the remaining portion of the allocation shall revert
+12 to the agency for reallocation in accordance with the criteria in RCW
+13 39.86.130.  If the amount of ((tax-exempt)) bonds actually issued under
+14 the authority of a state ceiling is greater than the amount allocated,
+15 the entire allocation shall be disallowed.
+16 Sec. 9.  RCW 39.86.150 and 1987 c 297 s 6 are each amended to read
+17 as follows:
+18 (1) Beginning ((September 1)) July 1st of each calendar year, the
+19 agency may allocate or reallocate any portions of the annual state tax-
+20 exempt private activity bond ceiling for which no certificate of
+21 approval is in effect.  Reallocations may also be made from the
+22 remainder category at any time during the year.
+23 (2) Prior to the end of each calendar year, the agency shall
+24 allocate or reallocate any unused portions of the state ceiling among
+25 one or more issuers as carryforward, to be used within three years, in
+26 accordance with the code and relevant criteria described in RCW
+27 39.86.130.
+28 (3) Reallocations of state bond ceilings other than the annual tax-
+29 exempt private activity bond ceiling may be made by the agency in
+30 accordance with the code or as established in agency rule when not
+31 specified in the code.
+32 Sec. 10.  RCW 39.86.170 and 1987 c 297 s 8 are each amended to read
+33 as follows:
+34 A fee schedule shall be established by rule by the agency to assist
+35 in support of bond allocation activities.  Fees shall reflect costs
+p. 11 ESHB 2753.SL
+
+ 1 actually incurred or expected to be incurred by the agency in its bond
+ 2 allocation and bond users clearinghouse activities.
+ 3 Sec. 11.  RCW 39.86.190 and 2009 c 518 s 19 are each amended to
+ 4 read as follows:
+ 5 By February 1st of each even-numbered year, the agency shall
+ 6 summarize for the legislature each previous year's bond allocation
+ 7 requests and issuance.  Beginning in ((June of 1988)) February 2010 and
+ 8 thereafter in ((June)) February of each even-numbered year, the agency
+ 9 shall also submit a biennial report summarizing usage of the bond
+10 allocation proceeds and any policy concerns for future bond
+11 allocations.
+12 NEW SECTION.  Sec. 12.  RCW 39.86.200 (Ratification) and 1987 c 297
+13 s 11 are each repealed.
+Passed by the House March 22, 2010.
+Passed by the Senate March 20, 2010.
+Approved by the Governor March 26, 2010.
+Filed in Office of Secretary of State March 26, 2010.
+ESHB 2753.SL p. 12
