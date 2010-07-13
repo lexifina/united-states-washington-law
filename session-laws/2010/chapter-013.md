@@ -1,115 +1,245 @@
 # Chapter 13, Laws of 2010: 61st Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE SENATE BILL 6197
+SECOND SUBSTITUTE SENATE BILL 6675
 Chapter 13, Laws of 2010
 61st Legislature
-2010 Regular Session
-GROUP LIFE INSURANCE--AVAILABILITY
-EFFECTIVE DATE: 06/10/10
-Passed by the Senate February 10, 2010
-  YEAS 46  NAYS 0  
+2010 1st Special Session
+GLOBAL HEALTH TECHNOLOGIES AND PRODUCT DEVELOPMENT
+COMPETITIVENESS PROGRAM
+EFFECTIVE DATE: 07/13/10
+Passed by the Senate March 25, 2010
+  YEAS 44  NAYS 0  
 BRAD OWEN
 President of the Senate
-Passed by the House February 28, 2010
-  YEAS 96  NAYS 0  
+Passed by the House March 22, 2010
+  YEAS 89  NAYS 8  
 FRANK CHOPP
 Speaker of the House of Representatives
   CERTIFICATE
 I, Thomas Hoemann, Secretary of
 the  Senate  of  the  State  of
 Washington, do hereby certify that
-the attached is SUBSTITUTE SENATE
-BILL 6197 as passed by the Senate
-and the House of Representatives
-on the dates hereon set forth.
+the attached is SECOND SUBSTITUTE
+SENATE BILL 6675 as passed by the
+Senate  and  the  House  of
+Representatives  on  the  dates
+hereon set forth.
 THOMAS HOEMANN
 Secretary
-Approved March 10, 2010, 2:29 p.m.
+Approved April 5, 2010, 1:37 p.m.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-March 10, 2010
+April 5, 2010
 Secretary of State
 State of Washington
 
 _____________________________________________
-SUBSTITUTE SENATE BILL 6197
+SECOND SUBSTITUTE SENATE BILL 6675
 _____________________________________________
-Passed Legislature - 2010 Regular Session
+AS AMENDED BY THE HOUSE
+Passed Legislature - 2010 1st Special Session
 State of Washington 61st Legislature 2010 Regular Session
-By Senate Financial Institutions, Housing & Insurance (originally
-sponsored by Senators Berkey, Parlette, and Franklin)
-READ FIRST TIME 01/20/10.
- 1 AN ACT Relating to group life insurance; amending RCW 48.24.030 and
- 2 48.21.010; and adding a new section to chapter 48.24 RCW.
- 3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 4 NEW SECTION.  Sec. 1.  A new section is added to chapter 48.24 RCW
- 5 to read as follows:
- 6 (1) Group life insurance offered to a resident of this state under
- 7 a group life insurance policy may be issued to a group other than one
- 8 described in RCW 48.24.020, 48.24.035, 48.24.040, 48.24.045, 48.24.050,
- 9 48.24.060, 48.24.070, 48.24.080, 48.24.090, or 48.24.095 subject to the
-10 requirements in this subsection.  No such group life insurance policy
-11 may be delivered in this state unless the commissioner finds that:
-12 (a) The issuance of the group policy is not contrary to the best
-13 interest of the public;
-14 (b) The issuance of the group policy would result in economies of
-15 acquisition or administration; and
-16 (c) The benefits are reasonable in relation to the premiums
-17 charged.
-18 (2) No such group life insurance coverage may be offered under this
-19 section in this state by an insurer under a policy issued in another
-p. 1 SSB 6197.SL
+By  Senate Ways & Means (originally sponsored by Senators Murray,
+Pflug, Shin, Kastama, Kohl-Welles, and Kilmer)
+READ FIRST TIME 03/09/10.
+ 1 AN ACT Relating to creating the Washington global health
+ 2 technologies and product development competitiveness program and
+ 3 allowing certain tax credits for program contributions; amending RCW
+ 4 43.79A.040; and adding a new chapter to Title 43 RCW.
+ 5 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 6 NEW SECTION.  Sec. 1.  The legislature finds that the global health
+ 7 sector develops new technologies and products for the improvement of
+ 8 health delivery locally and worldwide and that Washington is home to
+ 9 the world's richest collection of global health research and education
+10 programs creating new and innovative technologies on a daily basis.  It
+11 is the intent of the legislature to stimulate the state's economy and
+12 foster job creation in the emerging field of global health while
+13 improving the health of people in Washington state and the world.  The
+14 purpose of this act is to create a funding mechanism and a grant
+15 program to ensure that Washington remains competitive in global health
+16 innovation and to guarantee that the development, manufacture, and
+17 delivery of global health products will become an even more dynamic
+18 part of the state's economy.
+p. 1 2SSB 6675.SL
 
- 1 state unless the commissioner or the insurance commissioner of another
- 2 state having requirements substantially similar to those contained in
- 3 subsection (1)(a) through (c) of this section has made a determination
- 4 that the requirements have been met.
- 5 (3) The premium for the policy shall be paid either from the
- 6 policyholder's funds or from funds contributed by the covered persons,
- 7 or from both.
- 8 Sec. 2.  RCW 48.24.030 and 2006 c 25 s 14 are each amended to read
- 9 as follows:
-10 (1) Insurance under any group life insurance policy issued under
-11 RCW 48.24.020, 48.24.050, 48.24.060, 48.24.070, ((or)) 48.24.090, or
-12 section 1 of this act may be extended to insure the spouse and
-13 dependent children, or any class or classes thereof, of each insured
-14 employee or member who so elects, in amounts in accordance with a plan
-15 that precludes individual selection by the employees or members or by
-16 the employer or labor union or trustee, and which insurance on the life
-17 of any one family member including a spouse shall not be in excess of
-18 the amount on the life of the insured employee or member.
-19 Premiums for the insurance on the family members shall be paid by
-20 the policyholder, either from the employer's funds, funds contributed
-21 to him or her, employee's funds, trustee's funds, or labor union funds.
-22 (2) A spouse insured under this section has the same conversion
-23 right as to the insurance on his or her life as is vested in the
-24 employee or member under this chapter.
-25 Sec. 3.  RCW 48.21.010 and 1992 c 226 s 2 are each amended to read
-26 as follows:
-27 Group disability insurance is that form of disability insurance,
-28 including stop loss insurance as defined in RCW 48.11.030, provided by
-29 a master policy issued to an employer, to a trustee appointed by an
-30 employer or employers, or to an association of employers formed for
-31 purposes other than obtaining such insurance, covering, with or without
-32 their dependents, the employees, or specified categories of the
-33 employees, of such employers or their subsidiaries or affiliates, or
-34 issued to a labor union, or to  an association of employees formed for
-35 purposes other than obtaining such insurance, covering, with or without
-36 their dependents, the members, or specified categories of the members,
-SSB 6197.SL p. 2
+ 1 NEW  SECTION.  Sec.  2.  (1)  The  Washington  global  health
+ 2 technologies and product development competitiveness program is
+ 3 created.
+ 4 (2)(a) The program must be administered by a nonprofit organization
+ 5 exempt from income taxation under 26 U.S.C. Sec. 501(c)(6) of the
+ 6 federal internal revenue code whose board of directors is appointed by
+ 7 the governor.  The governor must make the appointments after
+ 8 consultation with a statewide alliance of global health research,
+ 9 nonprofit, and private entities.  The board consists of the following
+10 members:
+11 (i) Three members representing private companies engaged in the
+12 provision of global health products or services;
+13 (ii) Three members representing nonprofit organizations supporting
+14 global health research or providing global health products or services;
+15 (iii) Three members representing public research institutions
+16 engaged in global health research and education; and
+17 (iv) One member who is a former elected official.
+18 (b) The governor must appoint the chair of the board from among the
+19 members.  The governor must appoint the members to staggered terms and
+20 each appointment may not last more than three years, but an appointee
+21 may serve more than one term.
+22 (3) The board must contract with the department of commerce for
+23 management services to assist the board in implementing the program.
+24 (4) The board must solicit and receive gifts, grants, bequests,
+25 royalty payments, licensing income, and other funds from businesses,
+26 foundations, and the federal government to promote the development and
+27 delivery of global health technologies and products.  All federal funds
+28 received must be deposited in the Washington global health technologies
+29 and product development account created in section 3 of this act.  All
+30 remaining nonstate funds received must be deposited in an account that
+31 the board creates and administers to carry out the purposes of this
+32 section.  Expenditures from the account created by the board may be
+33 used only for funding activities of the program created in this
+34 section.  Of the total amounts deposited into these accounts, no more
+35 than three percent of the total funds may be used for the department of
+36 commerce's management services and administrative expenses related to
+37 the program created in this section.
+2SSB 6675.SL p. 2
 
- 1 of the labor union or association, or issued pursuant to RCW 48.21.030.
- 2 Group disability insurance ((shall also)) includes ((such other)) the
- 3 following groups ((as)) that qualify for group life insurance ((under
- 4 the provisions of this code)):
- 5 RCW  48.24.020,  48.24.035,  48.24.040,  48.24.045,  48.24.050,
- 6 48.24.060, 48.24.070, 48.24.080, 48.24.090, and 48.24.095.  A group
- 7 under section 1 of this act does not qualify as a group for the
- 8 purposes of this chapter.
-Passed by the Senate February 10, 2010.
-Passed by the House February 28, 2010.
-Approved by the Governor March 10, 2010.
-Filed in Office of Secretary of State March 10, 2010.
-p. 3 SSB 6197.SL
+ 1 (5) The board must establish eligibility criteria for global health
+ 2 technologies and product development grants and adopt policies and
+ 3 procedures to facilitate the orderly process of grant application,
+ 4 review, and reward.
+ 5 (6) In making grants to entities pursuant to contract for the
+ 6 development, production, promotion, and delivery of global health
+ 7 technologies and products, the board must consider the following:
+ 8 (a) The quality of the proposed research or the proposed technical
+ 9 assistance in product development or production process design.  Any
+10 grant funds awarded for research activities must be awarded for
+11 nonbasic research which will assist in commercialization or manufacture
+12 of global health technologies;
+13 (b) The potential for the grant recipient to improve global health
+14 outcomes;
+15 (c) The potential for the grant to leverage additional funding for
+16 the development of global health technologies and products;
+17 (d) The potential for the grant to stimulate, or promote technical
+18 skills training for, employment in the development of global health
+19 technologies in the state;
+20 (e) The willingness of the grant recipient, when appropriate, to
+21 enter into royalty or licensing income agreements with the board; and
+22 (f) Any other factors, as the board determines.
+23 (7) Grant contracts must specify that award recipients must conduct
+24 their research, development, and any subsequent production activities
+25 within Washington, with the exception of activities such as clinical
+26 trials that must be carried out in developing countries, and that a
+27 failure to comply with this requirement will obligate the recipient to
+28 return the amount of the award plus interest as determined by the
+29 board.
+30 (8) Upon the recommendation of the Washington economic development
+31 commission, the board may provide funding for the recruitment and
+32 employment by public research institutions and global health nonprofit
+33 organizations in the state, of global health researchers with a history
+34 of commercialization of global health technologies.
+35 (9) Each project receiving a grant under this section must report
+36 information to the board in the format and at the intervals as the
+37 board requires to provide accountability and to evaluate the
+38 effectiveness of the program.  The information reported must include
+p. 3 2SSB 6675.SL
+
+ 1 the amount of funding received; the funding, if any, leveraged by the
+ 2 grant; the number and types of jobs created as a result of the grant;
+ 3 and any other information that the board requires.  The board must use
+ 4 the information to prepare an annual evaluation of the program for a
+ 5 report to the appropriate committees of the legislature and the
+ 6 governor, beginning December 1, 2012.
+ 7 NEW SECTION.  Sec. 3.  The Washington global health technologies
+ 8 and product development account is created in the custody of the state
+ 9 treasurer.  Only the board of directors of the Washington global health
+10 technologies and product development competitiveness program or the
+11 board's designee may authorize expenditures from the account.  All
+12 federal moneys received from the solicitations required in section 2 of
+13 this act and all state funds appropriated for the specific purposes of
+14 the Washington global health technologies and product development
+15 competitiveness program must be deposited in the account.  Expenditures
+16 from the account may be used only for funding activities of the
+17 Washington global health technologies and product development
+18 competitiveness program created in section 2 of this act.  The account
+19 is subject to the allotment procedures under chapter 43.88 RCW, but an
+20 appropriation is not required for expenditures.
+21 Sec. 4.  RCW 43.79A.040 and 2009 c 87 s 4 are each amended to read
+22 as follows:
+23 (1) Money in the treasurer's trust fund may be deposited, invested,
+24 and reinvested by the state treasurer in accordance with RCW 43.84.080
+25 in the same manner and to the same extent as if the money were  in the
+26 state treasury.
+27 (2) All income received from investment of the treasurer's trust
+28 fund shall be set aside in an account in the treasury trust fund to be
+29 known as the investment income account.
+30 (3) The investment income account may be utilized for the payment
+31 of purchased banking services on behalf of treasurer's trust funds
+32 including,  but  not  limited  to,  depository,  safekeeping,  and
+33 disbursement functions for the state treasurer or affected state
+34 agencies.  The investment income account is subject in all respects to
+35 chapter 43.88 RCW, but no appropriation is required for payments to
+2SSB 6675.SL p. 4
+
+ 1 financial institutions.  Payments shall occur prior to distribution of
+ 2 earnings set forth in subsection (4) of this section.
+ 3 (4)(a) Monthly, the state treasurer shall distribute the earnings
+ 4 credited to the investment income account to the state general fund
+ 5 except under (b) and (c) of this subsection.
+ 6 (b) The following accounts and funds shall receive their
+ 7 proportionate share of earnings based upon each account's or fund's
+ 8 average daily balance for the period:  The Washington promise
+ 9 scholarship account, the college savings program account, the
+10 Washington advanced college tuition payment program account, the
+11 agricultural local fund, the American Indian scholarship endowment
+12 fund, the foster care scholarship endowment fund, the foster care
+13 endowed scholarship trust fund, the students with dependents grant
+14 account, the basic health plan self-insurance reserve account, the
+15 contract harvesting revolving account, the Washington state combined
+16 fund drive account, the commemorative works account, the Washington
+17 international exchange scholarship endowment fund, the toll collection
+18 account, the developmental disabilities endowment trust fund, the
+19 energy account, the fair fund, the family leave insurance account, the
+20 food animal veterinarian conditional scholarship account, the fruit and
+21 vegetable inspection account, the future teachers conditional
+22 scholarship account, the game farm alternative account, the GET ready
+23 for math and science scholarship account, the Washington global health
+24 technologies and product development account, the grain inspection
+25 revolving fund, the juvenile accountability incentive account, the law
+26 enforcement officers' and firefighters' plan 2 expense fund, the local
+27 tourism promotion account, the pilotage account, the produce railcar
+28 pool account, the regional transportation investment district account,
+29 the rural rehabilitation account, the stadium and exhibition center
+30 account, the youth athletic facility account, the self-insurance
+31 revolving fund, the sulfur dioxide abatement account, the children's
+32 trust fund, the Washington horse racing commission Washington bred
+33 owners' bonus fund and breeder awards account, the Washington horse
+34 racing commission class C purse fund account, the individual
+35 development account program account, the Washington horse racing
+36 commission operating account (earnings from the Washington horse racing
+37 commission operating account must be credited to the Washington horse
+38 racing commission class C purse fund account), the life sciences
+p. 5 2SSB 6675.SL
+
+ 1 discovery fund, the Washington state heritage center account, the
+ 2 reduced cigarette ignition propensity account, and the reading
+ 3 achievement account.  However, the earnings to be distributed shall
+ 4 first be reduced by the allocation to the state treasurer's service
+ 5 fund pursuant to RCW 43.08.190.
+ 6 (c) The following accounts and funds shall receive eighty percent
+ 7 of their proportionate share of earnings based upon each account's or
+ 8 fund's average daily balance for the period:  The advanced right-of-way
+ 9 revolving fund, the advanced environmental mitigation revolving
+10 account, the city and county advance right-of-way revolving fund, the
+11 federal narcotics asset forfeitures account, the high occupancy vehicle
+12 account, the local rail service assistance account, and the
+13 miscellaneous transportation programs account.
+14 (5) In conformance with Article II, section 37 of the state
+15 Constitution, no trust accounts or funds shall be allocated earnings
+16 without the specific affirmative directive of this section.
+17 NEW SECTION.  Sec. 5.  Sections 1 through 3 of this act constitute
+18 a new chapter in Title 43 RCW.
+Passed by the Senate March 25, 2010.
+Passed by the House March 22, 2010.
+Approved by the Governor April 5, 2010.
+Filed in Office of Secretary of State April 5, 2010.
+2SSB 6675.SL p. 6
