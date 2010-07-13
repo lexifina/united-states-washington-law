@@ -1,170 +1,143 @@
 # Chapter 4, Laws of 2010: 61st Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE SENATE BILL 6130
+HOUSE BILL 2676
 Chapter 4, Laws of 2010
 61st Legislature
-2010 Regular Session
-TAX AND FEE INCREASES--INITIATIVE 960--SUSPENSION
-EFFECTIVE DATE: 02/24/10
-Passed by the Senate February 22, 2010
-  YEAS 26  NAYS 21  
-ROSA FRANKLIN
-President of the Senate
-Passed by the House February 17, 2010
-  YEAS 51  NAYS 47  
+2010 1st Special Session
+ENERGY CONSERVATION LOANS--EXTENSION OF PAY BACK PERIOD
+EFFECTIVE DATE: 07/13/10
+Passed by the House March 17, 2010
+  Yeas 91  Nays 0  
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate March 20, 2010
+  Yeas 39  Nays 1  
+BRAD OWEN
+President of the Senate
   CERTIFICATE
-I, Thomas Hoemann, Secretary of
-the  Senate  of  the  State  of
-Washington, do hereby certify that
-the  attached  is  ENGROSSED
-SUBSTITUTE SENATE BILL 6130 as
-passed by the Senate and the House
-of Representatives on the dates
-hereon set forth.
-THOMAS HOEMANN
-Secretary
-Approved February 24, 2010, 4:15 p.m.
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of
+the State of Washington, do hereby
+certify that the attached is HOUSE
+BILL 2676 as passed by the House of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved March 26, 2010, 11:00 a.m.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-February 25, 2010
+March 26, 2010
 Secretary of State
 State of Washington
 
 _____________________________________________
-ENGROSSED SUBSTITUTE SENATE BILL 6130
+HOUSE BILL 2676
 _____________________________________________
-AS AMENDED BY THE HOUSE
-Passed Legislature - 2010 Regular Session
+Passed Legislature - 2010 1st Special Session
 State of Washington 61st Legislature 2010 Regular Session
-By  Senate Ways & Means (originally sponsored by Senator Prentice)
-READ FIRST TIME 02/09/10.
- 1 AN ACT Relating to amending provisions related to Initiative No.
- 2 960; amending RCW 43.135.035 and 43.135.041; adding a new section to
- 3 chapter 43.135 RCW; and declaring an emergency.
- 4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 5 NEW SECTION.  Sec. 1.  A new section is added to chapter 43.135 RCW
- 6 to read as follows:
- 7 In order to preserve funding for education, public safety, health
- 8 care, and safety net services for elderly, disabled, and vulnerable
- 9 people, it is the intent of the legislature to provide a means to
-10 stabilize revenue collections.
-11 Sec. 2.  RCW 43.135.035 and 2009 c 479 s 36 are each amended to
-12 read as follows:
-13 (1) After July 1, ((1995)) 2011, any action or combination of
-14 actions by the legislature that raises taxes may be taken only if
-15 approved by a two-thirds vote of each house of the legislature, and
-16 then only if state expenditures in any fiscal year, including the new
-17 revenue, will not exceed the state expenditure limits established under
-p. 1 ESSB 6130.SL
+By Representatives Chase and Simpson
+Read first time 01/12/10.  Referred to Committee on Technology,
+Energy & Communications.
+ 1 AN ACT Relating to energy conservation loans; and amending RCW
+ 2 54.16.280 and 87.03.017.
+ 3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 4 Sec. 1.  RCW 54.16.280 and 2002 c 276 s 3 are each amended to read
+ 5 as follows:
+ 6 Any district is hereby authorized, within limits established by the
+ 7 Constitution of the state of Washington, to assist the owners of
+ 8 structures or equipment in financing the acquisition and installation
+ 9 of materials and equipment, for compensation or otherwise, for the
+10 conservation or more efficient use of energy in such structures or
+11 equipment pursuant to an energy conservation plan adopted by the
+12 district if the cost per unit of energy saved or produced by the use of
+13 such materials and equipment is less than  the cost per unit of energy
+14 produced by the next least costly new energy resource which the
+15 district could acquire to meet future demand.  Any financing authorized
+16 under this chapter shall only be used for conservation purposes in
+17 existing structures, and such financing shall not be used for any
+18 purpose which results in a conversion from one energy source to
+19 another.  For the purposes of this section, "conservation purposes in
+p. 1 HB 2676.SL
 
- 1 this chapter.  Pursuant to the referendum power set forth in Article
- 2 II, section 1(b) of the state Constitution, tax increases may be
- 3 referred to the voters for their approval or rejection at an election.
- 4 (2)(a) If the legislative action under subsection (1) of this
- 5 section will result in expenditures in excess of the state expenditure
- 6 limit, then the action of the legislature shall not take effect until
- 7 approved by a vote of the people at  a November general election.  The
- 8 state expenditure limit committee shall adjust the state expenditure
- 9 limit by the amount of additional revenue approved by the voters under
-10 this section.  This adjustment shall not exceed the amount of revenue
-11 generated by the legislative action during the first full fiscal year
-12 in which it is in effect.  The state expenditure limit shall be
-13 adjusted downward upon expiration or repeal of the legislative action.
-14 (b) The ballot title for any vote of the people required under this
-15 section shall be substantially as follows:
-16 "Shall taxes be imposed on . . . . . . . in order to allow a
-17 spending increase above last year's authorized spending adjusted for
-18 personal income growth?"
-19 (3)(a) The state expenditure limit may be exceeded upon declaration
-20 of an emergency for a period not to exceed twenty-four months by a law
-21 approved by a two-thirds vote of each house of the legislature and
-22 signed by the governor.  The law shall set forth the nature of the
-23 emergency, which is limited to natural disasters that require immediate
-24 government action to alleviate human suffering and provide humanitarian
-25 assistance.  The state expenditure limit may be exceeded for no more
-26 than twenty-four months following the declaration of the emergency and
-27 only for the purposes contained in the emergency declaration.
-28 (b) Additional taxes required for an emergency under this section
-29 may be imposed only until thirty days following the next general
-30 election, unless an extension is approved at that general election.
-31 The additional taxes shall expire upon expiration of the declaration of
-32 emergency.  The legislature shall not impose additional taxes for
-33 emergency purposes under this subsection unless funds in the education
-34 construction fund have been exhausted.
-35 (c) The state or any political subdivision of the state shall not
-36 impose any tax on intangible property listed in RCW 84.36.070 as that
-37 statute exists on January 1, 1993.
-ESSB 6130.SL p. 2
+ 1 existing structures" may include projects to allow a district's
+ 2 customers to generate all or a portion of their own electricity through
+ 3 the on-site installation of a distributed electricity generation system
+ 4 that uses as its fuel solar, wind, geothermal, or hydropower, or other
+ 5 renewable resource that is available on-site and not from a commercial
+ 6 source.  Such projects shall not be considered "a conversion from one
+ 7 energy source to another" which is limited to the change or
+ 8 substitution of one commercial energy supplier for another commercial
+ 9 energy supplier.  Except where otherwise authorized, such assistance
+10 shall be limited to:
+11 (1) Providing an inspection of the structure or equipment, either
+12 directly or through one or more inspectors under contract, to determine
+13 and inform the owner of the estimated cost of purchasing and installing
+14 conservation materials and equipment for which financial assistance
+15 will be approved and the estimated life cycle savings in energy costs
+16 that are likely to result from the installation of such materials or
+17 equipment;
+18 (2) Providing a list of businesses who sell and install such
+19 materials and equipment within or in close proximity to the service
+20 area of the district, each of which businesses shall have requested to
+21 be included and shall have the ability to provide the products in a
+22 workmanlike manner and to utilize such materials in accordance with the
+23 prevailing national standard((s.));
+24 (3) Arranging to have approved conservation materials and equipment
+25 installed by a private contractor whose bid is acceptable to the owner
+26 of the residential structure and verifying such installation; ((and))
+27 (4) Arranging or providing financing for the purchase and
+28 installation of approved conservation materials and equipment.  Such
+29 materials and equipment shall be purchased from a private business and
+30 shall be installed by a private business or the owner((.)); and
+31 (5) Pay back shall be in the  form of incremental additions to the
+32 utility bill, billed either together with use charge or separately.
+33 Loans shall not exceed ((one)) two hundred ((twenty)) forty months in
+34 length.
+35 Sec. 2.  RCW 87.03.017 and 1982 c 42 s 1 are each amended to read
+36 as follows:
+37 Any irrigation district engaged in the distribution of energy is
+HB 2676.SL p. 2
 
- 1 (4) If the cost of any state program or function is shifted from
- 2 the state general fund to another source  of funding, or if moneys are
- 3 transferred from the state general fund to another fund or account, the
- 4 state  expenditure  limit  committee,  acting  pursuant  to  RCW
- 5 43.135.025(5), shall lower the state expenditure limit to reflect the
- 6 shift.  For the purposes of this section, a transfer of money from the
- 7 state general fund to another fund or account includes any state
- 8 legislative action taken that has the effect of reducing revenues from
- 9 a particular source, where such revenues would otherwise be deposited
-10 into the state general fund, while increasing the revenues from that
-11 particular source to another state or local government account.  This
-12 subsection does not apply to:  (a) The dedication or use of lottery
-13 revenues under RCW 67.70.240(3), in support of education or education
-14 expenditures; or (b) a transfer of moneys to, or an expenditure from,
-15 the budget stabilization account.
-16 (5) If the cost of any state program or function and the ongoing
-17 revenue necessary to fund the program or function are shifted to the
-18 state general fund on or after January 1, 2007, the state expenditure
-19 limit committee, acting pursuant to RCW 43.135.025(5), shall increase
-20 the state expenditure limit to reflect the shift unless the shifted
-21 revenue had previously been shifted from the general fund.
-22 (6) For the purposes of chapter 1, Laws of 2008, "raises taxes"
-23 means any action or combination of actions by the legislature that
-24 increases state tax revenue deposited in any fund, budget, or account,
-25 regardless of whether the revenues are deposited into the general fund.
-26 Sec. 3.  RCW 43.135.041 and 2008 c 1 s 6 are each amended to read
-27 as follows:
-28 (1)(a) After July 1, 2011, if legislative action raising taxes as
-29 defined by RCW 43.135.035 is blocked from a public vote or is not
-30 referred to the people by a referendum petition found to be sufficient
-31 under RCW 29A.72.250, a measure for an  advisory vote of the people is
-32 required and shall be placed on the next general election ballot under
-33 chapter 1, Laws of 2008.
-34 (((a))) (b) If legislative action raising taxes enacted after July
-35 1, 2011, involves more than one revenue source, each tax being
-36 increased shall be subject to a separate measure for an advisory vote
-37 of the people under the requirements of chapter 1, Laws of 2008.
-p. 3 ESSB 6130.SL
-
- 1 (2) No later than the first of August, the attorney general will
- 2 send written notice to the secretary of state of any tax increase that
- 3 is subject to an advisory vote of the people, under the provisions and
- 4 exceptions provided by chapter 1, Laws of 2008.  Within five days of
- 5 receiving such written notice from the attorney general, the secretary
- 6 of state will assign a serial number for a measure for an advisory vote
- 7 of the people and transmit one copy  of the measure bearing its serial
- 8 number to the attorney general as required by RCW 29A.72.040, for any
- 9 tax increase identified by the attorney general as needing an advisory
-10 vote of the people for that year's general election ballot.  Saturdays,
-11 Sundays, and legal holidays are not counted in calculating the time
-12 limits in this subsection.
-13 (3) For the purposes of this section, "blocked from a public vote"
-14 includes adding an emergency clause to a bill increasing taxes, bonding
-15 or contractually obligating taxes, or otherwise preventing a referendum
-16 on a bill increasing taxes.
-17 (4) If legislative action raising taxes is referred to the people
-18 by the legislature or is included in an initiative to the people found
-19 to be sufficient under RCW 29A.72.250, then the tax increase is exempt
-20 from an advisory vote of the people under chapter 1, Laws of 2008.
-21 NEW SECTION.  Sec. 4.  This act is necessary for the immediate
-22 preservation of the public peace, health, or safety, or support of the
-23 state government and its existing public institutions, and takes effect
-24 immediately.
-Passed by the Senate February 22, 2010.
-Passed by the House February 17, 2010.
-Approved by the Governor February 24, 2010.
-Filed in Office of Secretary of State February 25, 2010.
-ESSB 6130.SL p. 4
+ 1 hereby authorized, within limits established by the Constitution of the
+ 2 state of Washington, to assist the owners of residential structures in
+ 3 financing the acquisition and installation of materials and equipment,
+ 4 for compensation or otherwise, for the conservation or more efficient
+ 5 use of energy in such structures pursuant to an energy conservation
+ 6 plan adopted by the irrigation district if the cost per unit of energy
+ 7 saved or produced by the use of such materials and equipment is less
+ 8 than the cost per unit of energy produced by the next least costly new
+ 9 energy resource which the irrigation district could acquire to meet
+10 future demand.  Except where otherwise authorized, such assistance
+11 shall be limited to:
+12 (1) Providing an inspection of the residential structure, either
+13 directly or through one or more inspectors under contract, to determine
+14 and inform the owner of the estimated cost of purchasing and installing
+15 conservation materials and equipment for which financial assistance
+16 will be approved and the estimated life cycle savings in energy costs
+17 that are likely to result from the installation of such materials or
+18 equipment.
+19 (2) Providing a list of businesses who sell and install such
+20 materials and equipment within or in close proximity to the service
+21 area of the irrigation district, each of which businesses shall have
+22 requested to be included and shall have the ability to provide the
+23 products in a workmanlike manner and to utilize such materials in
+24 accordance with the prevailing national standards.
+25 (3) Arranging to have approved conservation materials and equipment
+26 installed by a private contractor whose bid is acceptable to the owner
+27 of the residential structure and verifying such installation.
+28 (4) Arranging or providing financing for the purchase and
+29 installation of approved conservation materials and equipment.  Such
+30 materials and equipment shall be purchased from a private business and
+31 shall be installed by a private business or the owner.
+32 (5) Pay back shall be in the  form of incremental additions to the
+33 utility bill, billed either together with use charge or separately.
+34 Loans shall not exceed ((one)) two hundred ((twenty)) forty months in
+35 length.
+Passed by the House March 17, 2010.
+Passed by the Senate March 20, 2010.
+Approved by the Governor March 26, 2010.
+Filed in Office of Secretary of State March 26, 2010.
+p. 3 HB 2676.SL
