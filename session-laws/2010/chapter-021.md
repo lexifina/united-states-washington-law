@@ -1,18 +1,18 @@
 # Chapter 21, Laws of 2010: 61st Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE HOUSE BILL 1545
+ENGROSSED HOUSE BILL 1690
 Chapter 21, Laws of 2010
 61st Legislature
-2010 Regular Session
-HIGHER EDUCATION EMPLOYEES--ANNUITIES AND RETIREMENT INCOME PLANS
-EFFECTIVE DATE: 06/10/10
-Passed by the House February 15, 2010
-  Yeas 94  Nays 4  
+2010 1st Special Session
+ALTERNATIVE PUBLIC WORKS CONTRACTING PROCEDURES
+EFFECTIVE DATE: 07/13/10
+Passed by the House April 12, 2010
+  Yeas 97  Nays 0  
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate March 4, 2010
-  Yeas 48  Nays 0  
+Passed by the Senate April 12, 2010
+  Yeas 40  Nays 5  
 BRAD OWEN
 President of the Senate
   CERTIFICATE
@@ -20,101 +20,154 @@ I, Barbara Baker, Chief Clerk of
 the House of Representatives of
 the State of Washington, do hereby
 certify  that  the  attached  is
-SUBSTITUTE  HOUSE  BILL  1545  as
+ENGROSSED  HOUSE  BILL  1690  as
 passed  by  the  House  of
 Representatives and the Senate on
 the dates hereon set forth.
 BARBARA BAKER
 Chief Clerk
-Approved March 12, 2010, 1:42 p.m.
+Approved April 23, 2010, 1:35 p.m.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-March 12, 2010
+April 23, 2010
 Secretary of State
 State of Washington
 
 _____________________________________________
-SUBSTITUTE HOUSE BILL 1545
+ENGROSSED HOUSE BILL 1690
 _____________________________________________
-Passed Legislature - 2010 Regular Session
+AS AMENDED BY THE SENATE
+Passed Legislature - 2010 1st Special Session
 State of Washington 61st Legislature 2010 Regular Session
-By House Ways & Means (originally sponsored by Representatives Conway,
-Seaquist, Bailey, Crouse, Hasegawa, Kenney, Simpson, Morrell, and
-Ormsby; by request of Select Committee on Pension Policy)
-READ FIRST TIME 02/09/10.
- 1 AN ACT Relating to higher education employees' annuities and
- 2 retirement income plans; and amending RCW 28B.10.400.
+By  Representatives Hasegawa, Hunt, Hudgins, Anderson, and Kenney
+Read first time 01/27/09.  Referred to Committee on State Government &
+Tribal Affairs.
+ 1 AN ACT Relating to public works projects; amending RCW 39.10.200,
+ 2 39.10.230, 35.82.200, and 43.131.408; and creating a new section.
  3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 4 Sec. 1.  RCW 28B.10.400 and 1979 ex.s. c 259  s 1 are each amended
- 5 to read as follows:
- 6 The boards of regents of the state universities, the boards of
- 7 trustees of the regional universities and of The Evergreen State
- 8 College, and the state board for community and technical colleges
- 9 ((education)) are authorized and empowered:
-10 (1) To assist the faculties and such other employees as any such
-11 board may designate in the purchase of old age annuities or retirement
-12 income plans under such rules ((and regulations)) as any such board may
-13 prescribe.  County agricultural agents, home demonstration agents, 4-H
-14 club agents, and assistant county agricultural agents paid jointly by
-15 the Washington State University and the several counties shall be
-16 deemed to be full time employees of the Washington State University for
-17 the purposes hereof;
-18 (2) To provide, under such rules and regulations as any such board
-19 may prescribe for the faculty members or other employees under its
-p. 1 SHB 1545.SL
+ 4 NEW SECTION.  Sec. 1.  The establishment of alternative public
+ 5 works contracting procedures authorized for use by public bodies has
+ 6 been a complex, controversial, and challenging undertaking, but it has
+ 7 been successful.  The key to the successful adoption and consideration
+ 8 of these procedures has depended, in great part, on the review and
+ 9 oversight mechanisms put in place by the legislature in chapter 39.10
+10 RCW, as well as the countless hours of dedicated work by numerous
+11 stakeholders over many years.  It is the intent of the legislature to
+12 clarify that, unless otherwise specifically provided for in law, public
+13 bodies that want to use an alternative public works contracting
+14 procedure may use only those procedures specifically authorized in
+15 chapter 39.10 RCW.
+16 Sec. 2.  RCW 39.10.200 and 2007 c 494 s 1 are each amended to read
+17 as follows:
+18 The legislature finds that the traditional process of awarding
+p. 1 EHB 1690.SL
 
- 1 supervision, for the retirement of any such faculty member or other
- 2 employee on account of age or condition of health, retirement on
- 3 account of age to be not earlier than the sixty-fifth birthday:
- 4 PROVIDED, That such faculty member or such other employee may elect to
- 5 retire at the earliest age specified for retirement by federal social
- 6 security law:  PROVIDED FURTHER, That any supplemental payment
- 7 authorized by subsection (3) of this section and paid as a result of
- 8 retirement earlier than age sixty-five shall be at an actuarially
- 9 reduced rate;
-10 (3) To pay to any such retired person or to his or her designated
-11 beneficiary(s), each year after his or her retirement, a supplemental
-12 amount which, when added to the amount of such annuity or retirement
-13 income plan, or retirement income benefit pursuant to RCW 28B.10.415,
-14 received by ((him or his)) the retired person or the retired person's
-15 designated beneficiary(s) in such year, will not exceed fifty percent
-16 of the average annual salary paid to such retired person for his or her
-17 highest two consecutive years of full time service under an annuity or
-18 retirement income plan established pursuant to subsection (1) of this
-19 section at an institution of higher education:  PROVIDED, HOWEVER, That
-20 if such retired person prior to ((his)) retirement elected a
-21 supplemental payment survivors option, any such supplemental payments
-22 to such retired person or ((his)) the retired person's designated
-23 beneficiary(s) shall be at actuarially reduced rates:  PROVIDED
-24 FURTHER, That if a faculty member or other employee of an institution
-25 of higher education who is a participant in a retirement plan
-26 authorized by this section dies, or has died before retirement but
-27 after becoming eligible for retirement on account of age, the
-28 designated beneficiary(s) shall be entitled to receive the supplemental
-29 payment authorized by this subsection (((3) of this section)) to which
-30 such designated beneficiary(s) would have been entitled had said
-31 deceased faculty member or other employee retired on the date of death
-32 after electing a supplemental payment survivors option:  PROVIDED
-33 FURTHER, That for the purpose of this subsection, the designated
-34 beneficiary(s) shall be (a) the surviving spouse of the retiree; or,
-35 (b) with the written consent of such spouse, if any, such other person
-36 or persons as shall have an insurable interest in the retiree's life
-37 and shall have been nominated by written designation duly executed and
-38 filed with the retiree's institution of higher education;
-SHB 1545.SL p. 2
+ 1 public works contracts in lump sum to the lowest responsible bidder is
+ 2 a fair and objective method of selecting a contractor.  However, under
+ 3 certain circumstances, alternative public works contracting procedures
+ 4 may best serve the public interest if such procedures are implemented
+ 5 in an open and fair process based on objective and equitable criteria.
+ 6 The purpose of this chapter is to authorize the use of certain
+ 7 supplemental alternative public works contracting procedures, to
+ 8 prescribe appropriate requirements to ensure that such contracting
+ 9 procedures serve the public interest, and to establish a process for
+10 evaluation of such contracting procedures.  It is the intent of the
+11 legislature to establish that, unless otherwise specifically provided
+12 for in law, public bodies may use only those alternative public works
+13 contracting procedures specifically authorized in this chapter, subject
+14 to the requirements of this chapter.
+15 Sec. 3.  RCW 39.10.230 and 2009 c 75 s 1 are each amended to read
+16 as follows:
+17 The board has the following powers and duties:
+18 (1) Develop and recommend to the legislature policies to further
+19 enhance the quality, efficiency, and accountability of capital
+20 construction projects through the use of traditional and alternative
+21 delivery methods in Washington, and make recommendations regarding
+22 expansion,  continuation,  elimination,  or  modification  of  the
+23 alternative public works contracting methods;
+24 (2) Evaluate the use of existing contracting procedures and the
+25 potential future use of other alternative contracting procedures
+26 including competitive negotiation contracts;
+27 (3) ((Develop guidelines to be used by the committee for the review
+28 and approval of design-build demonstration projects that procure
+29 operations and maintenance services)) Submit recommendations to the
+30 appropriate committees of the legislature evaluating alternative
+31 contracting procedures that are not authorized under this chapter;
+32 (4) Appoint members of the committee; and
+33 (5) Develop and administer questionnaires designed to provide
+34 quantitative and qualitative data on alternative public works
+35 contracting procedures on which evaluations are based.
+EHB 1690.SL p. 2
 
- 1 (4) The higher education coordinating board is also authorized and
- 2 empowered as described in this section, subject to the following:  The 
- 3 board shall only offer participation in a purchased annuity or
- 4 retirement income plan authorized under this section to employees who
- 5 have previously contributed premiums to a similar qualified plan, and
- 6 the board is prohibited from offering or funding such a plan authorized
- 7 under this section for the benefit of  any retiree who is receiving or
- 8 accruing a retirement allowance from a public employees' retirement
- 9 system under Title 41 RCW or chapter 43.43 RCW.
-Passed by the House February 15, 2010.
-Passed by the Senate March 4, 2010.
-Approved by the Governor March 12, 2010.
-Filed in Office of Secretary of State March 12, 2010.
-p. 3 SHB 1545.SL
+ 1 Sec. 4.  RCW 35.82.200 and 1965 c 7 s 35.82.200 are each amended to
+ 2 read as follows:
+ 3 (1) In addition to the powers conferred upon an authority by other
+ 4 provisions of this chapter, an authority is empowered to borrow money
+ 5 or accept contributions, grants or other financial assistance from the
+ 6 federal government for or in aid of any housing project within its area
+ 7 of operation, to take over or lease or manage any housing project or
+ 8 undertaking constructed or owned by the federal government, and to
+ 9 these ends, to comply with such conditions and enter into such
+10 mortgages, trust indentures, leases or agreements as may be necessary,
+11 convenient or desirable.  It is the purpose and intent of this chapter
+12 to authorize every authority to do any and all things necessary or
+13 desirable to secure the financial aid or cooperation of the federal
+14 government in the undertaking, construction, maintenance or operation
+15 of any housing project by such authority.
+16 (2) All housing authorities shall be subject to the provisions of 
+17 chapter 39.10 RCW except where alternative requirements or procedures
+18 of federal law or federal regulation are authorized.
+19 (3) The requirements of chapter 39.12 RCW regarding prevailing
+20 wages shall apply to housing authority public works except where
+21 specifically preempted by federal law or federal regulation.
+22 Sec. 5.  RCW 43.131.408 and 2007 c 494 s 507 are each amended to
+23 read as follows:
+24 The following acts or parts of acts, as now existing or hereafter
+25 amended, are each repealed, effective June 30, 2014:
+26 (1) RCW 39.10.200 and section 2 of this act, 2007 c 494 s 1, & 1994
+27 c 132 s 1;
+28 (2) RCW 39.10.210 and 2007 c 494 s 101 & 2005 c 469 s 3;
+29 (3) RCW 39.10.220 and 2007 c 494 s 102 & 2005 c 377 s 1;
+30 (4) RCW 39.10.230 and section 3 of this act, 2009 c 75 s 1, 2007 c
+31 494 s 103, & 2005 c 377 s 2;
+32 (5) RCW 39.10.240 and 2007 c 494 s 104;
+33 (6) RCW 39.10.250 and 2007 c 494 s 105;
+34 (7) RCW 39.10.260 and 2007 c 494 s 106;
+35 (8) RCW 39.10.270 and 2007 c 494 s 107;
+36 (9) RCW 39.10.280 and 2007 c 494 s 108;
+37 (10) RCW 39.10.290 and 2007 c 494 s 109;
+p. 3 EHB 1690.SL
+
+ 1 (11) RCW 39.10.300 and 2007 c 494 s 201, 2003 c 352 s 2, 2003 c 300
+ 2 s 4, 2002 c 46 s 1, & 2001 c 328 s 2;
+ 3 (12) ((RCW 39.10.310 and 2007 c 494 s 202 & 1994 c 132 s 8;
+ 4 (13))) RCW 39.10.320 and 2007 c 494 s 203 & 1994 c 132 s 7;
+ 5 (((14))) (13) RCW 39.10.330 and 2007 c 494 s 204;
+ 6 (((15))) (14) RCW 39.10.340 and 2007 c 494 s 301, 2003 c 352 s 3,
+ 7 2003 c 300 s 5, 2002 c 46 s 2, & 2001 c 328 s 3;
+ 8 (((16))) (15) RCW 39.10.350 and 2007 c 494 s 302;
+ 9 (((17))) (16) RCW 39.10.360 and 2007 c 494 s 303;
+10 (((18))) (17) RCW 39.10.370 and 2007 c 494 s 304;
+11 (((19))) (18) RCW 39.10.380 and 2007 c 494 s 305;
+12 (((20))) (19) RCW 39.10.390 and 2007 c 494 s 306;
+13 (((21))) (20) RCW 39.10.400 and 2007 c 494 s 307;
+14 (((22))) (21) RCW 39.10.410 and 2007 c 494 s 308;
+15 (((23))) (22) RCW 39.10.420 and 2007 c 494 s 401 & 2003 c 301 s 1;
+16 (((24))) (23) RCW 39.10.430 and 2007 c 494 s 402;
+17 (((25))) (24) RCW 39.10.440 and 2007 c 494 s 403;
+18 (((26))) (25) RCW 39.10.450 and 2007 c 494 s 404;
+19 (((27))) (26) RCW 39.10.460 and 2007 c 494 s 405;
+20 (((28))) (27) RCW 39.10.470 and 2005 c 274 s 275 & 1994 c 132 s 10;
+21 (((29))) (28) RCW 39.10.480 and 1994 c 132 s 9;
+22 (((30))) (29) RCW 39.10.490 and 2007 c 494 s 501 & 2001 c 328 s 5;
+23 (((31))) (30) RCW 39.10.500 and 2007 c 494 s 502;
+24 (((32))) (31) RCW 39.10.510 and 2007 c 494 s 503;
+25 (((33))) (32) RCW 39.10.900 and 1994 c 132 s 13;
+26 (((34))) (33) RCW 39.10.901 and 1994 c 132 s 14; and
+27 (((35))) (34) RCW 39.10.903 and 2007 c 494 s 510.
+Passed by the House April 12, 2010.
+Passed by the Senate April 12, 2010.
+Approved by the Governor April 23, 2010.
+Filed in Office of Secretary of State April 23, 2010.
+EHB 1690.SL p. 4
