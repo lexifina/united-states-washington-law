@@ -1,329 +1,206 @@
 # Chapter 33, Laws of 2010: 61st Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE SENATE BILL 6727
+SUBSTITUTE HOUSE BILL 2546
 Chapter 33, Laws of 2010
 61st Legislature
-2010 1st Special Session
-HEALTH SCIENCES AND SERVICES AUTHORITIES
-EFFECTIVE DATE: 07/13/10
-Passed by the Senate April 12, 2010
-  YEAS 43  NAYS 1  
-BRAD OWEN
-President of the Senate
-Passed by the House April 12, 2010
-  YEAS 71  NAYS 23  
+2010 Regular Session
+ELECTRICAL TRAINEES--CLASSROOM TRAINING
+EFFECTIVE DATE: 07/01/11
+Passed by the House February 11, 2010
+  Yeas 58  Nays 37  
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate March 4, 2010
+  Yeas 27  Nays 20  
+BRAD OWEN
+President of the Senate
   CERTIFICATE
-I, Thomas Hoemann, Secretary of
-the  Senate  of  the  State  of
-Washington, do hereby certify that
-the attached is SUBSTITUTE SENATE
-BILL 6727 as passed by the Senate
-and the House of Representatives
-on the dates hereon set forth.
-THOMAS HOEMANN
-Secretary
-Approved April 27, 2010, 2:20 p.m.
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of
+the State of Washington, do hereby
+certify  that  the  attached  is
+SUBSTITUTE  HOUSE  BILL  2546  as
+passed  by  the  House  of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved March 12, 2010, 2:14 p.m.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-April 28, 2010
+March 12, 2010
 Secretary of State
 State of Washington
 
 _____________________________________________
-SUBSTITUTE SENATE BILL 6727
+SUBSTITUTE HOUSE BILL 2546
 _____________________________________________
-AS AMENDED BY THE HOUSE
-Passed Legislature - 2010 1st Special Session
+Passed Legislature - 2010 Regular Session
 State of Washington 61st Legislature 2010 Regular Session
-By  Senate Ways & Means (originally sponsored by Senators Marr and
-Brown)
-READ FIRST TIME 02/09/10.
- 1 AN ACT Relating to health sciences and services authorities;
- 2 amending RCW 35.104.060, 35.104.040, 82.14.480, and 42.30.110; and
- 3 adding a new section to chapter 35.104 RCW.
- 4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 5 Sec. 1.  RCW 35.104.060 and 2009 c 564 s 921 are each amended to
- 6 read as follows:
- 7 (1) The authority has all the general powers necessary to carry out
- 8 its purposes and duties and to exercise its specific powers, including
- 9 the authority may:
-10 (a) Sue and be sued in its own name;
-11 (b) Make and execute agreements, contracts, and other instruments,
-12 with any public or private entity or person, in accordance with this
-13 chapter;
-14 (c) Employ, contract with, or engage independent counsel, financial
-15 advisors, auditors, other technical or professional assistants, and
-16 such other personnel as are necessary or desirable to implement this
-17 chapter;
-18 (d) Establish such special funds, and control deposits to and
-p. 1 SSB 6727.SL
+By House Commerce & Labor (originally sponsored by Representatives Van
+De Wege, Conway, Morrell, Angel, Dunshee, and Santos)
+READ FIRST TIME 02/02/10.
+ 1 AN ACT Relating to classroom training for electrical trainees;
+ 2 amending RCW 19.28.161; and providing an effective date.
+ 3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 4 Sec. 1.  RCW 19.28.161 and 2009 c 36 s 7 are each amended to read
+ 5 as follows:
+ 6 (1) No person may engage in the electrical construction trade
+ 7 without having a valid master journeyman electrician certificate of
+ 8 competency, journeyman electrician certificate of competency, master
+ 9 specialty electrician certificate of competency, or specialty
+10 electrician certificate of competency issued by the department in
+11 accordance with this chapter.  Electrician certificate of competency
+12 specialties include, but are not limited to:  Residential, pump and
+13 irrigation, limited energy system, signs, nonresidential maintenance,
+14 restricted nonresidential maintenance, and appliance repair.  Until
+15 July 1, 2007, the department of labor and industries shall issue a
+16 written warning to any specialty pump and irrigation or domestic pump
+17 electrician not having a valid electrician certification.  The warning
+18 will state that the individual must apply for an electrical training
+19 certificate or be qualified for and apply for electrician certification
+p. 1 SHB 2546.SL
 
- 1 disbursements from them, as it finds convenient for the implementation
- 2 of this chapter;
- 3 (e) Enter into contracts with public and private entities for
- 4 research to be conducted in this state;
- 5 (f) Delegate any of its powers and duties if consistent with the
- 6 purposes of this chapter;
- 7 (g) Exercise any other power reasonably required to implement the
- 8 purposes of this chapter; and
- 9 (h) Hire staff and pay administrative costs; however, such expenses
-10 shall be paid from moneys provided by the sponsoring local government
-11 and moneys received from gifts, grants, and bequests and the interest
-12 earned on the authority's accounts and investments.  ((During the 2009-
-13 2011 fiscal biennium, up to)) No more than ten percent of the amounts
-14 received under RCW 82.14.480 may be used by a health sciences and
-15 services ((and sciences)) authority for the purposes of subsections
-16 (1)(c) and (h) of this section.
-17 (2) In addition to other powers and duties prescribed in this
-18 chapter, the authority is empowered to:
-19 (a) Use the authority's public moneys, leveraging those moneys with
-20 amounts received from other public and private sources in accordance
-21 with contribution agreements, to promote bioscience-based economic
-22 development, and to advance new therapies and procedures to combat
-23 disease and promote public health;
-24 (b) Solicit and receive gifts, grants, and bequests, and enter into
-25 contribution agreements with private entities and public entities to
-26 receive moneys in consideration of the authority's promise to leverage
-27 those moneys with the revenue generated by the tax authorized under RCW
-28 82.14.480 and contributions from other public entities and private
-29 entities, in order to use those moneys to promote bioscience-based
-30 economic development and advance new therapies and procedures to combat
-31 disease and promote public health;
-32 (c) Hold funds received by the authority in trust for their use
-33 pursuant to this chapter to promote bioscience-based economic
-34 development and advance new therapies and procedures to combat disease
-35 and promote public health;
-36 (d) Manage its funds, obligations, and investments as necessary and
-37 consistent with its purpose, including the segregation of revenues into
-38 separate funds and accounts;
-SSB 6727.SL p. 2
+ 1 under the requirements in RCW 19.28.191(1)(g) within thirty calendar
+ 2 days of the warning.  Only one warning will be issued to any
+ 3 individual.  If the individual fails to comply with this section, the
+ 4 department shall issue a penalty as defined in RCW 19.28.271 to the
+ 5 individual.
+ 6 (2) A person who is indentured in an apprenticeship program
+ 7 approved under chapter 49.04 RCW for the electrical construction trade
+ 8 or who is learning the electrical construction trade may work in the
+ 9 electrical construction trade if supervised by a certified master
+10 journeyman electrician, journeyman electrician, master specialty
+11 electrician in that electrician's specialty, or specialty electrician
+12 in that electrician's specialty.  All apprentices and individuals
+13 learning the electrical construction trade shall obtain an electrical
+14 training certificate from the department.  The certificate shall
+15 authorize the holder to learn the electrical construction trade while
+16 under the direct supervision of a master journeyman electrician,
+17 journeyman electrician, master specialty electrician working in that
+18 electrician's specialty, or specialty electrician working in that
+19 electrician's specialty.  The certificate may include a photograph of
+20 the holder.  The holder of the electrical training certificate shall
+21 renew the certificate biennially.  At the time of renewal, the holder
+22 shall provide the department with an accurate list of the holder's
+23 employers in the electrical construction industry for the previous
+24 biennial period and the number of hours worked for each employer((,
+25 and)).  The holder shall also provide proof of sixteen hours of:
+26 Approved classroom ((electrical continuing education courses)) training
+27 covering this chapter, the national electrical code, or electrical
+28 theory((,)); or ((the)) equivalent ((electrical)) classroom training
+29 ((courses)) taken as part of an approved apprenticeship program under
+30 chapter 49.04 RCW or an approved electrical training program under RCW
+31 19.28.191(1)(h).  ((This education requirement is effective July 1,
+32 2007.))  The number of hours of approved classroom training required
+33 for certificate renewal shall increase as follows:  (a) Beginning on
+34 July 1, 2011, the holder of an electrical training certificate shall
+35 provide the department with proof of thirty-two hours of approved
+36 classroom training; and (b) beginning on July 1, 2013, the holder of an
+37 electrical training certificate shall provide the department with proof
+38 of forty-eight hours of approved classroom training.  At the request of
+SHB 2546.SL p. 2
 
- 1 (e) Borrow money and incur indebtedness pursuant to section 4 of
- 2 this act;
- 3 (f) Make grants to entities pursuant to contract to promote
- 4 bioscience-based economic development and advance new therapies and
- 5 procedures to combat disease and promote public health.  Grant
- 6 agreements shall specify the deliverables to be provided by the
- 7 recipient pursuant to the grant.  Grants to private entities may only
- 8 be provided under a contractual agreement that ensures the state will
- 9 receive appropriate consideration, such as an assurance of job creation
-10 or retention, or the delivery of services that provide for the public
-11 health, safety, and welfare.  The authority shall solicit requests for
-12 funding and evaluate the requests by reference to factors such as:  (i)
-13 The quality of the proposed research; (ii) its potential to improve
-14 health outcomes, with particular attention to the likelihood that it
-15 will also lower health care costs, substitute for a more costly
-16 diagnostic or treatment modality, or offer a breakthrough treatment for
-17 a particular disease or condition; (iii) its potential to leverage
-18 additional funding; (iv) its potential to provide health care benefits;
-19 (v) its potential to stimulate employment; and (vi) evidence of public
-20 and private collaboration;
-21 (((f))) (g) Create one or more advisory boards composed of
-22 scientists, industrialists, and others familiar with health sciences
-23 and services; and
-24 (((g))) (h) Adopt policies and procedures to facilitate the orderly
-25 process of grant application, review, and reward.
-26 (3) The records of the authority shall  be subject to audit by the
-27 office of the state auditor.
-28 Sec. 2.  RCW 35.104.040 and 2007 c 251 s 4 are each amended to read
-29 as follows:
-30 (1)  The  higher  education  coordinating  board  may  approve
-31 applications submitted by local governments for an area's designation
-32 as a health sciences and services authority under this chapter.  The
-33 director ((shall)) must determine the division to review applications
-34 submitted by local governments under this chapter.  The application for
-35 designation ((shall)) must be in the form and manner and contain such
-36 information as the higher education coordinating board may prescribe,
-37 provided the application ((shall)):
-p. 3 SSB 6727.SL
+ 1 the chairs of the house of representatives commerce and labor committee
+ 2 and the senate labor, commerce and consumer protection committee, or
+ 3 their successor committees, the department of labor and industries
+ 4 shall provide information on the implementation of the new classroom
+ 5 training requirements for electrical trainees to both committees by
+ 6 December 1, 2012.  A biennial fee shall be charged for the issuance or
+ 7 renewal of the certificate.  The department shall set the fee by rule.
+ 8 The fee shall cover but not exceed the cost of administering and
+ 9 enforcing the trainee certification and supervision requirements of
+10 this chapter.  Apprentices and individuals learning the electrical
+11 construction trade shall have their electrical training certificates in
+12 their possession at all times that they are performing electrical work.
+13 They shall show their certificates to an authorized representative of
+14 the department at the representative's request.
+15 (3) Any person who has been issued an electrical training
+16 certificate under this chapter may work if that person is under
+17 supervision.  Supervision shall consist of a person being on the same
+18 job site and under the control of either a certified master journeyman
+19 electrician, journeyman electrician, master specialty electrician
+20 working in that electrician's specialty, or specialty electrician
+21 working in that electrician's specialty.  Either a certified master
+22 journeyman electrician, journeyman electrician, master specialty
+23 electrician working in that electrician's specialty, or specialty
+24 electrician working in that electrician's specialty shall be on the
+25 same job site as the noncertified individual for a minimum of seventy-
+26 five percent of each working day unless otherwise provided in this
+27 chapter.
+28 (4) The ratio of noncertified individuals to certified master
+29 journeymen electricians, journeymen electricians, master specialty
+30 electricians, or specialty electricians on any one job site is as
+31 follows:
+32 (a) When working as a specialty electrician, not more than two
+33 noncertified individuals for every certified master specialty
+34 electrician working in that electrician's specialty, specialty
+35 electrician working in that electrician's specialty, master journeyman
+36 electrician, or journeyman electrician, except that the ratio
+37 requirements are one certified master specialty electrician working in
+38 that electrician's specialty, specialty electrician working in that
+p. 3 SHB 2546.SL
 
- 1 (a) Contains sufficient information to enable the director to
- 2 determine the viability of the proposal;
- 3 (b) Demonstrates that an ordinance or resolution has been passed by
- 4 the legislative authority of a local government that delineates the
- 5 boundaries of an area that may be designated an authority;
- 6 (c) ((Be)) Is submitted on behalf of the local government, or, if
- 7 that office does not exist, by the legislative body of the local
- 8 government;
- 9 (d) Demonstrates that the public funds directed to programs or
-10 facilities in the authority will leverage private sector resources and
-11 contributions to activities to be performed;
-12 (e) Provides a plan or plans for the development of the authority
-13 as an entity to advance as a cluster for health sciences education,
-14 health sciences research, biotechnology development, biotechnology
-15 product commercialization, and/or health care services; and
-16 (f) Demonstrates that the state has previously provided funds to
-17 health sciences and services programs or facilities in the applicant
-18 city, town, or county.
-19 (2) The director ((shall)) must determine the division to develop
-20 criteria to evaluate the application.  The criteria ((shall)) must
-21 include:
-22 (a) The presence of infrastructure capable of spurring development
-23 of the area as a center of health sciences and services;
-24 (b) The presence of higher education facilities where undergraduate
-25 or graduate coursework or research is conducted; and
-26 (c) The presence of facilities in which health services are
-27 provided.
-28 (3) There ((shall)) may be no more than ((one authority)) two
-29 authorities statewide.
-30 (4) An authority may only be created in a county with a population
-31 of less than one million persons and located east of the crest of the
-32 Cascade mountains.
-33 (5) The director may reject or approve an application.  When
-34 denying an application, the director must specify the application's
-35 deficiencies.  The decision regarding such designation as it relates to
-36 a specific local government is final; however, a rejected application
-37 may be resubmitted.
-SSB 6727.SL p. 4
+ 1 electrician's specialty, master journeyman electrician, or journeyman
+ 2 electrician working as a specialty electrician to no more than four
+ 3 students enrolled in and working as part of an electrical construction
+ 4 program at public community or technical colleges, or not-for-profit
+ 5 nationally accredited trade or technical schools licensed by the
+ 6 workforce training and education coordinating board under chapter
+ 7 28C.10 RCW.  In meeting the ratio requirements for students enrolled in
+ 8 an electrical construction program at a trade school, a trade school
+ 9 may receive input and advice from the electrical board; and
+10 (b) When working as a journeyman electrician, not more than one
+11 noncertified individual for every certified master journeyman
+12 electrician or journeyman electrician, except that the ratio
+13 requirements shall be one certified master journeyman electrician or
+14 journeyman electrician to no more than four students enrolled in and
+15 working as part of an electrical construction program at public
+16 community or technical colleges, or not-for-profit nationally
+17 accredited trade or technical schools licensed by the workforce
+18 training and education coordinating board under chapter 28C.10 RCW.  In
+19 meeting the ratio requirements for students enrolled in an electrical
+20 construction program at a trade school, a trade school may receive
+21 input and advice from the electrical board.
+22 An individual who has a current training certificate and who has
+23 successfully completed or is currently enrolled in an approved
+24 apprenticeship program or in an electrical construction program at
+25 public community or technical colleges, or not-for-profit nationally
+26 accredited technical or trade schools licensed by the workforce
+27 training and education coordinating board under chapter 28C.10 RCW, may
+28 work without direct on-site supervision during the last six months of
+29 meeting the practical experience requirements of this chapter.
+30 (5) For the residential (as specified in WAC 296-46B-920(2)(a)),
+31 pump and irrigation (as specified in WAC 296-46B-920(2)(b)), sign (as
+32 specified in WAC 296-46B-920(2)(d)), limited energy (as specified in
+33 WAC 296-46B-920(2)(e)), nonresidential maintenance (as specified in WAC
+34 296-46B-920(2)(g)), restricted nonresidential maintenance as determined
+35 by the department in rule, or other new nonresidential specialties, not
+36 including appliance repair, as determined by the department in rule,
+37 either a master journeyman electrician, journeyman electrician, master
+38 specialty electrician working in that electrician's specialty, or
+SHB 2546.SL p. 4
 
- 1 (6) Applications are due by December 31, ((2007)) 2010, and must be
- 2 processed within sixty days of submission.
- 3 (7) The director may, at his or her discretion, amend the
- 4 boundaries of an authority upon the request of the local government.
- 5 (8) The higher education coordinating board may adopt any rules
- 6 necessary to implement this chapter ((251, Laws of 2007 within one
- 7 hundred twenty days of July 22, 2007)).
- 8 (9) The higher education coordinating board must develop evaluation
- 9 and performance measures in order to evaluate the effectiveness of the
-10 programs in the authorities that are funded with public resources.  A
-11 report to the legislature ((shall be)) is due on a biennial basis
-12 beginning December 1, 2009.  In addition, the higher education
-13 coordinating board ((shall)) must develop evaluation criteria that
-14 enables the local governments to measure the effectiveness of the
-15 program.
-16 Sec. 3.  RCW 82.14.480 and 2007 c 251 s 11 are each amended to read
-17 as follows:
-18 (1) The legislative authority of a local jurisdiction that has
-19 created a health sciences and services authority under RCW 35.104.030,
-20 prior to January 1, 2010, may impose a sales and use tax in accordance
-21 with the terms of this chapter.  The tax is in addition to other taxes
-22 authorized by law and ((shall)) must be collected from those persons
-23 who are taxable by the state under chapters 82.08 and 82.12 RCW upon
-24 the occurrence of any taxable event within the local jurisdiction.  The
-25 rate of the tax ((shall)) may not exceed 0.020 percent of the selling
-26 price in the case of a sales tax or the value of the article used in
-27 the case of a use tax.
-28 (2) The tax imposed under subsection (1) of this section ((shall))
-29 must be deducted from the amount of tax otherwise required to be
-30 collected or paid over to the department under chapter 82.08 or 82.12
-31 RCW.  The department of revenue ((shall)) must perform the collection
-32 of the tax on behalf of the authority at no cost to the authority.
-33 (3) The amounts received under this section may only be used in
-34 accordance with RCW 35.104.060 or to finance and retire the
-35 indebtedness incurred pursuant to RCW 35.104.070, in whole or in part.
-36 (4) This section expires January 1, 2023.
-p. 5 SSB 6727.SL
-
- 1 NEW SECTION.  Sec. 4.  A new section is added to chapter 35.104 RCW
- 2 to read as follows:
- 3 (1) A local government that has established a health sciences and
- 4 services authority under RCW 35.104.030 may, by ordinance or
- 5 resolution, authorize the authority to borrow money under the
- 6 conditions set forth in this section.
- 7 (2) Moneys borrowed by an authority must be secured by funds
- 8 derived from gifts or grants from any source, public or private,
- 9 federal, state, or local government grants or payments, or
-10 intergovernmental transfers.
-11 (3) The authority shall incur no expense or liability that is an
-12 obligation, either general or special, of the state or local
-13 government, or a general obligation of the authority, and shall pay no
-14 expense or liability from funds other than funds of the authority.
-15 Sec. 5.  RCW 42.30.110 and 2005 c 424 s 13 are each amended to read
-16 as follows:
-17 (1) Nothing contained in this chapter may be construed to prevent
-18 a governing body from holding an executive session during a regular or
-19 special meeting:
-20 (a) To consider matters affecting national security;
-21 (b) To consider the selection of a site or the acquisition of real
-22 estate by lease or purchase when public knowledge regarding such
-23 consideration would cause a likelihood of increased price;
-24 (c) To consider the minimum price at which real estate will be
-25 offered for sale or lease when public knowledge regarding such
-26 consideration would cause a likelihood of decreased price.  However,
-27 final action selling or leasing public property shall be taken in a
-28 meeting open to the public;
-29 (d) To review negotiations on the performance of publicly bid
-30 contracts when public knowledge regarding such consideration would
-31 cause a likelihood of increased costs;
-32 (e) To consider, in the case of an export trading company,
-33 financial and commercial information supplied by private persons to the
-34 export trading company;
-35 (f) To receive and evaluate complaints or charges brought against
-36 a public officer or employee.  However, upon the request of such
-SSB 6727.SL p. 6
-
- 1 officer or employee, a public hearing or  a meeting open to the public
- 2 shall be conducted upon such complaint or charge;
- 3 (g) To evaluate the qualifications of an applicant for public
- 4 employment or to review the performance of a public employee.  However,
- 5 subject to RCW 42.30.140(4), discussion by a governing body of
- 6 salaries, wages, and other conditions of employment to be generally
- 7 applied within the agency shall occur in a meeting open to the public,
- 8 and when a governing body elects to take final action hiring, setting
- 9 the salary of an individual employee or class of employees, or
-10 discharging or disciplining an employee, that action shall be taken in
-11 a meeting open to the public;
-12 (h) To evaluate the qualifications of a candidate for appointment
-13 to elective office.  However, any interview of such candidate and final
-14 action appointing a candidate to elective office shall be in a meeting
-15 open to the public;
-16 (i) To discuss with legal counsel representing the agency matters
-17 relating to agency enforcement actions, or to discuss with legal
-18 counsel representing the agency litigation or potential litigation to
-19 which the agency, the governing body, or a member acting in an official
-20 capacity is, or is likely to become, a party, when public knowledge
-21 regarding the discussion is likely to result in an adverse legal or
-22 financial consequence to the agency.
-23 This subsection (1)(i) does not permit a governing body to hold an
-24 executive session solely because an attorney representing the agency is
-25 present.  For purposes of this subsection (1)(i), "potential
-26 litigation" means matters protected by RPC 1.6 or RCW 5.60.060(2)(a)
-27 concerning:
-28 (((A))) (i) Litigation that has been specifically threatened to
-29 which the agency, the governing body, or a member acting in an official
-30 capacity is, or is likely to become, a party;
-31 (((B))) (ii) Litigation that the agency reasonably believes may be
-32 commenced by or against the agency, the governing body, or a member
-33 acting in an official capacity; or
-34 (((C))) (iii) Litigation or legal risks of a proposed action or
-35 current practice that the agency has identified when public discussion
-36 of the litigation or legal risks is likely to result in an adverse
-37 legal or financial consequence to the agency;
-p. 7 SSB 6727.SL
-
- 1 (j) To consider, in the case of the state library commission or its
- 2 advisory bodies, western library network prices, products, equipment,
- 3 and services, when such discussion would be likely to adversely affect
- 4 the network's ability to conduct business in a competitive economic
- 5 climate.  However, final action on these matters shall be taken in a
- 6 meeting open to the public;
- 7 (k) To consider, in the case of the state investment board,
- 8 financial and commercial information when the information relates to
- 9 the investment of public trust or retirement funds and when public
-10 knowledge regarding the discussion would result in loss to such funds
-11 or in private loss to the providers of this information;
-12 (l)  To  consider  proprietary  or  confidential  nonpublished
-13 information related to the development, acquisition, or implementation
-14 of state purchased health care services as provided in RCW 41.05.026;
-15 (m) To consider in the case of the life sciences discovery fund
-16 authority, the substance of grant applications and grant awards when
-17 public knowledge regarding the discussion would reasonably be expected
-18 to result in private loss to the providers of this information;
-19 (n) To consider in the case of a health sciences and services
-20 authority, the substance of grant applications and grant awards when
-21 public knowledge regarding the discussion would reasonably be expected
-22 to result in private loss to the providers of this information.
-23 (2) Before convening in executive session, the presiding officer of
-24 a governing body shall publicly announce the purpose for excluding the
-25 public from the meeting place, and the time when the executive session
-26 will be concluded.  The executive session may be extended to a stated
-27 later time by announcement of the presiding officer.
-Passed by the Senate April 12, 2010.
-Passed by the House April 12, 2010.
-Approved by the Governor April 27, 2010.
-Filed in Office of Secretary of State April 28, 2010.
-SSB 6727.SL p. 8
+ 1 specialty electrician working in that electrician's specialty must be
+ 2 on the same job site as the noncertified individual for a minimum of
+ 3 seventy-five percent of each working day.  Other specialties must meet
+ 4 the requirements specified in RCW 19.28.191(1)(g)(ii).  When the ratio
+ 5 of certified electricians to noncertified individuals on a job site is
+ 6 one certified electrician to three or four noncertified individuals,
+ 7 the certified electrician must:
+ 8 (a) Directly supervise and instruct the noncertified individuals
+ 9 and the certified electrician may not directly make or engage in an
+10 electrical installation; and
+11 (b) Be on the same job site as the noncertified individual for a
+12 minimum of one hundred percent of each working day.
+13 (6) The electrical contractor shall accurately verify and attest to
+14 the electrical trainee hours worked by electrical trainees on behalf of
+15 the electrical contractor.
+16 NEW SECTION.  Sec. 2.  This act takes effect July 1, 2011.
+Passed by the House February 11, 2010.
+Passed by the Senate March 4, 2010.
+Approved by the Governor March 12, 2010.
+Filed in Office of Secretary of State March 12, 2010.
+p. 5 SHB 2546.SL
