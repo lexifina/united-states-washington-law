@@ -1,2461 +1,1961 @@
-# Chapter 10, Laws of 2011: 62nd Legislature
+# Chapter 10, Laws of 2011: (partial veto)
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE SENATE BILL 5124
+ENGROSSED SECOND SUBSTITUTE HOUSE BILL 1795
 Chapter 10, Laws of 2011
+(partial veto)
 62nd Legislature
-2011 Regular Session
-ELECTIONS--MAIL BALLOTS--VOTING CENTERS
-EFFECTIVE DATE: 07/22/11 - Except sections 53 and 58, which become
-effective 07/01/13.
-Passed by the Senate March 4, 2011
-  YEAS 26  NAYS 23  
-BRAD OWEN
-President of the Senate
-Passed by the House March 25, 2011
-  YEAS 52  NAYS 43  
+2011 1st Special Session
+HIGHER EDUCATION OPPORTUNITY ACT
+EFFECTIVE DATE: 08/24/11 - Except section 26, which becomes
+effective 06/06/11.
+Passed by the House May 9, 2011
+  Yeas 79  Nays 17  
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate May 10, 2011
+  Yeas 32  Nays 13  
+BRAD OWEN
+President of the Senate
   CERTIFICATE
-I, Thomas Hoemann, Secretary of
-the  Senate  of  the  State  of
-Washington, do hereby certify that
-the  attached  is  ENGROSSED
-SUBSTITUTE SENATE BILL 5124 as
-passed by the Senate and the House
-of Representatives on the dates
-hereon set forth.
-THOMAS HOEMANN
-Secretary
-Approved April 5, 2011, 1:19 p.m.
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of
+the State of Washington, do hereby
+certify  that  the  attached  is
+ENGROSSED SECOND SUBSTITUTE HOUSE
+BILL 1795 as passed by the House of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved June 6, 2011, 12:00 p.m., with
+the exception of Sections 13, 14, 15,
+16, 17, 18, 19, 20, 21, 22, 23, 24, and
+25 which are vetoed.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-April 5, 2011
+June 7, 2011
 Secretary of State
 State of Washington
 
 _____________________________________________
-ENGROSSED SUBSTITUTE SENATE BILL 5124
+ENGROSSED SECOND SUBSTITUTE HOUSE BILL 1795
 _____________________________________________
-Passed Legislature - 2011 Regular Session
-State of Washington 62nd Legislature 2011 Regular Session
-By  Senate Government Operations, Tribal Relations & Elections
-(originally sponsored by Senators White, Pridemore, Fraser, and Shin;
-by request of Secretary of State)
-READ FIRST TIME 02/01/11.
- 1 AN ACT Relating to elections by mail; amending RCW 29A.04.008,
- 2 29A.04.013, 29A.04.019, 29A.04.031, 29A.04.037, 29A.04.216, 29A.04.220,
- 3 29A.04.235, 29A.04.255, 29A.04.470, 29A.04.540, 29A.04.580, 29A.04.611,
- 4 29A.08.130, 29A.08.140, 29A.08.440, 29A.08.620, 29A.08.720, 29A.08.775,
- 5 29A.08.810, 29A.08.820, 29A.12.085, 29A.12.110, 29A.12.120, 29A.12.160,
- 6 29A.16.040, 29A.24.081, 29A.28.061, 29A.32.241, 29A.32.260, 29A.36.115,
- 7 29A.36.131, 29A.36.161, 29A.36.220, 29A.40.010, 29A.40.020, 29A.40.050,
- 8 29A.40.070, 29A.40.091, 29A.40.100, 29A.40.110, 29A.40.130, 29A.46.260,
- 9 29A.56.490, 29A.60.040, 29A.60.050, 29A.60.060, 29A.60.110, 29A.60.120,
-10 29A.60.160, 29A.60.160, 29A.60.170, 29A.60.180, 29A.60.190, 29A.60.190,
-11 29A.60.195, 29A.60.200, 29A.60.230, 29A.60.235, 29A.64.041, 29A.68.020,
-12 29A.68.070, 29A.68.080, 29A.84.020, 29A.84.050, 29A.84.510, 29A.84.520,
-13 29A.84.530, 29A.84.540, 29A.84.545, 29A.84.550, 29A.84.655, 29A.84.730,
-14 27.12.370, 36.83.110, 36.93.030, 40.24.060, 52.04.071, 85.38.125, and
-15 90.72.040; reenacting and amending RCW 29A.60.165 and 29A.84.680;
-16 adding a new section to chapter 29A.44 RCW; adding a new section to
-17 chapter 29A.52 RCW; adding a new section to chapter 29A.04 RCW;
-18 creating a new section; recodifying RCW 29A.46.260; repealing RCW
-19 29A.04.049, 29A.04.115, 29A.04.128, 29A.08.430, 29A.12.090, 29A.16.010,
-20 29A.16.020, 29A.16.030, 29A.16.060, 29A.16.110, 29A.16.120, 29A.16.130,
-21 29A.16.140, 29A.16.150, 29A.16.160, 29A.16.170, 29A.24.151, 29A.24.161,
-p. 1 ESSB 5124.SL
+Passed Legislature - 2011 1st Special Session
+State of Washington 62nd Legislature 2011 1st Special Session
+By  House Ways & Means (originally sponsored by Representatives
+Carlyle, Seaquist, Haler, Reykdal, Rolfes, Probst, Morris, Sells,
+Pedersen, Jacks, Hudgins, Maxwell, and Frockt)
+READ FIRST TIME 04/19/11.
+ 1 AN ACT Relating to the higher education opportunity act; amending
+ 2 RCW 28B.15.031, 28B.15.067, 28B.15.0681, 28B.15.068, 28B.76.270,
+ 3 28B.92.060, 28A.600.310, 39.29.011, 43.19.1906, 43.88.160, 43.03.220,
+ 4 43.03.230, 43.03.240, 43.03.250, and 43.03.265; amending 2010 c 3 ss
+ 5 602, 603, and 604 (uncodified); amending 2010 1st sp.s. c 37 s 901
+ 6 (uncodified); amending 2010 c 1 s 8 (uncodified); adding new sections
+ 7 to chapter 28B.15 RCW; adding a new section to chapter 28B.10 RCW;
+ 8 adding a new section to chapter 28B.50 RCW; adding a new section to
+ 9 chapter 28B.76 RCW; adding a new section to chapter 44.28 RCW; creating
+10 new sections; repealing RCW 28B.10.920, 28B.10.921, and 28B.10.922;
+11 providing expiration dates; and declaring an emergency.
+12 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+13 NEW SECTION.  Sec. 1.  (1) The legislature finds that in the
+14 knowledge-based, globally interdependent economy of the twenty-first
+15 century, postsecondary education is the most indispensable form of
+16 currency.  Public institutions of higher education are drivers of
+17 economic growth and job creation and incubators for innovation.  An
+18 educated citizenry is a critical component of our democracy, and a
+19 commitment to provide public funding for public higher education
+p. 1 E2SHB 1795.SL
 
- 1 29A.40.030, 29A.40.040, 29A.40.061, 29A.40.061, 29A.40.080, 29A.40.120,
- 2 29A.40.140, 29A.44.010, 29A.44.020, 29A.44.030, 29A.44.040, 29A.44.045,
- 3 29A.44.050, 29A.44.060, 29A.44.070, 29A.44.080, 29A.44.090, 29A.44.110,
- 4 29A.44.120, 29A.44.130, 29A.44.140, 29A.44.150, 29A.44.160, 29A.44.170,
- 5 29A.44.180, 29A.44.190, 29A.44.201, 29A.44.205, 29A.44.207, 29A.44.210,
- 6 29A.44.221, 29A.44.225, 29A.44.231, 29A.44.240, 29A.44.250, 29A.44.260,
- 7 29A.44.265, 29A.44.270, 29A.44.280, 29A.44.290, 29A.44.310, 29A.44.320,
- 8 29A.44.330, 29A.44.340, 29A.44.350, 29A.44.410, 29A.44.420, 29A.44.430,
- 9 29A.44.440, 29A.44.450, 29A.44.460, 29A.44.470, 29A.44.480, 29A.44.490,
-10 29A.44.500, 29A.44.510, 29A.44.520, 29A.44.530, 29A.46.010, 29A.46.020,
-11 29A.46.030, 29A.46.110, 29A.46.120, 29A.46.130, 29A.48.010, 29A.48.020,
-12 29A.48.030, 29A.48.040, 29A.48.050, 29A.48.060, 29A.52.311, 29A.52.351,
-13 29A.60.030, 29A.60.080, 29A.84.525, 29A.84.670, 29A.84.670, and
-14 29A.84.740; prescribing penalties; providing an effective date; and
-15 providing an expiration date.
-16 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
-17 Sec. 1.  RCW 29A.04.008 and 2007 c 38 s 1 are each amended to read
-18 as follows:
-19 As used in this title:
-20 (1) "Ballot" means, as the context implies, either:
-21 (a) The issues and offices to be voted upon in a jurisdiction or
-22 portion of a jurisdiction at a particular primary, general election, or
-23 special election;
-24 (b) A facsimile of the contents of a particular ballot whether
-25 printed on a paper ballot or ballot card or as part of a voting machine
-26 or voting device;
-27 (c) A physical or electronic record of the choices of an individual
-28 voter in a particular primary, general election, or special election;
-29 or
-30 (d) The physical document on which the voter's choices are to be
-31 recorded;
-32 (2) "Paper ballot" means a piece of  paper on which the ballot for
-33 a particular election or primary has been printed, on which a voter may
-34 record his or her choices for any candidate or for or against any
-35 measure, and that is to be tabulated manually;
-ESSB 5124.SL p. 2
+ 1 institutions is imperative.  At the same time, the legislature finds
+ 2 that Washington state is experiencing a profound structural shift in
+ 3 the funding of higher education.  State support has declined
+ 4 dramatically over the past twenty years, thereby necessitating
+ 5 increases in tuition to supplant the support of higher education from
+ 6 general taxpayers.  The problem faced by all stakeholders - students
+ 7 and their families, institutions, and policymakers - is a growing
+ 8 reliance on tuition dollars and a reduced reliance on state support.
+ 9 At the same time, there is insufficient visibility into the use of
+10 locally retained tuition dollars.  There is little transparency
+11 regarding whether increasing tuition dollars gives students, their
+12 families, and Washington taxpayers a high-value return on investment.
+13 Responding to those concerns, and recognizing that tuition-setting
+14 authority is interrelated to a wide variety of factors including state
+15 funding,  student  aid,  admissions,  dual  credit,  educational
+16 effectiveness, regulatory and reporting requirements, and other
+17 policies and practices, this higher education opportunity act directs
+18 a number of higher education system reforms.
+19 (2) It is the intent of the legislature to:
+20 (a) Ensure that tuition dollars are spent to improve student
+21 access, affordability, and the quality of education;
+22 (b) Establish a clear nexus between tuition dollars and improved
+23 productivity and greater accountability of public institutions of
+24 higher education;
+25 (c) Create a modern and robust higher education financial system
+26 that funds outcomes and results rather than input and process; and
+27 (d) Continue a commitment to public funding of higher education
+28 through state appropriations that are essential for providing access,
+29 affordability, and quality in higher education for all students across
+30 the state.
+31 (3)(a) It is the intent of the  legislature to set goals for four-
+32 year institutions of higher education to increase the number of
+33 students who earn baccalaureate degrees, while maintaining quality, and
+34 achieve the following initial degree completion targets by 2018:
+35 (i) Increasing the number of bachelor's degrees earned by
+36 Washington's resident students from the 2009-10 academic year levels by
+37 at least six thousand degrees completed or by twenty-seven percent;
+E2SHB 1795.SL p. 2
 
- 1 (3) "Ballot card" means any type of card or piece of paper of any
- 2 size on which a voter may record his or her choices for any candidate
- 3 and for or against any measure and that is to be tabulated on a vote
- 4 tallying system;
- 5 (4) "Sample ballot" means a printed facsimile of all the issues and
- 6 offices on the ballot in a jurisdiction and is intended to give voters
- 7 notice of the issues, offices, and candidates  that are to be voted on
- 8 at a particular primary, general election, or special election;
- 9 (5) "Provisional ballot" means a ballot issued ((at the polling
-10 place on election day by the precinct  election board)) to a voter who
-11 would otherwise be denied an opportunity to vote a regular ballot, for
-12 any reason authorized by the Help America Vote Act, including but not
-13 limited to the following:
-14 (a) The voter's name does not appear  in the ((poll book)) list of
-15 registered voters for the county;
-16 (b) There is an indication in the ((poll book that the voter has
-17 requested an absentee ballot, but the voter wishes to vote at the
-18 polling place)) voter registration system that the voter has already
-19 voted in that primary, special election, or general election, but the
-20 voter wishes to vote again;
-21 (c) There is a question on the part of the voter concerning the
-22 issues or candidates on which the voter is qualified to vote;
-23 (d) Any other reason allowed by law;
-24 (6) "Party ballot" means a primary election ballot specific to a
-25 particular major political party that lists all candidates for partisan
-26 office who affiliate with that same major political party, as well as
-27 the nonpartisan races and ballot measures to be voted on at that
-28 primary;
-29 (7) "Nonpartisan ballot" means a primary election ballot that lists
-30 all nonpartisan races and ballot measures to be voted on at that
-31 primary.
-32 Sec. 2.  RCW 29A.04.013 and 2003 c 111 s 103 are each amended to
-33 read as follows:
-34 "Canvassing" means the process of examining ballots or groups of
-35 ballots, subtotals, and cumulative totals in order to determine the
-36 official returns of a primary or general election and includes the
-p. 3 ESSB 5124.SL
+ 1 (ii) Consistent with the priority for expanding the number of
+ 2 enrollments and degrees in the fields of engineering, technology,
+ 3 biotechnology, sciences, computer sciences, and mathematics, at least
+ 4 two thousand of the additional degrees under this subsection (3)(a)
+ 5 would be awarded in the areas of science, which includes agriculture
+ 6 and natural resources, biology and biomedical sciences, computer and
+ 7 information sciences, engineering and engineering technologies, health
+ 8 professions and clinical sciences, mathematics and statistics, and
+ 9 physical sciences and science technologies; and
+10 (iii) Attaining parity in degree attainment for students from
+11 underrepresented groups, which would mean that at least nineteen
+12 percent of the degrees awarded would include students who are low-
+13 income or are the first in their families to attend college.
+14 (b) It is the intent of the legislature that the bachelor degree
+15 completion targets in (a) of this subsection be updated every two years
+16 based upon the state's changing population and economic needs and that
+17 targets be set for five-year periods following the 2018 target.
+18 (c) It is the intent of the legislature to urge four-year
+19 institutions of higher education to place the highest priority on
+20 achieving the degree completion targets under (a) of this subsection.
+21 The legislature intends to examine the strategies used and progress
+22 made by institutions of higher education to meet the targets in
+23 addition to evidence of increased cost-effectiveness and efficiency.
+24 The legislature recognizes that individual institutions develop their
+25 campus goals recognizing the role of their campus as part of the system
+26 of public higher education and may implement a variety of innovative
+27 methods to achieve these goals.
+28 Sec. 2.  RCW 28B.15.031 and 2003 c 232 s 2 are each amended to read
+29 as follows:
+30 The term "operating fees" as used in this chapter shall include the
+31 fees, other than building fees, charged all students registering at the
+32 state's colleges and universities but shall not include fees for short
+33 courses, self-supporting degree credit programs and courses, marine
+34 station work, experimental station work, correspondence or extension
+35 courses, and individual instruction and student deposits or rentals,
+36 disciplinary and library fines, which colleges and universities shall
+37 have the right to impose, laboratory, gymnasium, health, technology and
+p. 3 E2SHB 1795.SL
 
- 1 tabulation of any votes that were not previously tabulated ((at the
- 2 precinct or in a counting center on the day of the primary or
- 3 election)).
- 4 Sec. 3.  RCW 29A.04.019 and 2003 c 111 s 104 are each amended to
- 5 read as follows:
- 6 "Counting center" means the facility or facilities designated by
- 7 the county auditor to count and canvass ((mail)) ballots((, absentee
- 8 ballots, and polling place ballots that are transferred to a central
- 9 site to be counted, rather than being counted by a poll-site ballot
-10 counting device, on the day of a primary or election)).
-11 Sec. 4.  RCW 29A.04.031 and 2003 c 111 s 106 are each amended to
-12 read as follows:
-13 For registered voters voting by ((absentee or)) mail ((ballot)),
-14 "date of mailing" means the date of the postal cancellation on the
-15 envelope in which the ballot is returned to the election official by
-16 whom it was issued.  For all ((nonregistered absentee)) service and
-17 overseas voters, "date of mailing" means the date stated by the voter
-18 on the ((envelope in which the ballot is returned to the election
-19 official by whom it was issued)) declaration.
-20 Sec. 5.  RCW 29A.04.037 and 2010 c 161 s  1103 are each amended to
-21 read as follows:
-22 "Disabled voter" means any registered voter who qualifies for
-23 special parking privileges under RCW 46.19.010, or who is defined as
-24 blind under RCW 74.18.020, or who qualifies to require assistance with
-25 voting under ((RCW 29A.44.240)) section 43 of this act.
-26 Sec. 6.  RCW 29A.04.216 and 2004 c 271 s 104 are each amended to
-27 read as follows:
-28 The county auditor of each county shall be ex officio the
-29 supervisor of all primaries and elections, general or special, and it
-30 shall be the county auditor's duty to provide places for holding such
-31 primaries and elections; ((to appoint the precinct election officers
-32 and to provide for their compensation;)) to provide the supplies and
-33 materials necessary for the conduct of elections ((to the precinct
-34 election officers)); and to publish and post notices of calling such
-ESSB 5124.SL p. 4
+ 1 student activity fees, or fees, charges, rentals, and other income
+ 2 derived from any or all revenue producing lands, buildings and
+ 3 facilities of the colleges or universities heretofore or hereafter
+ 4 acquired, constructed or installed, including but not limited to income
+ 5 from rooms, dormitories, dining rooms, hospitals, infirmaries, housing
+ 6 or student activity buildings, vehicular parking facilities, land, or
+ 7 the appurtenances thereon, or such other special fees as may be
+ 8 established by any college or university board of trustees or regents
+ 9 from time to time.  All moneys received as operating fees at any
+10 institution of higher education shall be deposited in a local account
+11 containing only operating fees revenue and related interest:  PROVIDED,
+12 That a minimum of ((three and one-half)) five percent of operating fees
+13 shall be retained by the four-year institutions of higher education
+14 that increase tuition for resident undergraduate students above assumed
+15 tuition increases in the omnibus appropriations act, a minimum of four
+16 percent of operating fees shall be retained by four-year institutions
+17 of higher education that do not increase tuition for resident
+18 undergraduates above assumed increases in the omnibus appropriations
+19 act, and a minimum of three and one-half percent of operating fees
+20 shall be retained by the community and technical colleges for the
+21 purposes of RCW 28B.15.820.  At least thirty percent of operating fees
+22 required to be retained by the four-year institutions for purposes of
+23 RCW 28B.15.820 shall be used only for the purposes of RCW
+24 28B.15.820(10).  Local operating fee accounts shall not be subject to
+25 appropriation by the legislature or allotment procedures under chapter
+26 43.88 RCW.
+27 Sec. 3.  RCW 28B.15.067 and 2010 c 20 s 7 are each amended to read
+28 as follows:
+29 (1) Tuition fees shall be established under the provisions of this
+30 chapter.
+31 (2) ((Beginning with the 2003-04 academic year and ending with the
+32 2012-13 academic year, reductions or increases in full-time tuition
+33 fees for resident undergraduates shall be as provided in the omnibus
+34 appropriations act)) Beginning in the 2011-12 academic year, reductions
+35 or increases in full-time tuition fees shall be as provided in the
+36 omnibus appropriations act for resident undergraduate students at
+37 community and technical colleges.  The governing boards of the state
+E2SHB 1795.SL p. 4
 
- 1 primaries and elections in the manner provided by law.  The notice of
- 2 a primary held in an even-numbered year must indicate that the office
- 3 of precinct committee officer will be on the ballot.  The auditor shall
- 4 also apportion to each city, town, or district, and to the state of
- 5 Washington in the odd-numbered year, its share of the expense of such
- 6 primaries and elections.  This section does not apply to general or
- 7 special elections for any city, town, or district that is not subject
- 8 to RCW 29A.04.321 and 29A.04.330, but all such elections must be held
- 9 and conducted at the time, in the manner, and by the officials (with
-10 such notice, requirements for filing for office, and certifications by
-11 local officers) as provided and required by the laws governing such
-12 elections.
-13 Sec. 7.  RCW 29A.04.220 and 2003 c 111 s 135 are each amended to
-14 read as follows:
-15 The county auditor shall provide public notice of the availability
-16 of registration and voting aids, assistance to elderly and disabled
-17 persons, and procedures for voting ((by absentee ballot)) calculated to
-18 reach elderly and disabled persons not later than public notice of the
-19 closing of registration for a primary or election.
-20 Sec. 8.  RCW 29A.04.235 and 2003 c 111 s 138 are each amended to
-21 read as follows:
-22 The secretary of state shall ensure that each county auditor is
-23 provided with the most recent version of the election laws of the
-24 state, as contained in this title.  Where amendments have been enacted
-25 after the last compilation of the election laws, he or she shall ensure
-26 that each county auditor receives a copy of those amendments before the
-27 next primary or election.  ((The county auditor shall ensure that any
-28 statutory information necessary for the precinct election officers to
-29 perform their duties is supplied to them in a timely manner.))
-30 Sec. 9.  RCW 29A.04.255 and 2004 c 266 s 5 are each amended to read
-31 as follows:
-32 The secretary of state or a county auditor shall accept and file in
-33 his or her office electronic facsimile transmissions of the following
-34 documents:
-35 (1) Declarations of candidacy;
-p. 5 ESSB 5124.SL
+ 1 universities, regional universities, and The Evergreen State College;
+ 2 and the state board for community and technical colleges may reduce or
+ 3 increase full-time tuition fees for all students other than resident
+ 4 undergraduates, including nonresident students, summer school students,
+ 5 and students in other self-supporting degree programs.  Percentage
+ 6 increases in full-time tuition may exceed the fiscal growth factor.
+ 7 The state board for community and technical colleges may pilot or
+ 8 institute differential tuition models.  The board may define scale,
+ 9 scope, and rationale for the models.
+10 (3)(a) Beginning with the ((2003-04)) 2011-12 academic year and
+11 ((ending with the 2012-13)) through the end of the 2014-15 academic
+12 year, the governing boards of the state universities, the regional
+13 universities, and The Evergreen State College((, and the state board
+14 for community and technical colleges)) may reduce or increase full-time
+15 tuition fees for all students ((other than resident undergraduates)),
+16 including summer school students and students in other self-supporting
+17 degree programs.  Percentage increases in full-time tuition fees may
+18 exceed the fiscal growth factor.  Reductions or increases may be made
+19 for all or portions of an institution's programs, campuses, courses, or
+20 students.
+21 (b) Prior to reducing or increasing tuition for each academic year,
+22 the governing boards of the state universities, the regional
+23 universities, and The Evergreen State College shall consult with
+24 existing  student  associations  or  organizations  with  student
+25 undergraduate and graduate representatives regarding the impacts of
+26 potential tuition increases.  Governing boards shall be required to
+27 provide data regarding the percentage of students receiving financial
+28 aid, the sources of aid, and the percentage of total costs of
+29 attendance paid for by aid.
+30 (c) Prior to reducing or increasing tuition for each academic year,
+31 ((each college in)) the state board for community and technical college
+32 system  shall  consult  with  existing  student  associations  or
+33 organizations with undergraduate student representation regarding the
+34 impacts of potential tuition increases.  The state board for community
+35 and technical colleges shall provide data regarding the percentage of
+36 students receiving financial aid, the sources of aid, and the
+37 percentage of total costs of attendance paid for by aid.
+p. 5 E2SHB 1795.SL
 
- 1 (2) County canvass reports;
- 2 (3) Voters' pamphlet statements;
- 3 (4) Arguments for and against ballot measures that will appear in
- 4 a voters' pamphlet;
- 5 (5) Requests for recounts;
- 6 (6) Certification of candidates and measures by the secretary of
- 7 state;
- 8 (7) Direction by the secretary of state for the conduct of a
- 9 mandatory recount;
-10 (8) Requests for absentee ballots;
-11 (9) Any other election related document authorized by rule adopted
-12 by the secretary of state under RCW ((29A.04.610)) 29A.04.611.
-13 The acceptance by the secretary of state or the county auditor is
-14 conditional upon the document being filed in a timely manner, being
-15 legible, and otherwise satisfying the requirements of state law or
-16 rules with respect to form and content.
-17 If the original copy of a document must be signed and a copy of the
-18 document is filed by facsimile transmission under this section, the
-19 original copy must be subsequently filed with the official with whom
-20 the facsimile was filed.  The original copy must be filed by a deadline
-21 established by the secretary by rule.  The secretary may by rule
-22 require that the original of any document, a copy of which is filed by
-23 facsimile transmission under this section, also be filed by a deadline
-24 established by the secretary by rule.
-25 Sec. 10.  RCW 29A.04.470 and 2004 c 267 s  203 are each amended to
+ 1 (4) ((Academic year tuition for full-time students at the state's
+ 2 institutions of higher education beginning with 2015-16, other than
+ 3 summer term, shall be as charged during the 2014-15 academic year
+ 4 unless different rates are adopted by the legislature)) Beginning with
+ 5 the 2015-16 academic year through the 2018-19 academic year, the
+ 6 governing boards of the state universities, regional universities, and
+ 7 The Evergreen State College may set tuition for resident undergraduates
+ 8 as follows:
+ 9 (a) If state funding for a college or university falls below the
+10 state funding provided in the operating budget for fiscal year 2011,
+11 the governing board may increase tuition up to the limits set in (d) of
+12 this subsection, reduce enrollments, or both;
+13 (b) If state funding for a college or university is at least at the
+14 level of state funding provided in the operating budget for fiscal year
+15 2011, the governing board may increase tuition up to the limits set in
+16 (d) of this subsection and shall continue to at least maintain the
+17 actual enrollment levels for fiscal year 2011 or increase enrollments
+18 as required in the omnibus appropriations act; and
+19 (c) If state funding is increased so that combined with resident
+20 undergraduate tuition the sixtieth percentile of the total per-student
+21 funding at similar public institutions of higher education in the
+22 global challenge states under RCW 28B.15.068 is exceeded, the governing
+23 board shall decrease tuition by the amount needed for the total per-
+24 student funding to be at the sixtieth percentile under RCW 28B.15.068.
+25 (d) The amount of tuition set by the governing board for an
+26 institution under this subsection (4) may not exceed the sixtieth
+27 percentile of the resident undergraduate tuition of similar public
+28 institutions of higher education in the global challenge states.
+29 (5) The tuition fees established under this chapter shall not apply
+30 to high school students enrolling in participating institutions of
+31 higher education under RCW 28A.600.300 through 28A.600.400.
+32 (6) The tuition fees established under this chapter shall not apply
+33 to eligible students enrolling in a dropout reengagement program
+34 through an interlocal agreement between a school district and a
+35 community or technical college under RCW 28A.175.100 through
+36 28A.175.110.
+37 (7) The tuition fees established under this chapter shall not apply
+E2SHB 1795.SL p. 6
+
+ 1 to eligible students enrolling in a community or technical college
+ 2 participating in the pilot program under RCW 28B.50.534 for the purpose
+ 3 of obtaining a high school diploma.
+ 4 (8) ((For the academic years 2003-04 through 2008-09, the
+ 5 University of Washington shall use an amount equivalent to ten percent
+ 6 of all revenues received as a result of law school tuition increases
+ 7 beginning in academic year 2000-01 through academic year 2008-09 to
+ 8 assist needy low and middle-income resident law students.
+ 9 (9) For the academic years 2003-04 through 2008-09, institutions of
+10 higher education shall use an amount equivalent to ten percent of all
+11 revenues received as a result of graduate academic school tuition
+12 increases beginning in academic year 2003-04 through academic year
+13 2008-09 to assist needy low and middle-income resident graduate
+14 academic students.
+15 (10) Any tuition increases above seven percent shall fund costs of
+16 instruction, library and student services, utilities and maintenance,
+17 other costs related to instruction as well as institutional financial
+18 aid.  Through 2010-11, any funding reductions to instruction, library
+19 and student services, utilities and maintenance and other costs related
+20 to instruction shall be proportionally less than other program areas
+21 including administration)) Beginning in the 2019-20 academic year,
+22 reductions or increases in full-time tuition fees for resident
+23 undergraduates at four-year institutions of higher education shall be
+24 as provided in the omnibus appropriations act.
+25 Sec. 4.  RCW 28B.15.0681 and 2009 c 215 s 6 are each amended to
 26 read as follows:
-27 (1) The secretary of state shall create an advisory committee and
-28 adopt rules governing project eligibility, evaluation, awarding of
-29 grants, and other criteria for administering the local government grant
-30 program, which may include a preference for grants that include a match
-31 of local funds.
-32 (2) The advisory committee shall review grant proposals and
-33 establish a prioritized list of projects to be considered for funding
-34 by the third Tuesday in May of each year beginning in 2004 and
-35 continuing as long as funds in the election account established by
-36 ((chapter 48, Laws of 2003 [RCW 29A.04.440])) RCW 29A.04.440 are
-37 available.  The grant award may have an effective date other than the
-ESSB 5124.SL p. 6
+27 (1) In addition to the requirement in RCW 28B.76.300(4),
+28 institutions of higher education shall disclose to their undergraduate
+29 resident students on the tuition billing statement, in dollar figures
+30 for a full-time equivalent student:
+31 (a) The full cost of instruction;
+32 (b) The amount collected from student tuition and fees; and
+33 (c) The difference between the amounts for the full cost of
+34 instruction and the student tuition and fees.
+35 (2) The tuition billing statement shall note that the difference
+36 between the cost and tuition under subsection (1)(c) of this section
+37 was paid by state tax funds and other moneys.
+p. 7 E2SHB 1795.SL
 
- 1 date the project is placed on the prioritized list, including money
- 2 spent previously by the county that would qualify for reimbursement
- 3 under the Help America Vote Act (P.L. 107-252).
- 4 (3) Examples of projects that would be eligible for local
- 5 government grant funding include, but are not limited to the following:
- 6 (a) Replacement or upgrade of voting equipment, including the
- 7 replacement of punch card voting systems;
- 8 (b) Purchase of additional voting equipment, including the purchase
- 9 of equipment to meet the disability requirements of the Help America
-10 Vote Act (P.L. 107-252);
-11 (c) Purchase of new election management system hardware and
-12 software capable of integrating with the statewide voter registration
-13 system required by the Help America Vote Act (P.L. 107-252);
-14 (d) Development and production of ((poll)) election worker
-15 ((recruitment and)) training materials;
-16 (e) Voter education programs;
-17 (f) Publication of a local voters' pamphlet;
-18 (g) Toll-free access system to provide notice of the outcome of
-19 provisional ballots; and
-20 (h) Training for local election officials.
-21 Sec. 11.  RCW 29A.04.540 and 2009 c 415 s 9 are each amended to
-22 read as follows:
-23 A person having responsibility for the administration or conduct of
-24 elections((, other than precinct election officers,)) shall, within
-25 eighteen months of undertaking those responsibilities, receive general
-26 training regarding the conduct of elections and specific training
-27 regarding their responsibilities and duties as prescribed by this title
-28 or by rules adopted by the secretary of state under this title.
-29 Included among those persons for whom such training is mandatory are
-30 the following:
-31 (1) Secretary of state elections division personnel;
-32 (2) County elections administrators under RCW 36.22.220; and
-33 (3) Any other person or group charged with election administration
-34 responsibilities if the person or group is designated by rule adopted
-35 by the secretary of state as requiring the training.
-36 Neither this section nor RCW 29A.04.530 may be construed as
-p. 7 ESSB 5124.SL
+ 1 (3) Beginning in the 2010-11 academic year, the amount determined
+ 2 in subsection (1)(c) of this section shall be labeled an "opportunity
+ 3 pathway" on the tuition billing statement.
+ 4 (4) Beginning in the 2010-11 academic year, institutions of higher
+ 5 education shall label financial aid awarded to resident undergraduate
+ 6 students as an "opportunity pathway" on the tuition billing statement
+ 7 or financial aid award notification.  Aid granted to students outside
+ 8 of the financial aid package provided through the institution of higher
+ 9 education and loans provided by the federal government are not subject
+10 to the labeling provisions in this subsection.  All other aid from all
+11 sources including federal, state, and local governments, local
+12 communities, nonprofit and for-profit organizations, and institutions
+13 of higher education must be included.  The disclosure requirements
+14 specified in this section do not change the source, award amount,
+15 student eligibility, or student obligations associated with each award.
+16 Institutions of higher education retain the ability to customize their
+17 tuition billing statements to inform students of the assistance source,
+18 amount, and type so long as provisions of this section are also
+19 fulfilled.
+20 (5) Institutions of higher education shall provide the following
+21 information to all undergraduate resident students either on the
+22 tuition billing statement or via a link to a web site detailing the
+23 following information:
+24 (a) The sources of all institutional revenue received during the
+25 prior academic or fiscal year, including but not limited to state,
+26 federal, local, and private sources;
+27 (b) The uses of tuition revenue collected during the prior academic
+28 or fiscal year by program category as determined by the office of
+29 financial management; and
+30 (c) The accountability and performance data under RCW 28B.76.270.
+31 (6) The tuition billing statement disclosures shall be in twelve-
+32 point type and boldface type where appropriate.
+33 (((6))) (7) All tuition billing statements or financial aid award
+34 notifications at institutions of higher education must notify resident
+35 undergraduate students of federal tax credits related to higher
+36 education for which they may be eligible.
+E2SHB 1795.SL p. 8
 
- 1 requiring an elected official to receive training or a certificate of
- 2 training as a condition for seeking or holding elective office or as a
- 3 condition for carrying out constitutional duties.
- 4 Sec. 12.  RCW 29A.04.580 and 2003 c 111 s  156 are each amended to
- 5 read as follows:
- 6 The county auditor may designate any person who has been certified
- 7 under this chapter, other than the auditor, to participate in a review
- 8 conducted in the county under this chapter.  Each county auditor and
- 9 canvassing board shall cooperate fully during an election review by
-10 making available to the reviewing staff any material requested by the
-11 staff.  The reviewing staff shall have full access to ((ballot pages,
-12 absentee voting materials, any other election material normally kept in
-13 a secure environment after the election, and other requested)) the
-14 county's election material.  If ballots are reviewed by the staff, they
-15 shall be reviewed in the presence of the canvassing board or its
-16 designees.  Ballots shall not leave the custody of the canvassing
-17 board.  During the review and after its completion, the review staff
-18 may make appropriate recommendations to the county auditor or
-19 canvassing board, or both, to bring the county into compliance with the
-20 training required under this chapter, and the laws or rules of the
-21 state of Washington, to safeguard election material or to preserve the
-22 integrity of the elections process.
-23 Sec. 13.  RCW 29A.04.611 and 2009 c 369 s 5 are each amended to
-24 read as follows:
-25 The secretary of state as chief election officer shall make
-26 reasonable rules in accordance with chapter 34.05 RCW not inconsistent
-27 with the federal and state election laws to effectuate any provision of
-28 this title and to facilitate the execution of its provisions in an
-29 orderly, timely, and uniform manner relating to any federal, state,
-30 county, city, town, and district elections.  To that end the secretary
-31 shall assist local election officers by devising uniform forms and
-32 procedures.
-33 In addition to the rule-making authority granted otherwise by this
-34 section, the secretary of state shall make rules governing the
-35 following provisions:
-36 (1) The maintenance of voter registration records;
-ESSB 5124.SL p. 8
+ 1 NEW SECTION.  Sec. 5.  A new section is added to chapter 28B.15 RCW
+ 2 to read as follows:
+ 3 (1) To ensure institutional quality, promote access, and advance
+ 4 the public mission of the state universities, the regional
+ 5 universities, and The Evergreen State College, the authority to
+ 6 increase or decrease tuition rates shall be considered within the
+ 7 context of performance-based measures and goals for each state
+ 8 university, regional university, and The Evergreen State College.  By
+ 9 September 1, 2011, and September 1st every two years thereafter, the
+10 state universities, the regional universities, and The Evergreen State
+11 College shall each negotiate an institutional performance plan with the
+12 office of financial management that includes expected outcomes that
+13 must be achieved by each institution in the subsequent biennium.
+14 (2) At a minimum, an individual institutional performance plan must
+15 include but is not limited to the following expected outcomes:
+16 (a) Time and credits to degree;
+17 (b) Retention and success of students from low-income, diverse, or
+18 underrepresented communities;
+19 (c) Baccalaureate degree production for resident students; and
+20 (d) Degree production in high-employer demand programs of study and
+21 critical state need areas.
+22 NEW SECTION.  Sec. 6.  A new section is added to chapter 28B.15 RCW
+23 to read as follows:
+24 (1) Beginning with the 2011-12 academic year, any four-year
+25 institution of higher education that increases tuition beyond levels
+26 assumed in the omnibus appropriations act is subject to the financial
+27 aid requirements included in this section and shall remain subject to
+28 these requirements through the 2018-19 academic year.
+29 (2) Beginning July 1, 2011, each four-year institution of higher
+30 education that raises tuition beyond levels assumed in the omnibus
+31 appropriations act shall, in a manner consistent with the goal of
+32 enhancing the quality of and access to their institutions, provide
+33 financial aid to offset full-time tuition fees for resident
+34 undergraduate students as follows:
+35 (a) Subtract from the full-time tuition fees an amount that is
+36 equal to the maximum amount of a state need grant award that would be
+p. 9 E2SHB 1795.SL
 
- 1 (2) The preparation, maintenance, distribution, review, and filing
- 2 of precinct maps;
- 3 (3) Standards for the design, layout, and production of ballots;
- 4 (4)  The  examination  and  testing  of  voting  systems  for
- 5 certification;
- 6 (5) The source and scope of independent evaluations of voting
- 7 systems that may be relied upon in certifying voting systems for use in
- 8 this state;
- 9 (6) Standards and procedures for the acceptance testing of voting
-10 systems by counties;
-11 (7) Standards and procedures for testing the programming of vote
-12 tallying software for specific primaries and elections;
-13 (8) Standards and procedures for the preparation and use of each
-14 type of certified voting system including procedures for the operation
-15 of counting centers where vote tallying systems are used;
-16 (9) Standards and procedures to ensure the accurate tabulation and
-17 canvassing of ballots;
-18 (10) Consistency among the counties of the state in the preparation
-19 of ballots, the operation of vote tallying systems, and the canvassing
-20 of primaries and elections;
-21 (11) Procedures to ensure the secrecy of a voter's ballot when a
-22 small number of ballots are counted ((at the polls or at a counting
-23 center));
-24 (12) The use of substitute devices or means of voting when a voting
-25 device ((at the polling place)) is found to be defective, the counting
-26 of votes cast on the defective device, the counting of votes cast on
-27 the substitute device, and the documentation that must be submitted to
-28 the county auditor regarding such circumstances;
-29 (13) Procedures for the transportation of sealed containers of
-30 voted ballots or sealed voting devices;
-31 (14) The acceptance and filing of documents via electronic
-32 ((facsimile)) transmission;
-33 (15) Voter registration applications and records;
-34 (16) The use of voter registration information in the conduct of
-35 elections;
-36 (17) The coordination, delivery, and processing of voter
-37 registration records accepted by driver licensing agents or the
-38 department of licensing;
-p. 9 ESSB 5124.SL
+ 1 given to an eligible student with a family income at or below fifty
+ 2 percent of the state's median family income as determined by the higher
+ 3 education coordinating board; and
+ 4 (b) Offset the remainder as follows:
+ 5 (i) Students with demonstrated need whose family incomes are at or
+ 6 below fifty percent of the state's median family income shall receive
+ 7 financial aid equal to one hundred percent of the remainder if an
+ 8 institution's full-time tuition fees for resident undergraduate
+ 9 students is five percent or greater of the state's median family income
+10 for a family of four as provided by the higher education coordinating
+11 board;
+12 (ii) Students with demonstrated need whose family incomes are
+13 greater than fifty percent and no more than seventy percent of the
+14 state's median family income shall receive financial aid equal to
+15 seventy-five percent of the remainder if an institution's full-time
+16 tuition fees for resident undergraduate students is ten percent or
+17 greater of the state's median family income for a family of four as
+18 provided by the higher education coordinating board;
+19 (iii) Students with demonstrated need whose family incomes exceed
+20 seventy percent and are less than one hundred percent of the state's
+21 median family income shall receive financial aid equal to fifty percent
+22 of the remainder if an institution's full-time tuition fees for
+23 resident undergraduate students is fifteen percent or greater of the
+24 state's median family income for a family of four as provided by the
+25 higher education coordinating board; and
+26 (iv) Students with demonstrated need whose family incomes are at or
+27 exceed one hundred percent and are no more than one hundred twenty-five
+28 percent of the state's median family income shall receive financial aid
+29 equal to twenty-five percent of the remainder if an institution's
+30 full-time tuition fees for resident undergraduate students is twenty
+31 percent or greater of the state's median family income for a family of
+32 four as provided by the higher education coordinating board.
+33 (3) The financial aid required in subsection (2) of this section
+34 shall:
+35 (a) Be reduced by the amount of other financial aid awards, not
+36 including the state need grant;
+37 (b) Be prorated based on credit load; and
+38 (c) Only be provided to students up to demonstrated need.
+E2SHB 1795.SL p. 10
 
- 1 (18) The coordination, delivery, and processing of voter
- 2 registration records accepted by agencies designated by the governor to
- 3 provide voter registration services;
- 4 (19) Procedures to receive and distribute voter registration
- 5 applications by mail;
- 6 (20) Procedures for a voter to change his or her voter registration
- 7 address within a county by telephone;
- 8 (21) Procedures for a voter to change the name under which he or
- 9 she is registered to vote;
-10 (22) Procedures for canceling dual voter registration records and
-11 for maintaining records of persons whose voter registrations have been
-12 canceled;
-13 (23) Procedures for the electronic transfer of voter registration
-14 records between county auditors and the office of the secretary of
-15 state;
-16 (24) Procedures and forms for declarations of candidacy;
-17 (25) Procedures and requirements for the acceptance and filing of
-18 declarations of candidacy by electronic means;
-19 (26) Procedures for the circumstance in which two or more
-20 candidates have a name similar in sound or spelling so as to cause
-21 confusion for the voter;
-22 (27) Filing for office;
-23 (28) The order of positions and offices on a ballot;
-24 (29) Sample ballots;
-25 (30) Independent evaluations of voting systems;
-26 (31) The testing, approval, and certification of voting systems;
-27 (32) The testing of vote tallying software programming;
-28 (33) Standards and procedures to prevent fraud and to facilitate
-29 the accurate processing and canvassing of ((absentee ballots and mail))
-30 ballots, including standards for the approval and implementation of
-31 hardware and software for automated signature verification systems;
-32 (34) Standards and procedures to guarantee the secrecy of
-33 ((absentee ballots and mail)) ballots;
-34 (35) Uniformity among the counties of the state in the conduct of
-35 ((absentee voting and mail ballot)) elections;
-36 (36) Standards and procedures to accommodate overseas voters and
-37 service voters;
-ESSB 5124.SL p. 10
+ 1 (4) Financial aid sources and methods may be:
+ 2 (a) Tuition revenue or locally held funds;
+ 3 (b) Tuition waivers created by a four-year institution of higher
+ 4 education for the specific purpose of serving low and middle-income
+ 5 students; or
+ 6 (c) Local financial aid programs.
+ 7 (5) Use of tuition waivers as specified in subsection (4)(b) of
+ 8 this section shall not be included in determining total state tuition
+ 9 waiver authority as defined in RCW 28B.15.910.
+10 (6) By August 15, 2012, and August 15th every year thereafter,
+11 four-year institutions of higher education shall report to the governor
+12 and relevant committees of the legislature on the effectiveness of the
+13 various sources and methods of financial aid in mitigating tuition
+14 increases.  A key purpose of these reports is to provide information
+15 regarding the results of the decision to grant tuition-setting
+16 authority to the four-year institutions of higher education and whether
+17 tuition setting authority should continue to be granted to the
+18 institutions or revert back to the legislature after consideration of
+19 the impacts on students, including educational access, affordability,
+20 and quality.  These reports shall include:
+21 (a) The amount of additional financial aid provided to middle-
+22 income and low-income students with demonstrated need in the aggregate
+23 and per student;
+24 (b) An itemization of the sources and methods of financial aid
+25 provided by the four-year institution of higher education in the
+26 aggregate and per student;
+27 (c) An analysis of the combined impact of federal tuition tax
+28 credits and financial aid provided by the institution of higher
+29 education on the net cost to students and their families resulting from
+30 tuition increases;
+31 (d) In cases where tuition increases are greater than those assumed
+32 in the omnibus appropriations act at any four-year institution of
+33 higher education, the institution must include an explanation in its
+34 report of why this increase was necessary and how the institution will
+35 mitigate the effects of the increase.  The institution must include in
+36 this section of its report a plan and specific timelines; and
+37 (e) An analysis of changes in resident student enrollment patterns,
+38 participation rates, graduation rates, and debt load, by race and
+p. 11 E2SHB 1795.SL
 
- 1 (37) The tabulation of paper ballots ((before the close of the
- 2 polls));
- 3 (38) The accessibility of ((polling places and registration
- 4 facilities that are accessible to elderly and disabled persons)) voting
- 5 centers;
- 6 (39) The aggregation of precinct results if reporting the results
- 7 of a single precinct could jeopardize the secrecy of a person's ballot;
- 8 (40) Procedures for conducting a statutory recount;
- 9 (41) Procedures for filling vacancies in congressional offices if
-10 the  general  statutory  time  requirements  for  availability  of
-11 ((absentee)) ballots, certification, canvassing, and related procedures
-12 cannot be met;
-13 (42) Procedures for the statistical sampling of signatures for
-14 purposes of verifying and canvassing signatures on initiative,
-15 referendum, and recall election petitions;
-16 (43) Standards and deadlines for submitting material to the office
-17 of the secretary of state for the voters' pamphlet;
-18 (44) Deadlines for the filing of ballot titles for referendum bills
-19 and constitutional amendments if none have been provided by the
-20 legislature;
-21 (45) Procedures for the publication of a state voters' pamphlet;
-22 (46) Procedures for conducting special elections regarding nuclear
-23 waste sites if the general statutory time requirements for availability
-24 of ((absentee)) ballots, certification, canvassing, and related
-25 procedures cannot be met;
-26 (47) Procedures for conducting partisan primary elections;
-27 (48) Standards and procedures for the proper conduct of voting
-28 ((during the early voting period to provide accessability for the blind
-29 or visually impaired)) on accessible voting devices;
-30 (49) Standards for voting technology and systems used by the state
-31 or any political subdivision to be accessible for individuals with
-32 disabilities, including nonvisual accessibility for the blind and
-33 visually impaired, in a manner that provides the same opportunity for
-34 access and participation, including privacy and independence, as other
-35 voters;
-36 (50) All data formats for transferring voter registration data on
-37 electronic or machine-readable media for the purpose of administering
-p. 11 ESSB 5124.SL
+ 1 ethnicity, gender, state and county of origin, age, and socioeconomic
+ 2 status, and a plan to mitigate effects of reduced diversity due to
+ 3 tuition increases.  This analysis shall include disaggregated data for
+ 4 resident students in the following income brackets:
+ 5 (i) Up to seventy percent of the median family income;
+ 6 (ii) Between seventy-one percent and one hundred twenty-five
+ 7 percent of the median family income; and
+ 8 (iii) Above one hundred twenty-five percent of the median family
+ 9 income.
+10 (7) Beginning in the 2012-13 academic year, the University of
+11 Washington shall enroll during each academic year at least the same
+12 number of resident freshman undergraduate students at the Seattle
+13 campus, as defined in RCW 28B.15.012, as enrolled during the 2009-10
+14 academic year.  This requirement shall not apply to nonresident
+15 undergraduate and graduate and professional students.
+16 Sec. 7.  RCW 28B.15.068 and 2009 c 540 s 1 are each amended to read
+17 as follows:
+18 (1) ((Beginning with the 2007-08 academic year and ending with the
+19 2016-17 academic year, tuition fees charged to full-time resident
+20 undergraduate students, except in academic years 2009-10 and 2010-11,
+21 may increase no greater than seven percent over the previous academic
+22 year in any institution of higher education.  Annual reductions or
+23 increases in full-time tuition fees for resident undergraduate students
+24 shall be as provided in the omnibus appropriations act, within the
+25 seven percent increase limit established in this section.  For academic
+26 years 2009-10 and 2010-11 the omnibus appropriations act may provide
+27 tuition increases greater than seven percent.  To the extent that state
+28 appropriations combined with tuition and fee revenues are insufficient
+29 to achieve the total per-student funding goals established in
+30 subsection (2) of this section, the legislature may revisit state
+31 appropriations, authorized enrollment levels, and changes in tuition
+32 fees for any given fiscal year.
+33 (2) The state shall adopt as its goal total per-student funding
+34 levels, from state appropriations plus tuition and fees, of at least
+35 the sixtieth percentile of total per-student funding at similar public
+36 institutions of higher education in the global challenge states.  In
+37 defining comparable per-student funding levels, the office of financial
+E2SHB 1795.SL p. 12
 
- 1 the statewide voter registration list required by the Help America Vote
- 2 Act (P.L. 107-252);
- 3 (51) Defining the interaction of electronic voter registration
- 4 election management systems employed by each county auditor to maintain
- 5 a local copy of each county's portion of the official state list of
- 6 registered voters;
- 7 (52) Provisions and procedures to implement the state-based
- 8 administrative complaint procedure as required by the Help America Vote
- 9 Act (P.L. 107-252);
-10 (53) Facilitating the payment of local government grants to local
-11 government election officers or vendors; and
-12 (54) Standards for the verification of signatures on ((absentee,
-13 mail, and provisional)) ballot ((envelopes)) declarations.
-14 Sec. 14.  RCW 29A.08.130 and 2009 c 369 s 13 are each amended to
-15 read as follows:
-16 Election officials shall not include inactive voters in the count
-17 of registered voters for the purpose of dividing precincts, ((creating
-18 vote-by-mail precincts,)) determining voter turnout, or other purposes
-19 in law for which the determining factor is the number of registered
-20 voters.  ((Election officials shall not include persons who are ongoing
-21 absentee voters under RCW 29A.40.040 in determining the maximum
-22 permissible size of vote-by-mail precincts or in determining the
-23 maximum permissible size of precincts.  Nothing in this section may be
-24 construed as altering the vote tallying requirements of RCW
-25 29A.60.230.))
-26 Sec. 15.  RCW 29A.08.140 and 2009 c 369 s 15 are each amended to
-27 read as follows:
-28 (1) In order to vote in any primary, special election, or general
-29 election, a person who is not registered to vote in Washington must:
-30 (a) Submit a registration application no later than twenty-nine
-31 days before the day of the primary, special election, or general
-32 election; or
-33 (b) Register in person at the county auditor's office in his or her
-34 county of residence no later than eight days before the day of the
-35 primary, special election, or general election.  ((A person registering
-36 under this subsection will be issued an absentee ballot.))
-ESSB 5124.SL p. 12
+ 1 management shall adjust for regional cost-of-living differences; for
+ 2 differences in program offerings and in the relative mix of lower
+ 3 division, upper division, and graduate students; and for accounting and
+ 4 reporting differences among the comparison institutions.  The office of
+ 5 financial management shall develop a funding trajectory for each four-
+ 6 year institution of higher education and for the community and
+ 7 technical college system as a whole that when combined with tuition and
+ 8 fees revenue allows the state to achieve its funding goal for each
+ 9 four-year institution and the community and technical college system as
+10 a whole no later than fiscal year 2017.  The state shall not reduce
+11 enrollment levels below fiscal year 2007 budgeted levels in order to
+12 improve or alter the per-student funding amount at any four-year
+13 institution of higher education or the community and technical college
+14 system as a whole.  The state recognizes that each four-year
+15 institution of higher education and the community and technical college
+16 system as a whole have different funding requirements to achieve
+17 desired performance levels, and that increases to the total per-student
+18 funding amount may need to exceed the minimum funding goal.
+19 (3))) By September 1st of each year beginning in ((2008)) 2011, the
+20 office of financial management shall report to the governor, the higher
+21 education coordinating board, and appropriate committees of the
+22 legislature with updated estimates of:
+23 (a) The total per-student funding level that represents the
+24 sixtieth percentile of funding for ((comparable)) similar institutions
+25 of higher education in the global challenge states((, and the progress
+26 toward that goal that was made for  each of the public institutions of
+27 higher education)); and
+28 (b) The tuition that represents the sixtieth percentile of resident
+29 undergraduate tuition for similar institutions of higher education in
+30 the global challenge states.
+31 (((4))) (2) As used in this section, "global challenge states" are
+32 the top performing states on the new economy index published by the
+33 progressive policy institute as of July 22, 2007.  The new economy
+34 index ranks states on indicators of their potential to compete in the
+35 new economy.  At least once every five years, the office of financial
+36 management shall determine if changes to the list of global challenge
+37 states are appropriate.  The office of financial management shall
+38 report its findings to the governor and the legislature.
+p. 13 E2SHB 1795.SL
 
- 1 (2) A person who is already registered to vote in Washington may
- 2 update his or her registration no later than twenty-nine days before
- 3 the day of the primary, special election, or general election to be in
- 4 effect for that primary, special election, or general election.  A
- 5 registered voter who fails to transfer his or her residential address
- 6 by this deadline may vote according to his or her previous registration
- 7 address.
- 8 (((3) Prior to each primary and general election, the county
- 9 auditor shall give notice of the registration deadlines by one
-10 publication in a newspaper of general circulation in the county at
-11 least thirty-five days before the primary or general election.))
-12 Sec. 16.  RCW 29A.08.440 and 2009 c 369 s 25 are each amended to
-13 read as follows:
-14 A registered voter who changes his or her name shall notify the
-15 county auditor regarding the name change by submitting a notice clearly
-16 identifying the name under which he or  she is registered to vote, the
-17 voter's new name, and the voter's residence, and providing a signature
-18 of the new name, or by submitting a voter registration application.
-19 ((A properly registered voter who files a change-of-name notice at
-20 the voter's precinct polling place during a primary or election and who
-21 desires to vote at that primary or election shall sign the poll book
-22 using the voter's former and new names.))
-23 Sec. 17.  RCW 29A.08.620 and 2009 c 369 s 29 are each amended to
-24 read as follows:
-25 (1) Each county auditor must request change of address information
-26 from the postal service for all ((absentee and)) mail ballots.  ((A
-27 voter who votes at the polls must be mailed an election-related
-28 document, with change of address information requested, at least once
-29 every two years and at least ninety days prior to the date of a primary
-30 or general election for federal office.))
-31 (2) The county auditor shall transfer the registration of a voter
-32 and send an acknowledgement notice to the new address informing the
-33 voter of the transfer if change of address information received by the
-34 county auditor from the postal service, the department of licensing, or
-35 another agency designated to provide voter registration services
-36 indicates that the voter has moved within the county.
-p. 13 ESSB 5124.SL
+ 1 (((5) During the 2009-10 and the 2010-11 academic years,
+ 2 institutions of higher education shall include information on their
+ 3 billing statements notifying students of tax credits available through
+ 4 the American opportunity tax credit provided in the American recovery
+ 5 and reinvestment act of 2009.)) (3) Institutions of higher education,
+ 6 in collaboration with relevant student associations, shall aim to have
+ 7 all students who can benefit from available tax credits that mitigate
+ 8 the costs of higher education take advantage of these opportunities.
+ 9 These tax credits include the American opportunity tax credit provided
+10 in the American recovery and reinvestment act of 2009, the lifetime
+11 learning credit, and other relevant tax credits for as long as they are
+12 available.
+13 (4)(a) Institutions shall make every effort to communicate to
+14 students and their families the benefits of such tax credits and
+15 provide assistance to students and their families on how to apply.
+16 (b) Information about relevant tax credits shall, to the greatest
+17 extent possible, be incorporated into financial aid counseling,
+18 admission information, and individual billing statements.
+19 (c) Institutions shall, to the greatest extent possible, use all
+20 means of communication, including but not limited to web sites, online
+21 catalogues, admission and registration forms, mass email messaging,
+22 social media, and outside marketing to ensure information about
+23 relevant tax credits is visible and compelling, and reaches the maximum
+24 amount of student and families that can benefit.
+25 (5) In the event that the economic value of the American
+26 opportunity tax credit is reduced or expires at any time before
+27 December 31, 2012, institutions of higher education shall:
+28 (a) Develop an updated tuition mitigation plan established under
+29 section 6 of this act for the purpose of minimizing, to the greatest
+30 extent possible, the increase in net cost  of tuition or total cost of
+31 attendance for students resulting from any such change.  This plan
+32 shall include the methods specified by the four-year institution of
+33 higher education to avoid adding additional loan debt burdens to
+34 students regardless of the source of such loans;
+35 (b) Report to the governor and the relevant committees of the
+36 legislature on their plans to adjust their tuition mitigation plans no
+37 later than ninety days after any such change to the American
+38 opportunity tax credit.
+E2SHB 1795.SL p. 14
 
- 1 (3) The county auditor shall place a voter on inactive status and
- 2 send to all known addresses a confirmation notice and a voter
- 3 registration application if change of address information received by
- 4 the county auditor from the postal service, the department of
- 5 licensing, or another agency designated to provide voter registration
- 6 services indicates that the voter has moved from one county to another.
- 7 (4) The county auditor shall place a voter on inactive status and
- 8 send to all known addresses a confirmation notice if any of the
- 9 following occur:
-10 (a) Any document mailed by the county auditor to a voter is
-11 returned by the postal service as undeliverable without address
-12 correction information; or
-13 (b) Change of address information received from the postal service,
-14 the department of licensing, or another state agency designated to
-15 provide voter registration services indicates that the voter has moved
-16 out of the state.
-17 Sec. 18.  RCW 29A.08.720 and 2009 c 369 s 34 are each amended to
-18 read as follows:
-19 (1) In the case of voter registration records received through the
-20 department of licensing or an agency designated under RCW 29A.08.310,
-21 the identity of the office or agency at which any particular individual
-22 registered to vote is not available for public inspection and shall not
-23 be disclosed to the public.  Any record of a particular individual's
-24 choice not to register to vote at an office of the department of
-25 licensing or a state agency designated under RCW 29A.08.310 is not
-26 available for public inspection and any information regarding such a
-27 choice by a particular individual shall not be disclosed to the public.
-28 (2) Subject to the restrictions of RCW 29A.08.710 and 40.24.060,
-29 ((poll books,)) precinct lists((,)) and current lists of registered
-30 voters are public records and must be made available for public
-31 inspection and copying under such reasonable rules and regulations as
-32 the county auditor or secretary of state may prescribe.  The county
-33 auditor or secretary of state shall promptly furnish current lists of
-34 registered voters in his or her possession, at actual reproduction
-35 cost, to any person requesting such information.  The lists shall not
-36 be used for the purpose of mailing or delivering any advertisement or
-37 offer for any property, establishment, organization, product, or
-ESSB 5124.SL p. 14
-
- 1 service or for the purpose of mailing or delivering any solicitation
- 2 for money, services, or anything of value.  However, the lists and
- 3 labels may be used for any political purpose.  The county auditor or
- 4 secretary of state must provide a copy of RCW 29A.08.740 to the person
- 5 requesting the material that is released under this section.
- 6 (3) For the purposes of this section, "political purpose" means a
- 7 purpose concerned with the support of or opposition to any candidate
- 8 for any partisan or nonpartisan office or concerned with the support of
- 9 or opposition to any ballot proposition or issue.  "Political purpose"
-10 includes, but is not limited to, such activities as the advertising for
-11 or against any candidate or ballot measure or the solicitation of
-12 financial support.
-13 Sec. 19.  RCW 29A.08.775 and 2005 c 246 s 20 are each amended to
-14 read as follows:
-15 Only voters who appear on the official statewide voter registration
-16 list are eligible to participate in elections.  Each county shall
-17 maintain a copy of that county's portion of the state list.  The county
-18 must ensure that voter registration data used for the production,
-19 issuance, and processing of ((poll lists and other lists and mailings
-20 done)) ballots in the administration of each election are the same as
-21 the official statewide voter registration list.
-22 Sec. 20.  RCW 29A.08.810 and 2006 c 320 s 4 are each amended to
-23 read as follows:
-24 (1) Registration of a person as a voter is presumptive evidence of
-25 his or her right to vote.  A challenge to the person's right to vote
-26 must be based on personal knowledge of one of the following:
-27 (a) The challenged voter has been convicted of a felony and the
-28 voter's civil rights have not been restored;
-29 (b) The challenged voter has been judicially declared ineligible to
-30 vote due to mental incompetency;
-31 (c) The challenged voter does not live at the residential address
-32 provided, in which case the challenger must either:
-33 (i) Provide the challenged voter's actual residence on the
-34 challenge form; or
-35 (ii) Submit evidence that he or she exercised due diligence to
-36 verify that the challenged voter does not reside at the address
-p. 15 ESSB 5124.SL
-
- 1 provided and to attempt to contact the challenged voter to learn the
- 2 challenged voter's actual residence, including that the challenger
- 3 personally:
- 4 (A) Sent a letter with return service requested to the challenged
- 5 voter's residential address provided, and to the challenged voter's
- 6 mailing address, if provided;
- 7 (B) Visited the residential address provided and contacted persons
- 8 at the address to determine whether the voter resides at the address
- 9 and, if not, obtained and submitted with the challenge form a signed
-10 affidavit subject to the penalties of perjury from a person who owns or
-11 manages property, resides, or is employed at the address provided, that
-12 to his or her personal knowledge the challenged voter does not reside
-13 at the address as provided on the voter registration;
-14 (C) Searched local telephone directories, including online
-15 directories, to determine whether the voter maintains a telephone
-16 listing at any address in the county;
-17 (D) Searched county auditor property records to determine whether
-18 the challenged voter owns any property in the county; and
-19 (E) Searched the statewide voter registration database to determine
-20 if the voter is registered at any other address in the state;
-21 (d) The challenged voter will not be  eighteen years of age by the
-22 next election; or
-23 (e) The challenged voter is not a citizen of the United States.
-24 (2) A person's right to vote may be challenged((:)) by another
-25 registered voter or the county prosecuting attorney ((at any time, or
-26 by the poll site judge or inspector if the challenge is filed on
-27 election day regarding a voter who presents himself or herself to vote
-28 at the poll site)).
-29 (3) The challenger must file a signed affidavit subject to the
-30 penalties of perjury swearing that, to his or her personal knowledge
-31 and belief, having exercised due diligence to personally verify the
-32 evidence presented, the challenged voter either is not qualified to
-33 vote or does not reside at the address given on his or her voter
-34 registration record based on one of the reasons allowed in subsection
-35 (1) of this section.  The challenger must provide the factual basis for
-36 the challenge, including any information required by subsection (1)(c)
-37 of this section, in the signed affidavit.  The challenge may not be
-ESSB 5124.SL p. 16
-
- 1 based on unsupported allegations or allegations by anonymous third
- 2 parties.  All documents pertaining to the challenge are public records.
- 3 (4) Challenges based on a felony conviction under RCW 29A.08.520
- 4 must be heard according to RCW 29A.08.520 and rules adopted by the
- 5 secretary of state.
- 6 Sec. 21.  RCW 29A.08.820 and 2006 c 320 s 5 are each amended to
- 7 read as follows:
- 8 (1) Challenges initiated by a registered voter against a voter who
- 9 registered to vote less than sixty days before the election, or who
-10 changed residence less than sixty days before the election without
-11 transferring his or her registration, must be filed not later than ten
-12 days before any primary or election, general or special, or within ten
-13 days of the voter being added to the voter registration database,
-14 whichever is later, at the office of the appropriate county auditor.
-15 Challenges initiated by a registered voter ((against any other voter))
-16 or county prosecuting attorney must be filed not later than forty-five
-17 days before the election.  ((Challenges initiated by the office of the
-18 county prosecuting attorney must be filed in the same manner as
-19 challenges initiated by a registered voter.))
-20 (2)(a) If the challenge is filed within forty-five days before an
-21 election at which the challenged voter is eligible to vote, a notation
-22 of the challenge must be made immediately in the ((poll book or)) voter
-23 registration system, and the county canvassing board presides over the
-24 hearing.
-25 (b) If the challenge is filed before the challenged voter's ballot
-26 is received, the ballot must be treated as a challenged ballot.  ((A
-27 challenged ballot received at a polling place must be placed in a
-28 sealed envelope separate from other voted ballots.))
-29 (c) If the challenge is filed after the challenged voter's ballot
-30 is received, the challenge cannot affect the current election.
-31 (3) If the challenge is filed at least forty-five days before an
-32 election at which the challenged voter is eligible to vote, the county
-33 auditor presides over the hearing.
-34 Sec. 22.  RCW 29A.12.085 and 2005 c 242 s 1 are each amended to
-35 read as follows:
-36 Beginning on January 1, 2006, all direct recording electronic
-p. 17 ESSB 5124.SL
-
- 1 voting devices must produce a paper record of each vote that may be
- 2 accepted or rejected by the voter before finalizing his or her vote.
- 3 This record may not be removed from the ((polling place)) voting
- 4 center, and must be human readable without an interface and machine
- 5 readable for counting purposes.  If the device is programmed to display
- 6 the ballot in multiple languages, the paper record produced must be
- 7 printed in the language used by the voter.  Rejected records must
- 8 either be destroyed or marked in order to clearly identify the record
- 9 as rejected.  Paper records produced by direct recording electronic
-10 voting devices are subject to all the requirements of chapter 29A.60
-11 RCW for ballot handling, preservation, reconciliation, transit, and
-12 storage.  The paper records must be preserved in the same manner and
-13 for the same period of time as ballots.
-14 Sec. 23.  RCW 29A.12.110 and 2003 c 111 s  311 are each amended to
-15 read as follows:
-16 In preparing a voting device for a primary or election, a record
-17 shall be made of the ((ballot format)) programming installed in each
-18 device ((and the precinct or portion of a precinct for which that
-19 device has been prepared)).  Except where provided by a rule adopted
-20 under RCW ((29A.04.610)) 29A.04.611, after being prepared for a primary
-21 or election, each device shall be sealed with a uniquely numbered seal
-22 ((and provided to the inspector of the appropriate polling place)).
-23 The programmed memory pack for each voting device must be sealed into
-24 the device during final preparation and logic and accuracy testing.
-25 Except in the case of a device  breakdown or error in programming, the
-26 memory pack must remain sealed in the  device until after 8:00 p.m. on
-27 the day of the primary, special election, or general election.
-28 Sec. 24.  RCW 29A.12.120 and 2003 c 111 s  312 are each amended to
-29 read as follows:
-30 (1) Before each state primary or general election at which voting
-31 systems are to be used, the county auditor shall instruct all
-32 ((precinct election officers appointed under RCW 29A.44.410,)) counting
-33 center personnel((, and political party observers designated under RCW
-34 29A.60.170)) who will operate a voting system in the proper conduct of
-35 their voting system duties.
-ESSB 5124.SL p. 18
-
- 1 (2) The county auditor may waive instructional requirements for
- 2 ((precinct election officers,)) counting center personnel((, and
- 3 political party observers)) who have previously received instruction
- 4 and who have served for a sufficient length of time to be fully
- 5 qualified to perform their duties.  The county auditor shall keep a
- 6 record of each person who has received instruction and is qualified to
- 7 serve at the subsequent primary or election.
- 8 (3) ((As compensation for the time spent in receiving instruction,
- 9 each precinct election officer who qualifies and serves at the
-10 subsequent primary or election shall receive an additional two hours
-11 compensation, to be paid at the same time and in the same manner as
-12 compensation is paid for services on the day of the primary or
-13 election.
-14 (4) Except for the appointment of a precinct election officer to
-15 fill a vacancy under RCW 29A.44.440, no inspector or judge may serve at
-16 any primary or election at which voting  systems are used unless he or
-17 she has received the required instruction and is qualified to perform
-18 his or her duties in connection with the voting devices.))  No person
-19 may work in a counting center at a primary or election at which a vote
-20 tallying system is used unless that person has received the required
-21 instruction and is qualified to perform his or her duties in connection
-22 with the handling and tallying of ballots for that primary or election.
-23 ((No person may serve as a political party observer unless that person
-24 has received the required instruction and is familiar with the
-25 operation of the counting center and the vote tallying system and the
-26 procedures to be employed to verify the accuracy of the programming for
-27 that vote tallying system.))
-28 Sec. 25.  RCW 29A.12.160 and 2004 c 267 s  701 are each amended to
-29 read as follows:
-30 (1) At each ((polling location)) voting center, at least one voting
-31 unit certified by the secretary of state shall provide access to
-32 individuals who are blind or visually impaired.
-33 (2) ((Compliance with this provision in regard to voting technology
-34 and systems purchased prior to July 27, 2003, shall be achieved at the
-35 time of procurement of an upgrade of technology compatible with
-36 nonvisual voting methods or replacement of existing voting equipment or
-37 systems.
-p. 19 ESSB 5124.SL
-
- 1 (3) Compliance with subsection (2) of this section is contingent on
- 2 available funds to implement this provision.
- 3 (4))) For purposes of this section, the following definitions
- 4 apply:
- 5 (a) "Accessible" includes receiving, using, selecting, and
- 6 manipulating voter data and controls.
- 7 (b) "Nonvisual" includes synthesized speech, Braille, and other
- 8 output methods.
- 9 (c) "Blind and visually impaired" excludes persons who are both
-10 deaf and blind.
-11 (((5) This section does not apply to voting by absentee ballot.))
-12 Sec. 26.  RCW 29A.16.040 and 2004 c 266 s 10 are each amended to
-13 read as follows:
-14 The county legislative authority of each county in the state
-15 ((hereafter formed)) shall((, at their first session,)) divide ((their
-16 respective counties)) the county into election precincts and establish
-17 the boundaries of the precincts.  ((The county auditor shall thereupon
-18 designate the voting place for each such precinct or whether the
-19 precinct is a vote by mail precinct.))
-20 (1) Precinct boundaries may be altered at any time as long as
-21 sufficient time exists prior to a given election for the necessary
-22 procedural steps to be honored.  Except as permitted under subsection
-23 (((5))) (3) of this section, no precinct ((boundaries)) changes may be
-24 ((changed)) made during the period starting ((on the thirtieth))
-25 fourteen days prior to the first day for candidates to file for the
-26 primary election and ending with the day of the general election.
-27 (2) The county legislative authority may establish by ordinance a
-28 limitation on the maximum number of active registered voters in each
-29 precinct within its jurisdiction.  The ((limitation may be different
-30 for precincts based upon the method of voting used for such precincts
-31 and the)) number may be less than the number established by law, but in
-32 no case may the number exceed ((that authorized by law)) one thousand
-33 five hundred active registered voters.
-34 (3) ((Precincts in which voting machines or electronic voting
-35 devices are used may contain as many as nine hundred active registered
-36 voters.  The number of poll-site ballot counting devices at each
-ESSB 5124.SL p. 20
-
- 1 polling place is at the discretion of the auditor.  The number of
- 2 devices must be adequate to meet the expected voter turnout.
- 3 (4) On petition of twenty-five or more voters resident more than
- 4 ten miles from any polling site, the county legislative authority shall
- 5 establish a separate voting precinct therefor.
- 6 (5))) The county auditor shall temporarily adjust precinct
- 7 boundaries when a city or town annexes unincorporated territory to the
- 8 city or town, or whenever unincorporated territory is incorporated as
- 9 a city or town.  The adjustment must be made as soon as possible after
-10 the approval of the annexation or incorporation.  The temporary
-11 adjustment must be limited to the minimum changes necessary to
-12 accommodate the addition of the territory to the city or town, or to
-13 establish the eligible voters within the boundaries of the new city or
-14 town, and remains in effect only until precinct boundary modifications
-15 reflecting the annexation or incorporation are adopted by the county
-16 legislative authority.
-17 (((6) In determining the number of active registered voters for the
-18 purposes of this section, persons who are ongoing absentee voters under
-19 RCW 29A.40.040 shall not be counted.  Nothing in this subsection may be
-20 construed as altering the vote tallying requirements of RCW
-21 29A.60.230.))
-22 Sec. 27.  RCW 29A.24.081 and 2004 c 271 s  159 are each amended to
-23 read as follows:
-24 Any candidate may mail his or her declaration of candidacy for an
-25 office to the filing officer.  Such declarations of candidacy shall be
-26 processed by the filing officer in the following manner:
-27 (1) Any declaration received by the filing officer by mail before
-28 the tenth business day immediately preceding the first day for
-29 candidates to file for office shall be returned to the candidate
-30 submitting it, together with a notification that the declaration of
-31 candidacy was received too early to be processed.  The candidate shall
-32 then be permitted to resubmit his or her declaration of candidacy
-33 during the filing period.
-34 (2) Any properly executed declaration of candidacy received by mail
-35 on or after the tenth business day immediately preceding the first day
-36 for candidates to file for office and  before the close of business on
-37 the last day of the filing period  shall be included with filings made
-p. 21 ESSB 5124.SL
-
- 1 in person during the filing period.  ((In partisan and judicial
- 2 elections the filing officer shall determine by lot the order in which
- 3 the names of those candidates shall appear upon sample and absentee
- 4 primary ballots.))
- 5 (3) Any declaration of candidacy received by the filing officer
- 6 after the close of business on the last day for candidates to file for
- 7 office shall be rejected and returned to the candidate attempting to
- 8 file it.
- 9 Sec. 28.  RCW 29A.28.061 and 2004 c 271 s  119 are each amended to
-10 read as follows:
-11 The general election laws and laws relating to partisan primaries
-12 shall apply to the special primaries and vacancy elections provided for
-13 in chapter 29A.28 RCW to the extent that they are not inconsistent with
-14 the provisions of these sections.  Minor political party and
-15 independent candidates may appear only on the general election ballot.
-16 Statutory time deadlines relating to availability of ((absentee))
-17 ballots, certification, canvassing, and related procedures that cannot
-18 be met in a timely fashion may be modified for the purposes of a
-19 specific primary or vacancy election under this chapter by the
-20 secretary of state through emergency rules adopted under RCW
-21 29A.04.611.
-22 Sec. 29.  RCW 29A.32.241 and 2004 c 271 s  123 are each amended to
-23 read as follows:
-24 The local voters' pamphlet shall include but not be limited to the
-25 following:
-26 (1) Appearing on the cover, the words "official local voters'
-27 pamphlet," the name of the jurisdiction producing the pamphlet, and the
-28 date of the election or primary;
-29 (2) A list of jurisdictions that have measures or candidates in the
-30 pamphlet;
-31 (3) Information on how a person may register to vote and obtain
-32 ((an absentee)) a ballot;
-33 (4) The text of each measure accompanied by an explanatory
-34 statement prepared by the prosecuting attorney for any county measure
-35 or by the attorney for the jurisdiction submitting the measure if other
-36 than a county measure.  All explanatory statements for city, town, or
-ESSB 5124.SL p. 22
-
- 1 district measures not approved by the attorney for the jurisdiction
- 2 submitting the measure shall be reviewed and approved by the county
- 3 prosecuting attorney or city attorney, when applicable, before
- 4 inclusion in the pamphlet;
- 5 (5) The arguments for and against each measure submitted by
- 6 committees selected pursuant to RCW 29A.32.280; and
- 7 (6) For partisan primary elections, information on how to vote the
- 8 applicable ballot format and an explanation that minor political party
- 9 candidates and independent candidates will appear only on the general
-10 election ballot.
-11 Sec. 30.  RCW 29A.32.260 and 2003 c 111 s  818 are each amended to
-12 read as follows:
-13 As soon as practicable before the primary, special election, or
-14 general election, the county auditor, or if applicable, the city clerk
-15 of a first-class or code city, as appropriate, shall mail the local
-16 voters' pamphlet to every residence in each jurisdiction that has
-17 included information in the pamphlet.  The county auditor or city
-18 clerk, as appropriate, may choose to mail the pamphlet to each
-19 registered voter in each jurisdiction that has included information in
-20 the pamphlet, if in his or her judgment, a more economical and
-21 effective distribution of the pamphlet would result.  ((If the county
-22 or city chooses to mail the pamphlet to each residence, no notice of
-23 election otherwise required by RCW 29A.52.350 need be published.))
-24 Sec. 31.  RCW 29A.36.115 and 2005 c 243 s 3 are each amended to
-25 read as follows:
-26 All provisional ((and absentee)) ballots must be visually
-27 distinguishable from ((each)) other ballots and ((must be either:
-28 (1) Printed on colored paper; or
-29 (2) Imprinted with a bar code for the purpose of identifying the
-30 ballot as a provisional or absentee ballot.  The bar code must not
-31 identify the voter.
-32 Provisional and absentee ballots must be)) incapable of being
-33 tabulated by ((poll-site counting devices)) a voting system.
-34 Sec. 32.  RCW 29A.36.131 and 2004 c 271 s  130 are each amended to
-35 read as follows:
-p. 23 ESSB 5124.SL
-
- 1 After the close of business on the last day for candidates to file
- 2 for office, the filing officer shall, from among those filings made in
- 3 person and by mail, determine by lot the order in which the names of
- 4 those candidates will appear on all ((primary, sample, and absentee))
- 5 ballots.  The determination shall be done publicly and may be witnessed
- 6 by the media and by any candidate.  If no primary is  required for any
- 7 nonpartisan office under RCW 29A.52.011 or 29A.52.220, or if any
- 8 independent or minor party candidate files a declaration of candidacy,
- 9 the names shall appear on the general election ballot in the order
-10 determined by lot.
-11 Sec. 33.  RCW 29A.36.161 and 2010 c 32 s 1 are each amended to read
-12 as follows:
-13 (1) On the top of each ballot must be printed clear and concise
-14 instructions directing the voter how to mark the ballot, including
-15 write-in votes.  On the top of each primary ballot must be printed the
-16 instructions required by this chapter.
-17 (2) The ballot must have a clear delineation between the ballot
-18 instructions and the first ballot measure or office through the use of
-19 white space, illustration, shading, color, symbol, font size, or bold
-20 type.  The secretary of state shall establish standards for ballot
-21 design and layout consistent with this section and RCW 29A.04.611.
-22 (3) The questions of adopting constitutional amendments or any
-23 other state measure authorized by law to be submitted to the voters at
-24 that election must appear after the instructions and before any
-25 offices.
-26 (4) In a year that president and vice president appear on the
-27 general election ballot, the names of candidates for president and vice
-28 president for each political party must be grouped together with a
-29 single response position for a voter to indicate his or her choice.
-30 (5) On a general election ballot, the candidate or candidates of
-31 the major political party that received the highest number of votes
-32 from the electors of this state for the office of president of the
-33 United States at the last presidential election must appear first
-34 following the appropriate office heading.  The candidate or candidates
-35 of the other major political parties will follow according to the votes
-36 cast for their nominees for president at the last presidential
-ESSB 5124.SL p. 24
-
- 1 election, and independent candidates and the candidate or candidates of
- 2 all other parties will follow in the order of their qualification with
- 3 the secretary of state.
- 4 (((6) All paper ballots and ballot cards used at a polling place
- 5 must be sequentially numbered in such a  way to permit removal of such
- 6 numbers without leaving any identifying marks on the ballot.))
- 7 Sec. 34.  RCW 29A.36.220 and 2003 c 111 s  922 are each amended to
- 8 read as follows:
- 9 The cost of printing and mailing ballots, ((ballot cards))
-10 envelopes, and instructions ((and the delivery of this material to the
-11 precinct election officers)) shall be an election cost that shall be
-12 borne as determined under RCW 29A.04.410 and 29A.04.420, as
-13 appropriate.
-14 Sec. 35.  RCW 29A.40.010 and 2009 c 369 s 36 are each amended to
-15 read as follows:
-16 ((Any)) Each registered voter of the state ((or any)), overseas
-17 voter ((or)), and service voter ((may vote by absentee)) shall
-18 automatically be issued a mail ballot ((in any)) for each general
-19 election, special election, or primary ((in the manner provided in this
-20 chapter)).  Overseas voters and service voters are authorized to cast
-21 the same ballots, including those for special elections, as a
-22 registered voter of the state would receive under this chapter.  Each
-23 registered voter shall continue to receive a ballot by mail until the
-24 death or disqualification of the voter, cancellation of the voter's
-25 registration, or placing the voter on inactive status.
-26 Sec. 36.  RCW 29A.40.020 and 2009 c 369 s 37 are each amended to
-27 read as follows:
-28 (1) ((Except as otherwise provided by law, a registered voter,
-29 overseas voter, or service voter desiring to cast an absentee ballot at
-30 a single election or primary must request the absentee ballot from his
-31 or her county auditor no earlier than ninety days nor later than the
-32 day before the election or primary at  which the person seeks to vote.
-33 Except as otherwise provided by law, the request may be made orally in
-34 person, by telephone, electronically, or in writing.  An application or
-p. 25 ESSB 5124.SL
-
- 1 request for an absentee ballot made under the authority of a federal
- 2 statute or regulation will be considered and given the same effect as
- 3 a request for an absentee ballot under this chapter.
- 4 (2) A voter requesting an absentee ballot for a primary may also
- 5 request an absentee ballot for the following general election.  A
- 6 request by an overseas voter or service voter for an absentee ballot
- 7 for a primary election will be considered as a request for an absentee
- 8 ballot for the following general election.
- 9 (3) In requesting an absentee ballot, the voter shall state the
-10 address to which the absentee ballot should be sent.))  A request for
-11 ((an absentee)) a ballot from an overseas voter or service voter must
-12 include the address of the last residence in the state of Washington
-13 ((and either a written application or the oath on the return envelope
-14 must include a declaration of the other qualifications of the applicant
-15 as an elector of this state.  A request for an absentee ballot from any
-16 other voter must state the address at which that voter is currently
-17 registered to vote in the state of Washington or the county auditor
-18 shall verify that information from the voter registration records of
-19 the county.
-20 (4) A request for an absentee ballot from a registered voter who is
-21 within this state must be made directly to the auditor of the county in
-22 which the voter is registered.  An absentee ballot request from a
-23 registered voter who is temporarily outside this state or from an
-24 overseas voter or service voter may be made either to the appropriate
-25 county auditor or to the secretary of state, who shall promptly forward
-26 the request to the appropriate county auditor)).
-27 (((5))) (2) No person, organization, or association may distribute
-28 ((absentee ballot applications within this state)) any ballot materials
-29 that contain a return address other than that of the appropriate county
-30 auditor.
-31 Sec. 37.  RCW 29A.40.050 and 2003 c 111 s 1005 are each amended to
-32 read as follows:
-33 (1) ((As provided in this section,)) County auditors shall provide
-34 special absentee ballots to be used for state primary or state general
-35 elections.  An auditor shall provide a special absentee ballot only to
-36 a registered voter who completes an application stating that she or he
-ESSB 5124.SL p. 26
-
- 1 will be unable to vote and return a regular ((absentee)) ballot by
- 2 normal mail delivery within the period provided for regular
- 3 ((absentee)) ballots.
- 4 ((The application for)) A special absentee ballot may not be
- 5 ((filed earlier)) requested more than ninety days before the applicable
- 6 state primary or general election.  The special absentee ballot will
- 7 list the offices and measures, if known, scheduled to appear on the
- 8 state primary or general election ballot.  The voter may use the
- 9 special absentee ballot to write in the name of any eligible candidate
-10 for each office and vote on any measure.
-11 (2) ((With any special absentee ballot issued under this section,))
-12 The county auditor shall include a listing of any candidates who have
-13 filed before the time of the application for offices that will appear
-14 on the ballot at that primary or election and a list of any issues that
-15 have been referred to the ballot before the time of the application.
-16 (3) Write-in votes on special absentee ballots must be counted in
-17 the same manner provided by law for the counting of other write-in
-18 votes.  The county auditor shall process and canvass the special
-19 absentee ballots provided under this section in the same manner as
-20 other ((absentee)) ballots under this chapter and chapter 29A.60 RCW.
-21 (4) A voter who requests a special absentee ballot under this
-22 section may also request ((an absentee)) a regular ballot ((under RCW
-23 29A.40.020(4))).  If the regular absentee ballot is properly voted and
-24 returned, the special absentee ballot is void, and the county auditor
-25 shall reject it in whole when special absentee ballots are canvassed.
-26 Sec. 38.  RCW 29A.40.070 and 2006 c 344 s 13 are each amended to
-27 read as follows:
-28 (1) Except where a recount or litigation ((under RCW 29A.68.011))
-29 is pending, the county auditor ((shall have sufficient absentee ballots
-30 available for absentee voters of that county, other than overseas
-31 voters and service voters, at least twenty days before any primary,
-32 general election, or special election.  The county auditor)) must mail
-33 ((absentee)) ballots to each voter ((for whom the county auditor has
-34 received a request nineteen days before the primary or election)) at
-35 least eighteen days before ((the)) each primary or election, and as
-36 soon as possible for all subsequent registration changes.  ((For a
-37 request for an absentee ballot received after the nineteenth day before
-p. 27 ESSB 5124.SL
-
- 1 the primary or election, the county auditor shall make every effort to
- 2 mail ballots within one business day, and shall mail the ballots within
- 3 two business days.))
- 4 (2) ((At least thirty days before any primary, general election, or
- 5 special election, the county auditor shall mail ballots to all overseas
- 6 and service voters.)) Except where a recount or litigation is pending,
- 7 the county auditor must mail ballots to each service and overseas voter
- 8 at least thirty days before each primary or election.  A request for a
- 9 ballot made by an overseas or service voter after that day must be
-10 processed immediately.
-11 (3) A registered voter may obtain a replacement ballot if the
-12 ballot is destroyed, spoiled, lost, or not received by the voter.  The
-13 voter may obtain the ballot by telephone request, by mail,
-14 electronically, or in person.  The county auditor shall keep a record
-15 of each request for a replacement ballot.
-16 (4) Each county auditor shall certify to the office of the
-17 secretary of state the dates the ballots prescribed in subsection (1)
-18 of this section were available and mailed.
-19 (((4) If absentee ballots will not be available or mailed as
-20 prescribed in subsection (1) of this section, the county auditor shall
-21 immediately certify to the office of the secretary of state when
-22 absentee ballots will be available and mailed.  Copies of this
-23 certification must be provided to the county canvassing board, the
-24 press, jurisdictions with issues on the ballot in the election, and any
-25 candidates.
-26 (5) If absentee ballots were not available or mailed as prescribed
-27 in subsection (1) of this section, for a reason other than a recount or
-28 litigation, the county auditor, in consultation with the certification
-29 and training program of the office of the secretary of state, shall
-30 submit a report to the office of  the secretary of state outlining why
-31 the deadline was missed and what corrective actions will be taken in
-32 future elections to ensure that absentee ballots are available and
-33 mailed as prescribed in subsection (1) of this section.
-34 (6))) (5) Failure to ((have absentee ballots available and mailed))
-35 mail ballots as prescribed in ((subsection (1) of)) this section does
-36 not by itself provide a basis for an election contest or other legal
-37 challenge to the results of a primary, general election, or special
-38 election.
-ESSB 5124.SL p. 28
-
- 1 Sec. 39.  RCW 29A.40.091 and 2010 c 125 s 1 are each amended to
+ 1 Sec. 8.  RCW 28B.76.270 and 2004 c 275 s 11 are each amended to
  2 read as follows:
- 3 (1) The county auditor shall send each voter a ballot, a security
- 4 envelope in which to seal the ballot after voting, a larger envelope in
- 5 which to return the security envelope, a declaration that the voter
- 6 must sign, and instructions on how to obtain information about the
- 7 election, how to mark the ballot, and how to return ((it)) the ballot
- 8 to the county auditor.
- 9 (2) The ((instructions that accompany a ballot for a partisan
-10 primary must include instructions for voting the applicable ballot
-11 style, as provided in chapter 29A.36 RCW.  The voter's name and address
-12 must be printed on the larger return envelope, which must also contain
-13 a declaration by the voter reciting his or her qualifications and
-14 stating that he or she)) voter must swear under penalty of perjury that
-15 he or she meets the qualifications to vote, and has not voted in any
-16 other jurisdiction at this election((, together with a summary of the
-17 penalties for any violation of any of the provisions of this chapter)).
-18 The declaration must clearly inform the voter that it is illegal to
-19 vote if he or she is not a United States citizen; it is illegal to vote
-20 if he or she has been convicted of a felony and has not had his or her
-21 voting rights restored; and((, except as otherwise provided by law,))
-22 it is illegal to cast a ballot or sign a return  envelope on behalf of
-23 another voter.  The ((return envelope)) ballot materials must provide
-24 space for the voter to indicate the date on which the ballot was voted
-25 ((and for the voter)), to sign the ((oath.  It must also contain a
-26 space so that the voter may include)) declaration, and to provide a
-27 telephone number.  ((A summary of the applicable penalty provisions of
-28 this chapter must be printed on the return envelope immediately
-29 adjacent to the space for the voter's signature.  The signature of the
-30 voter on the return envelope must affirm and attest to the statements
-31 regarding the qualifications of that voter and to the validity of the
-32 ballot.  The return envelope may provide secrecy for the voter's
-33 signature and optional telephone number.))
-34 (3) For overseas and service voters, the signed declaration on the
-35 return envelope constitutes the equivalent of a voter registration for
-36 the election or primary for which the ballot has been issued.  Return
-37 envelopes for overseas and service voters must enable the ballot to be
-p. 29 ESSB 5124.SL
+ 3 (1) The board shall establish an accountability monitoring and
+ 4 reporting system as part of a continuing effort to make meaningful and
+ 5 substantial progress towards the achievement of long-term performance
+ 6 goals in higher education.
+ 7 (2) To provide consistent, easily understood data among the public
+ 8 four-year institutions of higher education within Washington and in
+ 9 other states, the following data must be reported annually by December
+10 1st, and at a minimum include data recommended by a national
+11 organization representing state chief executives.  The board may change
+12 the data requirements to be consistent with best practices across the
+13 country.  This data must, to the maximum extent possible, be
+14 disaggregated by race and ethnicity, gender, state and county of
+15 origin, age, and socioeconomic status, and include the following for
+16 the four-year institutions of higher education:
+17 (a) Bachelor's degrees awarded;
+18 (b) Graduate and professional degrees awarded;
+19 (c) Graduation rates:  The number and percentage of students who
+20 graduate within four years for bachelor's degrees and within the
+21 extended time, which is six years for bachelor's degrees;
+22 (d) Transfer rates:  The annual number and percentage of students
+23 who transfer from a two-year to a four-year institution of higher
+24 education;
+25 (e) Time and credits to degree:  The average length of time in
+26 years and average number of credits that graduating students took to
+27 earn a bachelor's degree;
+28 (f) Enrollment in remedial education:  The number and percentage of
+29 entering first-time undergraduate students who place into and enroll in
+30 remedial mathematics, English, or both;
+31 (g) Success beyond remedial education:  The number and percentage
+32 of entering first-time undergraduate students who complete entry
+33 college-level math and English courses within the first two consecutive
+34 academic years;
+35 (h) Credit accumulation:  The number and percentage of first-time
+36 undergraduate students completing two quarters or one semester worth of
+37 credit during their first academic year;
+p. 15 E2SHB 1795.SL
 
- 1 returned postage free if mailed through the United States postal
- 2 service, United States armed forces postal service, or the postal
- 3 service of a United States foreign embassy under 39 U.S.C. Sec. 3406.
- 4 (4) The voter must be instructed to either return the ballot to the
- 5 county auditor ((by whom it was issued or attach sufficient first-class
- 6 postage, if applicable, and)) no later than 8:00 p.m. the day of the
- 7 election or primary, or mail the ballot to the ((appropriate)) county
- 8 auditor with a postmark no later than the day of the election or
- 9 primary ((for which the ballot was issued)).
-10 ((If the county auditor chooses to forward ballots, he or she must
-11 include with the ballot a clear explanation of the qualifications
-12 necessary to vote in that election and must also advise a voter with
-13 questions about his or her eligibility to contact the county auditor.
-14 This explanation may be provided on the ballot envelope, on an enclosed
-15 insert, or printed directly on the ballot itself.  If the information
-16 is not included, the envelope must clearly indicate that the ballot is
-17 not to be forwarded and that return postage is guaranteed.))
-18 Sec. 40.  RCW 29A.40.100 and 2003 c 111 s 1010 are each amended to
-19 read as follows:
-20 County auditors must request that observers be appointed by the
-21 major political parties to be present during the processing of
-22 ((absentee)) ballots at the counting center.  County auditors have
-23 discretion to also request that observers be appointed by any campaigns
-24 or organizations.  The absence of the observers will not prevent the
-25 processing of ((absentee)) ballots if the county auditor has requested
-26 their presence.
-27 Sec. 41.  RCW 29A.40.110 and 2009 c 369 s 40 are each amended to
-28 read as follows:
-29 (1) The opening and subsequent processing of return envelopes for
-30 any primary or election may begin upon receipt.  The tabulation of
-31 absentee ballots must not commence until after 8:00 p.m. on the day of
-32 the primary or election.
-33 (2) All received ((absentee)) return envelopes must be placed in
-34 secure locations from the time of delivery to the county auditor until
-35 their subsequent opening.  After opening the return envelopes, the
-36 county canvassing board shall place all of the ballots in secure
-ESSB 5124.SL p. 30
+ 1 (i) Retention rates:  The number and percentage of entering
+ 2 undergraduate students who enroll consecutively from fall-to-spring and
+ 3 fall-to-fall at an institution of higher education;
+ 4 (j) Course completion:  The percentage of credit hours completed
+ 5 out of those attempted during an academic year;
+ 6 (k) Program participation and degree completion rates in bachelor
+ 7 and advanced degree programs in the sciences, which includes
+ 8 agriculture and natural resources, biology and biomedical sciences,
+ 9 computer and information sciences, engineering and engineering
+10 technologies, health professions and clinical sciences, mathematics and
+11 statistics, and physical sciences and science technologies, including
+12 participation  and  degree  completion  rates  for  students  from
+13 traditionally underrepresented populations;
+14 (l) Annual enrollment:  Annual unduplicated number of students
+15 enrolled over a twelve-month period at institutions of higher education
+16 including by student level;
+17 (m) Annual first-time enrollment:  Total first-time students
+18 enrolled in a four-year institution of higher education;
+19 (n) Completion ratio:  Annual ratio of undergraduate and graduate
+20 degrees and certificates, of at least one year in expected length,
+21 awarded per one hundred full-time equivalent undergraduate students at
+22 the state level;
+23 (o) Market penetration:  Annual ratio of undergraduate and graduate
+24 degrees and certificates, of at least one year in program length,
+25 awarded relative to the state's population age eighteen to twenty-four
+26 years old with a high school diploma;
+27 (p) Student debt load:  Median three-year distribution of debt
+28 load, excluding private loans or debts incurred before coming to the
+29 institution;
+30 (q) Data related to enrollment, completion rates, participation
+31 rates, and debt load shall be disaggregated for students in the
+32 following income brackets to the maximum extent possible:
+33 (i) Up to seventy percent of the median family income;
+34 (ii) Between seventy-one percent and one hundred twenty-five
+35 percent of the median family income; and
+36 (iii) Above one hundred twenty-five percent of the median family
+37 income; and
+E2SHB 1795.SL p. 16
 
- 1 storage until ((after 8:00 p.m. of the day of the primary or election))
- 2 processing.  ((Absentee ballots that are to be tabulated on an
- 3 electronic vote tallying system)) Ballots may be taken from the inner
- 4 envelopes and all the normal procedural steps may be performed to
- 5 prepare these ballots for tabulation.
- 6 (3) ((Before opening a returned absentee ballot,)) The canvassing
- 7 board, or its designated representatives, shall examine the postmark((,
- 8 statement,)) on the return envelope and signature on the ((return
- 9 envelope that contains the security envelope and absentee ballot))
-10 declaration before processing the ballot.  The ballot must either be
-11 received no later than 8:00 p.m. on the day of the primary or election,
-12 or must be postmarked no later than the day of the primary or election.
-13 All personnel assigned to verify signatures must receive training on
-14 statewide standards for signature verification.  Personnel shall verify
-15 that the voter's signature on the ((return envelope)) ballot
-16 declaration is the same as the signature of that voter in the
-17 registration files of the county.  Verification may be conducted by an
-18 automated verification system approved by the secretary of state.  For
-19 any absentee ballot, a variation between the signature of the voter on
-20 the ((return envelope)) ballot declaration and the signature of that
-21 voter in the registration files due to the substitution of initials or
-22 the use of common nicknames is permitted so long as the surname and
-23 handwriting are clearly the same.
-24 (4) ((For registered voters casting absentee ballots)) If the
-25 postmark is missing or illegible, the date on the ((return envelope))
-26 ballot declaration to which the voter has attested determines the
-27 validity, as to the time of voting, for that ((absentee)) ballot ((if
-28 the postmark is missing or is illegible)).  For overseas voters and
-29 service voters, the date on the ((return envelope)) declaration to
-30 which the voter has attested determines the validity, as to the time of
-31 voting, for that ((absentee)) ballot.
-32 Sec. 42.  RCW 29A.40.130 and 2003 c 111 s 1013 are each amended to
-33 read as follows:
-34 Each county auditor shall maintain in his or her office, open for
-35 public inspection, a record of ((the requests he or she has received
-36 for absentee ballots under this chapter.
-p. 31 ESSB 5124.SL
+ 1 (r) Yearly percentage increases in the average cost of
+ 2 undergraduate instruction.
+ 3 (3) Four-year institutions of higher education must count all
+ 4 students when collecting data, not only first-time, full-time freshmen.
+ 5 (4) Based on guidelines prepared by the board, each four-year
+ 6 institution and the state board for community and technical colleges
+ 7 shall submit a biennial plan to achieve measurable and specific
+ 8 improvements each academic year on statewide and institution-specific
+ 9 performance measures.  Plans shall be submitted to the board along with
+10 the biennial budget requests from the institutions and the state board
+11 for community and technical colleges.  Performance measures established
+12 for the community and technical colleges shall reflect the role and
+13 mission of the colleges.
+14 (((3))) (5) The board shall approve biennial performance targets
+15 for each four-year institution and for the community and technical
+16 college system and shall review actual achievements annually.  The
+17 state board for community and technical colleges shall set biennial
+18 performance targets for each college or district, where appropriate.
+19 (((4))) (6) The board shall submit a report on progress towards the
+20 statewide goals, with recommendations for the ensuing biennium, to the
+21 fiscal and higher education committees of the legislature along with
+22 the board's biennial budget recommendations.
+23 (((5))) (7) The board, in collaboration with the four-year
+24 institutions and the state board for community and technical colleges,
+25 shall periodically review and update the accountability monitoring and
+26 reporting system.
+27 (((6))) (8) The board shall develop measurable indicators and
+28 benchmarks for its own performance regarding cost, quantity, quality,
+29 and timeliness and including the performance of committees and advisory
+30 groups convened under this chapter to accomplish such tasks as
+31 improving transfer and articulation, improving articulation with the K-
+32 12 education system, measuring educational costs, or developing data
+33 protocols.  The board shall submit its accountability plan to the
+34 legislature concurrently with the biennial report on institution
+35 progress.
+36 (9) In conjunction with the office of financial management, all
+37 four-year institutions of higher education must display the data
+38 described in subsection (2) of this section in a uniform dashboard
+p. 17 E2SHB 1795.SL
 
- 1 The information from the requests shall be recorded and lists of
- 2 this information shall be available no later than twenty-four hours
- 3 after their receipt.
- 4 This information about absentee voters shall be available according
- 5 to the date of the requests and by legislative district.  It shall
- 6 include the name of each applicant, the address and precinct in which
- 7 the voter maintains a voting residence, the date on which an absentee
- 8 ballot was issued to this voter, if applicable, the type of absentee
- 9 ballot, and the address to which the ballot was or is to be mailed, if
-10 applicable.
-11 The auditor shall make copies of these records available to the
-12 public for the actual cost of production or copying)) all voters issued
-13 a ballot and all voters who returned a ballot.  For each primary,
-14 special election, or general election, any political party, committee,
-15 or person may request a list of all registered voters who have or have
-16 not voted.  Such requests shall be handled as public records requests
-17 pursuant to chapter 42.56 RCW.
-18 NEW SECTION.  Sec. 43.  A new section is added to chapter 29A.44
-19 RCW to read as follows:
-20 (1) Each county auditor shall open a voting center each primary,
-21 special election, and general election.  The voting center shall be
-22 open during business hours during the voting period, which begins
-23 eighteen days before, and ends at 8:00 p.m. on the day of, the primary,
-24 special election, or general election.
-25 (2) The voting center must provide voter registration materials,
-26 ballots, provisional ballots, disability access voting units, sample
-27 ballots, instructions on how to properly vote the ballot, a ballot drop
-28 box, and voters' pamphlets, if a voters' pamphlet has been published.
-29 (3) The voting center must be accessible to persons with
-30 disabilities.  Each state agency and entity of local government shall
-31 permit the use of any of its accessible facilities as voting centers
-32 when requested by a county auditor.
-33 (4) The voting center must provide at least one voting unit
-34 certified by the secretary of state that provides access to individuals
-35 who are blind or visually impaired, enabling them to vote with privacy
-36 and independence.
-ESSB 5124.SL p. 32
+ 1 format on the office of financial management's web site no later than
+ 2 December 1, 2011, and updated thereafter annually by December 1st.  To
+ 3 the maximum extent possible, the information must be viewable by race
+ 4 and ethnicity, gender, state and county of origin, age, and
+ 5 socioeconomic status.  The information may be tailored to meet the
+ 6 needs of various target audiences such as students, researchers, and
+ 7 the general public.
+ 8 Sec. 9.  RCW 28B.92.060 and 2009 c 215 s 4 are each amended to read
+ 9 as follows:
+10 In awarding need grants, the board shall proceed substantially as
+11 follows:  PROVIDED, That nothing contained herein shall be construed to
+12 prevent the board, in the exercise of its sound discretion, from
+13 following another procedure when the best interest of the program so
+14 dictates:
+15 (1) The board shall annually select the financial aid award
+16 recipients from among Washington residents applying for student
+17 financial aid who have been ranked according to:
+18 (a) Financial need as determined by the amount of the family
+19 contribution; and
+20 (b) Other considerations, such as whether the student is a former
+21 foster youth, or is a placebound student who has completed an associate
+22 of arts or associate of science degree or its equivalent.
+23 (2) The financial need of the highest ranked students shall be met
+24 by grants depending upon the evaluation of financial need until the
+25 total allocation has been disbursed.  Funds from grants which are
+26 declined, forfeited or otherwise unused shall be reawarded until
+27 disbursed, except that eligible former foster youth shall be assured
+28 receipt of a grant.  The board, in consultation with four-year
+29 institutions of higher education, and the state board for community and
+30 technical colleges, shall develop award criteria and methods of
+31 disbursement based on level of need, and not solely rely on a first-
+32 come, first-served basis.
+33 (3) A student shall be eligible to  receive a state need grant for
+34 up to five years, or the credit or clock hour equivalent of five years,
+35 or up to one hundred twenty-five percent of the published length of
+36 time of the student's program.  A student may not start a new associate
+37 degree program as a state need grant recipient until at least five
+E2SHB 1795.SL p. 18
 
- 1 (5) No person may interfere with a voter attempting to vote in a
- 2 voting center.  Interfering with a voter attempting to vote is a
- 3 violation of RCW 29A.84.510.
- 4 (6) Before opening the voting center, the voting equipment shall be
- 5 inspected to determine if it has been properly prepared for voting.  If
- 6 the voting equipment is capable of direct tabulation of each voter's
- 7 choices, the county auditor shall verify that no votes have been
- 8 registered for any issue or office, and that the device has been sealed
- 9 with a unique numbered seal at the time of final preparation and logic
-10 and accuracy testing.  A log must be made of all device numbers and
-11 seal numbers.
-12 (7) The county auditor shall require any person desiring to vote at
-13 a voting center to either sign a ballot declaration or provide
-14 identification.
-15 (a) The signature on the declaration must be compared to the
-16 signature on the voter registration record before the ballot may be
-17 counted.  If the voter registered using a mark, or  can no longer sign
-18 his or her name, the election officers shall require the voter to be
-19 identified by another registered voter.
-20 (b) The identification must be valid photo identification, such as
-21 a driver's license, state identification card, student identification
-22 card, tribal identification card, or employer identification card.  Any
-23 individual who desires to vote in person but cannot provide
-24 identification shall be issued a provisional ballot, which shall be
-25 accepted if the signature on the declaration matches the signature on
-26 the voter's registration record.
-27 (8) Provisional ballots must be accompanied by a declaration and
-28 security envelope, as required by RCW 29A.40.091, and space for the
-29 voter's name, date of birth, current and former registered address,
-30 reason for the provisional ballot, and disposition of the provisional
-31 ballot.  The voter shall vote and return the provisional ballot at the
-32 voting center.  The voter must be provided information on how to
-33 ascertain whether the provisional ballot was counted and, if
-34 applicable, the reason why the vote was not counted.
-35 (9) Any voter may take printed or written material into the voting
-36 device to assist in casting his or her vote.  The voter  shall not use
-37 this material to electioneer and shall remove it when he or she leaves
-38 the voting center.
-p. 33 ESSB 5124.SL
+ 1 years have elapsed since earning an associate degree as a need grant
+ 2 recipient, except that a student may earn two associate degrees
+ 3 concurrently.  Qualifications for renewal will include maintaining
+ 4 satisfactory academic progress toward completion of an eligible program
+ 5 as determined by the board.  Should the recipient terminate his or her
+ 6 enrollment for any reason during the academic year, the unused portion
+ 7 of the grant shall be returned to  the state educational grant fund by
+ 8 the institution according to the institution's own policy for issuing
+ 9 refunds, except as provided in RCW 28B.92.070.
+10 (4) In computing financial need, the board shall determine a
+11 maximum student expense budget allowance, not to exceed an amount equal
+12 to the total maximum student expense budget at the public institutions
+13 plus the current average state appropriation per student for operating
+14 expense in the public institutions.  Any child support payments
+15 received by students who are parents attending less than half-time
+16 shall not be used in computing financial need.
+17 (5)(a) A student who is enrolled in three to six credit-bearing
+18 quarter credits, or the equivalent semester credits, may receive a
+19 grant for up to one academic year before beginning a program that leads
+20 to a degree or certificate.
+21 (b) An eligible student enrolled on a less-than-full-time basis
+22 shall receive a prorated portion of his or her state need grant for any
+23 academic period in which he or she is enrolled on a less-than-full-time
+24 basis, as long as funds are available.
+25 (c) An institution of higher education may award a state need grant
+26 to an eligible student enrolled in three to six credit-bearing quarter
+27 credits, or the semester equivalent, on a provisional basis if:
+28 (i) The student has not previously received a state need grant from
+29 that institution;
+30 (ii) The student completes the required free application for
+31 federal student aid;
+32 (iii) The institution has reviewed the student's financial
+33 condition, and the financial condition of the student's family if the
+34 student is a dependent student, and has determined that the student is
+35 likely eligible for a state need grant; and
+36 (iv) The student has signed a document attesting to the fact that
+37 the financial information provided on the free application for federal
+38 student aid and any additional financial information provided directly
+p. 19 E2SHB 1795.SL
 
- 1 (10) If any voter states that he or she is unable to cast his or
- 2 her votes due to a disability, the voter may designate a person of his
- 3 or her choice, or two election officers, to enter the voting booth and
- 4 record the votes as he or she directs.
- 5 (11) No voter is entitled to vote more than once at a primary,
- 6 special election, or general election.  If a voter incorrectly marks a
- 7 ballot, he or she may be issued a replacement ballot.
- 8 (12) A voter who has already returned a ballot but requests to vote
- 9 at a voting center shall be issued a provisional ballot.  The
-10 canvassing board shall not count the provisional ballot if it finds
-11 that the voter has also voted a regular ballot in that primary, special
-12 election, or general election.
-13 (13) The county auditor must prevent overflow of each ballot drop
-14 box to allow a voter to deposit his or her ballot securely.  Ballots
-15 must be removed from a ballot drop box by at least  two people, with a
-16 record kept of the date and time ballots were removed, and the names of
-17 people removing them.  Ballots from drop boxes must be returned to the
-18 counting center in secured transport containers.  A copy of the record
-19 must be placed in the container, and one copy must be transported with
-20 the ballots to the counting center, where the seal number must be
-21 verified by the county auditor or a designated representative.  All
-22 ballot drop boxes must be secured at 8:00 p.m. on the day of the
-23 primary, special election, or general election.
-24 (14) Any voter who is inside or in line at the voting center at
-25 8:00 p.m. on the day of the primary, special election, or general
-26 election must be allowed to vote.
-27 (15) For each primary, special election, and general election, the
-28 county auditor may provide election services at locations in addition
-29 to the voting center.  The county auditor has discretion to establish
-30 which services will be provided at the additional locations, and which
-31 days and hours the locations will be open.
-32 Sec. 44.  RCW 29A.46.260 and 2010 c 215 s 5 are each amended to
-33 read as follows:
-34 (1) The legislature finds that the elimination of polling places
-35 resulting from the transition to vote by mail creates barriers that
-36 restrict the ability of many voters with disabilities from achieving
-37 the independence and privacy in voting provided by the accessible
-ESSB 5124.SL p. 34
+ 1 to the institution is accurate and complete, and that the student
+ 2 agrees to repay the institution for the grant amount if the student
+ 3 submitted false or incomplete information.
+ 4 (6) As used in this section, "former foster youth" means a person
+ 5 who is at least eighteen years of age, but not more than twenty-four
+ 6 years of age, who was a dependent of the department of social and
+ 7 health services at the time he or she attained the age of eighteen.
+ 8 Sec. 10.  RCW 28A.600.310 and 2009 c 450 s 8 are each amended to
+ 9 read as follows:
+10 (1) Eleventh and twelfth grade students or students who have not
+11 yet received the credits required for the award of a high school
+12 diploma and are eligible to be in the eleventh or twelfth grades may
+13 apply to a participating institution of higher education to enroll in
+14 courses or programs offered by the institution of higher education.  A
+15 student receiving home-based instruction enrolling in a public high
+16 school for the sole purpose of participating in courses or programs
+17 offered by institutions of higher education shall not be counted by the
+18 school district in any required state or federal accountability
+19 reporting if the student's parents or guardians filed a declaration of
+20 intent to provide home-based instruction and the student received home-
+21 based instruction during the school year before the school year in
+22 which the student intends to participate in courses or programs offered
+23 by the institution of higher education.  Students receiving home-based
+24 instruction under chapter 28A.200 RCW and students attending private
+25 schools approved under chapter 28A.195 RCW shall not be required to
+26 meet the student learning goals, obtain a certificate of academic
+27 achievement or a certificate of individual achievement to graduate from
+28 high school, or to master the essential academic learning requirements.
+29 However, students are eligible to enroll in courses or programs in
+30 participating universities only if the board of directors of the
+31 student's school district has decided to participate in the program.
+32 Participating institutions of higher education, in consultation with
+33 school districts, may establish admission standards for these students.
+34 If the institution of higher education accepts a secondary school pupil
+35 for enrollment under this section, the institution of higher education
+36 shall send written notice to the pupil and the pupil's school district
+E2SHB 1795.SL p. 20
 
- 1 voting devices required under the help America vote act.  Counties
- 2 ((adopting a vote by mail system)) must take appropriate steps to
- 3 mitigate these impacts and to address the obligation to provide voters
- 4 with disabilities an equal opportunity to vote independently and
- 5 privately, to the extent that this can be achieved without incurring
- 6 undue administrative and financial burden.
- 7 (2) Each county shall establish and maintain an advisory committee
- 8 that includes persons with diverse disabilities and persons with
- 9 expertise in providing accommodations for persons with disabilities.
-10 The committee shall assist election officials in developing a plan to
-11 identify and implement changes to improve the accessibility of
-12 elections for voters with disabilities.  The plan shall include
-13 recommendations for the following:
-14 (a) The number of ((polling places)) voting centers that will be
-15 maintained in order to ensure that people with disabilities have
-16 reasonable access to accessible voting devices, and a written
-17 explanation for how the determination was made;
-18 (b) The locations of ((polling places,)) ballot drop-off
-19 facilities, voting centers, and other election-related functions
-20 necessary to maximize accessibility to persons with disabilities;
-21 (c) Outreach to voters with disabilities on the availability of
-22 disability accommodation, including in-person disability access voting;
-23 (d) Transportation of voting devices to locations convenient for
-24 voters with disabilities in order to ensure reasonable access for
-25 voters with disabilities; and
-26 (e) Implementation of the provisions of the help America vote act
-27 related to persons with disabilities.
-28 Counties must update the plan at least annually.  The election
-29 review staff of the secretary of state shall review and evaluate the
-30 plan in conformance with the review procedure identified in RCW
-31 29A.04.570.
-32 (3) Counties may form a joint advisory committee to develop the
-33 plan identified in subsection (2) of this  section if no more than one
-34 of the participating counties has a population greater than seventy
-35 thousand.
-36 NEW SECTION.  Sec. 45.  A new section is added to chapter 29A.52
+ 1 within ten days of acceptance.  The notice shall indicate the course
+ 2 and hours of enrollment for that pupil.
+ 3 (2)(a) In lieu of tuition and fees, as defined in RCW 28B.15.020
+ 4 and 28B.15.041((,)):
+ 5 (i) Running start students shall pay to the community or technical
+ 6 college all other mandatory fees as established by each community or
+ 7 technical college and, in addition, the state board for community and
+ 8 technical colleges may authorize a fee of up to ten percent of tuition
+ 9 and fees as defined in RCW 28B.15.020 and 28B.15.041; and
+10 (ii) All other institutions of higher education operating a running
+11 start program may charge running start students a fee of up to ten
+12 percent of tuition and fees as defined in RCW 28B.15.020 and 28B.15.041
+13 in addition to technology fees.
+14 (b) The fees charged under this subsection (2) shall be prorated
+15 based on credit load.
+16 (3)(a) The institutions of higher education must make available fee
+17 waivers for low-income running start students.  Each institution must
+18 establish a written policy for the determination of low-income students
+19 before offering the fee waiver.  A student shall be considered low
+20 income and eligible for a fee waiver upon proof that the student is
+21 currently qualified to receive free or reduced-price lunch.  Acceptable
+22 documentation of low-income status may also include, but is not limited
+23 to, documentation that a student has been deemed eligible for free or
+24 reduced-price lunches in the last five years, or other criteria
+25 established in the institution's policy.
+26 (b) Institutions of higher education, in collaboration with
+27 relevant student associations, shall aim to have students who can
+28 benefit from fee waivers take advantage of these waivers.  Institutions
+29 shall make every effort to communicate to students and their families
+30 the benefits of the waivers and provide assistance to students and
+31 their families on how to apply.  Information about waivers shall, to
+32 the greatest extent possible, be incorporated into financial aid
+33 counseling, admission information, and individual billing statements.
+34 Institutions also shall, to the greatest extent possible, use all means
+35 of communication, including but not limited to web sites, online
+36 catalogues, admission and registration forms, mass e-mail messaging,
+37 social media, and outside marketing to ensure that information about
+p. 21 E2SHB 1795.SL
+
+ 1 waivers is visible, compelling, and reaches the maximum number of
+ 2 students and families that can benefit.
+ 3 (4) The pupil's school district shall transmit to the institution
+ 4 of higher education an amount per each full-time equivalent college
+ 5 student at statewide uniform rates for vocational and nonvocational
+ 6 students.  The superintendent of public instruction shall separately
+ 7 calculate and allocate moneys appropriated for basic education under
+ 8 RCW 28A.150.260 to school districts for purposes of making such
+ 9 payments and for granting school districts seven percent thereof to
+10 offset program related costs.  The calculations and allocations shall
+11 be based upon the estimated statewide annual average per full-time
+12 equivalent high school student allocations under RCW 28A.150.260,
+13 excluding small high school enhancements, and applicable rules adopted
+14 under chapter 34.05 RCW.  The superintendent of public instruction, the
+15 higher education coordinating board, and the state board for community
+16 and technical colleges shall consult on the calculation and
+17 distribution of the funds.  The funds received by the institution of
+18 higher education from the school district shall not be deemed tuition
+19 or operating fees and may be retained by the institution of higher
+20 education.  A student enrolled under this subsection shall be counted
+21 for the purpose of meeting enrollment targets in accordance with terms
+22 and conditions specified in the omnibus appropriations act.
+23 (5) The state board for community and technical colleges, in
+24 collaboration with the other institutions of higher education that
+25 participate in the running start program and the office of the
+26 superintendent of public instruction, shall identify, assess, and
+27 report on alternatives for providing ongoing and adequate financial
+28 support for the program.  Such alternatives shall include but are not
+29 limited to student tuition, increased support from local school
+30 districts, and reallocation of existing state financial support among
+31 the community and technical college system to account for differential
+32 running start enrollment levels and impacts.  The state board for
+33 community and technical colleges shall report the assessment of
+34 alternatives to the governor and to the appropriate fiscal and policy
+35 committees of the legislature by September 1, 2010.
+36 NEW SECTION.  Sec. 11.  A new section is added to chapter 28B.10
 37 RCW to read as follows:
-p. 35 ESSB 5124.SL
+E2SHB 1795.SL p. 22
 
- 1 Notice for any state, county, district, or municipal primary or
- 2 election, whether special or general, must be given by the county
- 3 auditor between five and fifteen days prior to the deadline for mail-in
- 4 registrations.  The notice must be published in one or more newspapers
- 5 of general circulation and must contain, at a minimum, the last date to
- 6 register online or through the mail, the last date to transfer or
- 7 update an existing registration, the last date to register in person
- 8 for first-time voters, information on where a person can register, the
- 9 type of election, the date of the election, how a voter can obtain a
-10 ballot, a list of all jurisdictions involved in the election, including
-11 positions and short titles for ballot measures appearing on the ballot,
-12 and the times and dates of any public meetings associated with the
-13 election.  The notice shall also include where additional information
-14 regarding the election may be obtained.  This is the only notice
-15 required for a state, county, district, or municipal primary or special
-16 or general election.  If the county or city chooses to mail a local
-17 voters' pamphlet as described in RCW 29A.32.210 to each residence, the
-18 notice required in this section need only include the last date to
-19 register online or through the mail, the last date to transfer or
-20 update an existing registration, the last date to register in person
-21 for first-time voters, information on where a person can register, and
-22 the times and dates of any public meetings associated with the
-23 election.
-24 Sec. 46.  RCW 29A.56.490 and 2003 c 111 s 1438 are each amended to
-25 read as follows:
-26 The election officials shall count and determine the number of
-27 votes cast for each individual; and shall also count and determine the
-28 aggregate number of votes cast for all candidates whose names appear
-29 under each of the respective headings.  Where more than the required
-30 number have been voted for, the ballot must be rejected.  ((The figures
-31 determined by the various counts must be  entered in the poll books of
-32 the respective precincts.))  The vote must be canvassed in each county
-33 by the county canvassing board, and certificate of results must within
-34 fifteen days after the election be transmitted to the secretary of
-35 state.  Upon receiving the certificate, the secretary of state may
-36 require precinct returns ((or poll books)) from any county ((precinct))
-37 to be forwarded for the secretary's examination.
-ESSB 5124.SL p. 36
+ 1 (1) A graduate of a community or technical college in this state
+ 2 who has earned a transferable associate of arts or sciences degree when
+ 3 admitted to a four-year institution of higher education shall have
+ 4 junior standing.  A graduate who has earned the direct transfer
+ 5 associate of arts degree will be deemed to have met the lower division
+ 6 general education requirements of the receiving four-year institution
+ 7 of higher education.  A graduate who has earned the associate of
+ 8 science transfer degree will be deemed to have met most requirements
+ 9 that prepare the graduate for baccalaureate degree majors in science,
+10 technology, engineering, and math and will be required to complete only
+11 such additional lower division, general education courses at the
+12 receiving four-year institutions of higher education as would have been
+13 required to complete the direct transfer associate of arts degree.
+14 (2) A student who has earned the equivalent of ninety quarter
+15 credit hours and has completed the general education requirements at
+16 that four-year institution of higher education in Washington when
+17 admitted to another four-year institution of higher education shall
+18 have junior standing and shall be deemed to have met the lower division
+19 general education requirements of the institution to which the student
+20 transfers.
+21 (3) The community and technical colleges, jointly with the four-
+22 year institutions of higher education, must develop a list of academic
+23 courses that are equivalent to one-year's worth of general education
+24 credit and that would transfer for that purpose to any other two or
+25 four-year institution of higher education.  If a student completes one-
+26 year's worth of general education credits, the student may be issued a
+27 one-year academic completion certificate.  This certificate shall be
+28 accepted at any transferring two or four-year institution of higher
+29 education.
+30 (4) Each institution of higher education must develop a minimum of
+31 one degree within the arts and sciences disciplines that can be
+32 completed within the equivalent of ninety quarter upper division
+33 credits by any student who enters an institution of higher education
+34 with junior status and lower division general education requirements
+35 completed.
+36 (5) Each four-year institution of higher education must publish a
+37 list of recommended courses for each academic major designed to help
+p. 23 E2SHB 1795.SL
 
- 1 Where a district embraces precincts of more than one county, the
- 2 secretary of state shall combine the votes from all the precincts
- 3 included in each district.  The delegates elected in each district will
- 4 be the number of candidates corresponding to the number of state
- 5 representatives from the district, who receive the highest number of
- 6 votes in the group (either "for" or "against") that received an
- 7 aggregate number of votes for all candidates in the group greater than
- 8 the aggregate number of votes for all the candidates in the other
- 9 group.  The secretary of state shall issue certificates of election to
-10 the delegates so elected.
-11 Sec. 47.  RCW 29A.60.040 and 2009 c 414 s 2 are each amended to
-12 read as follows:
-13 A ballot is invalid and no votes on that ballot may be counted if
-14 it is found folded together with another ballot.
-15 Those parts of a ballot are invalid and no votes may be counted for
-16 those issues or offices where more votes are cast for the office or
-17 issue than are permitted by law; write-in  votes do not contain all of
-18 the information required under RCW 29A.60.021; or that issue or office
-19 is not marked with sufficient definiteness to determine the voter's
-20 choice or intention.  No write-in vote may be rejected due to a
-21 variation in the form of the name if the ((election board or the))
-22 canvassing board can determine the issue for or against which or the
-23 person and the office for which the voter intended to vote.
-24 Sec. 48.  RCW 29A.60.050 and 2005 c 243 s 13 are each amended to
-25 read as follows:
-26 Whenever the ((precinct election officers or the)) counting center
-27 personnel have a question about the validity  of a ballot or the votes
-28 for an office or issue that they are unable to resolve, they shall
-29 prepare and sign a concise record of the facts in question or dispute.
-30 These ballots shall be delivered to the canvassing board for
-31 processing.  A ballot is not considered rejected until the canvassing
-32 board has rejected the ballot individually, or the ballot was included
-33 in a batch or on a report of ballots that was rejected in its entirety
-34 by the canvassing board.  All ballots shall be preserved in the same
-35 manner as valid ballots for that primary or election.
-p. 37 ESSB 5124.SL
+ 1 students who are planning to transfer design their course of study.
+ 2 Publication of the list of courses must be easily identified and
+ 3 accessible on the institution's web site.
+ 4 (6) The requirements to publish a list of recommended courses for
+ 5 each academic major under this section does not apply if an institution
+ 6 does not require courses or majors to meet specific requirements but
+ 7 generally applies credits earned towards degree requirements.
+ 8 NEW SECTION.  Sec. 12.  A new section is added to chapter 28B.50
+ 9 RCW to read as follows:
+10 (1)(a) Community and technical colleges must identify and publish
+11 in their admissions materials the college level courses that are
+12 recognized by all four-year institutions of higher education as
+13 transferable to the four-year institutions of higher education.
+14 Publication of the list of courses must be easily identified and
+15 accessible on the college's web site.
+16 (b) If a four-year institution of higher education does not require
+17 courses of majors for transfer, the community and technical colleges
+18 must identify and publish the transfer policy of the institution in
+19 their admissions materials and make the transfer policy of the
+20 institution easily identifiable on the college's web site.
+21 (2) Community and technical colleges must create a list of courses
+22 that satisfy the basic requirements, distribution requirements, and
+23 approved electives for:
+24 (a) A one-year academic completion certificate as provided for
+25 under section 11 of this act; and
+26 (b) A transferrable associate of arts or sciences degree as
+27 provided for under section 11 of this act.
+28 (3) To the extent possible, each community and technical college
+29 must develop links between the lists in subsections (1) and (2) of this
+30 section and its list of courses, and develop methods to encourage
+31 students to check the lists in subsections (1) and (2) of this section
+32 when the students are registering for courses.
+33 *Sec. 13.  RCW 39.29.011 and 2009 c 486 s 7 are each amended to read
+34 as follows:
+35 All personal service contracts shall be entered into pursuant to
+36 competitive solicitation, except for:
+E2SHB 1795.SL p. 24
 
- 1 Sec. 49.  RCW 29A.60.060 and 2003 c 111 s 1506 are each amended to
- 2 read as follows:
- 3 After the close of the ((polls, counties employing poll-site ballot
- 4 counting devices may telephonically or electronically transmit the
- 5 accumulated tally for each device to a central reporting location.
- 6 Before making a telephonic or electronic transmission the precinct
- 7 election officer must create a printed record of the results of the
- 8 election for that poll site.  During the canvassing period the results
- 9 transmitted telephonically or electronically must be considered
-10 unofficial until a complete reconciliation of the results has been
-11 performed.  This reconciliation may be accomplished by a direct loading
-12 of)) voting center at 8:00 p.m., the county auditor must directly load
-13 the results from ((the)) any direct recording electronic memory pack
-14 into the central accumulator((, or a comparison of the report produced
-15 at the poll site on election night with the results received by the
-16 central accumulating device)).
-17 Sec. 50.  RCW 29A.60.110 and 2003 c 111 s 1511 are each amended to
-18 read as follows:
-19 Immediately after their tabulation, all ballots counted at a ballot
-20 counting center must be sealed in containers that identify the primary
-21 or election and be retained for at least sixty days or according to
-22 federal law, whichever is longer.  ((All ballots tallied by poll-site
-23 ballot counting devices must be returned to the elections department in
-24 sealed ballot containers on election day.  Counties composed entirely
-25 of islands or portions of counties composed of islands shall collect
-26 the ballots within twenty-four hours of the close of the polls.
-27 Ballots tabulated in poll-site ballot counting devices must be
-28 sealed by two of the election precinct officers at the polling place,
-29 and a log of the seal and the names of the people sealing the container
-30 must be completed.  One copy of this log must be retained by the
-31 inspector, one copy must be placed in the ballot transfer case, and one
-32 copy must be transported with the ballots to the elections department,
-33 where the seal number must be verified by the county auditor or a
-34 designated representative.  Ballots may be transported by one election
-35 employee if the container is sealed at the poll and then verified when
-36 returned to the elections department.  Auditors using poll-site ballot
-ESSB 5124.SL p. 38
+ 1 (1) Emergency contracts;
+ 2 (2) Sole source contracts;
+ 3 (3) Contract amendments;
+ 4 (4) Contracts between a consultant and an agency of less than
+ 5 twenty thousand dollars.  However, contracts of five thousand dollars
+ 6 or greater but less than twenty thousand dollars shall have documented
+ 7 evidence of competition, which must include agency posting of the
+ 8 contract opportunity on the state's common vendor registration and bid
+ 9 notification system.  Agencies shall not structure contracts to evade
+10 these requirements; ((and))
+11 (5) Contracts between a consultant and an institution of higher
+12 education of less than one hundred thousand dollars.  However,
+13 contracts of ten thousand dollars or greater but less than one hundred
+14 thousand dollars shall have documented evidence of competition, which
+15 must include an institution of higher education's posting of the
+16 contract opportunity on the state's common vendor registration and bid
+17 notification system.  Institutions of higher education may not
+18 structure contracts to evade these requirements; and
+19 (6) Other specific contracts or classes or groups of contracts
+20 exempted from the competitive solicitation process by the director of
+21 the office of financial management when it has been determined that a
+22 competitive solicitation process is not appropriate or cost-effective.
+*Sec. 13 was vetoed.  See message at end of chapter.
+23 *Sec. 14.  RCW 43.19.1906 and 2008 c 215 s 5 are each amended to
+24 read as follows:
+25 Insofar as practicable, all purchases and sales shall be based on
+26 competitive bids, and a formal sealed, electronic, or web-based bid
+27 procedure, subject to RCW 43.19.1911, shall be used as standard
+28 procedure for all purchases and contracts for purchases and sales
+29 executed by the state purchasing and material control director and
+30 under the powers granted by RCW 43.19.190 through 43.19.1939.  This
+31 requirement also applies to purchases and contracts for purchases and
+32 sales executed by agencies, including educational institutions, under
+33 delegated authority granted in accordance with provisions of RCW
+34 43.19.190 or under RCW 28B.10.029.  However, formal sealed, electronic,
+35 or web-based competitive bidding is not necessary for:
+36 (1) Emergency purchases made pursuant to RCW 43.19.200 if the
+p. 25 E2SHB 1795.SL
 
- 1 counting devices may conduct early pickup of counted ballots on
- 2 election day.))
- 3 In the presence of major party observers who are available, ballots
- 4 may be removed from the sealed containers at the elections department
- 5 and consolidated into one sealed container for storage purposes.  The
- 6 containers may only be opened by the canvassing board as part of the
- 7 canvass, or to conduct recounts, or under RCW 29A.60.170(3), or by
- 8 order of the superior court in a contest  or election dispute.  If the
- 9 canvassing board opens a ballot container, it shall make a full record
-10 of the additional tabulation or examination made of the ballots.  This
-11 record must be added to any other  record of the canvassing process in
-12 that county.
-13 Sec. 51.  RCW 29A.60.120 and 2003 c 111 s 1512 are each amended to
-14 read as follows:
-15 (1) ((The ballots picked up from the precincts during the polling
-16 hours may be counted only at the counting center before the polls have
-17 closed.  Election returns from the count of these ballots must be held
-18 in secrecy until the polls have been closed.
-19 (2) Upon breaking the seals and opening the ballot containers from
-20 the precincts,)) All voted ballots must be manually inspected for
-21 damage, write-in votes, and incorrect or incomplete marks.  If it is
-22 found that any ballot is damaged so that it cannot properly be counted
-23 by the vote tallying system, a true duplicate copy must be made of the
-24 damaged ballot in the presence of witnesses and substituted for the
-25 damaged ballot.  All damaged ballots must be kept by the county auditor
-26 until sixty days after the primary or election or according to federal
-27 law, whichever is longer.
-28 (((3))) (2) The returns produced by the vote tallying system, to
-29 which have been added the counts of questioned ballots, and write-in
-30 votes, ((and absentee votes,)) constitute the official returns of the
-31 primary or election in that county.
-32 Sec. 52.  RCW 29A.60.160 and 2007 c 373 s 1 are each amended to
-33 read as follows:
-34 (1) Except for an election conducted under the instant runoff
-35 voting method for the pilot project authorized by RCW 29A.53.020, the
-36 county auditor, as delegated by the county canvassing board, shall
-p. 39 ESSB 5124.SL
+ 1 sealed bidding procedure would prevent or hinder the emergency from
+ 2 being met appropriately;
+ 3 (2) Purchases not exceeding thirty-five thousand dollars, or
+ 4 subsequent limits as calculated by the office of financial management:
+ 5 PROVIDED, That the state director of general administration shall
+ 6 establish procedures to assure that purchases made by or on behalf of
+ 7 the various state agencies shall not be made so as to avoid the thirty-
+ 8 five thousand dollar bid limitation, or subsequent bid limitations as
+ 9 calculated by the office of financial management:  PROVIDED FURTHER,
+10 That the state purchasing and material control director is authorized
+11 to reduce the formal sealed bid limits of thirty-five thousand dollars,
+12 or subsequent limits as calculated by the office of financial
+13 management, to a lower dollar amount for purchases by individual state
+14 agencies if considered necessary to maintain full disclosure of
+15 competitive procurement or otherwise to achieve overall state
+16 efficiency and economy in purchasing and material control.  Quotations
+17 from three thousand dollars to thirty-five thousand dollars, or
+18 subsequent limits as calculated by the office of financial management,
+19 shall be secured from at least three vendors to assure establishment of
+20 a competitive price and may be obtained by telephone or written
+21 quotations, or both.  The agency shall invite at least one quotation
+22 each from a certified minority and a certified women-owned vendor who
+23 shall otherwise qualify to perform such work.  Immediately after the
+24 award is made, the bid quotations obtained shall be recorded and open
+25 to public inspection and shall be available by telephone inquiry.  A
+26 record of competition for all such purchases from three thousand
+27 dollars to thirty-five thousand dollars, or subsequent limits as
+28 calculated by the office of financial management, shall be documented
+29 for audit purposes.  Purchases up to three thousand dollars may be made
+30 without competitive bids based on buyer experience and knowledge of the
+31 market in achieving maximum quality at minimum cost;
+32 (3) Purchases which are clearly and legitimately limited to a
+33 single source of supply and purchases involving special facilities,
+34 services, or market conditions, in which instances the purchase price
+35 may be best established by direct negotiation;
+36 (4) Purchases of insurance and bonds by the risk management
+37 division under RCW 43.41.310;
+E2SHB 1795.SL p. 26
 
- 1 process ((absentee)) ballots and canvass the votes cast at that primary
- 2 or election on a daily basis in counties with a population of seventy-
- 3 five thousand or more, or at least every third day for counties with a
- 4 population of less than seventy-five thousand, if the county auditor is
- 5 in possession of more than five hundred ballots that have yet to be
- 6 canvassed.
- 7 (2) Saturdays, Sundays, and legal holidays are not counted for
- 8 purposes of this section.
- 9 (3) In order to protect the secrecy of a ballot, the county auditor
-10 may use discretion to decide when to process absentee ballots and
-11 canvass the votes.
-12 (4) Tabulation results must be made available to the public
-13 immediately upon completion of the canvass.
-14 Sec. 53.  RCW 29A.60.160 and 2007 c 373 s 2 are each amended to
-15 read as follows:
-16 (1) The county auditor, as delegated by the county canvassing
-17 board, shall process ((absentee)) ballots and canvass the votes cast at
-18 that primary or election on a daily basis in counties with a population
-19 of seventy-five thousand or more, or at least every third day for
-20 counties with a population of less than seventy-five thousand, if the
-21 county auditor is in possession of more than five hundred ballots that
-22 have yet to be canvassed.
-23 (2) Saturdays, Sundays, and legal holidays are not counted for
-24 purposes of this section.
-25 (3) In order to protect the secrecy of a ballot, the county auditor
-26 may use discretion to decide when to process absentee ballots and
-27 canvass the votes.
-28 (4) Tabulation results must be made available to the public
-29 immediately upon completion of the canvass.
-30 Sec. 54.  RCW 29A.60.165 and 2006 c 209 s 4 and 2006 c 208 s 1 are
-31 each reenacted and amended to read as follows:
-32 (1) If the voter neglects to sign the ((outside envelope of an
-33 absentee or provisional)) ballot declaration, the auditor shall notify
-34 the voter by first-class mail and advise the voter of the correct
-35 procedures for completing the unsigned ((affidavit)) declaration.  If
-36 the ((absentee)) ballot is received within three business days of the
-ESSB 5124.SL p. 40
+ 1 (5) Purchases and contracts for vocational rehabilitation clients
+ 2 of the department of social and health services:  PROVIDED, That this
+ 3 exemption is effective only when the state purchasing and material
+ 4 control director, after consultation with the director of the division
+ 5 of vocational rehabilitation and appropriate department of social and
+ 6 health services procurement personnel, declares that such purchases may
+ 7 be best executed through direct negotiation with one or more suppliers
+ 8 in order to expeditiously meet the special needs of the state's
+ 9 vocational rehabilitation clients;
+10 (6) Purchases by universities for hospital operation or biomedical
+11 teaching or research purposes and by the state purchasing and material
+12 control director, as the agent for state hospitals as defined in RCW
+13 72.23.010, and for health care programs provided in state correctional
+14 institutions as defined in RCW 72.65.010(3) and veterans' institutions
+15 as defined in RCW 72.36.010 and 72.36.070, made by participating in
+16 contracts for materials, supplies, and equipment entered into by
+17 nonprofit cooperative hospital group purchasing organizations;
+18 (7) Purchases for resale by institutions of higher education to
+19 other than public agencies when such purchases are for the express
+20 purpose of supporting instructional programs and may best be executed
+21 through direct negotiation with one or more suppliers in order to meet
+22 the special needs of the institution;
+23 (8) Purchases by institutions of higher education not exceeding
+24 ((thirty-five)) one hundred thousand dollars:  PROVIDED, That for
+25 purchases between ((three)) ten thousand dollars and ((thirty-five))
+26 one hundred thousand dollars quotations shall be secured from at least
+27 three vendors to assure establishment of a competitive price and may be
+28 obtained by telephone or written quotations, or both.  For purchases
+29 between ((three)) ten thousand dollars and ((thirty-five)) one hundred
+30 thousand dollars, each institution of higher education shall invite at
+31 least one quotation each from a certified minority and a certified
+32 women-owned vendor who shall otherwise qualify to perform such work.
+33 A record of competition for all such purchases made from ((three)) ten
+34 thousand to ((thirty-five)) one hundred thousand dollars shall be
+35 documented for audit purposes;
+36 (9) Off-contract purchases of Washington grown food when such food
+37 is not available from Washington sources through an existing contract.
+38 However, Washington grown food purchased under this subsection must be
+p. 27 E2SHB 1795.SL
 
- 1 final meeting of the canvassing board, or the voter has been notified
- 2 by first-class mail and has not responded at least three business days
- 3 before the final meeting of the canvassing board, then the auditor
- 4 shall attempt to notify the voter by telephone, using the voter
- 5 registration record information.  ((In order for the ballot to be
- 6 counted, the voter must either:
- 7 (a) Appear in person and sign the envelope no later than the day
- 8 before the certification of the primary or election; or
- 9 (b) Sign a copy of the envelope provided by the auditor, and return
-10 it to the auditor no later than the day before the certification of the
-11 primary or election.))
-12 (2)(a) If the handwriting of the signature on ((an absentee or
-13 provisional ballot envelope)) a ballot declaration is not the same as
-14 the handwriting of the signature on the registration file, the auditor
-15 shall notify the voter by first-class mail, enclosing a copy of the
-16 ((envelope affidavit)) declaration, and advise the voter of the correct
-17 procedures for updating his or her signature on the voter registration
-18 file.  If the ((absentee or provisional)) ballot is received within
-19 three business days of the final meeting of the canvassing board, or
-20 the voter has been notified by first-class mail and has not responded
-21 at least three business days before the final meeting of the canvassing
-22 board, then the auditor shall attempt to notify the voter by telephone,
-23 using the voter registration record information.  ((In order for the
-24 ballot to be counted, the voter must either:
-25 (i) Appear in person and sign a new registration form no later than
-26 the day before the certification of the primary or election; or
-27 (ii) Sign a copy of the affidavit provided by the auditor and
-28 return it to the auditor no later than the day before the certification
-29 of the primary or election.  The voter may enclose with the affidavit
-30 a photocopy of a valid government or tribal issued identification
-31 document that includes the voter's current signature.  If the signature
-32 on the copy of the affidavit does not match the signature on file or
-33 the signature on the copy of the identification document, the voter
-34 must appear in person and sign a new registration form no later than
-35 the day before the certification of the primary or election in order
-36 for the ballot to be counted.))
-37 (b) If the signature on ((an absentee or provisional ballot
-38 envelope)) a ballot declaration is not the same as the signature on the
-p. 41 ESSB 5124.SL
+ 1 of an equivalent or better quality than similar food available through
+ 2 the contract and be able to be paid from the agency's existing budget.
+ 3 This requirement also applies to purchases and contracts for purchases
+ 4 executed by state agencies, including institutions of higher education,
+ 5 under delegated authority granted in accordance with RCW 43.19.190 or
+ 6 under RCW 28B.10.029; and
+ 7 (10) Negotiation of a contract by the department of transportation,
+ 8 valid until June 30, 2001, with registered tow truck operators to
+ 9 provide roving service patrols in one or more Washington state patrol
+10 tow zones whereby those registered tow truck operators wishing to
+11 participate would cooperatively, with the department of transportation,
+12 develop a demonstration project upon terms and conditions negotiated by
+13 the parties.
+14 Beginning on July 1, 1995, and on July 1st of each succeeding odd-
+15 numbered year, the dollar limits specified in this section shall be
+16 adjusted as follows:  The office of financial management shall
+17 calculate such limits by adjusting the previous biennium's limits by
+18 the appropriate federal inflationary index reflecting the rate of
+19 inflation for the previous biennium.  Such amounts shall be rounded to
+20 the nearest one hundred dollars.  However, the three thousand dollar
+21 figure in subsection((s)) (2) ((and (8))) of this section may not be
+22 adjusted to exceed five thousand dollars.
+23 As used in this section, "Washington grown" has the definition in
+24 RCW 15.64.060.
+*Sec. 14 was vetoed.  See message at end of chapter.
+25 *Sec. 15.  RCW 43.88.160 and 2006 c 1 s 6 are each amended to read
+26 as follows:
+27 This  section  sets  forth  the  major  fiscal  duties  and
+28 responsibilities of officers and agencies of the executive branch.  The
+29 regulations issued by the governor pursuant to this chapter shall
+30 provide for a comprehensive, orderly basis for fiscal management and
+31 control, including efficient accounting and reporting therefor, for the
+32 executive branch of the state government and may include, in addition,
+33 such requirements as will generally promote more efficient public
+34 management in the state.
+35 (1) Governor; director of financial management.  The governor,
+36 through the director of financial management, shall devise and
+37 supervise a modern and complete accounting system for each agency to
+E2SHB 1795.SL p. 28
 
- 1 registration file because the name is different, the ballot may be
- 2 counted as long as the handwriting is clearly the same.  The auditor
- 3 shall send the voter a change-of-name form under RCW 29A.08.440 and
- 4 direct the voter to complete the form.
- 5 (c) If the signature on ((an absentee or provisional ballot
- 6 envelope)) a ballot declaration is not the same as the signature on the
- 7 registration file because the voter used initials or a common nickname,
- 8 the ballot may be counted as long as the surname and handwriting are
- 9 clearly the same.
-10 (3) A voter may not cure a missing or mismatched signature for
-11 purposes of counting the ballot in a recount.
-12 (4) A record must be kept of all ballots with missing and
-13 mismatched signatures.  The record must contain the date on which the
-14 voter was contacted or the notice was mailed, as well as the date on
-15 which the voter signed the envelope, a copy of the envelope, a new
-16 registration form, or a change-of-name form.  That record is a public
-17 record under chapter 42.56 RCW and may be disclosed to interested
-18 parties on written request.
-19 Sec. 55.  RCW 29A.60.170 and 2007 c 373 s 3 are each amended to
-20 read as follows:
-21 (1) At least twenty-eight days prior to any special election,
-22 general election, or primary, the county auditor shall request from the
-23 chair of the county central committee of each major political party a
-24 list of individuals who are willing to serve as observers.  The county
-25 auditor has discretion to also request observers from any campaign or
-26 organization.  The county auditor may delete from the lists names of
-27 those persons who indicate to the county auditor that they cannot or do
-28 not wish to serve as observers, and names of those persons who, in the
-29 judgment of the county auditor, lack the ability to properly serve as
-30 observers after training has been made available to them by the
-31 auditor.
-32 (2) The counting center ((in a county using voting systems)) is
-33 under the direction of the county auditor and must be ((observed)) open
-34 to observation by one representative from each major political party,
-35 if representatives have been appointed by the respective major
-36 political parties and these representatives are present while the
-37 counting center is operating.  The proceedings must be open to the
-ESSB 5124.SL p. 42
+ 1 the end that all revenues, expenditures, receipts, disbursements,
+ 2 resources, and obligations of the state shall be properly and
+ 3 systematically accounted for.  The accounting system shall include the
+ 4 development of accurate, timely records and reports of all financial
+ 5 affairs of the state.  The system shall also provide for central
+ 6 accounts in the office of financial management at the level of detail
+ 7 deemed necessary by the director to perform central financial
+ 8 management.  The director of financial management shall adopt and
+ 9 periodically update an accounting procedures manual.  Any agency
+10 maintaining its own accounting and reporting system shall comply with
+11 the updated accounting procedures manual and the rules of the director
+12 adopted under this chapter.  An agency may receive a waiver from
+13 complying with this requirement if the waiver is approved by the
+14 director.  Waivers expire at the end of the fiscal biennium for which
+15 they are granted.  The director shall forward notice of waivers granted
+16 to the appropriate legislative fiscal committees.  The director of
+17 financial management may require such financial, statistical, and other
+18 reports as the director deems necessary from all agencies covering any
+19 period.
+20 (2) Except as provided in chapter 43.88C RCW, the director of
+21 financial management is responsible for quarterly reporting of primary
+22 operating budget drivers such as applicable workloads, caseload
+23 estimates, and appropriate unit cost data.  These reports shall be
+24 transmitted to the legislative fiscal committees or by electronic means
+25 to the legislative evaluation and accountability program committee.
+26 Quarterly reports shall include actual monthly data and the variance
+27 between actual and estimated data to date.  The reports shall also
+28 include estimates of these items for the remainder of the budget
+29 period.
+30 (3) The director of financial management shall report at least
+31 annually to the appropriate legislative committees regarding the status
+32 of all appropriated capital projects, including transportation
+33 projects, showing significant cost overruns or underruns.  If funds are
+34 shifted from one project to another, the office of financial management
+35 shall also reflect this in the annual variance report.  Once a project
+36 is complete, the report shall provide a final summary showing estimated
+37 start and completion dates of each project phase compared to actual
+p. 29 E2SHB 1795.SL
 
- 1 public, but no persons except those employed and authorized by the
- 2 county auditor may touch any ballot or ballot container or operate a
- 3 vote tallying system.
- 4 (((2) In counties in which ballots are not counted at the polling
- 5 place, the official political party observers, upon mutual agreement,
- 6 may request that a precinct be selected at random on receipt of the
- 7 ballots from the polling place and that a manual count be made of the
- 8 number of ballots and of the votes cast on any office or issue.  The
- 9 ballots for that precinct must then be counted by the vote tallying
-10 system, and this result will be compared  to the results of the manual
-11 count.  This may be done as many as three  times during the tabulation
-12 of ballots on the day of the primary or election.
-13 (3) In counties using poll-site ballot counting devices, the
-14 political party observers, upon mutual agreement, may choose as many as
-15 three precincts and request that a manual  count be made of the number
-16 of ballots and the votes cast on any office or  issue.  The results of
-17 this count will be compared to the count of the precinct made by the
-18 poll-site ballot counting device.  These selections must be made no
-19 later than thirty minutes after the close of the polls.  The manual
-20 count must be completed within forty-eight hours after the close of the
-21 polls.  The process must take place at a location designated by the
-22 county auditor for that purpose.  The political party observers must
-23 receive timely notice of the time and  location, and have the right to
-24 be present.  However, the process must proceed as scheduled if the
-25 observers are unable to attend.
-26 (4) In counties voting entirely by mail,)) (3) A random check of
-27 the ballot counting equipment may be conducted upon mutual agreement of
-28 the political party observers or at the discretion of the county
-29 auditor.  The random check procedures must be adopted by the county
-30 canvassing board prior to the processing of ballots.  The random check
-31 process shall involve a comparison of a manual count to the machine
-32 count and may involve up to either three precincts or six batches
-33 depending on the ballot counting procedures in place in the county.
-34 The random check will be limited to one office or issue on the ballots
-35 in the precincts or batches that are selected for the check.  The
-36 selection of the precincts or batches to be checked must be selected
-37 according to procedures established by the county canvassing board and
-p. 43 ESSB 5124.SL
+ 1 dates, estimated costs of each project phase compared to actual costs,
+ 2 and whether or not there are any outstanding liabilities or unsettled
+ 3 claims at the time of completion.
+ 4 (4) In addition, the director of financial management, as agent of
+ 5 the governor, shall:
+ 6 (a) Develop and maintain a system of internal controls and internal
+ 7 audits comprising methods and procedures to be adopted by each agency
+ 8 that will safeguard its assets, check the accuracy and reliability of
+ 9 its accounting data, promote operational efficiency, and encourage
+10 adherence to prescribed managerial policies for accounting and
+11 financial controls.  The system developed by the director shall include
+12 criteria for determining the scope and comprehensiveness of internal
+13 controls required by classes of agencies, depending on the level of
+14 resources at risk.
+15 Each agency head or authorized designee shall be assigned the
+16 responsibility and authority for establishing and maintaining internal
+17 audits following the standards of internal auditing of the institute of
+18 internal auditors;
+19 (b) Make surveys and analyses of agencies with the object of
+20 determining better methods and increased effectiveness in the use of
+21 manpower and materials; and the director shall authorize expenditures
+22 for employee training to the end that the state may benefit from
+23 training facilities made available to state employees;
+24 (c) Establish policies for allowing the contracting of child care
+25 services;
+26 (d) Report to the governor with regard to duplication of effort or
+27 lack of coordination among agencies;
+28 (e) Review any pay and classification plans, and changes
+29 thereunder, developed by any agency for their fiscal impact:  PROVIDED,
+30 That none of the provisions of this subsection shall affect merit
+31 systems of personnel management now existing or hereafter established
+32 by statute relating to the fixing of qualifications requirements for
+33 recruitment, appointment, or promotion of employees of any agency.  The
+34 director shall advise and confer with agencies including appropriate
+35 standing committees of the legislature as may be designated by the
+36 speaker of the house and the president of the senate regarding the
+37 fiscal impact of such plans and may amend or alter the plans, except
+E2SHB 1795.SL p. 30
 
- 1 the check must be completed no later than forty-eight hours after
- 2 election day.
- 3 Sec. 56.  RCW 29A.60.180 and 2003 c 111 s 1518 are each amended to
- 4 read as follows:
- 5 Each registered voter casting ((an absentee)) a valid ballot will
- 6 be credited with voting on his or her voter registration record.
- 7 ((Absentee ballots must be retained for the same length of time and in
- 8 the same manner as ballots cast at the precinct polling places.))
- 9 Sec. 57.  RCW 29A.60.190 and 2006 c 344 s 16 are each amended to
-10 read as follows:
-11 (1) Except as provided by subsection (3) of this section, fifteen
-12 days after a primary or special election and twenty-one days after a
-13 general election, the county canvassing board shall complete the
-14 canvass and certify the results.  Each ((absentee)) ballot that was
-15 returned before ((the closing of the polls)) 8:00 p.m. on the day of
-16 the special election, generation election, or primary, and each
-17 ((absentee)) ballot bearing a postmark on or before the date of the
-18 ((primary or)) special election, general election, or primary and
-19 received on or before the date on which the primary or election is
-20 certified, must be included in the canvass report.
-21 (2) At the request of a caucus of the state legislature, the county
-22 auditor shall transmit copies of all unofficial returns of state and
-23 legislative primaries or elections prepared by or for the county
-24 canvassing board to either the secretary of the senate or the chief
-25 clerk of the house of representatives.
-26 (3) On or before the thirtieth day after an election conducted
-27 under the instant runoff voting method for the pilot project authorized
-28 by RCW 29A.53.020, the canvassing board shall complete the canvass and
-29 certify the results.
-30 Sec. 58.  RCW 29A.60.190 and 2006 c 344 s 17 are each amended to
-31 read as follows:
-32 (1) Fifteen days after a primary or special election and twenty-one
-33 days after a general election, the county canvassing board shall
-34 complete the canvass and certify the results.  Each ((absentee)) ballot
-35 that was returned before ((the closing of the polls)) 8:00 p.m. on the
-ESSB 5124.SL p. 44
+ 1 that for the following agencies no amendment or alteration of the plans
+ 2 may be made without the approval of the agency concerned:  Agencies
+ 3 headed by elective officials;
+ 4 (f) Fix the number and classes of positions or authorized employee
+ 5 years of employment for each agency and during the fiscal period amend
+ 6 the determinations previously fixed by the director except that the
+ 7 director shall not be empowered to fix the number or the classes for
+ 8 the following:  Agencies headed by elective officials;
+ 9 (g) Adopt rules to effectuate provisions contained in (a) through
+10 (f) of this subsection.
+11 (5) The treasurer shall:
+12 (a) Receive, keep, and disburse all public funds of the state not
+13 expressly required by law to be received, kept, and disbursed by some
+14 other persons:  PROVIDED, That this subsection shall not apply to those
+15 public funds of the institutions of higher learning which are not
+16 subject to appropriation;
+17 (b) Receive, disburse, or transfer public funds under the
+18 treasurer's supervision or custody;
+19 (c) Keep a correct and current account of all moneys received and
+20 disbursed by the treasurer, classified by fund or account;
+21 (d) Coordinate agencies' acceptance and use of credit cards and
+22 other payment methods, if the agencies have received authorization
+23 under RCW 43.41.180;
+24 (e) Perform such other duties as may be required by law or by
+25 regulations issued pursuant to this law.
+26 It shall be unlawful for the treasurer to disburse public funds in
+27 the treasury except upon forms or by alternative means duly prescribed
+28 by the director of financial management.  These forms or alternative
+29 means shall provide for authentication and certification by the agency
+30 head or the agency head's designee that the services have been rendered
+31 or the materials have been furnished; or, in the case of loans or
+32 grants, that the loans or grants are authorized by law; or, in the case
+33 of payments for periodic maintenance services to be performed on state
+34 owned equipment, that a written contract for such periodic maintenance
+35 services is currently in effect; and the treasurer shall not be liable
+36 under the treasurer's surety bond for erroneous or improper payments so
+37 made.  When services are lawfully paid for in advance of full
+38 performance by any private individual or business entity other than
+p. 31 E2SHB 1795.SL
 
- 1 day of the special election, general election, or primary, and each
- 2 ((absentee)) ballot bearing a postmark on or before the date of the
- 3 ((primary or)) special election, general election, or primary and
- 4 received on or before the date on which the primary or election is
- 5 certified, must be included in the canvass report.
- 6 (2) At the request of a caucus of the state legislature, the county
- 7 auditor shall transmit copies of all unofficial returns of state and
- 8 legislative primaries or elections prepared by or for the county
- 9 canvassing board to either the secretary of the senate or the chief
-10 clerk of the house of representatives.
-11 Sec. 59.  RCW 29A.60.195 and 2005 c 243 s 9 are each amended to
-12 read as follows:
-13 Before certification of the primary or election, the county auditor
-14 must examine and investigate all received provisional ballots to
-15 determine whether the ballot can be counted.  The auditor shall provide
-16 the disposition of the provisional ballot and, if the ballot was not
-17 counted, the reason why it was not counted, on a free access system
-18 such as a toll-free telephone number, web site, mail, or other means.
-19 The auditor must notify the voter in accordance with RCW 29A.60.165
-20 when the ((envelope)) declaration is unsigned or when the signatures do
-21 not match.
-22 Sec. 60.  RCW 29A.60.200 and 2003 c 111 s 1520 are each amended to
-23 read as follows:
-24 Before canvassing the returns of a primary or election, the chair
-25 of the county legislative authority or the chair's designee shall
-26 administer an oath to the county auditor or the auditor's designee
-27 attesting to the authenticity of the information presented to the
-28 canvassing board.  This oath must be signed by the county auditor or
-29 designee and filed with the returns of the primary or election.
-30 The county canvassing board shall proceed to verify the results
-31 from the ((precincts and the absentee)) ballots received.  The board
-32 shall execute a certificate of the results of the primary or election
-33 signed by all members of the board or their designees.  Failure to
-34 certify the returns, if they can be ascertained with reasonable
-35 certainty, is a crime under RCW 29A.84.720.
-p. 45 ESSB 5124.SL
+ 1 equipment maintenance providers or as provided for by RCW 42.24.035,
+ 2 such individual or entity other than central stores rendering such
+ 3 services shall make a cash deposit or furnish surety bond coverage to
+ 4 the state as shall be fixed in an amount by law, or if not fixed by
+ 5 law, then in such amounts as shall be fixed by the director of the
+ 6 department of general administration but in no case shall such required
+ 7 cash deposit or surety bond be less than an amount which will fully
+ 8 indemnify the state against any and all losses on account of breach of
+ 9 promise to fully perform such services.  Except for institutions of
+10 higher education, no payments shall be made in advance for any
+11 equipment maintenance services to be performed more than twelve months
+12 after such payment.  Any such bond so furnished shall be conditioned
+13 that the person, firm or corporation receiving the advance payment will
+14 apply it toward performance of the contract.  The responsibility for
+15 recovery of erroneous or improper payments made under this section
+16 shall lie with the agency head or the agency head's designee in
+17 accordance with regulations issued pursuant to this chapter.  Nothing
+18 in this section shall be construed to  permit a public body to advance
+19 funds to a private service provider pursuant to a grant or loan before
+20 services have been rendered or material furnished.
+21 (6) The state auditor shall:
+22 (a) Report to the legislature the results of current post audits
+23 that have been made of the financial transactions of each agency; to
+24 this end the auditor may, in the auditor's discretion, examine the
+25 books and accounts of any agency, official, or employee charged with
+26 the receipt, custody, or safekeeping of public funds.  Where feasible
+27 in conducting examinations, the auditor shall utilize data and findings
+28 from the internal control system prescribed by the office of financial
+29 management.  The current post audit of each agency may include a
+30 section on recommendations to the legislature as provided in (c) of
+31 this subsection.
+32 (b) Give information to the legislature, whenever required, upon
+33 any subject relating to the financial affairs of the state.
+34 (c) Make the auditor's official report on or before the thirty-
+35 first of December which precedes the meeting of the legislature.  The
+36 report shall be for the last complete fiscal period and shall include
+37 determinations as to whether agencies, in making expenditures, complied
+38 with the laws of this state.  The state auditor is authorized to
+E2SHB 1795.SL p. 32
 
- 1 Sec. 61.  RCW 29A.60.230 and 2003 c 111 s 1523 are each amended to
- 2 read as follows:
- 3 (((1))) Immediately after the official results of a state primary
- 4 or general election in a county are ascertained, the county auditor or
- 5 other election officer shall make an abstract of the number of
- 6 registered voters in each precinct and of all the votes cast in the
- 7 county at such state primary or general election for and against state
- 8 measures and for each candidate for federal, state, and legislative
- 9 office or for any other office which the secretary of state is required
-10 by law to canvass.  The cumulative report of the election and a copy of
-11 the certificate of the election must be transmitted to the secretary of
-12 state immediately((, through electronic means and mailed with the
-13 abstract of votes no later than the next business day following the
-14 certification by the county canvassing board.
-15 (2) After each general election, the county auditor or other
-16 election officer shall provide to the secretary of state a report of
-17 the number of absentee ballots cast in each precinct for and against
-18 state measures and for each candidate for federal, state, and
-19 legislative office or for any other office which the secretary of state
-20 is required by law to canvass.  The report may be included in the
-21 abstract required by this section or may be transmitted to the
-22 secretary of state separately, but in no event later than March 31st of
-23 the year following the election.  Absentee ballot results may be
-24 incorporated into votes cast at the polls  for each precinct or may be
-25 reported separately on a precinct-by-precinct basis.
-26 (3) If absentee ballot results are not incorporated into votes cast
-27 at the polls,)) The county auditor or other election official may
-28 aggregate results from more than one precinct if the auditor, pursuant
-29 to rules adopted by the secretary of state, finds that reporting a
-30 single precinct's ((absentee)) ballot results would jeopardize the
-31 secrecy of a person's ballot.  To the extent practicable, precincts for
-32 which ((absentee)) results are aggregated must be contiguous.
-33 Sec. 62.  RCW 29A.60.235 and 2009 c 369 s 41 are each amended to
-34 read as follows:
-35 (((1))) The county auditor shall prepare, make publicly available
-36 at the auditor's office or on the auditor's web site, and submit at the
-ESSB 5124.SL p. 46
+ 1 perform or participate in performance verifications and performance
+ 2 audits as expressly authorized by the legislature in the omnibus
+ 3 biennial appropriations acts or in the performance audit work plan
+ 4 approved by the joint legislative audit and review committee.  The
+ 5 state auditor, upon completing an audit for legal and financial
+ 6 compliance under chapter 43.09 RCW or a performance verification, may
+ 7 report to the joint legislative audit and review committee or other
+ 8 appropriate committees of the legislature, in a manner prescribed by
+ 9 the joint legislative audit and review committee, on facts relating to
+10 the management or performance of governmental programs where such facts
+11 are discovered incidental to the legal and financial audit or
+12 performance verification.  The auditor may make such a report to a
+13 legislative committee only if the auditor has determined that the
+14 agency has been given an opportunity and has failed to resolve the
+15 management or performance issues raised by the auditor.  If the auditor
+16 makes a report to a legislative committee, the agency may submit to the
+17 committee a response to the report.  This subsection (6) shall not be
+18 construed to authorize the auditor to allocate other than de minimis
+19 resources to performance audits except as expressly authorized in the
+20 appropriations acts or in the performance audit work plan.  The results
+21 of a performance audit conducted by the state auditor that has been
+22 requested by the joint legislative audit and review committee must only
+23 be transmitted to the joint legislative audit and review committee.
+24 (d) Be empowered to take exception to specific expenditures that
+25 have been incurred by any agency or to take exception to other
+26 practices related in any way to the agency's financial transactions and
+27 to cause such exceptions to be made a matter of public record,
+28 including disclosure to the agency concerned and to the director of
+29 financial management.  It shall be the duty of the director of
+30 financial management to cause corrective action to be taken within six
+31 months, such action to include, as appropriate, the withholding of
+32 funds as provided in RCW 43.88.110.  The director of financial
+33 management shall annually report by December 31st the status of audit
+34 resolution to the appropriate committees of the legislature, the state
+35 auditor, and the attorney general.  The director of financial
+36 management shall include in the audit resolution report actions taken
+37 as a result of an audit including, but not limited to, types of
+p. 33 E2SHB 1795.SL
 
- 1 time of certification an election reconciliation report that discloses
- 2 the following information:
- 3 (((a) The number of registered voters;
- 4 (b) The number of ballots counted;
- 5 (c) The number of provisional ballots issued;
- 6 (d) The number of provisional ballots counted;
- 7 (e) The number of provisional ballots rejected;
- 8 (f) The number of absentee ballots issued;
- 9 (g) The number of absentee ballots counted;
-10 (h) The number of absentee ballots rejected;
-11 (i) The number of federal write-in ballots counted;
-12 (j) The number of overseas and service ballots issued;
-13 (k) The number of overseas and service ballots counted; and
-14 (l) The number of overseas and service ballots rejected.
-15 (2) The county auditor shall prepare and make publicly available at
-16 the auditor's office or on the auditor's web site within thirty days of
-17 certification a final election reconciliation report that discloses the
-18 following information:
-19 (a) The number of registered voters;
-20 (b) The total number of voters credited with voting;
-21 (c) The number of poll voters credited with voting;
-22 (d) The number of provisional voters credited with voting;
-23 (e) The number of absentee voters credited with voting;
-24 (f) The number of federal write-in voters credited with voting;
-25 (g) The number of overseas and service voters credited with voting;
-26 (h) The total number of voters credited with voting even though
-27 their ballots were postmarked after election day and were not counted;
-28 and
-29 (i))) (1) The number of registered voters;
-30 (2) The number of ballots issued;
-31 (3) The number of ballots received;
-32 (4) The number of ballots counted;
-33 (5) The number of ballots rejected;
-34 (6) The number of provisional ballots issued;
-35 (7) The number of provisional ballots received;
-36 (8) The number of provisional ballots counted;
-37 (9) The number of provisional ballots rejected;
-38 (10) The number of federal write-in ballots received;
-p. 47 ESSB 5124.SL
+ 1 personnel actions, costs and types of litigation, and value of recouped
+ 2 goods or services.
+ 3 (e) Promptly report any irregularities to the attorney general.
+ 4 (f) Investigate improper governmental activity under chapter 42.40
+ 5 RCW.
+ 6 (((g))) In addition to the authority given to the state auditor in
+ 7 this subsection (6), the state auditor is authorized to conduct
+ 8 performance audits identified in RCW 43.09.470.  Nothing in this
+ 9 subsection (6) shall limit, impede, or restrict the state auditor from
+10 conducting performance audits identified in RCW 43.09.470.
+11 (7) The joint legislative audit and review committee may:
+12 (a) Make post audits of the financial transactions of any agency
+13 and management surveys and program reviews as provided for in chapter
+14 44.28 RCW as well as performance audits and program evaluations.  To
+15 this end the joint committee may in its discretion examine the books,
+16 accounts, and other records of any agency, official, or employee.
+17 (b) Give information to the legislature or any legislative
+18 committee whenever required upon any subject relating to the
+19 performance and management of state agencies.
+20 (c) Make a report to the legislature which shall include at least
+21 the following:
+22 (i) Determinations as to the extent to which agencies in making
+23 expenditures have complied with the will of the legislature and in this
+24 connection, may take exception to specific expenditures or financial
+25 practices of any agencies; and
+26 (ii) Such plans as it deems expedient for the support of the
+27 state's credit, for lessening expenditures, for promoting frugality and
+28 economy in agency affairs, and generally for an improved level of
+29 fiscal management.
+*Sec. 15 was vetoed.  See message at end of chapter.
+30 *Sec. 16.  RCW 43.03.220 and 2011 c 5 s 902 are each amended to read
+31 as follows:
+32 (1) Any part-time board, commission, council, committee, or other
+33 similar group which is established by the executive, legislative, or
+34 judicial branch to participate in state government and which functions
+35 primarily in an advisory, coordinating, or planning capacity shall be
+36 identified as a class one group.
+E2SHB 1795.SL p. 34
 
- 1 (11) The number of federal write-in ballots counted;
- 2 (12) The number of federal write-in ballots rejected;
- 3 (13) The number of overseas and service ballots issued;
- 4 (14) The number of overseas and service ballots received;
- 5 (15) The number of overseas and service ballots counted;
- 6 (l6) The number of overseas and service ballots rejected;
- 7 (17) The number of voters credited with voting; and
- 8 (18) Any other information the auditor or secretary of state deems
- 9 necessary to reconcile the number of ballots counted with the number of
-10 voters credited with voting.
-11 (((3) The county auditor may also prepare such reports for
-12 jurisdictions located, in whole or in part, in the county.))
-13 Sec. 63.  RCW 29A.64.041 and 2004 c 271 s  179 are each amended to
-14 read as follows:
-15 (1) At the time and place established for a recount, the canvassing
-16 board or its duly authorized representatives, in the presence of all
-17 witnesses who may be in attendance, shall open the sealed containers
-18 containing the ballots to be recounted, and shall recount the votes for
-19 the offices or issues for which the recount has been ordered.  Ballots
-20 shall be handled only by the members  of the canvassing board or their
-21 duly authorized representatives.
-22 ((Witnesses shall be permitted to observe the ballots and the
-23 process of tabulating the votes, but they shall not be permitted to
-24 handle the ballots.))  The canvassing board shall not permit the
-25 tabulation of votes for any nomination, election, or issue other than
-26 the ones for which a recount was applied for or required.
-27 (2) At any time before the ballots from all of the precincts listed
-28 in the application for the recount have been recounted, the applicant
-29 may file with the board a written request to stop the recount.
-30 (3) The recount may be observed by persons representing the
-31 candidates affected by the recount or the persons representing both
-32 sides of an issue that is being recounted.  Witnesses shall be
-33 permitted to observe the ballots and the process of tabulating the
-34 votes, but they shall not be permitted to handle the ballots.  The
-35 observers may not make a record of the names, addresses, or other
-36 information on the ballots, ((poll books, or applications for absentee
-37 ballots)) declarations, or lists of voters unless authorized by the
-ESSB 5124.SL p. 48
+ 1 (2) Absent any other provision of law to the contrary, no money
+ 2 beyond the customary reimbursement or allowance for expenses may be
+ 3 paid by or through the state to members of class one groups for
+ 4 attendance at meetings of such groups.
+ 5 (3) Beginning July 1, 2010, through June 30, 2011, no person
+ 6 designated as a member of a class one board, commission, council,
+ 7 committee, or similar group may receive an allowance for subsistence,
+ 8 lodging, or travel expenses if the allowance cost is funded by the
+ 9 state general fund.  Exceptions may be granted under section 605,
+10 chapter 3, Laws of 2010.  Class one groups, when feasible, shall use an
+11 alternative means of conducting a meeting that does not require travel
+12 while still maximizing member and public participation and may use a
+13 meeting format that requires members to be physically present at one
+14 location only when necessary or required by law.  Meetings that require
+15 a member's physical presence at one location must be held in state
+16 facilities whenever possible.  Meetings conducted using private
+17 facilities must be approved by the director of the office of financial
+18 management, except for facilities provided free of charge.  Meetings of
+19 class one groups affiliated with institutions of higher education do
+20 not require such approval.
+21 (4) Beginning July 1, 2010, through June 30, 2011, class one groups
+22 that are funded by sources other than the state general fund are
+23 encouraged to reduce travel, lodging, and other costs associated with
+24 conducting the business of the group including use of other meeting
+25 formats that do not require travel.
+*Sec. 16 was vetoed.  See message at end of chapter.
+26 *Sec. 17.  RCW 43.03.230 and 2011 c 5 s 903 are each amended to read
+27 as follows:
+28 (1) Any agricultural commodity board or commission established
+29 pursuant to Title 15 or 16 RCW shall be identified as a class two group
+30 for purposes of compensation.
+31 (2) Except as otherwise provided in this section, each member of a
+32 class two group is eligible to receive compensation in an amount not to
+33 exceed one hundred dollars for each day during which the member attends
+34 an official meeting of the group or performs statutorily prescribed
+35 duties approved by the chairperson of the group.  A person shall not
+36 receive compensation for a day of service under this section if the
+37 person (a) occupies a position, normally regarded as full-time in
+p. 35 E2SHB 1795.SL
 
- 1 superior court.  The secretary of state or county auditor may limit the
- 2 number of observers to not less than two on each side if, in his or her
- 3 opinion, a greater number would cause undue delay or disruption of the
- 4 recount process.
- 5 Sec. 64.  RCW 29A.68.020 and 2007 c 374 s 4 are each amended to
- 6 read as follows:
- 7 Any of the following causes may be asserted by a registered voter
- 8 to challenge the right to assume office of a candidate declared elected
- 9 to that office:
-10 (1) For misconduct on the part of any member of any precinct
-11 election board involved therein;
-12 (2) Because the person whose right is being contested was not at
-13 the time the person was declared elected eligible to that office;
-14 (3) Because the person whose right is being contested was previous
-15 to the election convicted of a felony by a court of competent
-16 jurisdiction, the conviction not having been reversed nor the person's
-17 civil rights restored after the conviction;
-18 (4) Because the person whose right is being contested gave a bribe
-19 or reward to a voter or to an ((inspector or judge of)) election
-20 officer for the purpose of procuring the election, or offered to do so;
-21 (5) On account of illegal votes.
-22 (a) Illegal votes include but are not limited to the following:
-23 (i) More than one vote cast by a single voter;
-24 (ii) A vote cast by a person disqualified under Article VI, section
-25 3 of the state Constitution.
-26 (b) Illegal votes do not include votes cast by improperly
-27 registered voters who were not properly challenged under RCW 29A.08.810
-28 and 29A.08.820.
-29 All election contests must proceed under RCW 29A.68.011.
-30 Sec. 65.  RCW 29A.68.070 and 2003 c 111 s 1707 are each amended to
-31 read as follows:
-32 No irregularity or improper conduct in the proceedings of any
-33 ((election)) county canvassing board or any member of the board amounts
-34 to such malconduct as to annul or set aside any election unless the
-35 irregularity or improper conduct was such as to procure the person
-p. 49 ESSB 5124.SL
+ 1 nature, in any agency of the federal government, Washington state
+ 2 government, or Washington state local government; and (b) receives any
+ 3 compensation from such government for working that day.
+ 4 (3) Compensation may be paid a member under this section only if it
+ 5 is authorized under the law dealing in particular with the specific
+ 6 group to which the member belongs or dealing in particular with the
+ 7 members of that specific group.
+ 8 (4) Beginning July 1, 2010, through June 30, 2011, no person
+ 9 designated as a member of a class two board, commission, council,
+10 committee, or similar group may receive an allowance for subsistence,
+11 lodging, or travel expenses if the allowance cost is funded by the
+12 state general fund.  Exceptions may be granted under section 605,
+13 chapter 3, Laws of 2010.  Class two groups, when feasible, shall use an
+14 alternative means of conducting a meeting that does not require travel
+15 while still maximizing member and public participation and may use a
+16 meeting format that requires members to be physically present at one
+17 location only when necessary or required by law.  Meetings that require
+18 a member's physical presence at one location must be held in state
+19 facilities whenever possible.  Meetings conducted using private
+20 facilities must be approved by the director of the office of financial
+21 management, except for facilities provided free of charge.  Meetings of
+22 class two groups affiliated with institutions of higher education do
+23 not require such approval.
+24 (5) Beginning July 1, 2010, through June 30, 2011, class two groups
+25 that are funded by sources other than the state general fund are
+26 encouraged to reduce travel, lodging, and other costs associated with
+27 conducting the business of the group including use of other meeting
+28 formats that do not require travel.
+*Sec. 17 was vetoed.  See message at end of chapter.
+29 *Sec. 18.  RCW 43.03.240 and 2011 c 5 s 904 are each amended to read
+30 as follows:
+31 (1) Any part-time, statutory board, commission, council, committee,
+32 or other similar group which has rule-making authority, performs quasi
+33 judicial functions, has responsibility for the administration or policy
+34 direction of a state agency or program, or performs regulatory or
+35 licensing functions with respect to a specific profession, occupation,
+36 business, or industry shall be identified as a class three group for
+37 purposes of compensation.
+E2SHB 1795.SL p. 36
 
- 1 whose right to the office may be contested, to be declared duly elected
- 2 although the person did not receive the highest number of legal votes.
- 3 Sec. 66.  RCW 29A.68.080 and 2003 c 111 s 1708 are each amended to
- 4 read as follows:
- 5 When any election for an office exercised in and for a county is
- 6 contested on account of any malconduct on the part of ((any election))
- 7 a county canvassing board, or any member thereof, the election shall
- 8 not be annulled and set aside upon any proof thereof, unless the
- 9 rejection of the vote of such precinct or precincts will change the
-10 result as to such office in the remaining vote of the county.
-11 Sec. 67.  RCW 29A.84.020 and 2003 c 111 s 2102 are each amended to
-12 read as follows:
-13 Every officer who willfully violates RCW 29A.56.110 through
-14 29A.56.270, for the violation of which no penalty is prescribed in this
-15 title or who willfully fails to comply with the provisions of ((this
-16 chapter)) RCW 29A.56.110 through 29A.56.270 is guilty of a gross
-17 misdemeanor.
-18 Sec. 68.  RCW 29A.84.050 and 2005 c 243 s 23 are each amended to
-19 read as follows:
-20 (1) A person who knowingly destroys, alters, defaces, conceals, or
-21 discards a completed voter registration form or signed ((absentee or
-22 provisional ballot signature affidavit)) ballot declaration is guilty
-23 of a gross misdemeanor.  This section does not apply to (((1))) (a) the
-24 voter who completed the ((voter registration)) form or declaration, or
-25 (((2))) (b) a county auditor ((or registration assistant)) who acts as
-26 authorized by ((voter registration)) law.
-27 (2) Any person who intentionally fails to return another person's
-28 completed voter registration form or signed ballot declaration to the
-29 proper state or county elections office by the applicable deadline is
-30 guilty of a gross misdemeanor.
-31 Sec. 69.  RCW 29A.84.510 and 2003 c 111 s 2121 are each amended to
-32 read as follows:
-33 (1) ((On the day of any primary or general or special election))
-34 During the voting period that begins eighteen days before and ends the
-ESSB 5124.SL p. 50
+ 1 (2) Except as otherwise provided in this section, each member of a
+ 2 class three group is eligible to receive compensation in an amount not
+ 3 to exceed fifty dollars for each day during which the member attends an
+ 4 official meeting of the group or performs statutorily prescribed duties
+ 5 approved by the chairperson of the group.  A person shall not receive
+ 6 compensation for a day of service under this section if the person (a)
+ 7 occupies a position, normally regarded as full-time in nature, in any
+ 8 agency of the federal government, Washington state government, or
+ 9 Washington state local government; and (b) receives any compensation
+10 from such government for working that day.
+11 (3) Compensation may be paid a member under this section only if it
+12 is authorized under the law dealing in particular with the specific
+13 group to which the member belongs or dealing in particular with the
+14 members of that specific group.
+15 (4) Beginning July 1, 2010, through June 30, 2011, no person
+16 designated as a member of a class three board, commission, council,
+17 committee, or similar group may receive an allowance for subsistence,
+18 lodging, or travel expenses if the allowance cost is funded by the
+19 state general fund.  Exceptions may be granted under section 605,
+20 chapter 3, Laws of 2010.  Class three groups, when feasible, shall use
+21 an alternative means of conducting a meeting that does not require
+22 travel while still maximizing member and public participation and may
+23 use a meeting format that requires members to be physically present at
+24 one location only when necessary or required by law.  Meetings that
+25 require a member's physical presence at one location must be held in
+26 state facilities whenever possible.  Meetings conducted using private
+27 facilities must be approved by the director of the office of financial
+28 management, except for facilities provided free of charge.  Meetings of
+29 class three groups affiliated with institutions of higher education do
+30 not require such approval.
+31 (5) Beginning July 1, 2010, through June 30, 2011, class three
+32 groups that are funded by sources other than the state general fund are
+33 encouraged to reduce travel, lodging, and other costs associated with
+34 conducting the business of the group including use of other meeting
+35 formats that do not require travel.
+*Sec. 18 was vetoed.  See message at end of chapter.
+36 *Sec. 19.  RCW 43.03.250 and 2011 c 5 s 905 are each amended to read
+37 as follows:
+p. 37 E2SHB 1795.SL
 
- 1 day of a special election, general election, or primary, no person may,
- 2 within a ((polling place, or in any public area within three hundred
- 3 feet of any entrance to such polling place)) voting center:
- 4 (a) Suggest or persuade or attempt to suggest or persuade any voter
- 5 to vote for or against any candidate or ballot measure;
- 6 (b) Circulate cards or handbills of any kind;
- 7 (c) Solicit signatures to any kind of petition; or
- 8 (d) Engage in any practice which interferes with the freedom of
- 9 voters to exercise their franchise or disrupts the administration of
-10 the ((polling place)) voting center.
-11 (2) No person may obstruct the doors or entries to a building in
-12 which a ((polling place)) voting center or ballot drop location is
-13 located or prevent free access to and from any ((polling place)) voting
-14 center or ballot drop location.  Any sheriff, deputy sheriff, or
-15 municipal law enforcement officer shall prevent such obstruction, and
-16 may arrest any person creating such obstruction.
-17 (3) ((No person may:
-18 (a) Except as provided in RCW 29A.44.050, remove any ballot from
-19 the polling place before the closing of the polls; or
-20 (b) Solicit any voter to show his or her ballot.
-21 (4) No person other than an inspector or judge of election may
-22 receive from any voter a voted ballot or deliver a blank ballot to such
-23 elector.
-24 (5))) Any violation of this section is a gross misdemeanor,
-25 punishable to the same extent as a gross misdemeanor that is punishable
-26 under RCW 9A.20.021, and the person convicted may be ordered to pay the
-27 costs of prosecution.
-28 Sec. 70.  RCW 29A.84.520 and 2003 c 111 s 2122 are each amended to
-29 read as follows:
-30 Any election officer who does any electioneering ((on primary or
-31 election day)) during the voting period that begins eighteen days
-32 before and ends the day of a special election, general election, or
-33 primary, is guilty of a misdemeanor, and upon conviction must be fined
-34 in any sum not exceeding one hundred dollars and pay the costs of
-35 prosecution.
-p. 51 ESSB 5124.SL
+ 1 (1) A part-time, statutory board, commission, council, committee,
+ 2 or other similar group shall be identified as a class four group for
+ 3 purposes of compensation if the group:
+ 4 (a) Has rule-making authority, performs quasi-judicial functions,
+ 5 or has responsibility for the administration or policy direction of a
+ 6 state agency or program;
+ 7 (b) Has duties that are deemed by the legislature to be of
+ 8 overriding sensitivity and importance to the public welfare and the
+ 9 operation of state government; and
+10 (c) Requires service from its members representing a significant
+11 demand on their time that is normally in excess of one hundred hours of
+12 meeting time per year.
+13 (2) Each member of a class four group is eligible to receive
+14 compensation in an amount not to exceed one hundred dollars for each
+15 day during which the member attends an official meeting of the group or
+16 performs statutorily prescribed duties approved by the chairperson of
+17 the group.  A person shall not receive compensation for a day of
+18 service under this section if the person (a) occupies a position,
+19 normally regarded as full-time in nature, in any agency of the federal
+20 government, Washington state government, or Washington state local
+21 government; and (b) receives any compensation from such government for
+22 working that day.
+23 (3) Compensation may be paid a member under this section only if it
+24 is authorized under the law dealing in particular with the specific
+25 group to which the member belongs or dealing in particular with the
+26 members of that specific group.
+27 (4) Beginning July 1, 2010, through June 30, 2011, class four
+28 groups, when feasible, shall use an alternative means of conducting a
+29 meeting that does not require travel while still maximizing member and
+30 public participation and may use a meeting format that requires members
+31 to be physically present at one location only when necessary or
+32 required by law.  Meetings that require a member's physical presence at
+33 one location must be held in state facilities whenever possible.
+34 Meetings conducted using private facilities must be approved by the
+35 director of the office of financial management, except for facilities
+36 provided free of charge.  Meetings of class four groups affiliated with
+37 institutions of higher education do not require such approval.
+*Sec. 19 was vetoed.  See message at end of chapter.
+E2SHB 1795.SL p. 38
 
- 1 Sec. 71.  RCW 29A.84.530 and 2003 c 111 s 2123 are each amended to
- 2 read as follows:
- 3 Deliberately impeding other voters from casting their votes by
- 4 refusing to leave a voting booth or voting device is a misdemeanor and
- 5 is subject to the penalties provided in chapter 9A.20 RCW.  ((The
- 6 precinct)) Election officers may provide assistance in the manner
- 7 provided by ((RCW 29A.44.240)) section 43 of this act to any voter who
- 8 requests it.
- 9 Sec. 72.  RCW 29A.84.540 and 2003 c 111 s 2124 are each amended to
-10 read as follows:
-11 Any person who, without lawful authority, removes a ballot from a
-12 ((polling place)) voting center or ballot drop location is guilty of a
-13 gross misdemeanor punishable to the same extent as a gross misdemeanor
-14 that is punishable under RCW 9A.20.021.
-15 Sec. 73.  RCW 29A.84.545 and 2005 c 242 s 6 are each amended to
-16 read as follows:
-17 Anyone who, without authorization, removes from a ((polling place))
-18 voting center a paper record produced by ((an)) a direct recording
-19 electronic voting device is guilty of a class C felony punishable under
-20 RCW 9A.20.021.
-21 Sec. 74.  RCW 29A.84.550 and 2003 c 111 s 2125 are each amended to
-22 read as follows:
-23 Any person who willfully defaces, removes, or destroys any of the
-24 supplies or materials that the person knows are intended both for use
-25 in a ((polling place)) voting center and for enabling a voter to
-26 prepare his or her ballot is guilty of a class C felony punishable
-27 under RCW 9A.20.021.
-28 Sec. 75.  RCW 29A.84.655 and 2003 c 111 s 2132 are each amended to
-29 read as follows:
-30 Any ((precinct)) election officer who ((knowingly permits any voter
-31 to cast a second vote at any primary or general or special election, or
-32 knowingly permits any person not a qualified voter to vote at any
-33 primary or general or special election)) intentionally tabulates or
-ESSB 5124.SL p. 52
-
- 1 causes to be tabulated, through any act or omission, an invalid ballot
- 2 when the person has actual knowledge that the ballot is invalid, is
- 3 guilty of a class C felony punishable under RCW 9A.20.021.
- 4 Sec. 76.  RCW 29A.84.680 and 2003 c 111 s 2136 and 2003 c 53 s 179
- 5 are each reenacted and amended to read as follows:
- 6 (1) A person who willfully violates any provision of chapter 29A.40
- 7 RCW regarding the assertion or declaration of qualifications to receive
- 8 or cast ((an absentee)) a ballot or unlawfully casts a ((vote by
- 9 absentee)) ballot is guilty of a class C felony punishable under RCW
-10 9A.20.021.
-11 (2) Except as provided in this chapter, a person who willfully
-12 violates any other provision of chapter 29A.40 RCW is guilty of a
-13 misdemeanor.
-14 Sec. 77.  RCW 29A.84.730 and 2003 c 111 s 2139 are each amended to
-15 read as follows:
-16 (1) In any location in which ballots are counted, no person
-17 authorized by law to be present while votes are being counted may
-18 divulge any results of the count of the ballots at any time prior to
-19 ((the closing of the polls for that)) 8:00 p.m. on the day of the
-20 primary or special or general election.
-21 (2) A violation of this section is a gross misdemeanor punishable
-22 to the same extent as a gross misdemeanor that is punishable under RCW
-23 9A.20.021.
-24 Sec. 78.  RCW 27.12.370 and 2006 c 344 s 19 are each amended to
-25 read as follows:
-26 The county legislative authority or authorities shall by resolution
-27 call a special election to be held in such city or town at the next
-28 special election date according to RCW 29A.04.321, and shall cause
-29 notice of such election to be given as provided for in ((RCW
-30 29A.52.351)) section 45 of this act.
-31 The election on the annexation of the city or town into the library
-32 district shall be conducted by the auditor of the county or counties in
-33 which the city or town is located in accordance with the general
-34 election laws of the state and the results thereof shall be canvassed
-35 by the canvassing board of the county or counties.  No person shall be
-p. 53 ESSB 5124.SL
-
- 1 entitled to vote at such election unless he or she is registered to
- 2 vote in said city or town for at least thirty days preceding the date
- 3 of the election.  The ballot proposition shall be in substantially the
- 4 following form:
- 5
- 6
-"Shall the city or town of . . . . . . be annexed to and be
-a part of . . . . . . library district?
- 7   YES  . . . . . . . . . . . . . . . . . . . . . . . . . . . □  
- 8   NO  . . . . . . . . . . . . . . . . . . . . . . . . . . . □"  
- 9 If a majority of the persons voting on the proposition shall vote
-10 in favor thereof, the city or town shall thereupon be annexed and shall
-11 be a part of such library district.
-12 Sec. 79.  RCW 36.83.110 and 1996 c 292 s 4 are each amended to read
-13 as follows:
-14 Any registered voter residing within the boundaries of the road and
-15 bridge service district may file a referendum petition to call an
-16 election to retain any or all commissioners.  Any referendum petition
-17 to call such election shall be filed  with the county auditor no later
-18 than one year before the end of a commissioner's term.  Within ten days
-19 of the filing of a petition, the  county auditor shall confer with the
-20 petitioner concerning form and style of the petition, issue an
-21 identification number for the petition, and write a ballot title for
-22 the measure.  The ballot title shall be posed as a question:  "Shall
-23 (name of commissioner) be retained as a road and bridge service
-24 district commissioner?" and the question shall be posed separately for
-25 each commissioner.  The petitioner shall be notified of the
-26 identification number and ballot title within this ten-day period.
-27 After this notification, the petitioner shall have thirty days in
-28 which to secure on petition forms the signatures of not less than
-29 twenty-five percent of the registered voters residing within the
-30 boundaries of the service district and file the signed petitions with
-31 the county auditor.  Each petition form shall contain the ballot title.
-32 The county auditor shall verify the sufficiency of the signatures on
-33 the petitions.  If sufficient valid signatures are properly submitted,
-34 the county auditor shall submit the referendum measure to the
-35 registered voters residing in the service district in a special
-ESSB 5124.SL p. 54
-
- 1 election no later than one hundred twenty days after the signed
- 2 petition has been filed with the county auditor.  ((The special
- 3 election may be conducted by mail ballot as provided for in chapter
- 4 29.36 RCW.))
- 5 The office of any commissioner for whom there is not a majority
- 6 vote to retain shall be declared vacant.
- 7 Sec. 80.  RCW 36.93.030 and 2006 c 344 s 28 are each amended to
- 8 read as follows:
- 9 (1) There is hereby created and established in each county with a
-10 population of two hundred ten thousand or more a board to be known and
-11 designated as a "boundary review board".
-12 (2) A boundary review board may be created and established in any
-13 other county in the following manner:
-14 (a) The county legislative authority may, by majority vote, adopt
-15 a resolution establishing a boundary review board; or
-16 (b) A petition seeking establishment of a boundary review board
-17 signed by qualified electors residing in the county equal in number to
-18 at least five percent of the votes cast in the county at the last
-19 county general election may be filed with the county auditor.
-20 Upon the filing of such a petition, the county auditor shall
-21 examine the same and certify to the sufficiency of the signatures
-22 thereon.  No person may withdraw his or her name from a petition after
-23 it has been filed with the auditor.  Within thirty days after the
-24 filing of such petition, the county auditor shall transmit the same to
-25 the county legislative authority, together with his or her certificate
-26 of sufficiency.
-27 After receipt of a valid petition for the establishment of a
-28 boundary review board, the county legislative authority shall submit
-29 the question of whether a boundary review board should be established
-30 to the electorate at the next primary or general election according to
-31 RCW 29A.04.321.  Notice of the election shall be given as provided in
-32 ((RCW 29A.52.351)) section 45 of this act and shall include a clear
-33 statement of the proposal to be submitted.
-34 If a majority of the persons voting on the proposition shall vote
-35 in favor of the establishment of the boundary review board, such board
-36 shall thereupon be deemed established.
-p. 55 ESSB 5124.SL
-
- 1 Sec. 81.  RCW 40.24.060 and 2008 c 18 s 4 are each amended to read
+ 1 *Sec. 20.  RCW 43.03.265 and 2011 c 5 s 906 are each amended to read
  2 as follows:
- 3 ((A program participant who is otherwise qualified to vote may
- 4 register as an ongoing absentee voter under RCW 29A.40.040.))  The
- 5 county auditor shall ((transmit the absentee)) mail a ballot to ((the))
- 6 a program participant qualified and registered at the mailing address
- 7 provided.  Neither the name nor the address of a program participant
- 8 shall be included in any list of registered voters available to the
- 9 public.
-10 Sec. 82.  RCW 52.04.071 and 2009 c 115 s 2 are each amended to read
-11 as follows:
-12 The county legislative authority or authorities shall by resolution
-13 call a special election to be held in the city, partial city as set
-14 forth in RCW 52.04.061(2), or town and in the fire protection district
-15 at the next date according to RCW 29A.04.321, and shall cause notice of
-16 the election to be given as provided for in ((RCW 29A.52.351)) section
-17 45 of this act.
-18 The election on the annexation of the city, partial city as set
-19 forth in RCW 52.04.061(2), or town into the fire protection district
-20 shall be conducted by the auditor of the county or counties in which
-21 the city, partial city as set forth in RCW 52.04.061(2), or town and
-22 the fire protection district are located in accordance with the general
-23 election laws of the state.  The results thereof shall be canvassed by
-24 the canvassing board of the county or counties.  No person is entitled
-25 to vote at the election unless he or she is a qualified elector in the
-26 city, partial city as set forth in RCW 52.04.061(2), or town or unless
-27 he or she is a qualified elector within the boundaries of the fire
-28 protection district.  The ballot proposition shall be in substantially
-29 the following form:
-30 "Shall the city, partial city as set forth in RCW 52.04.061(2), or
-31 town of . . . . . . be annexed to and be a part of . . . . . . fire
-32 protection district?
-33 YES . . . . . . . . . .
-34 NO  . . . . . . . . . . "
-35 If a majority of the persons voting on the proposition in the city,
-36 partial city as set forth in RCW  52.04.061(2), or town and a majority
-ESSB 5124.SL p. 56
+ 3 (1) Any part-time commission that has rule-making authority,
+ 4 performs quasi-judicial functions, has responsibility for the policy
+ 5 direction of a health profession credentialing program, and performs
+ 6 regulatory and licensing functions with respect to a health care
+ 7 profession licensed under Title 18 RCW shall be identified as a class
+ 8 five group for purposes of compensation.
+ 9 (2) Except as otherwise provided in this section, each member of a
+10 class five group is eligible to receive compensation in an amount not
+11 to exceed two hundred fifty dollars for each day during which the
+12 member attends an official meeting of the group or performs statutorily
+13 prescribed duties approved by the chairperson of the group.  A person
+14 shall not receive compensation for a day of service under this section
+15 if the person (a) occupies a position, normally regarded as full-time
+16 in nature, in any agency of the federal government, Washington state
+17 government, or Washington state local government; and (b) receives any
+18 compensation from such government for working that day.
+19 (3) Compensation may be paid a member under this section only if it
+20 is necessarily incurred in the course of authorized business consistent
+21 with the responsibilities of the commission established by law.
+22 (4) Beginning July 1, 2010, through June 30, 2011, no person
+23 designated as a member of a class five board, commission, council,
+24 committee, or similar group may receive an allowance for subsistence,
+25 lodging, or travel expenses if the allowance cost is funded by the
+26 state general fund.  Exceptions may be granted under section 605,
+27 chapter 3, Laws of 2010.  Class five groups, when feasible, shall use
+28 an alternative means of conducting a meeting that does not require
+29 travel while still maximizing member and public participation and may
+30 use a meeting format that requires members to be physically present at
+31 one location only when necessary or required by law.  Meetings that
+32 require a member's physical presence at one location must be held in
+33 state facilities whenever possible.  Meetings conducted using private
+34 facilities must be approved by the director of the office of financial
+35 management, except for facilities provided free of charge.  Meetings of
+36 class five groups affiliated with institutions of higher education do
+37 not require such approval.
+p. 39 E2SHB 1795.SL
 
- 1 of the persons voting on the proposition in the fire protection
- 2 district vote in favor thereof, the city, partial city as set forth in
- 3 RCW 52.04.061(2), or town shall be annexed and shall be a part of the
- 4 fire protection district.
- 5 Sec. 83.  RCW 85.38.125 and 1991 c 349 s 15 are each amended to
- 6 read as follows:
- 7 (1) If a special district has less than five hundred qualified
- 8 voters, then the special district must contract with the county auditor
- 9 to conduct the special district elections.  ((The county auditor has
-10 the discretion as to whether to conduct the election by mail.))
-11 (2) If a special district has at least five hundred qualified
-12 voters, the special district may ((contract with the county auditor to
-13 staff the voting site during the election or)) contract with the county
-14 auditor to conduct the election ((by mail)).  A special district with
-15 at least five hundred qualified voters may also choose to conduct its
-16 own elections.  A special district that conducts its own elections must
-17 enter into an agreement with the county auditor that specifies the
-18 responsibilities of both parties.
-19 (((3) If the county auditor conducts a special district election by
-20 mail, then the provisions of chapter 29.36 RCW which govern elections
-21 by mail, except for the requirements of RCW 29.36.120, shall apply.))
-22 Sec. 84.  RCW 90.72.040 and 1997 c 447 s 20 are each amended to
-23 read as follows:
-24 (1) The county legislative authority may create a shellfish
-25 protection district on its own motion or by submitting the question to
-26 the voters of the proposed district and obtaining the approval of a
-27 majority of those voting.  The boundaries of the district shall be
-28 determined by the legislative authority.  The legislative authority may
-29 create more than one district.  A district may include any area or
-30 areas within the county, whether incorporated or unincorporated.
-31 Counties shall coordinate and cooperate with cities, towns, and water-
-32 related special districts within their boundaries in establishing
-33 shellfish protection districts and carrying out shellfish protection
-34 programs.  Where a portion of the proposed district lies within an
-35 incorporated area, the county shall develop procedures for the
-36 participation of the city or town in the determination of the
-p. 57 ESSB 5124.SL
+ 1 (5) Beginning July 1, 2010, through June 30, 2011, class five
+ 2 groups that are funded by sources other than the state general fund are
+ 3 encouraged to reduce travel, lodging, and other costs associated with
+ 4 conducting the business of the group including use of other meeting
+ 5 formats that do not require travel.
+*Sec. 20 was vetoed.  See message at end of chapter.
+ 6 *Sec. 21.  2010 c 3 s 602 (uncodified) is amended to read as
+ 7 follows:
+ 8 (1) From March 17, 2010, until July 1, 2011, state agencies of the
+ 9 legislative, executive, and judicial branches shall not enter into any
+10 contracts or other agreements entered into for the acquisition of
+11 personal services not related to an emergency or other catastrophic
+12 event that requires government action to protect life or public safety.
+13 (2) This section does not apply to personal services contracts or
+14 other agreements for the acquisition of personal services where the
+15 costs are funded exclusively from private or federal grants, where the
+16 costs are for tax and fee collection,  where the costs are for revenue
+17 generation and auditing activities, where the costs are for the review
+18 and research conducted by the joint transportation committee pursuant
+19 to RCW 44.04.300, where the costs are necessary to receive or maintain
+20 federal funds by the state, or((, in)) to institutions of higher
+21 education((, where the costs are not funded from state funds or
+22 tuition)).  This section also does not apply where costs are related to
+23 hearing officers, where costs are related to real estate appraisals or
+24 habitat assessments, where costs are related to carrying out a court
+25 order, or where costs are related to information technology contracts
+26 related to an information services board approved information
+27 technology project, or where costs are related to judicial information
+28 system technology projects.
+29 (3) Exceptions to this section may be granted under section 605,
+30 chapter 3, Laws of 2010.
+*Sec. 21 was vetoed.  See message at end of chapter.
+31 *Sec. 22.  2010 c 3 s 603 (uncodified) is amended to read as
+32 follows:
+33 (1) From March 17, 2010, until July 1, 2011, state agencies of the
+34 legislative, executive, and judicial branches shall not enter into any
+35 contracts or other agreements for the acquisition of any item of
+E2SHB 1795.SL p. 40
 
- 1 boundaries of the district and the administration of the district,
- 2 including funding of the district's programs.  The legislative
- 3 authority of more than one county may by agreement provide for the
- 4 creation of a district including areas within each of those counties.
- 5 County legislative authorities are encouraged to coordinate their plans
- 6 and programs to protect shellfish growing areas, especially where
- 7 shellfish growing areas are located within the boundaries of more than
- 8 one county.  The legislative authority or authorities creating a
- 9 district may abolish a shellfish protection district on its or their
-10 own motion or by submitting the question to the voters of the district
-11 and obtaining the approval of a majority of those voting.
-12 (2) If the county legislative authority creates a shellfish
-13 protection district by its own motion, any registered voter residing
-14 within the boundaries of the shellfish protection district may file a
-15 referendum petition to repeal the ordinance that created the district.
-16 Any referendum petition to repeal the ordinance creating the shellfish
-17 protection district shall be filed with the county auditor within seven
-18 days of passage of the ordinance.  Within ten days of the  filing of a
-19 petition, the county auditor shall confer with the petitioner
-20 concerning form and style of the petition, issue an identification
-21 number for the petition, and write a ballot title for the measure.  The
-22 ballot title shall be posed as a question so that an affirmative answer
-23 to the question and an affirmative vote on the measure results in
-24 creation of the shellfish protection district and a negative answer to
-25 the question and a negative vote on the measure results in the
-26 shellfish protection district not being created.  The petitioner shall
-27 be notified of the identification number and ballot title within this
-28 ten-day period.
-29 After this notification, the petitioner shall have thirty days in
-30 which to secure on petition forms the signatures of not less than
-31 twenty-five percent of the registered voters residing within the
-32 boundaries of the shellfish protection district and file the signed
-33 petitions with the county auditor.  Each petition form shall contain
-34 the ballot title and full text of the measure to be referred.  The
-35 county auditor shall verify the sufficiency of the signatures on the
-36 petitions.  If sufficient valid signatures are properly submitted, the
-37 county auditor shall submit the referendum measure to the registered
-38 voters residing in the shellfish protection district in a special
-ESSB 5124.SL p. 58
+ 1 equipment the cost of which exceeds five thousand dollars and is not
+ 2 related to an emergency or other catastrophic event that requires
+ 3 government action to protect life or public safety.
+ 4 (2) This section does not apply to the unemployment insurance
+ 5 program of the employment security department, to costs that are for
+ 6 tax and fee collection, for revenue generation and audit activities, or
+ 7 for receiving or maintaining federal funds by the state, or((, in)) to
+ 8 institutions of higher education((, to costs not funded from state
+ 9 funds or tuition)).  This section also does not apply to costs that are
+10 funded exclusively from private or federal grants, or for equipment
+11 necessary to complete a project funded in the omnibus capital or
+12 transportation appropriation acts, or the operational divisions of the
+13 department of information services, or cost related to the
+14 continuation, renewal, or establishment of maintenance for existing
+15 computer software licensing and existing computer hardware, or for
+16 costs related to the judicial information system.
+17 (3) Exceptions to this section may be granted under section 605,
+18 chapter 3, Laws of 2010.
+*Sec. 22 was vetoed.  See message at end of chapter.
+19 *Sec. 23.  2010 c 3 s 604 (uncodified) is amended to read as
+20 follows:
+21 (1) State agencies of the legislative, executive, and judicial
+22 branches shall not make expenditures for the cost or reimbursement of
+23 out-of-state travel or out-of-state training by state employees where
+24 the travel or training is not related to an emergency or other
+25 catastrophic event that requires government action to protect life or
+26 public safety, or direct service delivery, and the travel or training
+27 occurs after March 17, 2010, and before July 1, 2011.
+28 (2) This section does not apply to travel expenditures when the
+29 costs are funded exclusively from private or federal grants.  This
+30 section does not apply to the unemployment insurance program of the
+31 employment security department, to costs that are for tax and fee
+32 collection, for revenue generation and audit activities, or for
+33 receiving or maintaining federal funds by the state, or((, in)) to
+34 institutions of higher education((, to costs not funded from state
+35 funds or tuition)).  This section also does not apply to costs related
+36 to carrying out a court order or to costs to travel by air into
+37 Washington state from any airport located in a contiguous state of
+p. 41 E2SHB 1795.SL
 
- 1 election no later than one hundred twenty days after the signed
- 2 petition has been filed with the county auditor.  ((The special
- 3 election may be conducted by mail ballot as provided for in chapter
- 4 29.36 RCW.))
- 5 (3) The county legislative authority shall not impose fees, rates,
- 6 or charges for shellfish protection district programs upon properties
- 7 on which fees, rates, or charges are imposed under chapter 36.89 or
- 8 36.94 RCW for substantially the same programs and services.
- 9 NEW SECTION.  Sec. 85.  The county auditor of any county that
-10 maintained poll sites as of the effective date of this section shall
-11 notify by mail each registered poll voter that all future primaries,
-12 special elections, and general elections will be conducted by mail.
-13 NEW SECTION.  Sec. 86.  The following acts or parts of acts are
+ 1 which the largest city is part of a metropolitan statistical area with
+ 2 a city located in Washington state, or to motor vehicle and parking
+ 3 costs for single day travel to a contiguous state or British Columbia,
+ 4 Canada.
+ 5 (3) Exceptions to this section may be granted under section 605,
+ 6 chapter 3, Laws of 2010.
+*Sec. 23 was vetoed.  See message at end of chapter.
+ 7 *Sec. 24.  2010 1st sp.s. c 37 s 901 (uncodified) is amended to read
+ 8 as follows:
+ 9 (1) From May 4, 2010, until July 1, 2011, state agencies of the
+10 legislative, executive, and judicial branches shall not establish new
+11 staff positions or fill vacant existing staff positions except as
+12 specifically authorized by this section.
+13 (2) The following activities of state agencies are exempt from
+14 subsection (1) of this section:
+15 (a) Direct custody, supervision, and patient care in corrections,
+16 juvenile rehabilitation, institutional care of veterans, the mentally
+17 ill, developmentally disabled, state hospitals, the special commitment
+18 center, and the schools for the blind and the deaf;
+19 (b) Direct protective services to children and other vulnerable
+20 populations in the department of social and health services;
+21 (c) Washington state patrol investigative services and field
+22 enforcement;
+23 (d) Hazardous materials response and emergency cleanup;
+24 (e) Emergency public health and patient safety response and the
+25 public health laboratory;
+26 (f) Military operations and emergency management within the
+27 military department;
+28 (g) Firefighting;
+29 (h) Enforcement officers in the department of fish and wildlife,
+30 the liquor control board, the gambling commission, and the department
+31 of natural resources;
+32 (i) Park rangers at the parks and recreation commission;
+33 (j) Seasonal employment by natural resources agencies to the extent
+34 that employment levels do not exceed the prior fiscal year;
+35 (k) Seasonal employment in the department of transportation
+36 maintenance programs to the extent that employment levels do not exceed
+37 the prior fiscal year;
+E2SHB 1795.SL p. 42
+
+ 1 (l) Employees hired on a seasonal basis by the department of
+ 2 agriculture for inspection and certification of agricultural products
+ 3 and for insect detection;
+ 4 (m) Activities directly related to tax and fee collection, revenue
+ 5 generation, auditing, and recovery;
+ 6 (n) In institutions of higher education, ((any positions directly
+ 7 related to academic programs, as well as positions not funded from
+ 8 state funds or tuition, positions that are filled by enrolled students
+ 9 at their own institution as student workers, positions in campus police
+10 and security, positions related to emergency management and response,
+11 and positions related to student health care and counseling)) all
+12 positions;
+13 (o) Operations of the state lottery and liquor control board
+14 business enterprises;
+15 (p) The unemployment insurance program of the employment security
+16 department; and
+17 (q) Activities that are necessary to receive or maintain federal
+18 funds by the state.
+19 (3) The exemptions specified in subsection (2) of this section do
+20 not require the establishment of new staff positions or the filling of
+21 vacant staff positions in the activities specified.
+22 (4) Exceptions to this section may be granted under section 605
+23 ((of this act)), chapter 3, Laws of 2010.
+24 (5) Also exempted from this section are positions related to
+25 facility realignments in the department of corrections, positions
+26 related to the transfer of programs between state agencies assumed in
+27 ((this act)) chapter 3, Laws of 2010, and disability determination
+28 staff funded solely by federal funds.
+*Sec. 24 was vetoed.  See message at end of chapter.
+29 *Sec. 25.  2010 c 1 s 8 (uncodified) is amended to read as follows:
+30 (1) Notwithstanding sections 1 through 5, chapter 1, Laws of 2010,
+31 institutions of higher education may grant a wage or salary increase
+32 for additional academic responsibilities during the summer quarter if
+33 the following conditions are met:
+34 (a) The salary increase can be paid within existing resources; and
+35 (b) The salary increase will not adversely impact the provision of
+36 client services.
+p. 43 E2SHB 1795.SL
+
+ 1 (2) Notwithstanding sections 1 through 5, chapter 1, Laws of 2010,
+ 2 and provided that any increase is not funded from state funds,
+ 3 institutions of higher education may grant a wage or salary increase to
+ 4 critical academic personnel as needed for retention purposes where the
+ 5 loss of such personnel would be likely to result in a loss of grant or
+ 6 other funding.
+ 7 (3) Any institution granting a wage or salary increase under this
+ 8 section from February 15, 2010, through June 30, 2011, shall submit a
+ 9 report to the fiscal committees of the legislature no later than July
+10 31, 2011, detailing the positions for which salary increases were
+11 granted, the size of the increases, and the reasons for giving the
+12 increases.
+*Sec. 25 was vetoed.  See message at end of chapter.
+13 NEW SECTION.  Sec. 26.  The following acts or parts of acts are
 14 each repealed:
-15 (1) RCW 29A.04.049 (Election board) and 2003 c 111 s 109 & 1986 c
-16 167 s 1;
-17 (2) RCW 29A.04.115 (Poll-site ballot counting devices) and 2003 c
-18 111 s 120;
-19 (3) RCW 29A.04.128 (Primary) and 2004 c 271 s 152;
-20 (4) RCW 29A.08.430 (Transfer on day of primary, special election,
-21 or general election) and 2009 c 369 s 24, 2004 c 267 s 123, & 2003 c
-22 111 s 230;
-23 (5) RCW 29A.12.090 (Single district and precinct) and 2003 c 111 s
-24 309;
-25 (6) RCW 29A.16.010 (Intent--Duties of county auditors) and 2004 c
-26 267 s 315, 2003 c 111 s 401, 1999 c 298 s 13, 1985 c 205 s 1, & 1979
-27 ex.s. c 64 s 1;
-28 (7) RCW 29A.16.020 (Alternative polling places or procedures) and
-29 2003 c 111 s 402, 1999 c 298 s 15, & 1985 c 205 s 5;
-30 (8) RCW 29A.16.030 (Costs for modifications--Alternatives--Election
-31 costs) and 2003 c 111 s 403, 1999 c 298 s 20, & 1985 c 205 s 12;
-32 (9) RCW 29A.16.060 (Combining or dividing precincts, election
-33 boards) and 2003 c 111 s 406;
-34 (10) RCW 29A.16.110 (Polling place--May be located outside
-35 precinct) and 2003 c 111 s 407 & 1965 c 9 s 29.48.005;
-p. 59 ESSB 5124.SL
+15 (1) RCW 28B.10.920 (Performance agreements--Generally) and 2008 c
+16 160 s 2;
+17 (2) RCW 28B.10.921 (Performance agreements--Contents) and 2008 c
+18 160 s 3; and
+19 (3) RCW 28B.10.922 (Performance agreements--State committee--
+20 Development of final proposals--Implementation--Updates) and 2008 c 160
+21 s 4.
+22 NEW SECTION.  Sec. 27.  The office of financial management shall
+23 work with the appropriate state agencies as determined by the office of
+24 financial management, and the council of presidents to convene an
+25 interagency work group to develop and implement improved administration
+26 and management practices that enhance the efficiency and effectiveness
+27 of operations throughout higher education campuses.  The council of
+28 presidents shall appoint a lead higher education institution to provide
+29 administrative support to the work group within that institution's
+30 current resources.  The work group shall report to the legislature by
+31 November 15, 2012, and November 15, 2013, on its progress, anticipated
+32 outcomes, policy recommendations, and performance measures for
+33 demonstrating achievement of improved efficiencies and effectiveness.
+34 NEW SECTION.  Sec. 28.  A new section is added to chapter 28B.76
+35 RCW to read as follows:
+E2SHB 1795.SL p. 44
 
- 1 (11) RCW 29A.16.120 (Polling place--Use of county, municipality, or
- 2 special district facilities) and 2003 c 111 s 408;
- 3 (12) RCW 29A.16.130 (Public buildings as polling places) and 2004
- 4 c 267 s 316 & 2003 c 111 s 409;
- 5 (13) RCW 29A.16.140 (Inaccessible polling places--Auditors' list)
- 6 and 2003 c 111 s 410;
- 7 (14) RCW 29A.16.150 (Polling places--Accessibility required,
- 8 exceptions) and 2003 c 111 s 411;
- 9 (15) RCW 29A.16.160 (Review by and recommendations of disabled
-10 voters) and 2003 c 111 s 412;
-11 (16) RCW 29A.16.170 (County auditors--Notice of accessibility) and
-12 2003 c 111 s 413;
-13 (17) RCW 29A.24.151 (Notice of void in candidacy) and 2004 c 271 s
-14 163;
-15 (18) RCW 29A.24.161 (Filings to fill void in candidacy--How made)
-16 and 2004 c 271 s 164;
-17 (19) RCW 29A.40.030 (Request on behalf of family member) and 2003
-18 c 111 s 1003;
-19 (20) RCW 29A.40.040 (Ongoing status--Request--Termination) and 2003
-20 c 111 s 1004;
-21 (21) RCW 29A.40.061 (Issuance of ballot and other materials) and
-22 2009 c 369 s 38 & 2004 c 271 s 134;
-23 (22) RCW 29A.40.061 (Issuance of ballot and other materials) and
-24 2009 c 415 s 6 & 2004 c 271 s 134;
-25 (23) RCW 29A.40.080 (Delivery of ballot, qualifications for) and
-26 2003 c 111 s 1008;
-27 (24) RCW 29A.40.120 (Report of count) and 2003 c 111 s 1012;
-28 (25) RCW 29A.40.140 (Challenges) and 2006 c 320 s 8 & 2003 c 111 s
-29 1014;
-30 (26) RCW 29A.44.010 (Interference with voter prohibited) and 2003
-31 c 111 s 1101;
-32 (27) RCW 29A.44.020 (List of who has and who has not voted) and
-33 2003 c 111 s 1102, 1977 ex.s. c 361 s 83, & 1965 c 9 s 29.51.125;
-34 (28) RCW 29A.44.030 (Taking papers into voting booth) and 2004 c
-35 267 s 317 & 2003 c 111 s 1103;
-36 (29) RCW 29A.44.040 (Official ballots--Vote only once--Incorrectly
-37 marked ballots) and 2004 c 267 s 318 & 2003 c 111 s 1104;
-ESSB 5124.SL p. 60
+ 1 (1) The board, the state board for community and technical
+ 2 colleges, the council of presidents, the four-year institutions of
+ 3 higher  education,  the  private  independent  higher  education
+ 4 institutions, and the private career schools shall collaborate to carry
+ 5 out the following goals:
+ 6 (a) Increase the number of students who receive academic credit for
+ 7 prior learning and the number of students who receive credit for prior
+ 8 learning that counts towards their major or towards earning their
+ 9 degree, certificate, or credential, while ensuring that credit is
+10 awarded only for high quality, course-level competencies;
+11 (b) Increase the number and type of academic credits accepted for
+12 prior learning in institutions of higher education, while ensuring that
+13 credit is awarded only for high quality, course-level competencies;
+14 (c) Develop transparent policies and practices in awarding academic
+15 credit for prior learning;
+16 (d) Improve prior learning assessment practices across the
+17 institutions of higher education;
+18 (e) Create tools to develop faculty and staff knowledge and
+19 expertise in awarding credit for prior learning and to share exemplary
+20 policies and practices among institutions of higher education;
+21 (f) Develop articulation agreements when patterns of credit for
+22 prior learning are identified for particular programs and pathways; and
+23 (g) Develop outcome measures to track progress on the goals
+24 outlined in this section.
+25 (2) The board shall convene the academic credit for prior learning
+26 work group.
+27 (a) The work group must include the following members:
+28 (i) One representative from the higher education coordinating
+29 board;
+30 (ii) One representative from the state board for community and
+31 technical colleges;
+32 (iii) One representative from the council of presidents;
+33 (iv) Two representatives each from faculty from two and four-year
+34 institutions of higher education;
+35 (v) Two representatives from private career schools;
+36 (vi) Two representatives from business; and
+37 (vii) Two representatives from labor.
+p. 45 E2SHB 1795.SL
 
- 1 (30) RCW 29A.44.045 (Electronic voting devices--Paper records) and
- 2 2005 c 242 s 2;
- 3 (31) RCW 29A.44.050 (Ballot pick up, delivery, and transportation)
- 4 and 2003 c 111 s 1105;
- 5 (32) RCW 29A.44.060 (Voting booths) and 2003 c 111 s 1106;
- 6 (33) RCW 29A.44.070 (Opening and closing polls) and 2003 c 111 s
- 7 1107;
- 8 (34) RCW 29A.44.080 (Polls open continuously--Announcement of
- 9 closing) and 2003 c 111 s 1108;
-10 (35) RCW 29A.44.090 (Double voting prohibited) and 2003 c 111 s
-11 1109, 1987 c 346 s 13, & 1965 c 9 s 29.36.050;
-12 (36) RCW 29A.44.110 (Delivery of supplies) and 2003 c 111 s 1110;
-13 (37) RCW 29A.44.120 (Delivery of precinct lists to polls) and 2003
-14 c 111 s 1111;
-15 (38) RCW 29A.44.130 (Additional supplies for paper ballots) and
-16 2003 c 111 s 1112 & 1977 ex.s. c 361 s 82;
-17 (39) RCW 29A.44.140 (Voting and registration instructions and
-18 information) and 2003 c 111 s 1113;
-19 (40) RCW 29A.44.150 (Time for arrival of officers) and 2003 c 111
-20 s 1114;
-21 (41) RCW 29A.44.160 (Inspection of voting equipment) and 2003 c 111
-22 s 1115;
-23 (42) RCW 29A.44.170 (Flag) and 2003 c 111 s 1116;
-24 (43) RCW 29A.44.180 (Opening the polls) and 2003 c 111 s 1117;
-25 (44) RCW 29A.44.190 (Voting devices--Periodic examination) and 2003
-26 c 111 s 1118;
-27 (45) RCW 29A.44.201 (Issuing ballot to voter--Challenge) and 2004
-28 c 271 s 136;
-29 (46) RCW 29A.44.205 (Identification required) and 2005 c 243 s 7;
-30 (47) RCW 29A.44.207 (Provisional ballots) and 2005 c 243 s 6;
-31 (48) RCW 29A.44.210 (Signature required--Procedure if voter unable
-32 to sign name) and 2003 c 111 s 1120, 1990 c 59 s 41, 1971 ex.s. c 202
-33 s 41, 1967 ex.s. c 109 s 9, 1965 ex.s. c 156 s 5, & 1965 c 9 s
-34 29.51.060;
-35 (49) RCW 29A.44.221 (Casting vote) and 2004 c 271 s 137;
-36 (50) RCW 29A.44.225 (Voter using electronic voting device) and 2005
-37 c 242 s 4;
-38 (51) RCW 29A.44.231 (Record of participation) and 2004 c 271 s 138;
-p. 61 ESSB 5124.SL
+ 1 (b) The purpose of the work group is to coordinate and implement
+ 2 the goals in subsection (1) of this section.
+ 3 (3) The board shall report progress on the goals and outcome
+ 4 measures annually by December 31st.
+ 5 (4) For the purposes of this section, "prior learning" means the
+ 6 knowledge and skills gained through work and life experience; through
+ 7 military training and experience; and through formal and informal
+ 8 education and training from in-state and out-of-state institutions
+ 9 including foreign institutions.
+10 NEW SECTION.  Sec. 29.  (1) The legislature finds that the methods
+11 of providing funds to four-year public institutions of higher education
+12 are based upon factors such as prior years' budget provisos and
+13 inaccurate assumptions about the number of full-time equivalent
+14 enrollments.  The bases for these funding assumptions have grown
+15 disconnected to legislative expectations and lack transparency and
+16 accountability.
+17 (2) A joint select legislative task force on the baccalaureate
+18 funding formula is established.  The task force shall consist of the
+19 following members:
+20 (a) Two members from each caucus of the senate appointed by the
+21 president of the senate, two of the members must be members of the ways
+22 and means committee and two must be members of the higher education and
+23 workforce development committee; and
+24 (b) Two members from each caucus of the house of representatives
+25 appointed by the speaker of the house of representatives, two of the
+26 members must be members of the ways and means committee and two must be
+27 members of the higher education committee.
+28 (3) The task force shall:
+29 (a) Review statutes and budget provisos which govern public
+30 institutions offering baccalaureate degrees;
+31 (b) Specify the range of public interests and outcomes which are
+32 served by public expenditures for higher education services;
+33 (c) Review the basis for the state funding of public institutions
+34 offering baccalaureate degrees; and
+35 (d) Prepare and approve a recommended state operating budget method
+36 which offers greater efficacy, transparency, and accountability for
+37 baccalaureate institutions which receive public funds.
+E2SHB 1795.SL p. 46
 
- 1 (52) RCW 29A.44.240 (Disabled voters) and 2003 c 111 s 1123, 2003
- 2 c 53 s 180, 1981 c 34 s 1, 1965 ex.s. c 101 s 17, & 1965 c 9 s
- 3 29.51.200;
- 4 (53) RCW 29A.44.250 (Tabulation of paper ballots before close of
- 5 polls) and 2003 c 111 s 1124 & 1990 c 59 s 54;
- 6 (54) RCW 29A.44.260 (Voters in polling place at closing time) and
- 7 2003 c 111 s 1125;
- 8 (55) RCW 29A.44.265 (Provisional ballot after polls close) and 2004
- 9 c 267 s 501;
-10 (56) RCW 29A.44.270 (Unused ballots) and 2003 c 111 s 1126, 1990 c
-11 59 s 52, 1977 ex.s. c 361 s 84, 1965 ex.s. c 101 s 6, & 1965 c 9 s
-12 29.54.010;
-13 (57) RCW 29A.44.280 (Duties of election officers after unused
-14 ballots secure) and 2003 c 111 s 1127 & 1990 c 59 s 53;
-15 (58) RCW 29A.44.290 (Return of precinct lists after election--
-16 Public records) and 2003 c 111 s 1128;
-17 (59) RCW 29A.44.310 (Initialization) and 2003 c 111 s 1129;
-18 (60) RCW 29A.44.320 (Delivery and sealing) and 2003 c 111 s 1130;
-19 (61) RCW 29A.44.330 (Memory packs) and 2003 c 111 s 1131;
-20 (62) RCW 29A.44.340 (Incorrectly marked ballots) and 2003 c 111 s
-21 1132;
-22 (63) RCW 29A.44.350 (Failure of device) and 2004 c 267 s 320 & 2003
-23 c 111 s 1133;
-24 (64) RCW 29A.44.410 (Appointment of judges and inspector) and 2003
-25 c 111 s 1134, 1991 c 106 s 1, 1983 1st ex.s. c 71 s 7, 1965 ex.s. c 101
-26 s 1, & 1965 c 9 s 29.45.010;
-27 (65) RCW 29A.44.420 (Appointment of clerks--Party representation--
-28 Hour to report) and 2003 c 111 s 1135, 1965 ex.s. c 101 s 2, & 1965 c
-29 9 s 29.45.020;
-30 (66) RCW 29A.44.430 (Nomination) and 2003 c 111 s 1136, 1991 c 106
-31 s 2, 1987 c 295 s 16, 1965 ex.s. c 101 s 3, & 1965 c 9 s 29.45.030;
-32 (67) RCW 29A.44.440 (Vacancies--How filled--Inspector's authority)
-33 and 2003 c 111 s 1137;
-34 (68) RCW 29A.44.450 (One set of precinct election officers,
-35 exceptions--Counting board--Receiving board) and 2003 c 111 s 1138,
-36 1994 c 223 s 91, 1973 c 102 s 2, 1965 ex.s. c 101 s 4, & 1965 c 9 s
-37 29.45.050;
-38 (69) RCW 29A.44.460 (Duties--Generally) and 2003 c 111 s 1139;
-ESSB 5124.SL p. 62
+ 1 (4) The task force shall use legislative facilities, and staff
+ 2 support shall be provided by senate committee services and the house
+ 3 office of program research.  The meetings of the task force shall be
+ 4 planned for times which coincide with regular meetings of legislative
+ 5 committees to the maximum extent possible.
+ 6 (5) Members of the task force shall not be reimbursed for travel
+ 7 expenses.
+ 8 (6) The task force shall report its findings and recommendations to
+ 9 the governor and appropriate committees of the legislature by January
+10 16, 2012.
+11 (7) This section expires June 30, 2012.
+12 NEW SECTION.  Sec. 30.  This act may be known and cited as the
+13 higher education opportunity act.
+14 NEW SECTION.  Sec. 31.  A new section is added to chapter 44.28 RCW
+15 to read as follows:
+16 (1) During calendar year 2018, the joint committee shall complete
+17 a systemic performance audit of the tuition-setting authority in RCW
+18 28B.15.067 granted to the governing boards of the state universities,
+19 regional universities, and The Evergreen State College.  The audit must
+20 include a separate analysis of both the authority granted in RCW
+21 28B.15.067(3) and the authority in RCW 28B.15.067(4).  The purpose of
+22 the audit is to evaluate the impact of institutional tuition-setting
+23 authority on student access, affordability, and institutional quality.
+24 (2) The audit must include an evaluation of the following outcomes
+25 for each four-year institution of higher education:
+26 (a) Changes in undergraduate enrollment, retention, and graduation
+27 by race and ethnicity, gender, state and county of origin, age, and
+28 socioeconomic status;
+29 (b) The impact on student transferability, particularly from
+30 Washington community and technical colleges;
+31 (c) Changes in time and credits to degree;
+32 (d) Changes in the number and availability of online programs and
+33 undergraduate enrollments in the programs;
+34 (e) Changes in enrollments in the running start and other dual
+35 enrollment programs;
+p. 47 E2SHB 1795.SL
 
- 1 (70) RCW 29A.44.470 (Application to other primaries or elections)
- 2 and 2003 c 111 s 1140;
- 3 (71) RCW 29A.44.480 (Inspector as chair--Authority) and 2003 c 111
- 4 s 1141 & 1965 c 9 s 29.45.070;
- 5 (72) RCW 29A.44.490 (Oaths of officers required) and 2003 c 111 s
- 6 1142;
- 7 (73) RCW 29A.44.500 (Oath of inspectors, form) and 2003 c 111 s
- 8 1143;
- 9 (74) RCW 29A.44.510 (Oath of judges, form) and 2003 c 111 s 1144;
-10 (75) RCW 29A.44.520 (Oath of clerks, form) and 2003 c 111 s 1145;
-11 (76) RCW 29A.44.530 (Compensation) and 2003 c 111 s 1146, 1971
-12 ex.s. c 124 s 2, & 1965 c 9 s 29.45.120;
-13 (77) RCW 29A.46.010 ("Disability access voting location.") and 2004
-14 c 267 s 301;
-15 (78) RCW 29A.46.020 ("Disability access voting period.") and 2006
-16 c 207 s 5 & 2004 c 267 s 302;
-17 (79) RCW 29A.46.030 ("In-person disability access voting.") and
-18 2004 c 267 s 303;
-19 (80) RCW 29A.46.110 (When allowed--Multiple voting prevention) and
-20 2006 c 207 s 6 & 2004 c 267 s 304;
-21 (81) RCW 29A.46.120 (Locations and hours) and 2004 c 267 s 305;
-22 (82)  RCW  29A.46.130  (Compliance  with  federal  and  state
-23 requirements) and 2004 c 267 s 306;
-24 (83) RCW 29A.48.010 (Mail ballot counties and precincts) and 2009
-25 c 103 s 1, 2005 c 241 s 1, & 2004 c 266 s 14;
-26 (84) RCW 29A.48.020 (Special elections) and 2004 c 266 s 15;
-27 (85) RCW 29A.48.030 (Odd-year primaries) and 2003 c 111 s 1203;
-28 (86) RCW 29A.48.040 (Depositing ballots--Replacement ballots) and
-29 2003 c 111 s 1204, 2001 c 241 s 18, & 1983 1st ex.s. c 71 s 3;
-30 (87) RCW 29A.48.050 (Return of voted ballot) and 2006 c 206 s 8 &
-31 2003 c 111 s 1205;
-32 (88) RCW 29A.48.060 (Ballot contents--Counting) and 2003 c 111 s
-33 1206, 2001 c 241 s 20, 1993 c 417 s 5, 1990 c 59 s 76, 1983 1st ex.s.
-34 c 71 s 5, & 1967 ex.s. c 109 s 7;
-35 (89) RCW 29A.52.311 (Notice of primary) and 2004 c 271 s 145;
-36 (90) RCW 29A.52.351 (Notice of election) and 2004 c 271 s 175;
-37 (91) RCW 29A.60.030 (Tabulation continuous) and 2004 c 266 s 16 &
-38 2003 c 111 s 1503;
-p. 63 ESSB 5124.SL
+ 1 (f) Impacts on funding levels for state student financial aid
+ 2 programs;
+ 3 (g) Any changes in the percent of students who apply for student
+ 4 financial aid using the free application for federal student aid
+ 5 (FAFSA);
+ 6 (h) Any changes in the percent of students who apply for available
+ 7 tax credits;
+ 8 (i) Information on the use of building fee revenue by fiscal or
+ 9 academic year; and
+10 (j) Undergraduate tuition and fee rates compared to undergraduate
+11 tuition and fee rates at similar institutions in the global challenge
+12 states.
+13 (3) The audit must include recommendations on whether to continue
+14 tuition-setting authority beyond the 2018-19 academic year.
+15 (4) In conducting the audit, the auditor shall solicit input from
+16 key higher education stakeholders, including but not limited to
+17 students and their families, faculty, and staff.  To the maximum extent
+18 possible, data for the University of Washington and Washington State
+19 University shall be disaggregated by branch campus.
+20 (5) The auditor shall report findings and recommendations to the
+21 appropriate committees of the legislature by December 15, 2018.
+22 (6) This section expires December 31, 2018.
+23 NEW SECTION.  Sec. 32.  Sections 21 through 26 of this act are
+24 necessary for the immediate preservation of the public peace, health,
+25 or safety, or support of the state government and its existing public
+26 institutions, and take effect immediately.
+27 NEW SECTION.  Sec. 33.  The higher education coordinating board,
+28 the state board for community and technical colleges, and the council
+29 of presidents shall convene a work group, with representatives from
+30 higher education institutions, including faculty representatives, to
+31 develop a plan for creating common course numbering for all common
+32 lower division courses at all institutions of higher education.  The
+33 plan shall include, but not be limited to the following:  (1)
+34 Identification of key issues and barriers to implementing common course
+35 numbering; (2) cost estimates related to implementation of common
+36 course numbering; (3) faculty and staff time required for development
+E2SHB 1795.SL p. 48
 
- 1 (92) RCW 29A.60.080 (Sealing of voting devices--Exceptions) and
- 2 2004 c 266 s 17 & 2003 c 111 s 1508;
- 3 (93) RCW 29A.84.525 (Electioneering by disability access voting
- 4 election officer) and 2004 c 267 s 309;
- 5 (94) RCW 29A.84.670 (Unlawful acts by voters--Penalty) and 2003 c
- 6 53 s 181 & 1965 c 9 s 29.51.230;
- 7 (95) RCW 29A.84.670 (Unlawful acts by voters) and 2003 c 111 s 2134
- 8 & 1965 c 9 s 29.51.230; and
- 9 (96) RCW 29A.84.740 (Returns and posted copy of results--Tampering
-10 with) and 2003 c 111 s 2140.
-11 NEW SECTION.  Sec. 87.  RCW 29A.46.260 is recodified as a section
-12 in chapter 29A.04 RCW.
-13 NEW SECTION.  Sec. 88.  Sections 53 and 58 of this act take effect
-14 July 1, 2013.
-15 NEW SECTION.  Sec. 89.  Sections 52 and 57 of this act expire July
-16 1, 2013.
-Passed by the Senate March 4, 2011.
-Passed by the House March 25, 2011.
-Approved by the Governor April 5, 2011.
-Filed in Office of Secretary of State April 5, 2011.
-ESSB 5124.SL p. 64
+ 1 and maintenance of common course numbering; (4) a definition of common
+ 2 courses; and (5) an implementation timeline.  The plan shall be
+ 3 delivered to the higher education committees of the legislature and the
+ 4 governor by December 1, 2011.
+Passed by the House May 9, 2011.
+Passed by the Senate May 10, 2011.
+Approved by the Governor June 6, 2011, with the exception of
+certain items that were vetoed.
+Filed in Office of Secretary of State June 7, 2011.
+Note:  Governor's explanation of partial veto is as follows:
+"I am returning herewith, without my approval as to Sections 13
+through 25, Engrossed Second Substitute House Bill 1795 entitled:
+"AN ACT Relating to the higher education opportunity act."
+Sections 13 and 14 exempt higher education from the requirements of
+competitive solicitation for personal services contracts and other
+purchases that are less than $100,000.  Current law requires
+competitive solicitation for personal service contract greater than
+$20,000 and for other purchases greater than $35,000.  Section 15
+exempts higher education from the requirement that no payments may be
+made in advance for equipment maintenance services to be performed in
+excess of one year.  Other legislation requires a study and the
+establishment of a policy regarding these practices for all of state
+government, including higher education institutions.
+Sections 16 through 24 exempt higher education from various spending
+freezes, such as hiring, personal service contracts, equipment, out of
+state travel and training, and board member travel allowances that
+were imposed during the 2009-2011 biennium.  These freezes expire on
+June 30, 2011.  Due to the length of the regular legislative session
+and special session, sections 15, 16, 17, 18, 19 and 20 have no
+operative effect because the restrictions expire before the law takes
+effect.
+Section 25 would exempt, through June 30, 2011, higher education
+institutions from prohibitions on wage and salary increases granted
+with non-state funds.  These prohibitions on wage and salary
+increases are reinstated for the 2011-13 biennium in SB 5860 for all
+of state government.  In addition, the underlying statute already
+provides an exemption for higher education to the wage and salary
+freeze if increases are needed for recruitment and retention purposes.
+For these reason, I am vetoing Sections 13, 14, 15, 16, 17, 18, 19,
+20, 21, 22, 23, 24 and 25 of Engrossed Second Substitute House Bill
+1795. Higher education institutions are still prohibited from
+granting wage and salary increases using tuition funding for the 2011-
+13 biennium, unless increases are necessary for recruitment and
+retention.
+For these reasons, I have vetoed Sections 13 through 25 of Engrossed
+Second Substitute House Bill 1795.
+With the exception of Sections 13 through 25, Engrossed Second
+Substitute House Bill 1795 is approved."
+p. 49 E2SHB 1795.SL
