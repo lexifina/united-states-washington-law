@@ -1,225 +1,368 @@
 # Chapter 28, Laws of 2011: 62nd Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE HOUSE BILL 1571
+SECOND ENGROSSED SENATE BILL 5638
 Chapter 28, Laws of 2011
 62nd Legislature
-2011 Regular Session
-ELECTRIC VEHICLES--BATTERY CHARGING STATIONS
-EFFECTIVE DATE: 07/22/11
-Passed by the House February 14, 2011
-  Yeas 93  Nays 0  
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate March 28, 2011
-  Yeas 48  Nays 0  
+2011 1st Special Session
+TAXING DISTRICTS - EXEMPTION
+EFFECTIVE DATE: 08/24/11
+Passed by the Senate May 17, 2011
+  YEAS 38  NAYS 7  
 BRAD OWEN
 President of the Senate
+Passed by the House May 22, 2011
+  YEAS 53  NAYS 37  
+FRANK CHOPP
+Speaker of the House of Representatives
   CERTIFICATE
-I, Barbara Baker, Chief Clerk of
-the House of Representatives of
-the State of Washington, do hereby
-certify  that  the  attached  is
-SUBSTITUTE  HOUSE  BILL  1571  as
-passed  by  the  House  of
-Representatives and the Senate on
-the dates hereon set forth.
-BARBARA BAKER
-Chief Clerk
-Approved April 11, 2011, 2:41 p.m.
+I, Thomas Hoemann, Secretary of
+the  Senate  of  the  State  of
+Washington, do hereby certify that
+the attached is SECOND ENGROSSED
+SENATE BILL 5638 as passed by the
+Senate  and  the  House  of
+Representatives  on  the  dates
+hereon set forth.
+THOMAS HOEMANN
+Secretary
+Approved June 7, 2011, 3:21 p.m.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-April 11, 2011
+June 8, 2011
 Secretary of State
 State of Washington
 
 _____________________________________________
-SUBSTITUTE HOUSE BILL 1571
+SECOND ENGROSSED SENATE BILL 5638
 _____________________________________________
-Passed Legislature - 2011 Regular Session
+Passed Legislature - 2011 1st Special Session
 State of Washington 62nd Legislature 2011 Regular Session
-By House Technology, Energy & Communications (originally sponsored by
-Representatives Eddy, McCoy, Crouse, Frockt, Kelley, Short, Jacks,
-Fitzgibbon, and Billig; by request of Utilities & Transportation
-Commission)
-READ FIRST TIME 02/10/11.
- 1 AN ACT Relating to electric vehicle battery charging facilities;
- 2 amending RCW 80.04.010; and adding a new section to chapter 80.28 RCW.
- 3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 4 Sec. 1.  RCW 80.04.010 and 1995 c 243 s 2 are each amended to read
- 5 as follows:
- 6 As used in this title, unless specifically defined otherwise or
- 7 unless the context indicates otherwise:
- 8 "Automatic location identification" means a system by which
- 9 information about a caller's location, including the seven-digit number
-10 or ten-digit number used to place a 911 call or a different seven-digit
-11 number or ten-digit number to which a return call can be made from the
-12 public switched network, is forwarded to a public safety answering
-13 point for display.
-14 "Automatic number identification" means a system that allows for
-15 the automatic display of the seven-digit or ten-digit number used to
-16 place a 911 call.
-17 "Battery charging facility" includes a "battery charging station"
-18 and a "rapid charging station" as defined in RCW 82.08.816.
-19 "Commission" means the utilities and transportation commission.
-p. 1 SHB 1571.SL
+By  Senators Keiser, Fain, Prentice, and Shin
+Read first time 02/02/11.  Referred to Committee on Ways & Means.
+ 1 AN ACT Relating to the exemption of certain taxing districts;
+ 2 amending RCW 84.52.010, 84.52.010, 84.52.120, and 84.52.---; creating
+ 3 a new section; providing contingent effective dates; and providing an
+ 4 expiration date.
+ 5 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 6 Sec. 1.  RCW 84.52.010 and 2009 c 551 s 7 are each amended to read
+ 7 as follows:
+ 8 (1) Except as is permitted under RCW 84.55.050, all taxes ((shall))
+ 9 must be levied or voted in specific amounts.
+10 (2) The rate percent of all taxes for state and county purposes,
+11 and purposes of taxing districts coextensive with the county, ((shall))
+12 must be determined, calculated and fixed by the county assessors of the
+13 respective counties, within the limitations provided by law, upon the
+14 assessed valuation of the property of the county, as shown by the
+15 completed tax rolls of the county, and the rate percent of all taxes
+16 levied for purposes of taxing districts within any county ((shall))
+17 must be determined, calculated and fixed by the county assessors of the
+18 respective counties, within the limitations provided by law, upon the
+p. 1 2ESB 5638.SL
 
- 1 "Commissioner" means one of the members of such commission.
- 2 "Competitive telecommunications company" means a telecommunications
- 3 company which has been classified as such by the commission pursuant to
- 4 RCW 80.36.320.
- 5 "Competitive telecommunications service" means a service which has
- 6 been classified as such by the commission pursuant to RCW 80.36.330.
- 7 "Corporation" includes a corporation, company, association or joint
- 8 stock association.
- 9 "Person" includes an individual, a firm or partnership.
-10 "Gas plant" includes all real estate, fixtures and personal
-11 property, owned, leased, controlled, used or to be used for or in
-12 connection with the transmission, distribution, sale or furnishing of
-13 natural gas, or the manufacture, transmission, distribution, sale or
-14 furnishing of other type gas, for light, heat or power.
-15 "Gas company" includes every corporation, company, association,
-16 joint stock association, partnership and person, their lessees,
-17 trustees or receiver appointed by any court whatsoever, and every city
-18 or town, owning, controlling, operating or managing any gas plant
-19 within this state.
-20 "Electric plant" includes all real estate, fixtures and personal
-21 property operated, owned, used or to be used for or in connection with
-22 or to facilitate the generation, transmission, distribution, sale or
-23 furnishing of electricity for light, heat, or power for hire; and any
-24 conduits, ducts or other devices, materials, apparatus or property for
-25 containing, holding or carrying conductors used or to be used for the
-26 transmission of electricity for light, heat or power.
-27 "Electrical  company"  includes  any  corporation,  company,
-28 association, joint stock association, partnership and person, their
-29 lessees, trustees or receivers appointed by any court whatsoever (other
-30 than a railroad or street railroad company generating electricity
-31 solely for railroad or street railroad purposes  or for the use of its
-32 tenants and not for sale to others), and every city or town owning,
-33 operating or managing any electric plant for hire within this state.
-34 "Electrical company" does not include a company or person employing a
-35 cogeneration facility solely for the generation of electricity for its
-36 own use or the use of its tenants or for sale to an electrical company,
-37 state or local public agency, municipal corporation, or quasi municipal
-SHB 1571.SL p. 2
+ 1 assessed valuation of the property of the taxing districts
+ 2 respectively.
+ 3 (3) When a county assessor finds that the aggregate rate of tax
+ 4 levy on any property, that is subject  to the limitations set forth in
+ 5 RCW 84.52.043 or 84.52.050, exceeds the limitations provided in either
+ 6 of these sections, the assessor ((shall)) must recompute and establish
+ 7 a consolidated levy in the following manner:
+ 8 (((1))) (a) The full certified rates of tax levy for state, county,
+ 9 county road district, and city or town purposes ((shall)) must be
+10 extended on the tax rolls in amounts not exceeding the limitations
+11 established by law; however any state levy ((shall)) takes precedence
+12 over all other levies and ((shall)) may not be reduced for any purpose
+13 other than that required by RCW 84.55.010.  If, as a result of the
+14 levies imposed under RCW 36.54.130, 84.34.230, 84.52.069, 84.52.105,
+15 the portion of the levy by a metropolitan park district that was
+16 protected under RCW 84.52.120, 84.52.125, 84.52.135, and 84.52.140, the
+17 combined rate of regular property tax levies that are subject to the
+18 one percent limitation exceeds one percent of the true and fair value
+19 of any property, then these levies ((shall)) must be reduced as
+20 follows:
+21 (((a))) (i) The portion of the levy by a metropolitan park district
+22 that has a population of less than one hundred fifty thousand and is
+23 located in a county with a population of one million five hundred
+24 thousand or more that is protected under RCW 84.52.120 must be reduced
+25 until the combined rate no longer exceeds  one percent of the true and
+26 fair value of any property or must be eliminated;
+27 (ii) If the combined rate of regular property tax levies that are
+28 subject to the one percent limitation still exceeds one percent of the
+29 true and fair value of any property, the levy imposed by a county under
+30 RCW 84.52.140 ((shall)) must be reduced until the combined rate no
+31 longer exceeds one percent of the true  and fair value of any property
+32 or ((shall)) must be eliminated;
+33 (((b))) (iii) If the combined rate of regular property tax levies
+34 that are subject to the one percent limitation still exceeds one
+35 percent of the true and fair value of any property, the portion of the
+36 levy by a fire protection district that is protected under RCW
+37 84.52.125 ((shall)) must be reduced until the combined rate no longer
+2ESB 5638.SL p. 2
 
- 1 corporation engaged in the sale or distribution of electrical energy,
- 2 but not for sale to others, unless such company or person is otherwise
- 3 an electrical company.
- 4 "LATA" means a local access transport area as defined by the
- 5 commission in conformance with applicable federal law.
- 6 "Private telecommunications system" means a telecommunications
- 7 system controlled by a person or entity for the sole and exclusive use
- 8 of such person, entity, or affiliate thereof, including the provision
- 9 of private shared telecommunications services by such person or entity.
-10 "Private telecommunications system" does not include a system offered
-11 for hire, sale, or resale to the general public.
-12 "Private shared telecommunications services" includes the provision
-13 of telecommunications and information management services and equipment
-14 within a user group located in discrete private premises in building
-15 complexes, campuses, or high-rise buildings, by a commercial shared
-16 services provider or by a user association, through privately owned
-17 customer premises equipment and associated data processing and
-18 information management services and includes the provision of
-19 connections to the facilities of a local exchange and to interexchange
-20 telecommunications companies.
-21 "Private switch automatic location identification service" means a
-22 service that enables automatic location identification to be provided
-23 to a public safety answering point for 911 calls originating from
-24 station lines served by a private switch system.
-25 "Radio communications service company" includes every corporation,
-26 company, association, joint stock association, partnership, and person,
-27 their lessees, trustees, or receivers appointed by any court, and every
-28 city  or  town  making  available  facilities  to  provide  radio
-29 communications service, radio paging, or cellular communications
-30 service for hire, sale, or resale.
-31 "Telecommunications company" includes every corporation, company,
-32 association, joint stock association, partnership and person, their
-33 lessees, trustees or receivers appointed by any court whatsoever, and
-34 every city or town owning, operating or managing any facilities used to
-35 provide telecommunications for hire, sale, or resale to the general
-36 public within this state.
-37 "Noncompetitive telecommunications service" means any service which
-38 has not been classified as competitive by the commission.
-p. 3 SHB 1571.SL
+ 1 exceeds one percent of the true and fair value of any property or
+ 2 ((shall)) must be eliminated;
+ 3 (((c))) (iv) If the combined rate of regular property tax levies
+ 4 that are subject to the one percent limitation still exceeds one
+ 5 percent of the true and fair value of any property, the levy imposed by
+ 6 a county under RCW 84.52.135 must be reduced until the combined rate no
+ 7 longer exceeds one percent of the true  and fair value of any property
+ 8 or must be eliminated;
+ 9 (((d))) (v) If the combined rate of regular property tax levies
+10 that are subject to the one percent limitation still exceeds one
+11 percent of the true and fair value of any property, the levy imposed by
+12 a ferry district under RCW 36.54.130 must be reduced until the combined
+13 rate no longer exceeds one percent of the true and fair value of any
+14 property or must be eliminated;
+15 (((e))) (vi) If the combined rate of regular property tax levies
+16 that are subject to the one percent limitation still exceeds one
+17 percent of the true and fair value of any property, the portion of the
+18 levy by a metropolitan park district with a population of one hundred
+19 fifty thousand or more that is protected under RCW 84.52.120 ((shall))
+20 must be reduced until the combined rate no longer exceeds one percent
+21 of the true and fair value of any property or ((shall)) must be
+22 eliminated;
+23 (((f))) (vii) If the combined rate of regular property tax levies
+24 that are subject to the one percent limitation still exceeds one
+25 percent of the true and fair value of any property, then the levies
+26 imposed under RCW 84.34.230, 84.52.105, and any portion of the levy
+27 imposed under RCW 84.52.069 that is in excess of thirty cents per
+28 thousand dollars of assessed value, ((shall)) must be reduced on a pro
+29 rata basis until the combined rate no longer exceeds one percent of the
+30 true and fair value of any property or ((shall)) must be eliminated;
+31 and
+32 (((g))) (viii) If the combined rate of regular property tax levies
+33 that are subject to the one percent limitation still exceeds one
+34 percent of the true and fair value of any property, then the thirty
+35 cents per thousand dollars of assessed value of tax levy imposed under
+36 RCW 84.52.069 ((shall)) must be reduced until the combined rate no
+37 longer exceeds one percent of the true  and fair value of any property
+38 or must be eliminated.
+p. 3 2ESB 5638.SL
 
- 1 "Facilities" means lines, conduits, ducts, poles, wires, cables,
- 2 cross-arms, receivers, transmitters, instruments, machines, appliances,
- 3 instrumentalities and all devices, real estate, easements, apparatus,
- 4 property and routes used, operated, owned or controlled by any
- 5 telecommunications  company  to  facilitate  the  provision  of
- 6 telecommunications service.
- 7 "Telecommunications"  is the transmission of information by wire,
- 8 radio, optical cable, electromagnetic, or other similar means.  As used
- 9 in this definition, "information" means knowledge or intelligence
-10 represented by any form of writing, signs, signals, pictures, sounds,
-11 or any other symbols.
-12 "Water system" includes all real estate, easements, fixtures,
-13 personal property, dams, dikes, head gates, weirs, canals, reservoirs,
-14 flumes or other structures or appliances operated, owned, used or to be
-15 used for or in connection with or to facilitate the supply, storage,
-16 distribution, sale, furnishing, diversion, carriage, apportionment or
-17 measurement of water for power, irrigation, reclamation, manufacturing,
-18 municipal, domestic or other beneficial uses for hire.
-19 "Water company" includes every corporation, company, association,
-20 joint stock association, partnership and person, their lessees,
-21 trustees or receivers appointed by any court whatsoever, and every city
-22 or town owning, controlling, operating, or managing any water system
-23 for hire within this state:  PROVIDED, That for purposes of commission
-24 jurisdiction it shall not include any water system serving less than
-25 one hundred customers where the average annual gross revenue per
-26 customer does not exceed three hundred dollars per year, which revenue
-27 figure may be increased annually by the commission by rule adopted
-28 pursuant to chapter 34.05 RCW to reflect the rate of inflation as
-29 determined by the implicit price deflator of the United States
-30 department of commerce:  AND PROVIDED FURTHER, That such measurement of
-31 customers or revenues shall include all portions of water companies
-32 having common ownership or control, regardless of location or corporate
-33 designation.  "Control" as used herein shall be defined by the
-34 commission by rule and shall not include management by a satellite
-35 agency as defined in chapter 70.116 RCW if the satellite agency is not
-36 an owner of the water company.  "Water company" also includes, for
-37 auditing purposes only, nonmunicipal water systems which are referred
-38 to the commission pursuant to an administrative order from the
-SHB 1571.SL p. 4
+ 1 (((2))) (b) The certified rates of tax levy subject to these
+ 2 limitations by all junior taxing districts imposing taxes on such
+ 3 property ((shall)) must be reduced or eliminated as follows to bring
+ 4 the consolidated levy of taxes on such property within the provisions
+ 5 of these limitations:
+ 6 (((a))) (i) First, the certified property tax levy rates of those
+ 7 junior taxing districts authorized under RCW 36.68.525, 36.69.145,
+ 8 35.95A.100, and 67.38.130 ((shall)) must be reduced on a pro rata basis
+ 9 or eliminated;
+10 (((b))) (ii) Second, if the consolidated tax levy rate still
+11 exceeds these limitations, the certified property tax levy rates of
+12 flood control zone districts ((shall)) must be reduced on a pro rata
+13 basis or eliminated;
+14 (((c))) (iii) Third, if the consolidated tax levy rate still
+15 exceeds these limitations, the certified property tax levy rates of all
+16 other junior taxing districts, other than fire protection districts,
+17 regional fire protection service authorities, library districts, the
+18 first fifty cent per thousand dollars of assessed valuation levies for
+19 metropolitan park districts, and the first fifty cent per thousand
+20 dollars of assessed valuation levies for public hospital districts,
+21 ((shall)) must be reduced on a pro rata basis or eliminated;
+22 (((d))) (iv) Fourth, if the consolidated tax levy rate still
+23 exceeds these limitations, the first fifty cent per thousand dollars of
+24 assessed valuation levies for metropolitan park districts created on or
+25 after January 1, 2002, ((shall)) must be reduced on a pro rata basis or
+26 eliminated;
+27 (((e))) (v) Fifth, if the consolidated tax levy rate still exceeds
+28 these limitations, the certified property tax levy rates authorized to
+29 fire protection districts under RCW 52.16.140 and 52.16.160 and
+30 regional fire protection service authorities under RCW 52.26.140(1) (b)
+31 and (c) ((shall)) must be reduced on a pro rata basis or eliminated;
+32 and
+33 (((f))) (vi) Sixth, if the consolidated tax levy rate still exceeds
+34 these limitations, the certified property tax levy rates authorized for
+35 fire protection districts under RCW 52.16.130, regional fire protection
+36 service authorities under RCW 52.26.140(1)(a), library districts,
+37 metropolitan park districts created before January 1, 2002, under their
+38 first fifty cent per thousand dollars of assessed valuation levy, and
+2ESB 5638.SL p. 4
 
- 1 department, or the city or county as provided in RCW 80.04.110.
- 2 However, water companies exempt from commission regulation shall be
- 3 subject to the provisions of chapter 19.86 RCW.  A water company cannot
- 4 be removed from regulation except with the approval of the commission.
- 5 Water companies subject to regulation may petition the commission for
- 6 removal from regulation if the number of customers falls below one
- 7 hundred or the average annual revenue per customer falls below three
- 8 hundred dollars.  The commission is authorized to maintain continued
- 9 regulation if it finds that the public interest so requires.
-10 "Cogeneration facility" means any machinery, equipment, structure,
-11 process, or property, or any part thereof, installed or acquired for
-12 the primary purpose of the sequential generation of electrical or
-13 mechanical power and useful heat from the same primary energy source or
-14 fuel.
-15 "Public service company" includes every gas company, electrical
-16 company, telecommunications company, and water company.  Ownership or
-17 operation of a cogeneration facility does not, by itself, make a
-18 company or person a public service company.
-19 "Local exchange company" means a telecommunications company
-20 providing local exchange telecommunications service.
-21 "Department" means the department of health.
-22 The term "service" is used in this  title in its broadest and most
-23 inclusive sense.
-24 NEW SECTION.  Sec. 2.  A new section is added to chapter 80.28 RCW
-25 to read as follows:
-26 The commission shall not regulate the rates, services, facilities,
-27 and practices of an entity that offers battery charging facilities to
-28 the public for hire; if:  (1) That entity is  not otherwise subject to
-29 commission jurisdiction as an electrical company; or (2) that entity is
-30 otherwise subject to commission jurisdiction as an electrical company,
-31 but its battery charging facilities and services are not subsidized by
-32 any regulated service.  An electrical company may offer battery
-33 charging facilities as a regulated service, subject to commission
-34 approval.
-Passed by the House February 14, 2011.
-Passed by the Senate March 28, 2011.
-Approved by the Governor April 11, 2011.
-Filed in Office of Secretary of State April 11, 2011.
-p. 5 SHB 1571.SL
+ 1 public hospital districts under their first fifty cent per thousand
+ 2 dollars of assessed valuation levy, ((shall)) must be reduced on a pro
+ 3 rata basis or eliminated.
+ 4 Sec. 2.  RCW 84.52.010 and 2011 c ... (EHB 1969) s 1 are each
+ 5 amended to read as follows:
+ 6 (1) Except as is permitted under RCW 84.55.050, all taxes must be
+ 7 levied or voted in specific amounts.
+ 8 (2) The rate percent of all taxes for state and county purposes,
+ 9 and purposes of taxing districts coextensive with the county, must be
+10 determined, calculated and fixed by the county assessors of the
+11 respective counties, within the limitations provided by law, upon the
+12 assessed valuation of the property of the county, as shown by the
+13 completed tax rolls of the county, and the rate percent of all taxes
+14 levied for purposes of taxing districts within any county must be
+15 determined, calculated and fixed by the county assessors of the
+16 respective counties, within the limitations provided by law, upon the
+17 assessed valuation of the property of the taxing districts
+18 respectively.
+19 (3) When a county assessor finds that the aggregate rate of tax
+20 levy on any property, that is subject  to the limitations set forth in
+21 RCW 84.52.043 or 84.52.050, exceeds the limitations provided in either
+22 of these sections, the assessor must recompute and establish a
+23 consolidated levy in the following manner:
+24 (a) The full certified rates of tax levy for state, county, county
+25 road district, and city or town purposes must be extended on the tax
+26 rolls in amounts not exceeding the limitations established by law;
+27 however any state levy takes precedence over all other levies and may
+28 not be reduced for any purpose other than that required by RCW
+29 84.55.010.  If, as a result of the levies imposed under RCW 36.54.130,
+30 84.34.230, 84.52.069, 84.52.105, the portion of the levy by a
+31 metropolitan park district that was protected under RCW 84.52.120,
+32 84.52.125, 84.52.135, 84.52.140, and the protected portion of the levy
+33 under RCW 86.15.160 by flood control zone districts in a county with a
+34 population of seven hundred seventy-five thousand or more that are
+35 coextensive with a county, the combined rate of regular property tax
+36 levies that are subject to the one percent limitation exceeds one
+p. 5 2ESB 5638.SL
+
+ 1 percent of the true and fair value  of any property, then these levies
+ 2 must be reduced as follows:
+ 3 (i) The portion of the levy by a metropolitan park district that
+ 4 has a population of less than one hundred fifty thousand and is located
+ 5 in a county with a population of  one million five hundred thousand or
+ 6 more that is protected under RCW 84.52.120 must be reduced until the
+ 7 combined rate no longer exceeds one percent of the true and fair value
+ 8 of any property or must be eliminated;
+ 9 (ii) If the combined rate of regular property tax levies that are
+10 subject to the one percent limitation still exceeds one percent of the
+11 true and fair value of any property, the protected portion of the levy
+12 imposed under RCW 86.15.160 by a flood control zone district in a
+13 county with a population of seven hundred seventy-five thousand or more
+14 that is coextensive with a county must be reduced until the combined
+15 rate no longer exceeds one percent of the true and fair value of any
+16 property or must be eliminated;
+17 (((ii))) (iii) If the combined rate of regular property tax levies
+18 that are subject to the one percent limitation still exceeds one
+19 percent of the true and fair value of any property, the levy imposed by
+20 a county under RCW 84.52.140 must be reduced until the combined rate no
+21 longer exceeds one percent of the true  and fair value of any property
+22 or must be eliminated;
+23 (((iii))) (iv) If the combined rate of regular property tax levies
+24 that are subject to the one percent limitation still exceeds one
+25 percent of the true and fair value of any property, the portion of the
+26 levy by a fire protection district that is protected under RCW
+27 84.52.125 must be reduced until the combined rate no longer exceeds one
+28 percent of the true and fair value of any property or must be
+29 eliminated;
+30 (((iv))) (v) If the combined rate of regular property tax levies
+31 that are subject to the one percent limitation still exceeds one
+32 percent of the true and fair value of any property, the levy imposed by
+33 a county under RCW 84.52.135 must be reduced until the combined rate no
+34 longer exceeds one percent of the true  and fair value of any property
+35 or must be eliminated;
+36 (((v))) (vi) If the combined rate of regular property tax levies
+37 that are subject to the one percent limitation still exceeds one
+38 percent of the true and fair value of any property, the levy imposed by
+2ESB 5638.SL p. 6
+
+ 1 a ferry district under RCW 36.54.130 must be reduced until the combined
+ 2 rate no longer exceeds one percent of the true and fair value of any
+ 3 property or must be eliminated;
+ 4 (((vi))) (vii) If the combined rate of regular property tax levies
+ 5 that are subject to the one percent limitation still exceeds one
+ 6 percent of the true and fair value of any property, the portion of the
+ 7 levy by a metropolitan park district with a population of one hundred
+ 8 fifty thousand or more that is protected under RCW 84.52.120 must be
+ 9 reduced until the combined rate no longer exceeds one percent of the
+10 true and fair value of any property or must be eliminated;
+11 (((vii))) (viii) If the combined rate of regular property tax
+12 levies that are subject to the one percent limitation still exceeds one
+13 percent of the true and fair value of any property, then the levies
+14 imposed under RCW 84.34.230, 84.52.105, and any portion of the levy
+15 imposed under RCW 84.52.069 that is in excess of thirty cents per
+16 thousand dollars of assessed value, must be reduced on a pro rata basis
+17 until the combined rate no longer exceeds  one percent of the true and
+18 fair value of any property or must be eliminated; and
+19 (((viii))) (ix) If the combined rate of regular property tax levies
+20 that are subject to the one percent limitation still exceeds one
+21 percent of the true and fair value of any property, then the thirty
+22 cents per thousand dollars of assessed value of tax levy imposed under
+23 RCW 84.52.069 must be reduced until the combined rate no longer exceeds
+24 one percent of the true and fair value of any property or must be
+25 eliminated.
+26 (b) The certified rates of tax levy subject to these limitations by
+27 all junior taxing districts imposing taxes on such property must be
+28 reduced or eliminated as follows to bring the consolidated levy of
+29 taxes on such property within the provisions of these limitations:
+30 (i) First, the certified property tax levy rates of those junior
+31 taxing districts authorized under RCW 36.68.525, 36.69.145, 35.95A.100,
+32 and 67.38.130 must be reduced on a pro rata basis or eliminated;
+33 (ii) Second, if the consolidated tax levy rate still exceeds these
+34 limitations, the certified property tax levy rates of flood control
+35 zone districts ((that have a population of seven hundred seventy-five
+36 thousand or more)) other than the portion of a levy protected under RCW
+37 84.52.--- (section 4 of this act) must be reduced on a pro rata basis
+38 or eliminated;
+p. 7 2ESB 5638.SL
+
+ 1 (iii) Third, if the consolidated tax levy rate still exceeds these
+ 2 limitations, the certified property tax levy rates of all other junior
+ 3 taxing districts, other than fire protection districts, regional fire
+ 4 protection service authorities, library districts, the first fifty cent
+ 5 per thousand dollars of assessed valuation levies for metropolitan park
+ 6 districts, and the first fifty cent per thousand dollars of assessed
+ 7 valuation levies for public hospital districts, must be reduced on a
+ 8 pro rata basis or eliminated;
+ 9 (iv) Fourth, if the consolidated tax levy rate still exceeds these
+10 limitations, the first fifty cent per thousand dollars of assessed
+11 valuation levies for metropolitan park districts created on or after
+12 January 1, 2002, must be reduced on a pro rata basis or eliminated;
+13 (v) Fifth, if the consolidated tax levy rate still exceeds these
+14 limitations, the certified property tax levy rates authorized to fire
+15 protection districts under RCW 52.16.140 and 52.16.160 and regional
+16 fire protection service authorities under RCW 52.26.140(1) (b) and (c)
+17 must be reduced on a pro rata basis or eliminated; and
+18 (vi) Sixth, if the consolidated tax levy rate still exceeds these
+19 limitations, the certified property tax levy rates authorized for fire
+20 protection districts under RCW 52.16.130, regional fire protection
+21 service authorities under RCW 52.26.140(1)(a), library districts,
+22 metropolitan park districts created before January 1, 2002, under their
+23 first fifty cent per thousand dollars of assessed valuation levy, and
+24 public hospital districts under their first fifty cent per thousand
+25 dollars of assessed valuation levy, must be reduced on a pro rata basis
+26 or eliminated.
+27 Sec. 3.  RCW 84.52.120 and 1995 c 99 s 1 are each amended to read
+28 as follows:
+29 A metropolitan park district with a population of one hundred fifty
+30 thousand or more, or any metropolitan park district located in a county
+31 with a population of one million five hundred thousand or more, may
+32 submit a ballot proposition to voters of the district authorizing the
+33 protection of the district's tax levy from prorationing under RCW
+34 84.52.010(((2))) (3)(b) by imposing all or any portion of the
+35 district's twenty-five cent per thousand dollars of assessed valuation
+36 tax levy outside of the five dollar and ninety cent per thousand dollar
+37 of assessed valuation limitation established under RCW 84.52.043(2), if
+2ESB 5638.SL p. 8
+
+ 1 those taxes otherwise would be prorated under RCW 84.52.010(((2)(c)))
+ 2 (3)(b)(iii), for taxes imposed in any year  on or before the first day
+ 3 of January six years after the ballot proposition is approved.  A
+ 4 simple majority vote of voters voting on the proposition is required
+ 5 for approval.
+ 6 Sec. 4.  RCW 84.52.--- and 2011 c ... (EHB 1969) s 3 are each
+ 7 amended to read as follows:
+ 8 A flood control zone district in a county with a population of
+ 9 seven hundred seventy-five thousand or more that is coextensive with a
+10 county may protect the levy under RCW 86.15.160(1) from prorationing
+11 under RCW 84.52.010(3)(b)(ii) by imposing up to a total of twenty-five
+12 cents per thousand dollars of assessed value of the tax levy authorized
+13 under RCW 86.15.160 outside of the five dollars and ninety cents per
+14 thousand dollars of assessed value limitation under RCW 84.52.043(2),
+15 if  those  taxes  otherwise  would  be  prorated  under  RCW
+16 84.52.010(3)(b)(ii).
+17 NEW SECTION.  Sec. 5.  This act applies to taxes levied for
+18 collection in 2012 through 2017.
+19 NEW SECTION.  Sec. 6.  (1) Section 1 of this act takes effect if
+20 section 1, chapter . . . (EHB 1969), Laws of 2011  is not enacted into
+21 law.
+22 (2) Section 2 of this act takes effect if section 1, chapter . . .
+23 (EHB 1969), Laws of 2011 is enacted into law.
+24 NEW SECTION.  Sec. 7.  This act expires January 1, 2018.
+Passed by the Senate May 17, 2011.
+Passed by the House May 22, 2011.
+Approved by the Governor June 7, 2011.
+Filed in Office of Secretary of State June 8, 2011.
+p. 9 2ESB 5638.SL
