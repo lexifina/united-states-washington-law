@@ -1,108 +1,94 @@
 # Chapter 2, Laws of 2011: 62nd Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED HOUSE BILL 1248
+HOUSE BILL 2160
 Chapter 2, Laws of 2011
 62nd Legislature
-2011 1st Special Session
-BUDGET REDUCTIONS--EMERGENCY RULES
-EFFECTIVE DATE: 05/31/11
-Passed by the House May 10, 2011
-  Yeas 91  Nays 4  
+2011 2nd Special Session
+TEACHER CERTIFICATION--STEM COMPONENTS
+EFFECTIVE DATE: 03/14/12
+Passed by the House December 14, 2011
+  Yeas 93  Nays 2  
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate May 17, 2011
-  Yeas 47  Nays 0  
+Passed by the Senate December 14, 2011
+  Yeas 48  Nays 0  
 BRAD OWEN
 President of the Senate
   CERTIFICATE
 I, Barbara Baker, Chief Clerk of
 the House of Representatives of
 the State of Washington, do hereby
-certify  that  the  attached  is
-ENGROSSED  HOUSE  BILL  1248  as
-passed  by  the  House  of
+certify that the attached is HOUSE
+BILL 2160 as passed by the House of
 Representatives and the Senate on
 the dates hereon set forth.
 BARBARA BAKER
 Chief Clerk
-Approved May 31, 2011, 2:14 p.m.
+Approved December 20, 2011, 3:17 p.m.
 CHRISTINE GREGOIRE
 Governor of the State of Washington
   FILED
-June 1, 2011
+December 21, 2011
 Secretary of State
 State of Washington
 
 _____________________________________________
-ENGROSSED HOUSE BILL 1248
+HOUSE BILL 2160
 _____________________________________________
-Passed Legislature - 2011 1st Special Session
-State of Washington 62nd Legislature 2011 1st Special Session
-By  Representatives Hunter and Darneille; by request of Office of
-Financial Management
-Read first time 01/18/11.  Referred to Committee on Ways & Means.
- 1 AN ACT Relating to authorizing emergency rule making when necessary
- 2 to implement fiscal reductions; and amending RCW 34.05.350; and
- 3 declaring an emergency.
+Passed Legislature - 2011 2nd Special Session
+State of Washington 62nd Legislature 2011 2nd Special Session
+By Representatives Maxwell, Dammeier, Springer, Pettigrew, Sullivan,
+Sells, Orwall, Hansen, Probst, Carlyle, Jinkins, Billig, Lytton, and
+Dahlquist; by request of Governor Gregoire
+Read first time 12/08/11.  Referred to Committee on Education.
+ 1 AN ACT Relating to revised standards and assessments for teacher
+ 2 certification integrating STEM knowledge and skills; adding new
+ 3 sections to chapter 28A.410 RCW; and creating a new section.
  4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 5 Sec. 1.  RCW 34.05.350 and 2009 c 559 s 1 are each amended to read
- 6 as follows:
- 7 (1) If an agency for good cause finds:
- 8 (a) That immediate adoption, amendment, or repeal of a rule is
- 9 necessary for the preservation of the public health, safety, or general
-10 welfare, and that observing the time requirements of notice and
-11 opportunity to comment upon adoption of a permanent rule would be
-12 contrary to the public interest;
-13 (b) That state or federal law or federal rule or a federal deadline
-14 for state receipt of federal funds requires immediate adoption of a
-15 rule; or
-16 (c) In order to implement the requirements or reductions in
-17 appropriations enacted in any budget for fiscal year((s)) 2009, 2010,
-18 ((or)) 2011, 2012, or 2013, which necessitates the need for the
-19 immediate adoption, amendment, or repeal of a rule, and that observing
-p. 1 EHB 1248.SL
+ 5 NEW SECTION.  Sec. 1.  A new section is added to chapter 28A.410
+ 6 RCW to read as follows:
+ 7 The professional educator standards board shall, in its regular
+ 8 review and revision of teacher certification standards as required by
+ 9 RCW 28A.410.210, revise standards for the elementary education
+10 endorsement and middle level and secondary mathematics and science
+11 teacher endorsements as well as other subject area endorsements with
+12 STEM-related components.  Standards revisions related to mathematics
+13 shall be adopted by September 1, 2013.  Standards revisions related to
+14 science shall be adopted by September 1, 2014.  The revised standards
+15 shall include the integration of science, technology, engineering, and
+16 mathematics (STEM) knowledge and skill and be aligned, as appropriate,
+17 with common core mathematics standards, the 2009 revision of state
+18 mathematics student learning standards and performance expectations,
+19 the biology end-of-course assessment, and the 2012 student science
+p. 1 HB 2160.SL
 
- 1 the time requirements of notice and opportunity to comment upon
- 2 adoption of a permanent rule would be  contrary to the fiscal needs or
- 3 requirements of the agency,
- 4 the agency may dispense with those requirements and adopt, amend, or
- 5 repeal the rule on an emergency basis.  The agency's finding and a
- 6 concise statement of the reasons for its finding shall be incorporated
- 7 in the order for adoption of the emergency rule or amendment filed with
- 8 the office of the code reviser under  RCW 34.05.380 and with the rules
- 9 review committee.
-10 (2) An emergency rule adopted under this section takes effect upon
-11 filing with the code reviser, unless a  later date is specified in the
-12 order of adoption, and may not remain in effect for longer than one
-13 hundred twenty days after filing.  Identical or substantially similar
-14 emergency rules may not be adopted in sequence unless conditions have
-15 changed or the agency has filed notice of its intent to adopt the rule
-16 as a permanent rule, and is actively undertaking the appropriate
-17 procedures to adopt the rule as a permanent rule.  This section does
-18 not relieve any agency from compliance with any law requiring that its
-19 permanent rules be approved by designated persons or bodies before they
-20 become effective.
-21 (3) Within seven days after the rule is adopted, any person may
-22 petition the governor requesting the immediate repeal of a rule adopted
-23 on an emergency basis by any department listed in RCW 43.17.010.
-24 Within seven days after submission of the petition, the governor shall
-25 either deny the petition in writing, stating his or her reasons for the
-26 denial, or order the immediate repeal of the rule.  In ruling on the
-27 petition, the governor shall consider only whether the conditions in
-28 subsection (1) of this section were met such that adoption of the rule
-29 on an emergency basis was necessary.  If the governor orders the repeal
-30 of the emergency rule, any sanction imposed based on that rule is void.
-31 This subsection shall not be construed to prohibit adoption of any rule
-32 as a permanent rule.
-33 NEW SECTION.  Sec. 2.  This act is necessary for the immediate
-34 preservation of the public peace, health, or safety, or support of the
-35 state government and its existing public institutions, and takes effect
-EHB 1248.SL p. 2
-
- 1 immediately.
-Passed by the House May 10, 2011.
-Passed by the Senate May 17, 2011.
-Approved by the Governor May 31, 2011.
-Filed in Office of Secretary of State June 1, 2011.
-p. 3 EHB 1248.SL
+ 1 learning standards developed from the conceptual framework for science
+ 2 education and next generation standards and related student performance
+ 3 expectations.  In addition to appropriate mathematics and science
+ 4 content, the endorsement standards must also include the concepts and
+ 5 instructional practices of the interdisciplinary connections with
+ 6 engineering and technology.
+ 7 NEW SECTION.  Sec. 2.  A new section is added to chapter 28A.410
+ 8 RCW to read as follows:
+ 9 (1) The professional educator standards board shall revise
+10 assessments for prospective teachers and teachers adding subject area
+11 endorsements required for teacher certification under RCW 28A.410.220
+12 to measure the revised standards in section 1 of this act.
+13 (2) In implementing the evidence-based assessment of teaching
+14 effectiveness under RCW 28A.410.280, the professional educator
+15 standards board shall require that successful candidates for the
+16 residency  certificate  demonstrate  effective  subject  specific
+17 instructional methods that address the revised standards.
+18 NEW SECTION.  Sec. 3.  The professional educator standards board
+19 shall revise certificate renewal rules for teachers at the elementary
+20 and secondary levels in STEM-related subjects by September 1, 2014.
+21 The revised rules shall include the requirement that continuing
+22 education or professional growth plans for these teachers include a
+23 specific focus on the integration of science, mathematics, technology,
+24 and engineering instruction.
+Passed by the House December 14, 2011.
+Passed by the Senate December 14, 2011.
+Approved by the Governor December 20, 2011.
+Filed in Office of Secretary of State December 21, 2011.
+HB 2160.SL p. 2
