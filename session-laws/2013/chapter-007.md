@@ -1,214 +1,153 @@
 # Chapter 7, Laws of 2013: 63rd Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE HOUSE BILL 1961
+SENATE BILL 5139
 Chapter 7, Laws of 2013
 63rd Legislature
-2013 2nd Special Session
-JUDICIAL STABILIZATION TRUST ACCOUNT
-EFFECTIVE DATE: 07/01/13
-Passed by the House June 23, 2013
-  Yeas 78  Nays 8  
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate June 23, 2013
-  Yeas 27  Nays 21  
+2013 Regular Session
+MILK AND MILK PRODUCTS
+EFFECTIVE DATE: 07/28/13
+Passed by the Senate February 6, 2013
+  YEAS 49  NAYS 0  
 BRAD OWEN
 President of the Senate
+Passed by the House April 3, 2013
+  YEAS 97  NAYS 0  
+FRANK CHOPP
+Speaker of the House of Representatives
   CERTIFICATE
-I, Barbara Baker, Chief Clerk of
-the House of Representatives of
-the State of Washington, do hereby
-certify  that  the  attached  is
-SUBSTITUTE  HOUSE  BILL  1961  as
-passed  by  the  House  of
-Representatives and the Senate on
-the dates hereon set forth.
-BARBARA BAKER
-Chief Clerk
-Approved June 30, 2013, 4:29 p.m.
+I, Hunter G. Goodman, Secretary of
+the  Senate  of  the  State  of
+Washington, do hereby certify that
+the attached is SENATE BILL 5139
+as passed by the Senate and the
+House of Representatives on the
+dates hereon set forth.
+HUNTER G. GOODMAN
+Secretary
+Approved April 17, 2013, 1:36 p.m.
 JAY INSLEE
 Governor of the State of Washington
   FILED
-July 1, 2013
+April 17, 2013
 Secretary of State
 State of Washington
 
 _____________________________________________
-SUBSTITUTE HOUSE BILL 1961
+SENATE BILL 5139
 _____________________________________________
-Passed Legislature - 2013 2nd Special Session
+Passed Legislature - 2013 Regular Session
 State of Washington 63rd Legislature 2013 Regular Session
-By House Appropriations (originally sponsored by Representatives
-Pedersen, Rodne, Hudgins, Hunter, and Ryu; by request of Board For
-Judicial Administration)
-READ FIRST TIME 03/01/13.
- 1 AN ACT Relating to judicial stabilization trust account surcharges;
- 2 amending RCW 3.62.060, 36.18.018, and 36.18.020; providing an effective
- 3 date; and declaring an emergency.
+By Senators Hatfield, Schoesler, Hobbs, Honeyford, and Shin
+Read first time 01/21/13.  Referred to Committee on Agriculture,
+Water & Rural Economic Development.
+ 1 AN ACT Relating to milk and milk products; amending RCW 15.36.201,
+ 2 15.36.451, and 15.36.454; repealing RCW 15.36.457 and 15.36.471; and
+ 3 prescribing penalties.
  4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 5 Sec. 1.  RCW 3.62.060 and 2012 c 199 s 1 are each amended to read
+ 5 Sec. 1.  RCW 15.36.201 and 1999 c 291 s 12 are each amended to read
  6 as follows:
- 7 (1) Clerks of the district courts shall collect the following fees
- 8 for their official services:
- 9 (a) In any civil action commenced before or transferred to a
-10 district court, the plaintiff shall, at the time of such commencement
-11 or transfer, pay to such court a filing fee of forty-three dollars plus
-12 any surcharge authorized by RCW 7.75.035.  Any party filing a
-13 counterclaim, cross-claim, or third-party claim in such action shall
-14 pay to the court a filing fee of forty-three dollars plus any surcharge
-15 authorized by RCW 7.75.035.  No party shall be compelled to pay to the
-16 court any other fees or charges up to and including the rendition of
-17 judgment in the action other than those listed.
-18 (b) For issuing a writ of garnishment or other writ, or for filing
-19 an attorney issued writ of garnishment, a fee of twelve dollars.
-p. 1 SHB 1961.SL
+ 7 (1) During any consecutive six ((months)) month period, at least
+ 8 four samples of:  (a) Either raw milk((,)) or raw milk for
+ 9 pasteurization, or both, from each ((dairy farm and)) milk producer; or
+10 (b)(i) raw milk for pasteurization((,)) after receipt by the milk
+11 processing plant and prior to pasteurization((,)); (ii) heat-treated
+12 milk products((,)); and (iii) pasteurized milk and milk products from
+13 each ((grade A)) milk processing plant((, for purposes of compliance
+14 with the PMO,)) shall be collected ((in at least four separate months))
+15 and examined in an official laboratory((:  PROVIDED, That)) to
+16 determine compliance with bacteriological or cooling temperature
+17 standards for milk or milk products established in this chapter and
+18 rules adopted under this chapter.  However, in the case of raw milk for
+p. 1 SB 5139.SL
 
- 1 (c) For filing a supplemental proceeding a fee of twenty dollars.
- 2 (d) For demanding a jury in a civil case a fee of one hundred
- 3 twenty-five dollars to be paid by the person demanding a jury.
- 4 (e) For preparing a transcript of a judgment a fee of twenty
- 5 dollars.
- 6 (f) For certifying any document on file or of record in the clerk's
- 7 office a fee of five dollars.
- 8 (g) At the option of the district court:
- 9 (i) For preparing a certified copy of  an instrument on file or of
-10 record in the clerk's office, for the first page or portion of the
-11 first page, a fee of five dollars, and for each additional page or
-12 portion of a page, a fee of one dollar;
-13 (ii) For authenticating or exemplifying an instrument, a fee of two
-14 dollars for each additional seal affixed;
-15 (iii) For preparing a copy of an instrument on file or of record in
-16 the clerk's office without a seal, a fee of fifty cents per page;
-17 (iv) When copying a document without a seal or file that is in an
-18 electronic format, a fee of twenty-five cents per page;
-19 (v) For copies made on a compact disc, an additional fee of twenty
-20 dollars for each compact disc.
-21 (h) For preparing the record of a case for appeal to superior court
-22 a fee of forty dollars including any costs of tape duplication as
-23 governed by the rules of appeal for courts of limited jurisdiction
-24 (RALJ).
-25 (i) At the option of the district court, for clerk's services such
-26 as processing ex parte orders, performing historical searches,
-27 compiling statistical reports, and conducting exceptional record
-28 searches, a fee not to exceed twenty dollars per hour or portion of an
-29 hour.
-30 (j) For duplication of part or all of the electronic recording of
-31 a proceeding ten dollars per tape or other electronic storage medium.
-32 (k) For filing any abstract of judgment or transcript of judgment
-33 from a municipal court or municipal department of a district court
-34 organized under the laws of this state a fee of forty-three dollars.
-35 (l) At the option of the district court, a service fee of up to
-36 three dollars for the first page and one dollar for each additional
-37 page for receiving faxed documents, pursuant to Washington state rules
-38 of court, general rule 17.
-SHB 1961.SL p. 2
+ 1 pasteurization, the director may accept the results of an officially
+ 2 designated laboratory.
+ 3 (2) If ((two of the last four consecutive)) a bacterial count((s)),
+ 4 somatic cell count((s)), coliform determination((s)), or cooling
+ 5 temperature((s, taken on separate days,)) exceeds the standard ((for
+ 6 milk or milk products established in this chapter and rules adopted
+ 7 under this chapter)), the director shall send written notice
+ 8 ((thereof)) to the ((person concerned.  This notice shall remain in
+ 9 effect so long as two of the  last four consecutive samples exceed the
+10 limit of the same standard.  An additional sample shall be taken after
+11 sending of the notice, but not before the lapse of three days)) milk
+12 producer or milk processor.  The director may initiate proceedings to
+13 degrade or suspend the milk producer's license or milk processing plant
+14 license ((or)) and may assess a civil penalty whenever the standard is
+15 again violated ((so that three of the last five consecutive samples
+16 exceed the limit of the same standard)).
+17 Sec. 2.  RCW 15.36.451 and 1999 c 291 s 17 are each amended to read
+18 as follows:
+19 Any producer or milk processing plant whose milk has been degraded
+20 by the director, or whose license has been suspended may at any time
+21 make application for the regrading of his or her products or the
+22 reinstatement of his or her license.
+23 ((Upon receipt of a satisfactory application,)) In case the lowered
+24 grade or the license suspension was the result of violation of the
+25 bacteriological or cooling temperature standards, the director
+26 ((shall)) may take further samples of the applicant's output, at a rate
+27 of not more than two samples per week.  The director shall regrade the
+28 milk or milk products upward or reinstate the license on compliance
+29 with grade requirements as determined in accordance with the provisions
+30 of RCW 15.36.201.
+31 In case the lowered grade of the applicant's product or the license
+32 suspension was due to a violation of an item other than bacteriological
+33 standard or cooling temperature, the said application must be
+34 accompanied by a statement signed by the applicant to the effect that
+35 the violated item of the specifications had been conformed with.
+36 Within one week of the receipt of such an application and statement the
+37 director shall make a reinspection of the applicant's establishment and
+SB 5139.SL p. 2
 
- 1 (2)(a) Until July 1, ((2013)) 2017, in addition to the fees
- 2 required to be collected under this section, clerks of the district
- 3 courts must collect a surcharge of thirty dollars on all fees required
- 4 to be collected under subsection (1)(a) of this section.
- 5 (b) Seventy-five percent of each surcharge collected under this
- 6 subsection (2) must be remitted to the state treasurer for deposit in
- 7 the judicial stabilization trust account.
- 8 (c) Twenty-five percent of each surcharge collected under this
- 9 subsection (2) must be retained by the county.
-10 (3) The fees or charges imposed under this section shall be allowed
-11 as court costs whenever a judgment for costs is awarded.
-12 Sec. 2.  RCW 36.18.018 and 2012 c 199 s 2 are each amended to read
-13 as follows:
-14 (1) State revenue collected by county clerks under subsection (2)
-15 of this section must be transmitted to the appropriate state court.
-16 The administrative office of the courts shall retain fees collected
-17 under subsection (3) of this section.
-18 (2) For appellate review under RAP 5.1(b), two hundred fifty
-19 dollars must be charged.
-20 (3) For all copies and reports produced by the administrative
-21 office of the courts as permitted under RCW 2.68.020 and supreme court
-22 policy, a variable fee must be charged.
-23 (4) Until July 1, ((2013)) 2017, in addition to the fee established
-24 under subsection (2) of this section, a surcharge of forty dollars is
-25 established for appellate review.  The county clerk shall transmit
-26 seventy-five percent of this surcharge to the state treasurer for
-27 deposit in the judicial stabilization trust account and twenty-five
-28 percent must be retained by the county.
-29 Sec. 3.  RCW 36.18.020 and 2012 c 199 s 3 are each amended to read
-30 as follows:
-31 (1) Revenue collected under this section is subject to division
-32 with the state under RCW 36.18.025 and with the county or regional law
-33 library fund under RCW 27.24.070, except as provided in subsection (5)
-34 of this section.
-35 (2) Clerks of superior courts shall collect the following fees for
-36 their official services:
-p. 3 SHB 1961.SL
+ 1 thereafter as many additional reinspections as he or she may deem
+ 2 necessary to assure himself or herself that the applicant is again
+ 3 complying with the higher grade requirements.  The higher grade or
+ 4 license shall be reinstated upon confirmation that all violated items
+ 5 are corrected and any period for reduction in grade or license
+ 6 suspensions as ordered by the director has been completed.
+ 7 Sec. 3.  RCW 15.36.454 and 1999 c 291 s 18 are each amended to read
+ 8 as follows:
+ 9 (1) ((Except as provided in RCW 15.36.471 or subsection (2) or (3)
+10 of this section,)) Any person who fails to comply with this chapter or
+11 the rules adopted under this chapter may be subject to a civil penalty
+12 in an amount of not more than one thousand dollars per violation per
+13 day.
+14 (2) The director ((shall)) may adopt ((rules establishing civil
+15 penalties assessed under RCW 15.36.111(1) and 15.36.201(2).  The
+16 penalties shall be equitably based on the volume of milk or milk
+17 product handled by the producer or milk processor subject to the
+18 penalty)) by rule a penalty matrix that establishes procedures for
+19 civil penalties assessed under this chapter.
+20 (3) Whenever the results of an antibiotic, pesticide, or other drug
+21 residue test on a producer's milk are above the actionable level
+22 established in the PMO, the producer is subject to a civil penalty ((in
+23 an amount equal to one-half the value of the sum of the volumes of milk
+24 produced on the day prior to and the day of the adulteration.  The
+25 value of the milk shall be computed using the weighted average price
+26 for the federal market order under which the milk is delivered)) under
+27 this section in addition to any other action taken under this chapter.
+28 (4) The director may impose a civil penalty under this section for
+29 violations of the standards for component parts of fluid dairy products
+30 that are established in this chapter or rules adopted under this
+31 chapter.
+32 (5) Each violation is a separate and distinct offense.  The
+33 director shall impose the civil penalty in accordance with chapter
+34 34.05 RCW.  Moneys collected under this section ((and RCW 15.36.471))
+35 shall be remitted to the department and deposited into the revolving
+36 fund of the Washington state dairy products commission.
+p. 3 SB 5139.SL
 
- 1 (a) In addition to any other fee required by law, the party filing
- 2 the first or initial document in any civil action, including, but not
- 3 limited to an action for restitution, adoption, or change of name, and
- 4 any party filing a counterclaim, cross-claim, or third-party claim in
- 5 any such civil action, shall pay, at the time the document is filed, a
- 6 fee of two hundred dollars except, in an unlawful detainer action under
- 7 chapter 59.18 or 59.20 RCW for which the plaintiff shall pay a case
- 8 initiating filing fee of forty-five dollars, or in proceedings filed
- 9 under RCW 28A.225.030 alleging a violation of the compulsory attendance
-10 laws where the petitioner shall not pay a filing fee.  The forty-five
-11 dollar filing fee under this subsection for an unlawful detainer action
-12 shall not include an order to show cause or any other order or judgment
-13 except a default order or default judgment in an unlawful detainer
-14 action.
-15 (b) Any party, except a defendant in a criminal case, filing the
-16 first or initial document on an appeal from a court of limited
-17 jurisdiction or any party on any civil appeal, shall pay, when the
-18 document is filed, a fee of two hundred dollars.
-19 (c) For filing of a petition for judicial review as required under
-20 RCW 34.05.514 a filing fee of two hundred dollars.
-21 (d) For filing of a petition for unlawful harassment under RCW
-22 10.14.040 a filing fee of fifty-three dollars.
-23 (e) For filing the notice of debt due for the compensation of a
-24 crime victim under RCW 7.68.120(2)(a) a fee of two hundred dollars.
-25 (f) In probate proceedings, the party instituting such proceedings,
-26 shall pay at the time of filing the first document therein, a fee of
-27 two hundred dollars.
-28 (g) For filing any petition to contest a will admitted to probate
-29 or a petition to admit a will which has been rejected, or a petition
-30 objecting to a written agreement or memorandum as provided in RCW
-31 11.96A.220, there shall be paid a fee of two hundred dollars.
-32 (h) Upon conviction or plea of guilty, upon failure to prosecute an
-33 appeal from a court of limited jurisdiction as provided by law, or upon
-34 affirmance of a conviction by a court of limited jurisdiction, a
-35 defendant in a criminal case shall be liable for a fee of two hundred
-36 dollars.
-37 (i) With the exception of demands for jury hereafter made and
-38 garnishments hereafter issued, civil actions and probate proceedings
-SHB 1961.SL p. 4
-
- 1 filed prior to midnight, July 1, 1972, shall be completed and governed
- 2 by the fee schedule in effect as of January 1,  1972.  However, no fee
- 3 shall be assessed if an order of dismissal on the clerk's record be
- 4 filed as provided by rule of the supreme court.
- 5 (3) No fee shall be collected when a petition for relinquishment of
- 6 parental rights is filed pursuant to RCW 26.33.080 or for forms and
- 7 instructional brochures provided under RCW 26.50.030.
- 8 (4) No fee shall be collected when an abstract of judgment is filed
- 9 by the county clerk of another county for the purposes of collection of
-10 legal financial obligations.
-11 (5)(a) Until July 1, ((2013)) 2017, in addition to the fees
-12 required to be collected under this section, clerks of the superior
-13 courts must collect surcharges as provided in this subsection (5) of
-14 which seventy-five percent must be remitted to the state treasurer for
-15 deposit in the judicial stabilization trust account and twenty-five
-16 percent must be retained by the county.
-17 (b) On filing fees required to be collected under subsection (2)(b)
-18 of this section, a surcharge of thirty dollars must be collected.
-19 (c) On all filing fees required to be collected under this section,
-20 except for fees required under subsection (2)(b), (d), and (h) of this
-21 section, a surcharge of forty dollars must be collected.
-22 NEW SECTION.  Sec. 4.  This act is necessary for the immediate
-23 preservation of the public peace, health, or safety, or support of the
-24 state government and its existing public institutions, and takes effect
-25 July 1, 2013.
-Passed by the House June 23, 2013.
-Passed by the Senate June 23, 2013.
-Approved by the Governor June 30, 2013.
-Filed in Office of Secretary of State July 1, 2013.
-p. 5 SHB 1961.SL
+ 1 NEW SECTION.  Sec. 4.  The following acts or parts of acts are each
+ 2 repealed:
+ 3 (1) RCW 15.36.457 (Authority to assess civil penalty) and 1999 c
+ 4 291 s 19; and
+ 5 (2) RCW 15.36.471 (Component parts of fluid dairy products--
+ 6 Violations of standards--Civil penalty--Investigation) and 1999 c 291
+ 7 s 20, 1994 c 143 s 511, 1993 c 212 s 3, 1989 c 175 s 49, & 1986 c 203
+ 8 s 19.
+Passed by the Senate February 6, 2013.
+Passed by the House April 3, 2013.
+Approved by the Governor April 17, 2013.
+Filed in Office of Secretary of State April 17, 2013.
+SB 5139.SL p. 4
