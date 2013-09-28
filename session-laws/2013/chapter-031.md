@@ -1,114 +1,125 @@
 # Chapter 31, Laws of 2013: 63rd Legislature
 
 CERTIFICATION OF ENROLLMENT
-SENATE BILL 5212
+SUBSTITUTE SENATE BILL 5718
 Chapter 31, Laws of 2013
 63rd Legislature
-2013 Regular Session
-HORSE PARK AUTHORITY
-EFFECTIVE DATE: 07/28/13
-Passed by the Senate February 25, 2013
-  YEAS 48  NAYS 0  
+2013 2nd Special Session
+ONE-STOP BUSINESS PORTAL
+EFFECTIVE DATE: 09/28/13
+Passed by the Senate June 20, 2013
+  YEAS 47  NAYS 0  
 BRAD OWEN
 President of the Senate
-Passed by the House April 11, 2013
-  YEAS 97  NAYS 0  
+Passed by the House June 27, 2013
+  YEAS 90  NAYS 0  
 FRANK CHOPP
 Speaker of the House of Representatives
   CERTIFICATE
 I, Hunter G. Goodman, Secretary of
 the  Senate  of  the  State  of
 Washington, do hereby certify that
-the attached is SENATE BILL 5212
-as passed by the Senate and the
-House of Representatives on the
-dates hereon set forth.
+the attached is SUBSTITUTE SENATE
+BILL 5718 as passed by the Senate
+and the House of Representatives
+on the dates hereon set forth.
 HUNTER G. GOODMAN
 Secretary
-Approved April 22, 2013, 3:28 p.m.
+Approved July 3, 2013, 2:25 p.m.
 JAY INSLEE
 Governor of the State of Washington
   FILED
-April 23, 2013
+July 3, 2013
 Secretary of State
 State of Washington
 
 _____________________________________________
-SENATE BILL 5212
+SUBSTITUTE SENATE BILL 5718
 _____________________________________________
-Passed Legislature - 2013 Regular Session
+Passed Legislature - 2013 2nd Special Session
 State of Washington 63rd Legislature 2013 Regular Session
-By Senators Holmquist Newbry, Becker, and Roach
-Read first time 01/23/13.  Referred to Committee on Natural Resources
-& Parks.
- 1 AN ACT Relating to the Washington state horse park authority;
- 2 amending RCW 79A.30.030; and creating a new section.
- 3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
- 4 NEW SECTION.  Sec. 1.  The legislature finds that the Washington
- 5 state horse park authority is a unique public-private partnership for
- 6 providing equestrian recreational opportunities.  Because the authority
- 7 is a statutorily created nonprofit corporation, its growth as an
- 8 organization requires statutory authorization.  The legislature finds
- 9 that expanding membership of the authority's board will:  Allow
-10 additional board representation for the geographic and sports
-11 discipline diversity of equestrian interests; add relevant business
-12 experience to the board; and avoid duplicating efforts of other
-13 organizations.
-14 Sec. 2.  RCW 79A.30.030 and 2011 1st sp.s. c 21 s 32 are each
-15 amended to read as follows:
-16 (1) A nonprofit corporation may be formed under the nonprofit
-17 corporation provisions of chapter 24.03 RCW to carry out the purposes
-18 of this chapter.  Except as provided in RCW 79A.30.040, the corporation
-p. 1 SB 5212.SL
+By Senate Trade & Economic Development (originally sponsored by
+Senators Brown, Chase, Smith, Braun, Carrell, Schlicher, and Frockt)
+READ FIRST TIME 02/21/13.
+ 1 AN ACT Relating to monitoring the development of a one-stop portal
+ 2 for Washington businesses; adding a new section to chapter 43.41A RCW;
+ 3 creating new sections; and providing a contingent expiration date.
+ 4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:
+ 5 NEW SECTION.  Sec. 1.  (1) The legislature finds that Washington's
+ 6 small businesses are critical to the state's economic health and
+ 7 vitality, and the time business owners spend interacting with multiple
+ 8 state agencies takes time away from running or growing their business.
+ 9 (2) The legislature further finds that regulatory agencies were
+10 directed through an executive order in 2006 to develop a one-stop
+11 business portal, but that a one-stop business portal has not yet been
+12 developed.
+13 (3) The legislature further finds that implementing a one-stop
+14 integrated system that allows businesses to complete their state
+15 government business in a customized, more efficient, and more effective
+16 way will greatly improve the business customer experience, reduce the
+17 time it takes businesses to conduct their interactions with state
+18 government, and increase compliance with state regulations.
+p. 1 SSB 5718.SL
 
- 1 shall have all the powers and be subject to the same restrictions as
- 2 are permitted or prescribed to nonprofit corporations and shall
- 3 exercise those powers only for carrying out the purposes of this
- 4 chapter and those purposes necessarily implied therefrom.  The
- 5 nonprofit corporation shall be known as the Washington state horse park
- 6 authority.  The articles of incorporation shall provide that it is the
- 7 responsibility of the authority to develop, promote, operate, manage,
- 8 and maintain the Washington state horse park.  The articles of
- 9 incorporation shall provide for appointment of directors and other
-10 conduct of business consistent with the requirements of this chapter.
-11 (2)(a) The articles of incorporation shall provide for ((a seven-))
-12 an eleven-member board of directors for the authority, all appointed by
-13 the commission.  Board members shall serve three-year terms, except
-14 that two of the original appointees shall serve one-year terms, and two
-15 of the original appointees shall serve two-year terms.  Of the board
-16 members appointed pursuant to this act, one shall serve an initial one-
-17 year term, one shall serve an initial two-year term, and two shall
-18 serve an initial term of three years.  A board member may serve
-19 consecutive terms.
-20 (b) The articles of incorporation shall provide that the commission
-21 appoint board members as follows:
-22 (i) One board member shall represent the interests of the
-23 commission;
-24 (ii) One board member shall represent the interests of the county
-25 in which the park is located.  In making this appointment, the
-26 commission shall solicit recommendations from the county legislative
-27 authority; and
-28 (iii) ((Five)) Nine board members shall represent the geographic
-29 and sports discipline diversity of equestrian interests in the state,
-30 and at least ((one)) three of these members shall have business
-31 experience relevant to the organization of horse shows or operation of
-32 a horse show facility.  In making these appointments, the commission
-33 shall solicit recommendations from a variety of active horse-related
-34 organizations in the state.
-35 (3) The articles of incorporation shall include a policy that
-36 provides for the preferential use of a specific area of the horse park
-37 facilities at nominal cost for horse groups associated with youth
-38 groups and individuals with disabilities.
-SB 5212.SL p. 2
+ 1 (4) The legislature further finds that in response to the need for
+ 2 a one-stop business portal, the office of the chief information
+ 3 officer, in collaboration with multiple state agencies, produced a
+ 4 high-level technology architecture for an integrated enterprise system
+ 5 that would provide businesses with that web-based, one-stop place for
+ 6 businesses to conduct their business with the state.
+ 7 (5) Therefore, the legislature intends to monitor the progress
+ 8 towards development and implementation of the one-stop business portal.
+ 9 NEW SECTION.  Sec. 2.  A new section is added to chapter 43.41A RCW
+10 to read as follows:
+11 (1) By November 30, 2013, the office of the chief information
+12 officer must provide the economic development committees of the
+13 legislature a plan for establishing performance benchmarks, and for
+14 measuring the results of implementing a one-stop integrated system for
+15 business interactions with government.  The plan must specify how the
+16 office of the chief information officer and other state agencies intend
+17 to collaborate with the business community in order to receive business
+18 feedback and use business recommendations in the development of the
+19 one-stop business portal.  The plan must include a timeline, agency
+20 responsibilities, and a benchmark for initial implementation.  At a
+21 minimum, the following state agencies must collaborate with the office
+22 of the chief information officer in developing and tracking these
+23 benchmarks and performance measures:  The department of revenue, the
+24 department of labor and industries, the secretary of state, the
+25 employment security department, the department of commerce, and the
+26 office of regulatory assistance.
+27 (2) The office of the chief information officer must submit a
+28 progress report on the development of the one-stop integrated system to
+29 the economic development committees of the legislature by January 1st
+30 of each year, beginning with January 1, 2014, and ending with a report
+31 documenting that the portal has reached the performance benchmark of
+32 initial implementation.  The progress report must also specify how the
+33 office of the chief information officer and other state agencies are
+34 collaborating with the business community and using business
+35 recommendations in the development of the one-stop business portal.
+36 (3) For the purposes of this section, the benchmark of initial
+37 implementation must include development of a system backbone;
+SSB 5718.SL p. 2
 
- 1 (4) The commission shall make appointments to fill board vacancies
- 2 for positions authorized under subsection (2) of this section, upon
- 3 additional solicitation of recommendations from the board of directors.
- 4 (5) The board of directors shall perform their duties in the best
- 5 interests of the authority, consistent with the standards applicable to
- 6 directors of nonprofit corporations under RCW 24.03.127.
-Passed by the Senate February 25, 2013.
-Passed by the House April 11, 2013.
-Approved by the Governor April 22, 2013.
-Filed in Office of Secretary of State April 23, 2013.
-p. 3 SB 5212.SL
+ 1 connection of the department of revenue, the department of labor and
+ 2 industries, the secretary of state, and the employment security
+ 3 department to the backbone; and development of a public-facing web
+ 4 portal.
+ 5 NEW SECTION.  Sec. 3.  (1) Except as provided in subsection (2) of
+ 6 this section, this act expires when the office of the chief information
+ 7 officer reports to the economic development committees of the
+ 8 legislature  that  the  one-stop  portal  has  reached  initial
+ 9 implementation.
+10 (2) If specific funding for the purposes of this act, referencing
+11 this act by bill or chapter number, is not provided by June 30, 2013,
+12 in the omnibus appropriations act, this act expires after the progress
+13 report submitted by January 1, 2014, has been submitted.
+14 (3) The chief information officer must provide notice of the
+15 expiration date of this act to affected parties, including the chief
+16 clerk of the house of representatives, the secretary of the senate, the
+17 office of the code reviser, and others as deemed appropriate by the
+18 chief information officer.
+Passed by the Senate June 20, 2013.
+Passed by the House June 27, 2013.
+Approved by the Governor July 3, 2013.
+Filed in Office of Secretary of State July 3, 2013.
+p. 3 SSB 5718.SL
