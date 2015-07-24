@@ -1,480 +1,364 @@
 # Chapter 15, Laws of 2015: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SECOND ENGROSSED SUBSTITUTE SENATE BILL 5994
+ENGROSSED SUBSTITUTE HOUSE BILL 1060
 Chapter 15, Laws of 2015
 64th Legislature
-2015 3rd Special Session
-TRANSPORTATION PROJECTS
-EFFECTIVE DATE: 7/6/2015
-Passed by the Senate June 28, 2015
-  Yeas 37  Nays 8
-PAM ROACH
-President of the Senate
-Passed by the House June 30, 2015
-  Yeas 91  Nays 7
+2015 Regular Session
+TAXES--LITTER TAX REVENUES--STATE INVESTMENTS
+EFFECTIVE DATE: 7/24/2015 - Except for sections 3 and 6, which
+become effective 6/30/2017.
+Passed by the House March 3, 2015
+  Yeas 96  Nays 1
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate April 8, 2015
+  Yeas 47  Nays 0
+BRAD OWEN
+President of the Senate
 CERTIFICATE
-I, Hunter G. Goodman, Secretary of
-the Senate of the State of
-Washington, do hereby certify that
-the attached is SECOND ENGROSSED
-SUBSTITUTE SENATE BILL 5994  as
-passed by Senate and the House of
-Representatives on the dates hereon
-set forth.
-HUNTER G. GOODMAN
-Deputy Secretary
-Approved July 6, 2015 3:52 PM FILED
-July 7, 2015
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of the
+State of Washington, do hereby
+certify that the attached is
+ENGROSSED SUBSTITUTE HOUSE BILL
+1060 as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved April 17, 2015 10:52 AM FILED
+April 17, 2015
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to permits for state transportation projects;1
-amending RCW 90.58.140 and 90.58.355; adding new sections to chapter2
-47.01 RCW; adding a new section to chapter 35.21 RCW; adding a new3
-section to chapter 35A.21 RCW; adding a new section to chapter 36.014
-RCW; adding a new section to chapter 90.58 RCW; creating new5
-sections; and declaring an emergency. 6
+AN ACT Relating to directing state investments of existing litter1
+tax revenues under chapter 82.19 RCW in material waste management2
+efforts without increasing the tax rate; amending RCW 70.93.020,3
+70.93.180, 70.93.200, 82.19.040, and 82.19.040; reenacting and4
+amending RCW 70.93.180; adding a new section to chapter 82.04 RCW;5
+providing an effective date; and providing an expiration date.6
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:7
-NEW SECTION.  Sec. 1.  The legislature finds that in 2012 the8
-legislature passed Second Engrossed Substitute Senate Bill No. 64069
-(chapter 1, Laws of 2012 1st sp. sess.), which updated statutory10
-provisions relating to natural resource management and regulatory11
-programs. The legislature finds that opportunities to build upon the12
-updates made in 2012 and to further streamline regulatory processes13
-and achieve program efficiencies while maintaining current levels of14
-natural resource protection exist. The legislature intends to update15
-provisions relating to the review, permitting, and approval of16
-department of transportation projects, particularly those that occur17
-on shorelines of the state, to achieve these opportunities.18
-The legislature further finds that the shoreline management act19
-of 1971, codified in chapter 90.58 RCW, was approved and enacted by a20
-vote of the people, and that the shoreline management act embodies a21
-SECOND ENGROSSED SUBSTITUTE SENATE BILL 5994
-Passed Legislature - 2015 3rd Special Session
+Sec. 1.  RCW 70.93.020 and 1998 c 257 s 2 are each amended to8
+read as follows: 9
+(1) The purpose of this chapter is to accomplish litter control,10
+increase waste reduction, and stimulate all components of recycling11
+and composting throughout this state by delegating to the department12
+of ecology the authority to: 13
+(((1)))(a) Conduct a permanent and continuous program to control14
+and remove litter from this state to the maximum practical extent15
+possible; 16
+(((2)))(b) Recover and recycle waste materials related to litter17
+and littering; 18
+(((3)))(c) Foster public and private recycling of recyclable19
+materials and composting of compostable materials;20
+ENGROSSED SUBSTITUTE HOUSE BILL 1060
+Passed Legislature - 2015 Regular Session
 State of Washington 64th Legislature 2015 Regular Session
-By Senate Transportation (originally sponsored by Senators King,
-Hobbs, Fain, Liias, Litzow, Braun, Schoesler, Parlette, Dammeier,
-Warnick, Sheldon, Hewitt, Becker, Brown, and Bailey)
-READ FIRST TIME 02/24/15.
-p. 1 2ESSB 5994.SL
+By House Environment (originally sponsored by Representatives
+Fitzgibbon, Short, Farrell, Pike, Gregerson, Jinkins, and Fey)
+READ FIRST TIME 01/23/15.
+p. 1 ESHB 1060.SL
 
-balance between the protection of state shorelines and development.1
-Recognizing this balance, the legislature intends to facilitate2
-transportation projects while ensuring accountability.3
-NEW SECTION.  Sec. 2.  A new section is added to chapter 47.014
-RCW to read as follows: 5
-(1) To the greatest extent practicable, a city, town, code city,6
-or county must make a final determination on all permits required for7
-a project on a state highway as defined in RCW 46.04.560 no later8
-than ninety days after the department's submission of a complete9
-permit application for a project with an estimated cost of less than10
-five hundred million dollars. 11
-(2) The department must report annually to the governor and the12
-transportation committees of the house of representatives and the13
-senate in compliance with RCW 43.01.036 regarding any permit14
-application that takes longer than the number of days identified in15
-subsection (1) of this section to process. 16
-NEW SECTION.  Sec. 3.  A new section is added to chapter 35.2117
-RCW to read as follows: 18
-A city or town must comply with the requirements of section 2 of19
-this act in making a final determination on a permit as part of a20
-project on a state highway as defined in RCW 46.04.560.21
-NEW SECTION.  Sec. 4.  A new section is added to chapter 35A.2122
-RCW to read as follows: 23
-A code city must comply with the requirements of section 2 of24
-this act in making a final determination on a permit as part of a25
-project on a state highway as defined in RCW 46.04.560.26
-NEW SECTION.  Sec. 5.  A new section is added to chapter 36.0127
-RCW to read as follows: 28
-A county must comply with the requirements of section 2 of this29
-act in making a final determination on a permit as part of a project30
-on a state highway as defined in RCW 46.04.560. 31
-NEW SECTION.  Sec. 6.  A new section is added to chapter 47.0132
-RCW to read as follows: 33
-The department shall coordinate a state agency work group in 201634
-that will identify issues, laws, and regulations relevant to35
-p. 2 2ESSB 5994.SL
+(((4)))(d) Increase public awareness of the need for waste1
+reduction, recycling, ((and)) litter control, and composting; ((and2
+(5)))(e) Coordinate the litter collection efforts ((and3
+expenditure of funds for litter collection )) by other agencies4
+identified in this chapter; and5
+(f) Coordinate and expend funds collected under chapter 82.19 RCW6
+with priority given to products identified under RCW 82.19.020 and7
+solely for the purposes of waste reduction, recycling, composting,8
+and litter collection and control programs. 9
+(2) It is further the intent and purpose of this chapter to : (a)10
+Create jobs for employment of youth in litter cleanup and related11
+activities ((and to)); (b) stimulate and encourage ((small, private))12
+recycling ((centers)); and (c) encourage proper and appropriate13
+composting. This program shall include the compatible goal of14
+recovery of recyclable materials to conserve energy and natural15
+resources wherever practicable. Every other department of state16
+government and all local governmental units and agencies of this17
+state shall cooperate with the department of ecology in the18
+administration and enforcement of this chapter. The intent of this19
+chapter is to add to and to coordinate existing recycling and litter20
+control and removal efforts and not terminate or supplant such21
+efforts. 22
+Sec. 2.  RCW 70.93.180 and 2013 2nd sp.s. c 15 s 6 and 2013 2nd23
+sp.s. c 4 s 989 are each reenacted and amended to read as follows:24
+(1) There is hereby created an account within the state treasury25
+to be known as the waste reduction, recycling, and litter control26
+account. Moneys in the account may be spent only after appropriation.27
+Expenditures from the waste reduction, recycling, and litter control28
+account shall be used as follows: 29
+(a) Fifty percent to the department of ecology, for use by the30
+departments of ecology, natural resources, revenue, transportation,31
+and corrections, and the parks and recreation commission, for use in32
+litter collection programs, to be distributed under RCW 70.93.220.33
+The amount to the department of ecology shall also be used for a34
+central coordination function for litter control efforts statewide;35
+((for the biennial litter survey under RCW 70.93.200(8);)) for36
+statewide public awareness programs under RCW 70.93.200(7); and37
+((during the 2013-2015 biennium, )) to support employment of youth in38
+litter clean up as intended in RCW 70.93.020, and for litter pick up39
+p. 2 ESHB 1060.SL
 
-consolidating and coordinating the review processes under the1
-national environmental policy act, 42 U.S.C. Sec. 4321 et seq. and2
-chapter 43.21C RCW to streamline the review of and avoid delays to3
-projects on state highways as defined in RCW 46.04.560. The4
-department must report the work group's findings to the joint5
-transportation committee in compliance with RCW 43.01.036 by December6
-31, 2016. State agencies in the work group must include the7
-department, the department of ecology, and any other relevant8
-agencies. The report must include: An inventory of federal and state9
-environmental regulatory authority; a discussion of the issues10
-pertaining to the current process and timelines used by state and11
-federal agencies for reviewing projects on state highways as defined12
-in RCW 46.04.560; and recommendations for legislation or rules that13
-would reduce delays and time associated with review by state and14
-federal agencies, including suggestions for new categorical15
-exemptions. 16
-Sec. 7.  RCW 90.58.140 and 2012 c 84 s 2 are each amended to read17
-as follows: 18
-(1) A development shall not be undertaken on the shorelines of19
-the state unless it is consistent with the policy of this chapter20
-and, after adoption or approval, as appropriate, the applicable21
-guidelines, rules, or master program. 22
-(2) A substantial development shall not be undertaken on23
-shorelines of the state without first obtaining a permit from the24
-government entity having administrative jurisdiction under this25
-chapter. 26
-A permit shall be granted: 27
-(a) From June 1, 1971, until such time as an applicable master28
-program has become effective, only when the development proposed is29
-consistent with: (i) The policy of RCW 90.58.020; and (ii) after30
-their adoption, the guidelines and rules of the department; and (iii)31
-so far as can be ascertained, the master program being developed for32
-the area; 33
-(b) After adoption or approval, as appropriate, by the department34
-of an applicable master program, only when the development proposed35
-is consistent with the applicable master program and this chapter.36
-(3) The local government shall establish a program, consistent37
-with rules adopted by the department, for the administration and38
-enforcement of the permit system provided in this section. The39
-p. 3 2ESSB 5994.SL
+using other authorized agencies. The amount to the department shall1
+also be used to defray the costs of administering the funding,2
+coordination, and oversight of local government programs for waste3
+reduction, litter control, ((and)) recycling, and composting, so that4
+local governments can apply one hundred percent of their funding to5
+achieving program goals. The amount to the department of revenue6
+shall be used to enforce compliance with the litter tax imposed in7
+chapter 82.19 RCW; 8
+(b)(i) Twenty percent to the department ((: (i)))for local9
+government funding programs for waste reduction, litter control,10
+((and)) recycling activities, and composting activities by cities and11
+counties under RCW 70.93.250, to be administered by the department of12
+ecology; ((and (ii) during the 2013-2015 biennium, to create a13
+matching fund competitive grant program to be used by local14
+governments and nonprofit organizations for local or statewide15
+education programs designed to help the public with litter reduction,16
+and recycling of primarily the products taxed under chapter 82.1917
+RCW. Unspent funds from (a) and (c) of this subsection may be applied18
+to the competitive grant program))(ii) any unspent funds under (b)(i)19
+of this subsection may be used to create and pay for a matching fund20
+competitive grant program to provide funding to qualified local21
+governments and nonprofit organizations for local or statewide22
+education programs designed to help the public with litter control,23
+waste reduction, recycling, and composting of primarily the products24
+taxed under chapter 82.19 RCW. Grants must adhere to the following25
+requirements: (A) No grant may exceed sixty thousand dollars; (B)26
+grant recipients shall match the grant funding allocated by the27
+department by an amount equal to twenty-five percent of eligible28
+expenses. A local government's share of these costs may be met by29
+cash or contributed services; (C) the obligation of the department to30
+make grant payments is contingent upon the availability of the amount31
+of money appropriated for this subsection (1)(b); and (D) grants are32
+managed under the guidelines for existing grant programs; and33
+(c) Thirty percent to the department of ecology ((for waste34
+reduction and recycling efforts ))to: (i) Implement activities under35
+RCW 70.93.200 for waste reduction, recycling, and composting efforts;36
+(ii) provide technical assistance to local governments for commercial37
+business and residential recycling and composting programs primarily38
+for the products taxed under chapter 82.19 RCW designed to educate39
+the public about waste reduction, litter control, and recyclable and40
+p. 3 ESHB 1060.SL
 
-administration of the system so established shall be performed1
-exclusively by the local government. 2
-(4) Except as otherwise specifically provided in subsection (11)3
-of this section, the local government shall require notification of4
-the public of all applications for permits governed by any permit5
-system established pursuant to subsection (3) of this section by6
-ensuring that notice of the application is given by at least one of7
-the following methods: 8
-(a) Mailing of the notice to the latest recorded real property9
-owners as shown by the records of the county assessor within at least10
-three hundred feet of the boundary of the property upon which the11
-substantial development is proposed; 12
-(b) Posting of the notice in a conspicuous manner on the property13
-upon which the project is to be constructed; or 14
-(c) Any other manner deemed appropriate by local authorities to15
-accomplish the objectives of reasonable notice to adjacent landowners16
-and the public. 17
-The notices shall include a statement that any person desiring to18
-submit written comments concerning an application, or desiring to19
-receive notification of the final decision concerning an application20
-as expeditiously as possible after the issuance of the decision, may21
-submit the comments or requests for decisions to the local government22
-within thirty days of the last date the notice is to be published23
-pursuant to this subsection. The local government shall forward, in a24
-timely manner following the issuance of a decision, a copy of the25
-decision to each person who submits a request for the decision.26
-If a hearing is to be held on an application, notices of such a27
-hearing shall include a statement that any person may submit oral or28
-written comments on an application at the hearing.29
-(5) The system shall include provisions to assure that30
-construction pursuant to a permit will not begin or be authorized31
-until twenty-one days from the date the permit decision was filed as32
-provided in subsection (6) of this section; or until all review33
-proceedings are terminated if the proceedings were initiated within34
-twenty-one days from the date of filing as defined in subsection (6)35
-of this section except as follows: 36
-(a) In the case of any permit issued to the state of Washington,37
-department of transportation, for the construction and modification38
-of SR 90 (I-90) on or adjacent to Lake Washington, the construction39
-p. 4 2ESSB 5994.SL
+compostable products and programs; and (iii) increase access to waste1
+reduction, composting, and recycling programs, particularly for food2
+packaging and plastic bags and appropriate composting techniques .3
+((During the 2013-2015 biennium, these funds are to be used to: (i)4
+Implement activities under RCW 70.93.200 for waste reduction,5
+recycling efforts; (ii) provide technical assistance to local6
+governments for commercial business and residential recycling7
+programs primarily for the products taxed under chapter 82.19 RCW8
+designed to educate citizens about waste and litter reduction and9
+recyclable products and programs; and (iii) increase access to10
+recycling programs, particularly for food packaging and plastic bags11
+and appropriate techniques of discarding products.))12
+(2) All moneys directed to the waste reduction, recycling, and13
+litter control account under RCW 82.19.040 and fines and bail14
+forfeitures collected or received pursuant to this chapter shall be15
+deposited in the account and used for the programs under subsection16
+(1) of this section. 17
+(3) Not less than five percent and no more than ten percent of18
+the amount appropriated into the waste reduction, recycling, and19
+litter control account every biennium shall be reserved for capital20
+needs, including the purchase of vehicles for transporting crews and21
+for collecting litter and solid waste. Capital funds shall be22
+distributed among state agencies and local governments according to23
+the same criteria provided in RCW 70.93.220 for the remainder of the24
+funds, so that the most effective waste reduction, litter control,25
+((and)) recycling, and composting programs receive the most funding.26
+The intent of this subsection is to provide funds for the purchase of27
+equipment that will enable the department to account for the greatest28
+return on investment in terms of reaching a zero litter goal.29
+(((5) [(4)] During the 2013-2015 biennium, ))(4) Funds in the30
+waste reduction, recycling, and litter control account, collected31
+under chapter 82.19 RCW, must be prioritized for the products32
+identified under RCW 82.19.020 solely for the purposes of waste33
+reduction, recycling, composting, and litter collection, reduction,34
+and control programs. 35
+(((6) [(5)] During the 2013-2015 biennium, the legislature may36
+appropriate funds from the waste reduction, recycling, and litter37
+control account to the state parks and recreation commission for38
+parks operation and maintenance.))39
+p. 4 ESHB 1060.SL
 
-may begin after thirty days from the date of filing, and the permits1
-are valid until December 31, 1995; 2
-(b)(i) In the case of any permit or decision to issue any permit3
-to the state of Washington, department of transportation, for the4
-replacement of the floating bridge and landings of the state route5
-number 520 Evergreen Point bridge on or adjacent to Lake Washington,6
-the construction may begin twenty-one days from the date of filing.7
-Any substantial development permit granted for the floating bridge8
-and landings is deemed to have been granted on the date that the9
-local government's decision to grant the permit is issued. This10
-authorization to construct is limited to only those elements of the11
-floating bridge and landings that do not preclude the department of12
-transportation's selection of a four-lane alternative for state route13
-number 520 between Interstate 5 and Medina. Additionally, the14
-Washington state department of transportation shall not engage in or15
-contract for any construction on any portion of state route number16
-520 between Interstate 5 and the western landing of the floating17
-bridge until the legislature has authorized the imposition of tolls18
-on the Interstate 90 floating bridge and/or other funding sufficient19
-to complete construction of the state route number 520 bridge20
-replacement and HOV program. For the purposes of this subsection21
-(5)(b), the "western landing of the floating bridge" means the least22
-amount of new construction necessary to connect the new floating23
-bridge to the existing state route number 520 and anchor the west end24
-of the new floating bridge; 25
-(ii) Nothing in this subsection (5)(b) precludes the shorelines26
-hearings board from concluding that the project or any element of the27
-project is inconsistent with the goals and policies of the shoreline28
-management act or the local shoreline master program;29
-(iii) This subsection (5)(b) applies retroactively to any appeals30
-filed after January 1, 2012, and to any appeals filed on or after31
-March 23, 2012, and expires June 30, 2014((.));32
-(c)(i) In the case of permits for projects addressing significant33
-public safety risks, as defined by the department of transportation,34
-it is not in the public interest to delay construction until all35
-review proceedings are terminated. In the case of any permit issued36
-under this chapter or decision to issue any permit under this chapter37
-for a transportation project of the Washington state department of38
-transportation, construction may begin twenty-one days after the date39
-of filing if all components of the project achieve a no net loss of40
-p. 5 2ESSB 5994.SL
+Sec. 3.  RCW 70.93.180 and 2013 2nd sp.s. c 4 s 989 are each1
+amended to read as follows: 2
+(1) There is hereby created an account within the state treasury3
+to be known as the waste reduction, recycling, and litter control4
+account. Moneys in the account may be spent only after appropriation.5
+Expenditures from the waste reduction, recycling, and litter control6
+account shall be used as follows: 7
+(a) Fifty percent to the department of ecology, for use by the8
+departments of ecology, natural resources, revenue, transportation,9
+and corrections, and the parks and recreation commission, for use in10
+litter collection programs, to be distributed under RCW 70.93.220.11
+The amount to the department of ecology shall also be used for a12
+central coordination function for litter control efforts statewide;13
+((for the biennial litter survey under RCW 70.93.200(8);)) for14
+statewide public awareness programs under RCW 70.93.200(7); and15
+((during the 2013-2015 biennium, )) to support employment of youth in16
+litter clean up as intended in RCW 70.93.020, and for litter pick up17
+using other authorized agencies. The amount to the department shall18
+also be used to defray the costs of administering the funding,19
+coordination, and oversight of local government programs for waste20
+reduction, litter control, ((and)) recycling, and composting so that21
+local governments can apply one hundred percent of their funding to22
+achieving program goals. The amount to the department of revenue23
+shall be used to enforce compliance with the litter tax imposed in24
+chapter 82.19 RCW; 25
+(b)(i) Twenty percent to the department ((: (i)))for local26
+government funding programs for waste reduction, litter control,27
+((and)) recycling activities, and composting activities by cities and28
+counties under RCW 70.93.250, to be administered by the department of29
+ecology; ((and)) (ii) ((during the 2013-2015 biennium, ))any unspent30
+funds under (b)(i) of this subsection may be used  to create and pay31
+for a matching fund competitive grant program to be used by local32
+governments and nonprofit organizations for local or statewide33
+education programs designed to help the public with litter control,34
+waste reduction, ((and)) recycling, and composting  of primarily the35
+products taxed under chapter 82.19 RCW. ((Unspent funds from (a) and36
+(c) of this subsection may be applied to the competitive grant37
+program)). Grants must adhere to the following requirements: (A) No38
+grant may exceed sixty thousand dollars; (B) grant recipients shall39
+match the grant funding allocated by the department by an amount40
+p. 5 ESHB 1060.SL
 
-shoreline ecological functions, as defined by department guidelines1
-adopted pursuant to RCW 90.58.060 and as determined through the2
-following process: 3
-(A) The department of transportation, as part of the permit4
-review process, must provide the local government with an assessment5
-of how the project affects shoreline ecological functions. The6
-assessment must include specific actions for avoiding, minimizing,7
-and mitigating impacts to shoreline ecological functions, developed8
-in consultation with the department, that ensure there is no net loss9
-of shoreline ecological functions; and10
-(B) The local government, after reviewing the assessment required11
-in (c)(i)(A) of this subsection and prior to the final issuance of12
-all appropriate shoreline permits and variances, must determine that13
-the project will result in no net loss of shoreline ecological14
-functions.15
-(ii) Nothing in this subsection (5)(c) precludes the shorelines16
-hearings board from concluding that the shoreline project or any17
-element of the project is inconsistent with this chapter, the local18
-shoreline master program, chapter 43.21C RCW and its implementing19
-regulations, or the applicable shoreline regulations.20
-(iii) This subsection (5)(c) does not apply to permit decisions21
-for the replacement of the floating bridge and landings of the state22
-route number 520 Evergreen Point bridge on or adjacent to Lake23
-Washington;24
-(d) Except as authorized in (b) and (c) of this subsection,25
-construction may be commenced no sooner than thirty days after the26
-date of the appeal of the board's decision is filed if a permit is27
-granted by the local government and (i) the granting of the permit is28
-appealed to the shorelines hearings board within twenty-one days of29
-the date of filing, (ii) the hearings board approves the granting of30
-the permit by the local government or approves a portion of the31
-substantial development for which the local government issued the32
-permit, and (iii) an appeal for judicial review of the hearings board33
-decision is filed pursuant to chapter 34.05 RCW. The appellant may34
-request, within ten days of the filing of the appeal with the court,35
-a hearing before the court to determine whether construction pursuant36
-to the permit approved by the hearings board or to a revised permit37
-issued pursuant to the order of the hearings board should not38
-commence. If, at the conclusion of the hearing, the court finds that39
-construction pursuant to such a permit would involve a significant,40
-p. 6 2ESSB 5994.SL
+equal to twenty-five percent of eligible expenses. A local1
+government's share of these costs may be met by cash or contributed2
+services; (C) the obligation of the department to make grant payments3
+is contingent upon the availability of the amount of money4
+appropriated for this subsection (1)(b); and (D) grants are managed5
+under the guidelines for existing grant programs; and6
+(c) Thirty percent to the department of ecology ((for waste7
+reduction and recycling efforts. During the 2013-2015 biennium, these8
+funds are to be used )) to: (i) Implement activities under RCW9
+70.93.200 for waste reduction, recycling , and composting efforts ;10
+(ii) provide technical assistance to local governments for commercial11
+business and residential recycling programs primarily for the12
+products taxed under chapter 82.19 RCW designed to educate citizens13
+about waste ((and litter reduction ))reduction, litter control,  and14
+recyclable and compostable products and programs; and (iii) increase15
+access to waste reduction, composting, and  recycling programs,16
+particularly for food packaging and plastic bags and appropriate17
+composting techniques ((of discarding products)). 18
+(2) All taxes imposed in RCW 82.19.010 and fines and bail19
+forfeitures collected or received pursuant to this chapter shall be20
+deposited in the waste reduction, recycling, and litter control21
+account and used for the programs under subsection (1) of this22
+section. 23
+(3) Not less than five percent and no more than ten percent of24
+the amount appropriated into the waste reduction, recycling, and25
+litter control account every biennium shall be reserved for capital26
+needs, including the purchase of vehicles for transporting crews and27
+for collecting litter and solid waste. Capital funds shall be28
+distributed among state agencies and local governments according to29
+the same criteria provided in RCW 70.93.220 for the remainder of the30
+funds, so that the most effective waste reduction, litter control,31
+((and)) recycling, and composting programs receive the most funding.32
+The intent of this subsection is to provide funds for the purchase of33
+equipment that will enable the department to account for the greatest34
+return on investment in terms of reaching a zero litter goal.35
+(4) ((During the 2011 -2013 fiscal biennium, the legislature may36
+transfer from the waste reduction, recycling, and litter control37
+account to the state general fund such amounts as reflect the excess38
+fund balance of the account. Additionally, during the 2011-201339
+p. 6 ESHB 1060.SL
 
-irreversible damaging of the environment, the court shall prohibit1
-the permittee from commencing the construction pursuant to the2
-approved or revised permit until all review proceedings are final.3
-Construction pursuant to a permit revised at the direction of the4
-hearings board may begin only on that portion of the substantial5
-development for which the local government had originally issued the6
-permit, and construction pursuant to such a revised permit on other7
-portions of the substantial development may not begin until after all8
-review proceedings are terminated. In such a hearing before the9
-court, the burden of proving whether the construction may involve10
-significant irreversible damage to the environment and demonstrating11
-whether such construction would or would not be appropriate is on the12
-appellant; 13
-(((d))) (e) Except as authorized in (b) and (c) of this14
-subsection, if the permit is for a substantial development meeting15
-the requirements of subsection (11) of this section, construction16
-pursuant to that permit may not begin or be authorized until twenty-17
-one days from the date the permit decision was filed as provided in18
-subsection (6) of this section. 19
-If a permittee begins construction pursuant to (a), (b), (c),20
-((or)) (d), or (e) of this subsection, the construction is begun at21
-the permittee's own risk. If, as a result of judicial review, the22
-courts order the removal of any portion of the construction or the23
-restoration of any portion of the environment involved or require the24
-alteration of any portion of a substantial development constructed25
-pursuant to a permit, the permittee is barred from recovering damages26
-or costs involved in adhering to such requirements from the local27
-government that granted the permit, the hearings board, or any28
-appellant or intervener. 29
-(6) Any decision on an application for a permit under the30
-authority of this section, whether it is an approval or a denial,31
-shall, concurrently with the transmittal of the ruling to the32
-applicant, be filed with the department and the attorney general.33
-This shall be accomplished by return receipt requested mail. A34
-petition for review of such a decision must be commenced within35
-twenty-one days from the date of filing of the decision.36
-(a) With regard to a permit other than a permit governed by37
-subsection (10) of this section, "date of filing" as used in this38
-section refers to the date of actual receipt by the department of the39
-local government's decision. 40
-p. 7 2ESSB 5994.SL
+fiscal biennium, subsection (1)(a), (b), and (c) of this section is1
+suspended. 2
+(5) During the 2013-2015 biennium,))Funds in the waste reduction,3
+recycling, and litter control account, collected under chapter 82.194
+RCW, must be prioritized for the products identified under RCW5
+82.19.020 solely for the purposes of recycling , composting,  and6
+litter collection, reduction, and control programs.7
+(((6) During the 2013-2015 biennium, the legislature may8
+appropriate funds from the waste reduction, recycling, and litter9
+control account to the state parks and recreation commission for10
+parks operation and maintenance.))11
+Sec. 4.  RCW 70.93.200 and 2014 c 76 s 2 are each amended to read12
+as follows: 13
+In addition to the foregoing, the department of ecology shall use14
+the moneys from RCW 70.93.180 of the waste reduction, recycling, and15
+litter control account to: 16
+(1) Serve as the coordinating agency between the various industry17
+organizations seeking to aid in the waste reduction, anti-litter,18
+((and)) recycling, and composting efforts; 19
+(2) Serve as the coordinating and administrating agency for all20
+state agencies and local governments receiving funds for waste21
+reduction, litter control, ((and)) recycling, and composting  under22
+this chapter; 23
+(3) Recommend to the governing bodies of all local governments24
+that they adopt ordinances similar to the provisions of this chapter;25
+(4) Cooperate with all local governments to accomplish26
+coordination of local waste reduction, anti-litter, ((and))27
+recycling, and composting efforts; 28
+(5) Encourage, organize, and coordinate all voluntary local waste29
+reduction, anti-litter, and recycling campaigns seeking to focus the30
+attention of the public on the programs of this state to reduce31
+waste, control and remove litter, and foster recycling and32
+composting; 33
+(6) Investigate the availability of, and apply for funds34
+available from any private or public source to be used in the program35
+outlined in this chapter; 36
+(7) Develop statewide programs by working with local governments,37
+payers of the waste reduction, recycling, and litter control tax, and38
+p. 7 ESHB 1060.SL
 
-(b) With regard to a permit for a variance or a conditional use1
-governed by subsection (10) of this section, "date of filing" means2
-the date the decision of the department is transmitted by the3
-department to the local government. 4
-(c) When a local government simultaneously transmits to the5
-department its decision on a shoreline substantial development with6
-its approval of either a shoreline conditional use permit or7
-variance, or both, "date of filing" has the same meaning as defined8
-in (b) of this subsection. 9
-(d) The department shall notify in writing the local government10
-and the applicant of the date of filing by telephone or electronic11
-means, followed by written communication as necessary, to ensure that12
-the applicant has received the full written decision.13
-(7) Applicants for permits under this section have the burden of14
-proving that a proposed substantial development is consistent with15
-the criteria that must be met before a permit is granted. In any16
-review of the granting or denial of an application for a permit as17
-provided in RCW 90.58.180 (1) and (2), the person requesting the18
-review has the burden of proof. 19
-(8) Any permit may, after a hearing with adequate notice to the20
-permittee and the public, be rescinded by the issuing authority upon21
-the finding that a permittee has not complied with conditions of a22
-permit. If the department is of the opinion that noncompliance23
-exists, the department shall provide written notice to the local24
-government and the permittee. If the department is of the opinion25
-that the noncompliance continues to exist thirty days after the date26
-of the notice, and the local government has taken no action to27
-rescind the permit, the department may petition the hearings board28
-for a rescission of the permit upon written notice of the petition to29
-the local government and the permittee if the request by the30
-department is made to the hearings board within fifteen days of the31
-termination of the thirty-day notice to the local government.32
-(9) The holder of a certification from the governor pursuant to33
-chapter 80.50 RCW shall not be required to obtain a permit under this34
-section. 35
-(10) Any permit for a variance or a conditional use issued with36
-approval by a local government under their approved master program37
-must be submitted to the department for its approval or disapproval.38
-(11)(a) An application for a substantial development permit for a39
-limited utility extension or for the construction of a bulkhead or40
-p. 8 2ESSB 5994.SL
+industry organizations that are active in waste reduction, anti-1
+litter, ((and)) recycling, and composting efforts to:2
+(a) Increase public awareness of and participation in recycling3
+and composting; and ((to))4
+(b) Stimulate and encourage local private recycling and5
+composting centers, public participation in recycling and composting,6
+and research and development in the field of litter control, and7
+recycling, removal, and disposal of litter-related recycling8
+materials, and composting; and9
+(8) ((Conduct a periodic statewide litter survey targeted at10
+litter composition, sources, demographics, and geographic trends; and11
+(9))) Provide on the department's web site a summary of all waste12
+reduction, litter control, ((and)) recycling, and composting  efforts13
+statewide including those of the department and other state agencies14
+and local governments funded for such programs under this chapter.15
+Sec. 5.  RCW 82.19.040 and 2013 2nd sp.s. c 15 s 5 are each16
+amended to read as follows: 17
+(1) To the extent applicable, all of the definitions of chapter18
+82.04 RCW and all of the provisions of chapter 82.32 RCW apply to the19
+tax imposed in this chapter. 20
+(2) Until June 30, 2017, taxes collected under this chapter shall21
+be distributed as follows: (a) Five million dollars per fiscal year22
+must be deposited in equal monthly amounts to the state parks renewal23
+and stewardship account under RCW 79A.05.215; and (b) the remainder24
+to the waste reduction, recycling, and litter control account under25
+RCW 70.93.180. 26
+Sec. 6.  RCW 82.19.040 and 2001 c 118 s 6 are each amended to27
+read as follows: 28
+(1) To the extent applicable, all of the definitions of chapter29
+82.04 RCW and all of the provisions of chapter 82.32 RCW apply to the30
+tax imposed in this chapter. 31
+(2) Beginning June 30, 2017, t axes collected under this chapter32
+shall be deposited in the waste reduction, recycling, and litter33
+control account under RCW 70.93.180. 34
+NEW SECTION.  Sec. 7.  A new section is added to chapter 82.0435
+RCW to read as follows: 36
+p. 8 ESHB 1060.SL
 
-other measures to protect a single-family residence and its1
-appurtenant structures from shoreline erosion shall be subject to the2
-following procedures: 3
-(i) The public comment period under subsection (4) of this4
-section shall be twenty days. The notice provided under subsection5
-(4) of this section shall state the manner in which the public may6
-obtain a copy of the local government decision on the application no7
-later than two days following its issuance; 8
-(ii) The local government shall issue its decision to grant or9
-deny the permit within twenty-one days of the last day of the comment10
-period specified in (a)(i) of this subsection; and11
-(iii) If there is an appeal of the decision to grant or deny the12
-permit to the local government legislative authority, the appeal13
-shall be finally determined by the legislative authority within14
-thirty days. 15
-(b) For purposes of this section, a limited utility extension16
-means the extension of a utility service that: 17
-(i) Is categorically exempt under chapter 43.21C RCW for one or18
-more of the following: Natural gas, electricity, telephone, water, or19
-sewer; 20
-(ii) Will serve an existing use in compliance with this chapter;21
-and 22
-(iii) Will not extend more than twenty-five hundred linear feet23
-within the shorelines of the state. 24
-NEW SECTION.  Sec. 8.  To ensure that vital maintenance and minor25
-safety upgrades to state transportation facilities are efficiently26
-achieved while still protecting the shoreline environment, the27
-legislature finds that it is in the public interest to exclude state28
-highway maintenance and minor safety upgrade activities from local29
-review and approval processes under the shoreline management act, as30
-provided in sections 9 and 10 of this act. 31
-Sec. 9.  RCW 90.58.355 and 2012 c 169 s 1 are each amended to32
-read as follows: 33
-Requirements to obtain a substantial development permit,34
-conditional use permit, ((or)) variance ((shall)), letter of35
-exemption, or other review conducted by a local government to36
-implement this chapter do not apply to ((any person)):37
-p. 9 2ESSB 5994.SL
-
-(1) Any person c onducting a remedial action at a facility1
-pursuant to a consent decree, order, or agreed order issued pursuant2
-to chapter 70.105D RCW, or to the department of ecology when it3
-conducts a remedial action under chapter 70.105D RCW. The department4
-must ensure compliance with the substantive requirements of this5
-chapter through the consent decree, order, or agreed order issued6
-pursuant to chapter 70.105D RCW, or during the department-conducted7
-remedial action, through the procedures developed by the department8
-pursuant to RCW 70.105D.090; ((or))9
-(2) Any person i nstalling site improvements for storm water10
-treatment in an existing boatyard facility to meet requirements of a11
-national pollutant discharge elimination system storm water general12
-permit. The department must ensure compliance with the substantive13
-requirements of this chapter through the review of engineering14
-reports, site plans, and other documents related to the installation15
-of boatyard storm water treatment facilities; or16
-(3) The department of transportation projects and activities that17
-meet the conditions of section 10 of this act.18
-NEW SECTION.  Sec. 10.  A new section is added to chapter 90.5819
-RCW to read as follows: 20
-(1) For purposes of this section, the following definitions21
-apply: 22
-(a) "Maintenance" means the preservation of the transportation23
-facility, including surface, shoulders, roadsides, structures, and24
-such traffic control devices as are necessary for safe and efficient25
-utilization of the highway in a manner that substantially conforms to26
-the preexisting design, function, and location as the original except27
-to meet current engineering standards or environmental permit28
-requirements. 29
-(b) "Repair" means to restore a structure or development to a30
-state comparable to its original condition including, but not limited31
-to, restoring the development's size, shape, configuration, location,32
-and external appearance, within a reasonable period after decay or33
-partial destruction. Repair of a structure or development may not34
-cause substantial adverse effects to shoreline resources or the35
-shoreline environment. Replacement of a structure or development may36
-be considered a repair if: Replacement is the common method of repair37
-for the type of structure or development; the replacement structure38
-or development is comparable to the original structure or development39
-p. 10 2ESSB 5994.SL
-
-including, but not limited to, the size, shape, configuration,1
-location, and external appearance of the original structure or2
-development; and the replacement does not cause substantial adverse3
-effects to shoreline resources or the shoreline environment.4
-(c) "Replacement" of any existing transportation facility means5
-to replace in a manner that substantially conforms to the preexisting6
-design, function, and location as the original except to meet current7
-engineering standards or environmental permit requirements.8
-Maintenance or replacement activities do not involve expansion of9
-automobile lanes, and do not result in significant negative shoreline10
-impact. 11
-(2) The following department of transportation projects and12
-activities do not require a substantial development permit,13
-conditional use permit, variance, letter of exemption, or other14
-review conducted by a local government: 15
-(a) Maintenance, repair, or replacement that occurs within the16
-roadway prism of a state highway as defined in RCW 46.04.560, the17
-lease or ownership area of a state ferry terminal, or the lease or18
-ownership area of a transit facility, including ancillary19
-transportation facilities such as pedestrian paths, bicycle paths, or20
-both, and bike lanes; 21
-(b) Construction or installation of safety structures and22
-equipment, including pavement marking, freeway surveillance and23
-control systems, railroad protective devices not including grade24
-separated crossings, grooving, glare screen, safety barriers, energy25
-attenuators, and hazardous or dangerous tree removal;26
-(c) Maintenance occurring within the right-of-way; or27
-(d) Construction undertaken in response to unforeseen,28
-extraordinary circumstances that is necessary to prevent a decline,29
-lapse, or cessation of service from a lawfully established30
-transportation facility. 31
-(3) The department of transportation must provide written32
-notification of projects and activities authorized under this section33
-with a cost in excess of one million dollars before the design or34
-plan is finalized to all agencies with jurisdiction, agencies with35
-facilities or services that may be impacted, and adjacent property36
-owners. 37
-NEW SECTION.  Sec. 11.  This act is necessary for the immediate38
-preservation of the public peace, health, or safety, or support of39
-p. 11 2ESSB 5994.SL
-
-the state government and its existing public institutions, and takes1
-effect immediately. 2
-Passed by the Senate June 28, 2015.
-Passed by the House June 30, 2015.
-Approved by the Governor July 6, 2015.
-Filed in Office of Secretary of State July 7, 2015.
-p. 12 2ESSB 5994.SL
+(1) This chapter does not apply to grants received by a nonprofit1
+organization from the matching fund competitive grant program2
+established in RCW 70.93.180(1)(b)(ii). 3
+(2) This section is not subject to the requirements of RCW4
+82.32.805 and 82.32.808, and is not subject to an expiration date.5
+NEW SECTION.  Sec. 8.  Sections 2 and 5 of this act expire June6
+30, 2017.7
+NEW SECTION.  Sec. 9.  Sections 3 and 6 of this act take effect8
+June 30, 2017.9
+Passed by the House March 3, 2015.
+Passed by the Senate April 8, 2015.
+Approved by the Governor April 17, 2015.
+Filed in Office of Secretary of State April 17, 2015.
+--- END ---
+p. 9 ESHB 1060.SL
