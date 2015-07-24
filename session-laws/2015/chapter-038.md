@@ -1,129 +1,141 @@
 # Chapter 38, Laws of 2015: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED HOUSE BILL 2266
+HOUSE BILL 1302
 Chapter 38, Laws of 2015
 64th Legislature
-2015 3rd Special Session
-K-12 EDUCATION--CLASS SIZE REDUCTION--STAFFING CHANGES--DEFERRAL
-EFFECTIVE DATE: 7/14/2015
-Passed by the House June 29, 2015
-  Yeas 72  Nays 26
+2015 Regular Session
+CUSTODIAL INTERFERENCE--RESIDENTIAL PROVISIONS--COURT ORDERS
+EFFECTIVE DATE: 7/24/2015
+Passed by the House March 2, 2015
+  Yeas 97  Nays 0
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate July 9, 2015
-  Yeas 33  Nays 11
-PAM ROACH
+Passed by the Senate April 9, 2015
+  Yeas 45  Nays 0
+BRAD OWEN
 President of the Senate
 CERTIFICATE
 I, Barbara Baker, Chief Clerk of
 the House of Representatives of the
 State of Washington, do hereby
-certify that the attached is
-ENGROSSED HOUSE BILL 2266  as passed
-by House of Representatives and the
-Senate on the dates hereon set
-forth.
+certify that the attached is HOUSE
+BILL 1302  as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
 BARBARA BAKER
 Chief Clerk
-Approved July 14, 2015 3:34 PM FILED
-July 14, 2015
+Approved April 21, 2015 10:57 AM FILED
+April 21, 2015
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to deferring implementation of class size1
-reduction and school employee staffing formula changes; amending RCW2
-28A.150.261; amending 2015 c 2 s 5 (uncodified); creating a new3
-section; providing an effective date; and declaring an emergency.4
+AN ACT Relating to clarifying the applicability of child1
+abduction statutes to residential provisions ordered by a court;2
+amending RCW 9A.40.060 and 9A.40.070; creating a new section; and3
+prescribing penalties. 4
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
-NEW SECTION.  Sec. 1.  At the 2014 general election, the voters6
-approved Initiative No. 1351, which proposed to amend the formulas by7
-which the state allocates funding for state-funded school district8
-employees. Initiative No. 1351 increased the state's obligation to9
-fund teachers for class size reduction in excess of the class size10
-reduction in grades K-3 already enacted by the legislature in chapter11
-548, Laws of 2009 (ESHB 2261) and chapter 236, Laws of 2010 (SHB12
-2776). Initiative No. 1351 also increased the state's obligation to13
-provide funding for other types of school district employees beyond14
-teachers.15
-In 2012, the state supreme court ruled in McCleary v. State that16
-the state has failed to comply with its Article IX duty to make ample17
-provision for the state's program of basic education. In its ruling,18
-the court declared that ESHB 2261 constituted a "promising reform"19
-that would bring the state into compliance with Article IX "if fully20
-funded[.]" In the time since the original McCleary ruling, the state21
-ENGROSSED HOUSE BILL 2266
-Passed Legislature - 2015 3rd Special Session
-State of Washington 64th Legislature 2015 2nd Special Session
-By Representative Sullivan
-Read first time 06/22/15.  Referred to Committee on Appropriations.
-p. 1 EHB 2266.SL
+NEW SECTION.  Sec. 1.  It is the intent of the legislature to6
+address the Washington supreme court's decision in State v. Veliz ,7
+176 Wn.2d 849 (2013). The court held that a parent cannot be charged8
+with custodial interference under RCW 9A.40.060(2) if a parent9
+withholds the other parent from having access to the child in10
+violation of residential provisions of a domestic violence protection11
+order. The legislature intends that the provisions of RCW12
+9A.40.060(2) and 9A.40.070(2) be applicable in cases in which a court13
+has entered any order making residential provisions for a child14
+including, but not limited to, domestic violence protection orders15
+that include such residential provisions.16
+Sec. 2.  RCW 9A.40.060 and 1998 c 55 s 1 are each amended to read17
+as follows: 18
+(1) A relative of a child under the age of eighteen or of an19
+incompetent person is guilty of custodial interference in the first20
+HOUSE BILL 1302
+Passed Legislature - 2015 Regular Session
+State of Washington 64th Legislature 2015 Regular Session
+By Representatives Haler, Tarleton, and Jinkins
+Read first time 01/16/15.  Referred to Committee on Judiciary.
+p. 1 HB 1302.SL
 
-has continued to implement ESHB 2261 and SHB 2776, with full1
-implementation scheduled for the statutory deadline of 2018.2
-For two sets of educational reasons, the legislature finds that3
-it is appropriate to delay implementation of Initiative No. 1351 for4
-four years. 5
-First, the legislature finds, based on research reviewed by the6
-basic education funding task force and the quality education council,7
-that the greatest improvements in student outcomes in the common8
-schools can be achieved in the near term by focusing the investment9
-of state fiscal resources in the areas identified in ESHB 2261 and10
-SHB 2776, which emphasize fund class size reduction in early grades.11
-The legislature further finds that the court in its McCleary ruling12
-and orders has identified investments in these areas as the funding13
-reforms that are needed to bring the state into compliance with its14
-Article IX obligations, which provides an educational reason for15
-focusing on funding the reforms of ESHB 2261 and SHB 2776 in the16
-2015-2017 and 2017-2019 fiscal biennia. 17
-Second, the legislature finds that there are practical18
-educational reasons to temporarily defer implementation of increased19
-staffing ratios and the portion of class size reduction that is20
-beyond the reductions called for in SHB 2776. Data from the21
-superintendent of public instruction and the professional educator22
-standards board indicate that Washington's teacher education programs23
-are not estimated to produce sufficient teachers to achieve the class24
-size reductions on the schedule established by Initiative No. 1351.25
-Further, the experience of other states indicates that the need to26
-hire teachers quickly for rapid implementation of class size27
-reductions may exacerbate recruiting difficulties for schools or28
-districts that are at a relative disadvantage in attracting staff.29
-Finally, implementing class size reduction requires time to plan and30
-build new classrooms. 31
-For these reasons, the legislature intends to temporarily defer32
-implementation of Initiative No. 1351. 33
-Sec. 2.  RCW 28A.150.261 and 2015 c 2 s 3 (Initiative Measure No.34
-1351) are each amended to read as follows: 35
-In order to make measurable progress toward implementing the36
-provisions of section 2, chapter 2, Laws of 2015 by September 1,37
-((2017)) 2021, the legislature shall increase state funding38
-p. 2 EHB 2266.SL
+degree if, with the intent to deny access to the child or incompetent1
+person by a parent, guardian, institution, agency, or other person2
+having a lawful right to physical custody of such person, the3
+relative takes, entices, retains, detains, or conceals the child or4
+incompetent person from a parent, guardian, institution, agency, or5
+other person having a lawful right to physical custody of such person6
+and: 7
+(a) Intends to hold the child or incompetent person permanently8
+or for a protracted period; or 9
+(b) Exposes the child or incompetent person to a substantial risk10
+of illness or physical injury; or 11
+(c) Causes the child or incompetent person to be removed from the12
+state of usual residence; or 13
+(d) Retains, detains, or conceals the child or incompetent person14
+in another state after expiration of any authorized visitation period15
+with intent to intimidate or harass a parent, guardian, institution,16
+agency, or other person having lawful right to physical custody or to17
+prevent a parent, guardian, institution, agency, or other person with18
+lawful right to physical custody from regaining custody.19
+(2) A parent of a child is guilty of custodial interference in20
+the first degree if the parent takes, entices, retains, detains, or21
+conceals the child, with the intent to deny access, from the other22
+parent having the lawful right to time with the child pursuant to a23
+((court-ordered parenting plan )) court order making residential24
+provisions for the child, and: 25
+(a) Intends to hold the child permanently or for a protracted26
+period; or 27
+(b) Exposes the child to a substantial risk of illness or28
+physical injury; or 29
+(c) Causes the child to be removed from the state of usual30
+residence. 31
+(3) A parent or other person acting under the directions of the32
+parent is guilty of custodial interference in the first degree if the33
+parent or other person intentionally takes, entices, retains, or34
+conceals a child, under the age of eighteen years and for whom no35
+lawful custody order or (( parenting plan)) order making residential36
+provisions for the child  has been entered by a court of competent37
+jurisdiction, from the other parent with intent to deprive the other38
+parent from access to the child permanently or for a protracted39
+period. 40
+p. 2 HB 1302.SL
 
-allocations under RCW 28A.150.260 according to the following1
-schedule: 2
-(1) For the ((2015-2017)) 2019-2021 biennium, funding allocations3
-shall be no less than fifty percent of the difference between the4
-funding necessary to support the numerical values under RCW5
-28A.150.260 as of September 1, 2013, and the funding necessary to6
-support the numerical values under section 2, chapter 2, Laws of7
-2015, with priority for additional funding provided during this8
-biennium for the highest poverty schools and school districts;9
-(2) By the end of the ((2017-2019)) 2021-2023 biennium and10
-thereafter, funding allocations shall be no less than the funding11
-necessary to support the numerical values under section 2, chapter 2,12
-Laws of 2015. 13
-Sec. 3.  2015 c 2 s 5 (Initiative Measure No. 1351) (uncodified)14
-is amended to read as follows: 15
-Section 2 of this act takes effect September 1, ((2018)) 2022.16
-NEW SECTION.  Sec. 4.  This act is necessary for the immediate17
-preservation of the public peace, health, or safety, or support of18
-the state government and its existing public institutions, and takes19
-effect immediately.20
-Passed by the House June 29, 2015.
-Passed by the Senate July 9, 2015.
-Approved by the Governor July 14, 2015.
-Filed in Office of Secretary of State July 14, 2015.
+(4) Custodial interference in the first degree is a class C1
+felony. 2
+Sec. 3.  RCW 9A.40.070 and 2003 c 53 s 66 are each amended to3
+read as follows: 4
+(1) A relative of a person is guilty of custodial interference in5
+the second degree if, with the intent to deny access to such person6
+by a parent, guardian, institution, agency, or other person having a7
+lawful right to physical custody of such person, the relative takes,8
+entices, retains, detains, or conceals the person from a parent,9
+guardian, institution, agency, or other person having a lawful right10
+to physical custody of such person. This subsection shall not apply11
+to a parent's noncompliance with a (( court-ordered parenting plan ))12
+court order making residential provisions for the child.13
+(2) A parent of a child is guilty of custodial interference in14
+the second degree if: (a) The parent takes, entices, retains,15
+detains, or conceals the child, with the intent to deny access, from16
+the other parent having the lawful right to time with the child17
+pursuant to a (( court-ordered parenting plan )) court order making18
+residential provisions for the child ; or (b) the parent has not19
+complied with the residential provisions of a court-ordered parenting20
+plan after a finding of contempt under RCW 26.09.160(3); or (c) if21
+the court finds that the parent has engaged in a pattern of willful22
+violations of ((the court-ordered)) a court order making  residential23
+provisions for the child. 24
+(3) Nothing in subsection (2)(b) of this section prohibits25
+conviction of custodial interference in the second degree under26
+subsection (2)(a) or (c) of this section in absence of findings of27
+contempt. 28
+(4)(a) The first conviction of custodial interference in the29
+second degree is a gross misdemeanor. 30
+(b) The second or subsequent conviction of custodial interference31
+in the second degree is a class C felony. 32
+Passed by the House March 2, 2015.
+Passed by the Senate April 9, 2015.
+Approved by the Governor April 21, 2015.
+Filed in Office of Secretary of State April 21, 2015.
 --- END ---
-p. 3 EHB 2266.SL
+p. 3 HB 1302.SL
