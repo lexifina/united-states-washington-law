@@ -1,113 +1,129 @@
 # Chapter 26, Laws of 2015: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE HOUSE BILL 1965
+ENGROSSED SUBSTITUTE SENATE BILL 5083
 Chapter 26, Laws of 2015
 64th Legislature
-2015 3rd Special Session
-LIQUOR CONTROL BOARD--FEES--LICENSES AND PERMITS
-EFFECTIVE DATE: Contingent.
-Passed by the House June 29, 2015
-  Yeas 58  Nays 40
+2015 Regular Session
+K-12 EDUCATION--ATHLETIC ACTIVITIES--SUDDEN CARDIAC ARREST
+EFFECTIVE DATE: 7/24/2015
+Passed by the Senate February 11, 2015
+  Yeas 46  Nays 0
+BRAD OWEN
+President of the Senate
+Passed by the House April 8, 2015
+  Yeas 79  Nays 18
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate June 30, 2015
-  Yeas 29  Nays 16
-PAM ROACH
-President of the Senate
 CERTIFICATE
-I, Barbara Baker, Chief Clerk of
-the House of Representatives of the
-State of Washington, do hereby
-certify that the attached is
-ENGROSSED SUBSTITUTE HOUSE BILL
-1965 as passed by House of
-Representatives and the Senate on
-the dates hereon set forth.
-BARBARA BAKER
-Chief Clerk
-Approved July 6, 2015 4:09 PM FILED
-July 7, 2015
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is ENGROSSED
+SUBSTITUTE SENATE BILL 5083  as
+passed by Senate and the House of
+Representatives on the dates hereon
+set forth.
+HUNTER G. GOODMAN
+Secretary
+Approved April 17, 2015 11:16 AM FILED
+April 17, 2015
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to a temporary additional fee on licenses and1
-permits issued by the Washington state liquor control board; adding a2
-new section to chapter 66.08 RCW; creating new sections; providing a3
-contingent effective date; and providing expiration dates.4
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
-NEW SECTION.   Sec. 1.  (1) A nonrefundable additional fee is6
-imposed on all applications and renewals of licenses and permits7
-relating to spirits, wine, and beer required under chapters 66.20 and8
-66.24 RCW, with the exception of license issuance fees of seventeen9
-percent of revenues owed by spirits retail licensees under RCW10
-66.24.630(4)(a), and the five to ten percent license issuance fee for11
-spirits distributors under RCW 66.24.055(3). The fee applies to all12
-applications and license modifications received on or after the13
-effective date of this section and renewals where the date of license14
-expiration is on or after June 30, 2015. The fee is equal to six and15
-two tenths percent of the licensing or permit fee due under chapters16
-66.20 and 66.24 RCW. If the fee is not a whole dollar amount, the fee17
-must be rounded up to the next whole dollar.18
-(2) This section expires June 30, 2017. 19
-ENGROSSED SUBSTITUTE HOUSE BILL 1965
-Passed Legislature - 2015 3rd Special Session
+AN ACT Relating to the awareness of sudden cardiac arrest for1
+students engaged in athletic activity; amending RCW 4.24.660; adding2
+a new section to chapter 28A.600 RCW; and creating new sections.3
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
+NEW SECTION.  Sec. 1.  The legislature finds that sudden cardiac5
+death is the result of an unexpected failure of proper heart function6
+that may occur during or immediately after exercise. The legislature7
+further finds that it has been reported that cardiac arrest is the8
+leading cause of death in young athletes. The legislature finds that9
+approximately one in two hundred fifty young athletes has a heart10
+disorder that may increase his or her risk of sudden cardiac arrest.11
+The legislature intends to make youth athletes, their families, and12
+coaches aware of sudden cardiac arrest.13
+Sec. 2.  RCW 4.24.660 and 2009 c 475 s 1 are each amended to read14
+as follows: 15
+(1) A school district shall not be liable for an injury to or the16
+death of a person due to action or inaction of persons employed by,17
+or under contract with, a youth program if: 18
+(a) The action or inaction takes place on school property and19
+during the delivery of services of the youth program;20
+ENGROSSED SUBSTITUTE SENATE BILL 5083
+Passed Legislature - 2015 Regular Session
 State of Washington 64th Legislature 2015 Regular Session
-By House Appropriations (originally sponsored by Representatives
-Hudgins and Ormsby; by request of Liquor Control Board)
-READ FIRST TIME 02/27/15.
-p. 1 ESHB 1965.SL
+By Senate Early Learning & K-12 Education (originally sponsored by
+Senators McAuliffe, Litzow, Rolfes, McCoy, Billig, Darneille, Kohl-
+Welles, Frockt, and Fraser)
+READ FIRST TIME 01/30/15.
+p. 1 ESSB 5083.SL
 
-NEW SECTION.  Sec. 2.  (1) Beginning on the effective date of1
-this act, a nonrefundable additional fee is imposed on all2
-applications and renewals of licenses relating to marijuana required3
-under chapter 69.50 RCW. The fee applies to all applications and4
-license modifications received on or after the effective date of this5
-section and renewals where the date of license expiration is on or6
-after June 30, 2015. The fee is equal to six and two tenths percent7
-of the licensing or permit fee otherwise due under chapter 69.50 RCW.8
-If the fee is not a whole dollar amount, the fee must be rounded up9
-to the next whole dollar.10
-(2) This section expires June 30, 2017. 11
-NEW SECTION.  Sec. 3.  A new section is added to chapter 66.0812
-RCW to read as follows: 13
-(1) The licensing and enforcement system modernization project14
-account is created in the custody of the state treasurer. All15
-receipts from sections 1 and 2 of this act must be deposited into the16
-account. Expenditures from the account may be only used for the17
-expenses of replacing and modernizing the board's licensing,18
-enforcement, and imaging system. The expenditures may be expended for19
-automation of licenses and permits, electronic payments, data20
-warehousing, project management and system testing, consulting,21
-contracting, and staff time, and any necessary data conversion,22
-software, hardware, and related equipment costs. Before making23
-expenditures from the account, the board must conduct a thorough24
-business process examination to ensure the new system provides25
-efficient and effective service delivery. As part of the examination,26
-the board must evaluate and articulate how any new system procurement27
-serves the current and future needs of the internal and external28
-stakeholders, the customers, and the public. Only the director of the29
-board or the director's designee may authorize expenditures from the30
-account. The account is subject to allotment procedures under chapter31
-43.88 RCW, but an appropriation is not required for expenditures.32
-(2) This section expires June 30, 2019. 33
-NEW SECTION.  Sec. 4.  (1) This act takes effect only if, by June34
-30, 2016, the licensing and enforcement modernization project has35
-received a funding allocation from the information technology pool36
-appropriated in chapter . . ., Laws of 2015 3rd sp. sess. (omnibus37
-operating appropriations act).38
-p. 2 ESHB 1965.SL
+(b) The private nonprofit group provides proof of being insured,1
+under an accident and liability policy issued by an insurance company2
+authorized to do business in this state, that covers any injury or3
+damage arising from delivery of its services. Coverage for a policy4
+meeting the requirements of this section must be at least fifty5
+thousand dollars due to bodily injury or death of one person, or at6
+least one hundred thousand dollars due to bodily injury or death of7
+two or more persons in any incident. The private nonprofit shall also8
+provide a statement of compliance with the policies for the9
+management of concussion and head injury in youth sports as set forth10
+in RCW 28A.600.190 and a statement of compliance with the policies11
+for sudden cardiac arrest awareness as set forth in section 3 of this12
+act; and 13
+(c) The group provides proof of such insurance before the first14
+use of the school facilities. The immunity granted shall last only as15
+long as the insurance remains in effect. 16
+(2) Immunity under this section does not apply to any school17
+district before January 1, 2000. 18
+(3) As used in this section, "youth programs" means any program19
+or service, offered by a private nonprofit group, that is operated20
+primarily to provide persons under the age of eighteen with21
+opportunities to participate in services or programs.22
+(4) This section does not impair or change the ability of any23
+person to recover damages for harm done by: (a) Any contractor or24
+employee of a school district acting in his or her capacity as a25
+contractor or employee; or (b) the existence of unsafe facilities or26
+structures or programs of any school district. 27
+NEW SECTION.  Sec. 3.  A new section is added to chapter 28A.60028
+RCW to read as follows: 29
+(1) The Washington interscholastic activities association shall30
+work with member schools' board of directors, a nonprofit31
+organization that educates communities about sudden cardiac arrest in32
+youth athletes, and the University of Washington medicine center for33
+sports cardiology to develop and make available an online pamphlet34
+that provides youth athletes, their parents or guardians, and coaches35
+with information about sudden cardiac arrest. The online pamphlet36
+must include information on the nature, risk, symptoms and warning37
+signs, prevention, and treatment of sudden cardiac arrest. The online38
+p. 2 ESSB 5083.SL
 
-(2) The office of financial management must provide notice of the1
-effective date of this act to the liquor and cannabis board, the2
-chief clerk of the house of representatives, the secretary of the3
-senate, the office of the code reviser, and others deemed appropriate4
-by the office. 5
-Passed by the House June 29, 2015.
-Passed by the Senate June 30, 2015.
-Approved by the Governor July 6, 2015.
-Filed in Office of Secretary of State July 7, 2015.
---- END ---
-p. 3 ESHB 1965.SL
+pamphlet shall be posted on the office of the superintendent of1
+public instruction's web site. 2
+(2) The Washington interscholastic activities association shall3
+work with member schools' board of directors, an organization that4
+provides educational training for safe participation in athletic5
+activity, and the University of Washington medicine center for sports6
+cardiology to make available an existing online sudden cardiac arrest7
+prevention program for coaches. 8
+(3) On a yearly basis, prior to participating in an9
+interscholastic athletic activity a sudden cardiac arrest form10
+stating that the online pamphlet was reviewed shall be signed by the11
+youth athlete and the athlete's parents and/or guardian and returned12
+to the school. 13
+(4) Every three years, prior to coaching an interscholastic14
+athletic activity coaches shall complete the online sudden cardiac15
+arrest prevention program described in this section. Coaches shall16
+provide a certificate showing completion of the online sudden cardiac17
+arrest prevention program to the school. 18
+NEW SECTION.  Sec. 4.  This act may be known and cited as the19
+sudden cardiac arrest awareness act.20
+Passed by the Senate February 11, 2015.
+Passed by the House April 8, 2015.
+Approved by the Governor April 17, 2015.
+Filed in Office of Secretary of State April 17, 2015.
+p. 3 ESSB 5083.SL
