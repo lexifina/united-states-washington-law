@@ -1,113 +1,145 @@
 # Chapter 16, Laws of 2015: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SECOND ENGROSSED SENATE BILL 5995
+HOUSE BILL 1222
 Chapter 16, Laws of 2015
 64th Legislature
-2015 3rd Special Session
-TRANSPORTATION SYSTEM--MOBILITY
-EFFECTIVE DATE: 7/6/2015
-Passed by the Senate June 28, 2015
-  Yeas 45  Nays 0
-PAM ROACH
-President of the Senate
-Passed by the House June 30, 2015
-  Yeas 98  Nays 0
+2015 Regular Session
+FIREFIGHTERS--APPARATUS LENGTH AND WEIGHT LIMITS
+EFFECTIVE DATE: 7/24/2015
+Passed by the House March 2, 2015
+  Yeas 97  Nays 0
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate April 8, 2015
+  Yeas 48  Nays 0
+BRAD OWEN
+President of the Senate
 CERTIFICATE
-I, Hunter G. Goodman, Secretary of
-the Senate of the State of
-Washington, do hereby certify that
-the attached is SECOND ENGROSSED
-SENATE BILL 5995  as passed by
-Senate and the House of
-Representatives on the dates hereon
-set forth.
-HUNTER G. GOODMAN
-Deputy Secretary
-Approved July 6, 2015 3:53 PM FILED
-July 7, 2015
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of the
+State of Washington, do hereby
+certify that the attached is HOUSE
+BILL 1222  as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved April 17, 2015 10:55 AM FILED
+April 17, 2015
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to modifying the transportation system policy1
-goal of mobility; amending RCW 47.04.280; and declaring an emergency.2
+AN ACT Relating to firefighting apparatus length and weight1
+limits; and amending RCW 46.44.190. 2
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
-Sec. 1.  RCW 47.04.280 and 2013 c 199 s 1 are each amended to4
+Sec. 1.  RCW 46.44.190 and 2002 c 231 s 1 are each amended to4
 read as follows: 5
-(1) It is the intent of the legislature to establish policy goals6
-for the planning, operation, performance of, and investment in, the7
-state's transportation system. The policy goals established under8
-this section are deemed consistent with the benchmark categories9
-adopted by the state's blue ribbon commission on transportation on10
-November 30, 2000. Public investments in transportation should11
-support achievement of these policy goals: 12
-(a) Economic vitality: To promote and develop transportation13
-systems that stimulate, support, and enhance the movement of people14
-and goods to ensure a prosperous economy; 15
-(b) Preservation: To maintain, preserve, and extend the life and16
-utility of prior investments in transportation systems and services;17
-(c) Safety: To provide for and improve the safety and security of18
-transportation customers and the transportation system;19
-SECOND ENGROSSED SENATE BILL 5995
-Passed Legislature - 2015 3rd Special Session
+(1) As used in this section, "firefighting apparatus" means a6
+vehicle or combination of vehicles, owned by a regularly organized7
+fire suppression agency, designed, maintained, and used exclusively8
+for fire suppression and rescue or for fire prevention activities.9
+These vehicles and associated loads or equipment are necessary to10
+protect the public safety and are considered nondivisible loads. A11
+vehicle or combination of vehicles that is not designed primarily for12
+fire suppression including, but not limited to, a hazardous materials13
+response vehicle, bus, mobile kitchen, mobile sanitation facility,14
+and heavy equipment transport vehicle is not a firefighting apparatus15
+for purposes of this section. 16
+(2) Firefighting apparatus must comply with all applicable17
+federal and state vehicle operating and safety criteria, including18
+rules adopted by agencies within each jurisdiction.19
+(3) All owners and operators of firefighting apparatus shall20
+comply with current information, provided by the department,21
+HOUSE BILL 1222
+Passed Legislature - 2015 Regular Session
 State of Washington 64th Legislature 2015 Regular Session
-By Senators King, Hobbs, Fain, Liias, Litzow, Braun, Schoesler,
-Parlette, Dammeier, Warnick, Sheldon, O'Ban, Becker, Brown, and
-Bailey
-Read first time 02/16/15.  Referred to Committee on Transportation.
-p. 1 2ESB 5995.SL
+By Representatives McBride, Griffey, Clibborn, Orcutt, Van De Wege,
+Fey, Takko, Young, Sawyer, and Bergquist
+Read first time 01/15/15.  Referred to Committee on Transportation.
+p. 1 HB 1222.SL
 
-(d) Mobility: To improve the predictable movement of goods and1
-people throughout Washington state , including congestion relief and2
-improved freight mobility; 3
-(e) Environment: To enhance Washington's quality of life through4
-transportation investments that promote energy conservation, enhance5
-healthy communities, and protect the environment; and6
-(f) Stewardship: To continuously improve the quality,7
-effectiveness, and efficiency of the transportation system.8
-(2) The powers, duties, and functions of state transportation9
-agencies must be performed in a manner consistent with the policy10
-goals set forth in subsection (1) of this section.11
-(3) These policy goals are intended to be the basis for12
-establishing detailed and measurable objectives and related13
-performance measures. 14
-(4) It is the intent of the legislature that the office of15
-financial management establish objectives and performance measures16
-for the department of transportation and other state agencies with17
-transportation-related responsibilities to ensure transportation18
-system performance at local, regional, and state government levels19
-progresses toward the attainment of the policy goals set forth in20
-subsection (1) of this section. The office of financial management21
-shall submit initial objectives and performance measures to the22
-legislature for its review and shall provide copies of the same to23
-the commission during the 2008 legislative session. The office of24
-financial management shall submit objectives and performance measures25
-to the legislature for its review and shall provide copies of the26
-same to the commission during each regular session of the legislature27
-during an even-numbered year thereafter. 28
-(5) A local or regional agency engaging in transportation29
-planning may voluntarily establish objectives and performance30
-measures to demonstrate progress toward the attainment of the policy31
-goals set forth in subsection (1) of this section or any other32
-transportation policy goals established by the local or regional33
-agency. A local or regional agency engaging in transportation34
-planning is encouraged to provide local and regional objectives and35
-performance measures to be included with the objectives and36
-performance measures submitted to the legislature pursuant to37
-subsection (4) of this section. 38
-(6) This section does not create a private right of action.39
-p. 2 2ESB 5995.SL
+regarding the applicable load restrictions of state and local bridges1
+within the designated fire service area, including any automatic or2
+mutual aid agreement areas. 3
+(4) Firefighting apparatus operating within a fire district or4
+municipal department boundary of the owner of the apparatus,5
+including any automatic or mutual aid agreement areas, may operate6
+without a permit if: 7
+(a) The weight does not exceed: 8
+(i) 600 pounds per inch width of tire; 9
+(ii) 24,000 pounds on a single axle; 10
+(iii) 43,000 pounds on a tandem axle set; 11
+(iv) 67,000 pounds gross vehicle weight, subject to the gross12
+weight limits of RCW 46.44.091(1) (c), (d), and (e);13
+(v) The tire manufacturer's tire load rating. 14
+(b) There is no tridem axle set. 15
+(c) The dimensions do not exceed: 16
+(i) 8 feet, 6 inches wide; 17
+(ii) 14 feet high; 18
+(iii) ((50))65 feet overall length; 19
+(iv) 15 foot front overhang; 20
+(v) Rear overhang not exceeding the length of the wheel base.21
+(5) Operators of firefighting apparatus that exceed the weight22
+limits in subsection (4) of this section must apply for an overweight23
+permit with the department. The maximum weight a firefighting24
+apparatus may weigh is 50,000 pounds on the tandem axle set and25
+31,000 pounds on a single drive axle , and may not exceed ((600))67026
+pounds per inch width of tire. The maximum weight limit must include27
+the weight of a full water tank, if applicable, all equipment28
+necessary for operation, and the normal number of personnel usually29
+assigned to be on board, or four personnel, whichever is greater. At30
+least four personnel must be physically present at the time the31
+apparatus is weighed. 32
+(6) When applying for a permit, a current weight slip from a33
+certified scale must be attached to the department's application34
+form. Upon receiving an application, the department shall transmit it35
+to the local jurisdictions in which the firefighting apparatus will36
+be operating, so that the local jurisdictions can make a37
+determination on the need for local travel and route restrictions38
+within the operating area. The department shall issue a permit within39
+twenty days of receiving a permit application and shall issue the40
+p. 2 HB 1222.SL
 
-NEW SECTION.  Sec. 2.  This act is necessary for the immediate1
-preservation of the public peace, health, or safety, or support of2
-the state government and its existing public institutions, and takes3
-effect immediately.4
-Passed by the Senate June 28, 2015.
-Passed by the House June 30, 2015.
-Approved by the Governor July 6, 2015.
-Filed in Office of Secretary of State July 7, 2015.
-p. 3 2ESB 5995.SL
+permit on an annual basis for the apparatus to operate on the state1
+highway system, with reference made to applicable load restrictions2
+and any other limitations stipulated on the permit, including3
+limitations placed by local jurisdictions. 4
+(7) Firefighting apparatus in operation in this state before June5
+13, 2002, and privately owned industrial firefighting apparatus used6
+for purposes of providing emergency response and mutual aid are each7
+exempt from subsections (4) and (5) of this section. However,8
+operators of the exempt firefighting apparatus must still obtain an9
+annual permit under subsection (6) of this section.10
+(8) Firefighting apparatus without the proper overweight permits11
+are prohibited from being operated on city, county, or state roadways12
+until the apparatus is within legal weight limits and a current13
+permit has been issued by the department. When the permit is issued,14
+the fire district must notify the Washington state patrol that the15
+apparatus is in compliance with overweight permit regulations.16
+(9) The Washington state patrol may conduct random spot checks of17
+firefighting apparatus to ensure compliance with overweight permit18
+regulations. If a firefighting apparatus is found to be not in19
+compliance with overweight permit regulations, the state patrol shall20
+issue a violation notice to the fire department stating this fact and21
+prohibiting operation of the apparatus on city, county, and state22
+roadways. 23
+(10) It is a traffic infraction to continue to operate a24
+firefighting apparatus on the roadways after a violation notice has25
+been issued. The following penalties apply: 26
+(a) For a first offense, the penalty will be no less than fifty27
+dollars but no more than fifty dollars; 28
+(b) For a second offense, the penalty will be no less than29
+seventy-five dollars; 30
+(c) For a third or subsequent offense, the penalty will be no31
+less than one hundred dollars. 32
+(11) No individual liability attaches to an employee or volunteer33
+of the penalized fire department. 34
+Passed by the House March 2, 2015.
+Passed by the Senate April 8, 2015.
+Approved by the Governor April 17, 2015.
+Filed in Office of Secretary of State April 17, 2015.
+--- END ---
+p. 3 HB 1222.SL
