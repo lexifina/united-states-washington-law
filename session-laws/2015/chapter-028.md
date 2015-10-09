@@ -1,122 +1,109 @@
 # Chapter 28, Laws of 2015: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE SENATE BILL 5296
+HOUSE BILL 2195
 Chapter 28, Laws of 2015
 64th Legislature
-2015 Regular Session
-LOCKSMITH SERVICES
-EFFECTIVE DATE: 7/24/2015
-Passed by the Senate February 27, 2015
-  Yeas 49  Nays 0
-BRAD OWEN
-President of the Senate
-Passed by the House April 8, 2015
-  Yeas 91  Nays 6
+2015 3rd Special Session
+AUDITOR'S FEES
+EFFECTIVE DATE: 10/9/2015
+Passed by the House June 29, 2015
+  Yeas 73  Nays 24
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate June 29, 2015
+  Yeas 31  Nays 13
+PAM ROACH
+President of the Senate
 CERTIFICATE
-I, Hunter G. Goodman, Secretary of
-the Senate of the State of
-Washington, do hereby certify that
-the attached is SUBSTITUTE SENATE
-BILL 5296  as passed by Senate and
-the House of Representatives on the
-dates hereon set forth.
-HUNTER G. GOODMAN
-Secretary
-Approved April 17, 2015 11:26 AM FILED
-April 17, 2015
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of the
+State of Washington, do hereby
+certify that the attached is HOUSE
+BILL 2195  as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved July 6, 2015 4:11 PM FILED
+July 7, 2015
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to locksmith services; and adding a new chapter1
-to Title 19 RCW. 2
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
-NEW SECTION.   Sec. 1.  The definitions in this section apply4
-throughout this chapter unless the context clearly requires5
-otherwise.6
-(1) "Local telephone directory" means a publication listing7
-telephone numbers for various businesses in a certain geographic area8
-and distributed free of charge to some or all telephone subscribers9
-in that area. 10
-(2) "Local telephone number" means a telephone number that can be11
-dialed without incurring long distance charges from telephones12
-located within the area covered by the local telephone directory in13
-which the number is listed. The term does not include long distance14
-numbers, toll-free numbers, or nine-hundred exchange numbers listed15
-in a local telephone directory. 16
-(3) "Locksmith services" means: 17
-(a) Selling, installing, servicing, repairing, repinning,18
-recombinating, and adjusting locks, safes, vaults, or safe deposit19
-boxes; 20
-(b) Originating keys; 21
-SUBSTITUTE SENATE BILL 5296
-Passed Legislature - 2015 Regular Session
+AN ACT Relating to auditor's fees; and amending RCW 36.18.010.1
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:2
+Sec. 1.  RCW 36.18.010 and 2007 c 523 s 2 are each amended to3
+read as follows: 4
+County auditors or recording officers shall collect the following5
+fees for their official services: 6
+(1) For recording instruments, for the first page eight and one-7
+half by fourteen inches or less, five dollars; for each additional8
+page eight and one-half by fourteen inches or less, one dollar. The9
+fee for recording multiple transactions contained in one instrument10
+will be calculated for each transaction requiring separate indexing11
+as required under RCW 65.04.050 as follows: The fee for each title or12
+transaction is the same fee as the first page of any additional13
+recorded document; the fee for additional pages is the same fee as14
+for any additional pages for any recorded document; the fee for the15
+additional pages may be collected only once and may not be collected16
+for each title or transaction; 17
+(2) For preparing and certifying copies, for the first page eight18
+and one-half by fourteen inches or less, three dollars; for each19
+additional page eight and one-half by fourteen inches or less, one20
+dollar; 21
+HOUSE BILL 2195
+Passed Legislature - 2015 3rd Special Session
 State of Washington 64th Legislature 2015 Regular Session
-By Senate Commerce & Labor (originally sponsored by Senators Conway,
-King, McAuliffe, Hasegawa, and Chase)
-READ FIRST TIME 02/02/15.
-p. 1 SSB 5296.SL
+By Representatives Lytton, Walkinshaw, Orwall, Chandler, and Fagan
+Read first time 03/19/15.  Referred to Committee on Appropriations.
+p. 1 HB 2195.SL
 
-(c) Operating, bypassing, or neutralizing locks, safes, vaults,1
-or safe deposit boxes; 2
-(d) Creating, documenting, selling, installing, managing, and3
-servicing master-key systems; 4
-(e) Unlocking, bypassing, or neutralizing locks for motor5
-vehicles; 6
-(f) Originating keys for motor vehicles, which can include the7
-programming, reprogramming, or bypassing of any security transponder,8
-immobilizer system, or subsequent technology built by the9
-manufacturer; and 10
-(g) Keying or recombinating motor vehicle locks.11
-(4) "Person" means an individual, partnership, limited liability12
-partnership, corporation, or limited liability corporation.13
-NEW SECTION.  Sec. 2.  (1) No person whose primary business is to14
-provide locksmith services and who represents himself or herself to15
-the public as a locksmith may misrepresent his, her, or its16
-geographic location by:17
-(a) Listing a local telephone number in a local telephone18
-directory or on an internet web site if: 19
-(i) Calls to the telephone number are routinely forwarded or20
-otherwise transferred to a business location that is outside the21
-calling area covered by the local telephone directory or outside the22
-local calling area for the local telephone number listed on an23
-internet web site; and 24
-(ii) The listing fails to conspicuously disclose the locality and25
-state in which the business is located; or 26
-(b) Listing a business name in a local telephone directory or on27
-an internet web site if: 28
-(i) The name misrepresents the business's geographic location;29
-and 30
-(ii) The listing fails to disclose the locality and state in31
-which the business is located. 32
-(2) A person whose primary business is to provide locksmith33
-services and who represents himself or herself to the public as a34
-locksmith must conspicuously display on the business web site and all35
-advertising: 36
-(a) The number of the business license issued to it by the state37
-or a local government; or 38
-(b) The state unified business identifier account number.39
-p. 2 SSB 5296.SL
+(3) For preparing noncertified copies, for each page eight and1
+one-half by fourteen inches or less, one dollar; 2
+(4) For administering an oath or taking an affidavit, with or3
+without seal, two dollars; 4
+(5) For issuing a marriage license, eight dollars, (this fee5
+includes taking necessary affidavits, filing returns, indexing, and6
+transmittal of a record of the marriage to the state registrar of7
+vital statistics) plus an additional five dollar fee for use and8
+support of the prevention of child abuse and neglect activities to be9
+transmitted monthly to the state treasurer and deposited in the state10
+general fund plus an additional ten dollar fee to be transmitted11
+monthly to the state treasurer and deposited in the state general12
+fund. The legislature intends to appropriate an amount at least equal13
+to the revenue generated by this fee for the purposes of the14
+displaced homemaker act, chapter 28B.04 RCW; 15
+(6) For searching records per hour, eight dollars;16
+(7) For recording plats, fifty cents for each lot except cemetery17
+plats for which the charge shall be twenty-five cents per lot; also18
+one dollar for each acknowledgment, dedication, and description:19
+PROVIDED, That there shall be a minimum fee of twenty-five dollars20
+per plat; 21
+(8) For recording of miscellaneous records not listed above, for22
+the first page eight and one-half by fourteen inches or less, five23
+dollars; for each additional page eight and one-half by fourteen24
+inches or less, one dollar; 25
+(9) For modernization and improvement of the recording and26
+indexing system, a surcharge as provided in RCW 36.22.170;27
+(10) For recording an emergency nonstandard document as provided28
+in RCW 65.04.047, fifty dollars, in addition to all other applicable29
+recording fees; 30
+(11) For recording instruments, a ((two-dollar)) three dollar31
+surcharge to be deposited into the Washington state heritage center32
+account created in RCW 43.07.129; 33
+(12) For recording instruments, a surcharge as provided in RCW34
+36.22.178; and 35
+(13) For recording instruments, except for documents recording a36
+birth, marriage, divorce, or death or any documents otherwise37
+exempted from a recording fee under state law, a surcharge as38
+provided in RCW 36.22.179. 39
+p. 2 HB 2195.SL
 
-(3) The requirements of subsections (1) and (2) of this section1
-do not apply to businesses that provide locksmith services that are2
-ancillary to their primary business, such as businesses that provide3
-roadside or towing services. 4
-NEW SECTION.  Sec. 3.  The legislature finds that the practices5
-covered by section 2(1) of this act are matters vitally affecting the6
-public interest for the purpose of applying chapter 19.86 RCW. A7
-violation of this chapter is not reasonable in relation to the8
-development and preservation of business and is an unfair or9
-deceptive act in trade or commerce and an unfair method of10
-competition for the purpose of applying chapter 19.86 RCW.11
-NEW SECTION.   Sec. 4.  Sections 1 through 3 of this act12
-constitute a new chapter in Title 19 RCW.13
-Passed by the Senate February 27, 2015.
-Passed by the House April 8, 2015.
-Approved by the Governor April 17, 2015.
-Filed in Office of Secretary of State April 17, 2015.
-p. 3 SSB 5296.SL
+Passed by the House June 29, 2015.
+Passed by the Senate June 29, 2015.
+Approved by the Governor July 6, 2015.
+Filed in Office of Secretary of State July 7, 2015.
+--- END ---
+p. 3 HB 2195.SL
