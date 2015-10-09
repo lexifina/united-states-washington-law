@@ -1,74 +1,78 @@
 # Chapter 32, Laws of 2015: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE SENATE BILL 5438
+ENGROSSED SENATE BILL 6013
 Chapter 32, Laws of 2015
 64th Legislature
-2015 Regular Session
-TRAFFIC CONTROL SIGNALS--BICYCLES AND MOPEDS
-EFFECTIVE DATE: 7/24/2015
-Passed by the Senate March 2, 2015
-  Yeas 45  Nays 3
-BRAD OWEN
+2015 3rd Special Session
+USE TAXES--TAX PREFERENCES--CHARITABLE ACTIVITIES
+EFFECTIVE DATE: 10/9/2015
+Passed by the Senate June 28, 2015
+  Yeas 42  Nays 2
+PAM ROACH
 President of the Senate
-Passed by the House April 8, 2015
-  Yeas 78  Nays 19
+Passed by the House June 30, 2015
+  Yeas 97  Nays 1
 FRANK CHOPP
 Speaker of the House of Representatives
 CERTIFICATE
 I, Hunter G. Goodman, Secretary of
 the Senate of the State of
 Washington, do hereby certify that
-the attached is SUBSTITUTE SENATE
-BILL 5438  as passed by Senate and
+the attached is ENGROSSED SENATE
+BILL 6013  as passed by Senate and
 the House of Representatives on the
 dates hereon set forth.
 HUNTER G. GOODMAN
-Secretary
-Approved April 17, 2015 11:35 AM FILED
-April 17, 2015
+Deputy Secretary
+Approved July 6, 2015 4:15 PM FILED
+July 7, 2015
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to allowing bicycles and mopeds to stop and1
-proceed through traffic control signals under certain conditions; and2
-amending RCW 46.61.184. 3
+AN ACT Relating to providing use tax relief for individuals who1
+support charitable activities; amending RCW 82.12.225; and creating a2
+new section. 3
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1.  RCW 46.61.184 and 2014 c 167 s 1 are each amended to5
-read as follows: 6
-Notwithstanding any provision of law to the contrary, the7
-operator of a bicycle, moped, or street legal motorcycle approaching8
-an intersection, including a left turn intersection, that is9
-controlled by a triggered traffic control signal using a vehicle10
-detection device that is inoperative due to the size or composition11
-of the bicycle, moped, or  street legal motorcycle shall come to a12
-full and complete stop at the intersection. If the traffic control13
-signal, including the left turn signal, as appropriate, fails to14
-operate after one cycle of the traffic signal, the operator may,15
-after exercising due care, proceed directly through the intersection16
-or proceed to turn left, as appropriate. It is not a defense to a17
-violation of RCW 46.61.050 that the ((driver))operator of a bicycle,18
-moped, or  motorcycle proceeded under the belief that a traffic19
-control signal used a vehicle detection device or was inoperative due20
-to the size or composition of the bicycle, moped, or motorcycle when21
-SUBSTITUTE SENATE BILL 5438
-Passed Legislature - 2015 Regular Session
+NEW SECTION.  Sec. 1.  (1) This section is the tax preference5
+performance statement for the tax preference in section 2 of this6
+act. This performance statement is only intended to be used for7
+subsequent evaluation of the tax preference. It is not intended to8
+create a private right of action by any party or be used to determine9
+eligibility for preferential tax treatment.10
+(2) The legislature categorizes this tax preference as one11
+intended to accomplish a general purpose as indicated in RCW12
+82.32.808(2)(f). 13
+(3) It is the legislature's specific public policy objective to14
+provide use tax relief for individuals who support charitable15
+activities by purchasing or winning articles of personal property16
+from a nonprofit organization or library when the personal property17
+is sales tax exempt. 18
+(4) To measure the effectiveness of the exemption provided in19
+this act in achieving the specific public policy objective described20
+ENGROSSED SENATE BILL 6013
+Passed Legislature - 2015 3rd Special Session
 State of Washington 64th Legislature 2015 Regular Session
-By Senate Transportation (originally sponsored by Senators King,
-Hobbs, Dammeier, Rolfes, Hill, Rivers, Liias, Mullet, Billig, and
-Pedersen)
-READ FIRST TIME 02/05/15.
-p. 1 SSB 5438.SL
+By Senators Roach, Angel, and Dammeier
+Read first time 02/17/15.  Referred to Committee on Ways & Means.
+p. 1 ESB 6013.SL
 
-the signal did not use a vehicle detection device or that any such1
-device was not in fact inoperative due to the size or composition of2
-the bicycle, moped, or  motorcycle. For purposes of this section,3
-"bicycle" includes a bicycle, as defined in RCW 46.04.071, and an4
-electric-assisted bicycle, as defined in RCW 46.04.169.5
-Passed by the Senate March 2, 2015.
-Passed by the House April 8, 2015.
-Approved by the Governor April 17, 2015.
-Filed in Office of Secretary of State April 17, 2015.
-p. 2 SSB 5438.SL
+in (3) of this section, the joint legislative audit and review1
+committee must evaluate this tax preference. 2
+Sec. 2.  RCW 82.12.225 and 2013 2nd sp.s. c 13 s 1402 are each3
+amended to read as follows: 4
+(1) The provisions of this chapter do not apply in respect to the5
+use of any article of personal property, valued at less than ((ten))6
+twelve thousand dollars, purchased or received as a prize in a7
+contest of chance, as defined in RCW 82.04.285, from a nonprofit8
+organization or a library, if the gross income the nonprofit9
+organization or library receives from the sale is exempt under RCW10
+82.04.3651. 11
+(2) This section expires July 1, ((2017)) 2020.12
+Passed by the Senate June 28, 2015.
+Passed by the House June 30, 2015.
+Approved by the Governor July 6, 2015.
+Filed in Office of Secretary of State July 7, 2015.
+p. 2 ESB 6013.SL
