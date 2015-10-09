@@ -1,208 +1,271 @@
 # Chapter 39, Laws of 2015: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-HOUSE BILL 1307
+SENATE BILL 5310
 Chapter 39, Laws of 2015
 64th Legislature
-2015 Regular Session
-RESIDENTIAL SERVICES AND SUPPORT PROVIDERS--ENFORCEMENT STANDARDS
-EFFECTIVE DATE: 7/24/2015
-Passed by the House March 9, 2015
-  Yeas 98  Nays 0
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate April 8, 2015
-  Yeas 48  Nays 0
+2015 3rd Special Session
+ENERGY FACILITY SITE EVALUATION COUNCIL--ENFORCEMENT ACTIONS
+EFFECTIVE DATE: 10/9/2015
+Passed by the Senate June 30, 2015
+  Yeas 45  Nays 0
 BRAD OWEN
 President of the Senate
+Passed by the House June 30, 2015
+  Yeas 78  Nays 20
+FRANK CHOPP
+Speaker of the House of Representatives
 CERTIFICATE
-I, Barbara Baker, Chief Clerk of
-the House of Representatives of the
-State of Washington, do hereby
-certify that the attached is HOUSE
-BILL 1307  as passed by House of
-Representatives and the Senate on
-the dates hereon set forth.
-BARBARA BAKER
-Chief Clerk
-Approved April 21, 2015 10:59 AM FILED
-April 21, 2015
+I, Pablo G. Campos, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is SENATE BILL 5310 as
+passed by Senate and then House of
+Representatives on the dates hereon
+set forth.
+PABLO G. CAMPOS
+Deputy Secretary
+Approved July 14, 2015 3:35 PM FILED
+July 14, 2015
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to enforcement standards for residential services1
-and support providers; amending RCW 71A.12.270; adding a new section2
-to chapter 71A.12 RCW; creating a new section; recodifying RCW3
-71A.12.270; and prescribing penalties. 4
+AN ACT Relating to enforcement actions at facilities sited by the1
+energy facility site evaluation council; amending RCW 80.50.150 and2
+90.56.330; adding a new section to chapter 80.50 RCW; creating a new3
+section; and prescribing penalties. 4
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
-NEW SECTION.   Sec. 1.  (1) The legislature recognizes that6
-certified residential services and support providers delivering7
-services to individuals who live in their own homes have a distinct8
-role that differs in some respects from the role of providers9
-delivering services in facilities.10
-(2) The legislature intends for the department of social and11
-health services to undertake enforcement actions in a manner12
-consistent with the individual rights and choices of residential13
-services and support clients and the principles identified in the14
-residential care standards. These standards, codified in regulation,15
-include the following core principles: 16
-(a) Health and safety; 17
-(b) Personal power and choice; 18
-(c) Personal value and positive recognition by self and others;19
-(d) A range of experiences which help people participate in the20
-physical and social life of their communities; 21
-HOUSE BILL 1307
-Passed Legislature - 2015 Regular Session
+NEW SECTION.  Sec. 1.  The legislature recognizes that the energy6
+facility site evaluation council is responsible for enforcing7
+compliance with this chapter, rules adopted pursuant to this chapter,8
+and site certification agreements and any permits it issues to energy9
+facilities under its jurisdiction. The statutes related to10
+enforcement by the energy facility site evaluation council have not11
+been amended to reflect the increased penalty amounts that both the12
+department of ecology and local air pollution control authorities may13
+impose for similar violations of environmental laws. In addition, it14
+is not altogether clear whether the department of ecology has15
+authority to issue additional penalties under RCW 90.56.330 for oil16
+spills at facilities under the jurisdiction of the energy facility17
+site evaluation council. Furthermore, the legislature recently18
+eliminated the mitigation process from certain environmental appeals19
+because it represented an unnecessary step in the penalty process.20
+The legislature did not amend the enforcement statutes of the energy21
+SENATE BILL 5310
+Passed Legislature - 2015 3rd Special Session
 State of Washington 64th Legislature 2015 Regular Session
-By Representatives Harris, Tharinger, Walkinshaw, and Kagi; by
-request of Department of Social and Health Services
-Read first time 01/19/15.   Referred to Committee on Early Learning &
-Human Services.
-p. 1 HB 1307.SL
+By Senators Ericksen, McCoy, Sheldon, Honeyford, Ranker, and
+Cleveland; by request of Energy Facilities Siting and Evaluation
+Council
+Read first time 01/19/15.   Referred to Committee on Energy,
+Environment & Telecommunications.
+p. 1 SB 5310.SL
 
-(e) Good relationships with friends and relatives; and1
-(f) Competence to manage daily activities and pursue personal2
-goals. 3
-Sec. 2.  RCW 71A.12.270 and 2006 c 303 s 8 are each amended to4
-read as follows: 5
-(1) The enforcement standards in this section apply to all6
-certified residential services and support providers.7
-(2) The department is authorized to take one or more of the8
-enforcement actions listed in subsection (((2)))(3) of this section9
-when the department finds that a provider of residential services and10
-support with whom the department entered into an agreement under this11
-chapter has: 12
-(a) Failed or refused to comply with the health and safety13
-related requirements of this chapter, chapter 74.34 RCW, or the rules14
-adopted under ((it))these chapters; 15
-(b) Failed or refused to cooperate with the certification16
-process; 17
-(c) Prevented or interfered with a certification, inspection, or18
-investigation by the department; 19
-(d) Failed to comply with any applicable requirements regarding20
-vulnerable adults under chapter 74.34 RCW; or 21
-(e) Knowingly, or with reason to know, made a false statement of22
-material fact related to certification or contracting with the23
-department, or in any matter under investigation by the department.24
-(((2)))(3) The department may: 25
-(a) Refuse to certify the provider;26
-(b) Decertify or refuse to renew the certification of a provider;27
-(((b)))(c) Impose reasonable conditions on a provider's28
-certification status such as correction within a time specified in29
-the statement of deficiency, training, and limits on the type of30
-client the provider may serve; 31
-(((c)))(d) Suspend department referrals to the provider; ((or32
-(d)))(e) Suspend the provider from accepting clients with33
-specified needs by imposing a limited stop placement; or34
-(f) Require a provider to implement a plan of correction35
-((developed))approved by the department and to cooperate with36
-subsequent monitoring of the provider's progress. 37
-(4) In the event a provider fails to implement the plan or plans38
-of correction or fails to make a correction imposed under subsection39
-p. 2 HB 1307.SL
+facility site evaluation council to eliminate the mitigation process1
+for penalties issued by the council. 2
+The legislature intends to amend the energy facility site3
+evaluation council's enforcement statutes to make them more4
+consistent with similar enforcement statutes of the department of5
+ecology and local air pollution control authorities, and to clarify6
+the appeal process. The legislature also intends to clarify that7
+additional penalties under RCW 90.56.330 for oil spills may be8
+imposed by the department of ecology at energy facilities under the9
+jurisdiction of the energy facility site evaluation council. Nothing10
+in RCW 80.50.150 and section 3 of this act limits the department of11
+ecology's ability to impose natural resource damage assessments12
+pursuant to RCW 90.56.370, regardless of whether or not the energy13
+facility is under the jurisdiction of the energy facility site14
+evaluation council. 15
+Sec. 2.  RCW 80.50.150 and 2013 c 23 s 283 are each amended to16
+read as follows: 17
+(1) The courts are authorized to grant such restraining orders,18
+and such temporary and permanent injunctive relief as is necessary to19
+secure compliance with this chapter ((and/or with)), rules adopted20
+under this chapter, a site certification agreement issued pursuant to21
+this chapter ((or)), a national pollutant discharge elimination22
+system (hereafter in this section, NPDES) permit or waste discharge23
+permit issued by the council ((pursuant to))under chapter 90.48 RCW24
+((or)), any air permit issued ((pursuant to ))under RCW25
+80.50.040(((14)))(12), or any other permit issued by the council.26
+(2) The court may assess civil penalties in an amount not less27
+than one thousand dollars per day nor more than twenty-five thousand28
+dollars per day for each day of construction or operation in material29
+violation of this chapter, or in violation of any rules adopted under30
+this chapter,  or in material violation of any site certification31
+agreement issued pursuant to this chapter, or in violation of any32
+NPDES permit or waste discharge permit issued by the council pursuant33
+to chapter 90.48 RCW, or in violation of any air permit issued34
+pursuant to RCW 80.50.040(((14)))(12), or in violation of any other35
+permit issued by the council . ((The court may charge the expenses of36
+an enforcement action relating to a site certification agreement37
+under this section, including, but not limited to, expenses incurred38
+for legal services and expert testimony, against any person found to39
+p. 2 SB 5310.SL
 
-(3)(c) of this section or  fails to cooperate with subsequent1
-monitoring, the department may impose civil penalties of ((not more2
-than))up to one hundred ((fifty)) dollars per day per violation ((.3
-Each day during which the same or similar action or inaction occurs4
-constitutes a separate ))and up to three thousand dollars per5
-violation from the compliance date identified in the approved plan of6
-correction or the statement of deficiencies. If a provider fails to7
-submit a plan of correction for approval by the department, the8
-department may impose civil penalties as described in this subsection9
-starting ten days after the provider received the statement of10
-deficiency. 11
-(((3)))(5) When determining the appropriate enforcement action or12
-actions under subsection (((2)))(3) of this section, the department13
-must select actions commensurate with the seriousness of the harm or14
-threat of harm to the persons being served by the provider. Further,15
-the department may take enforcement actions that are more severe for16
-violations that are uncorrected, repeated, pervasive, or which17
-present a serious threat of harm to the health, safety, or welfare of18
-persons served by the provider. By January 1, 2016, t he department19
-shall by rule develop criteria for the selection and implementation20
-of enforcement actions authorized in subsection (((2)))(3) of this21
-section. ((Rules adopted under this section shall include a process22
-for an informal review upon request by a provider.23
-(4) The provisions of chapter 34.05 RCW apply to enforcement24
-actions under this section. Except for the imposition of civil25
-penalties, the effective date of enforcement actions shall not be26
-delayed or suspended pending any hearing or informal review.27
-(5) The enforcement actions and penalties authorized in this28
-section are not exclusive or exhaustive and nothing in this section29
-prohibits the department from taking any other action authorized in30
-statute or rule or under the terms of a contract with the provider.))31
-(6) If the department orders a stop placement, the provider may32
-not accept any new clients until the stop placement order is33
-terminated. If the department orders a limited stop placement, the34
-provider may not accept clients with specific needs or at a specific35
-site until the limited stop placement order is terminated. The36
-department shall terminate the stop placement or limited stop37
-placement when:38
-(a) The violations necessitating the stop placement or limited39
-stop placement have been corrected; and40
-p. 3 HB 1307.SL
+be in material violation of the provisions of such certification:1
+PROVIDED, That the expenses of a person found not to be in material2
+violation of the provisions of such certification, including, but not3
+limited to, expenses incurred for legal services and expert4
+testimony, may be charged against the person or persons bringing an5
+enforcement action or other action under this section.6
+(2)))(3) Willful violation of any provision of this chapter7
+((shall be))is a gross misdemeanor. 8
+(((3)))(4) Willful or criminally negligent, as defined in RCW9
+9A.08.010(1)(d), violation of any provision of ((an))a NPDES permit10
+or waste discharge permit  issued by the council pursuant to chapter11
+90.48 RCW, or any air permit issued by the council pursuant to RCW12
+80.50.040(((14)))(12) or any emission standards promulgated by the13
+council in order to implement the federal clean air act and the state14
+implementation plan with respect to energy facilities under the15
+jurisdiction provisions of this chapter ((shall be deemed )), or any16
+other permit issued by the council, is  a ((crime))gross misdemeanor,17
+and upon conviction thereof shall be punished by a fine of up to18
+twenty-five thousand dollars per day and costs of prosecution. ((Any19
+violation of this subsection shall be a gross misdemeanor.20
+(4)))(5) Any person knowingly making any false statement,21
+representation, or certification in any document in any ((NPDES))22
+form, notice, or report required by ((an))a NPDES or waste discharge23
+permit, or in any form, notice, or report required for or by any air24
+permit issued pursuant to RCW ((80.50.090(14) shall be25
+deemed))80.50.040(12), or any other permit issued by the council, is26
+guilty of a ((crime))gross misdemeanor, and upon conviction thereof27
+shall be punished by a fine of up to ten thousand dollars and costs28
+of prosecution. 29
+(((5) Every person who violates the provisions of certificates30
+and permits issued or administered by the council shall incur, in31
+addition to any other penalty as provided by law, a penalty in an32
+amount of up to five thousand dollars a day for every such violation.33
+Each and every such violation shall be a separate and distinct34
+offense, and in case of a continuing violation, every day's35
+continuance shall be and be deemed to be a separate and distinct36
+violation. Every act of commission or omission which procures, aids,37
+or abets in the violation shall be considered a violation under the38
+provisions of this section and subject to the penalty provided in39
+this section. The penalty provided in this section shall be imposed40
+p. 3 SB 5310.SL
 
-(b) The provider exhibits the capacity to maintain correction of1
-the violations previously found. However, if upon revisiting the2
-provider, the department finds new violations that the department3
-reasonably believes will result in a new stop placement or new4
-limited stop placement, the previous stop placement or limited stop5
-placement remains in effect until the new stop placement or new6
-limited stop placement is imposed.7
-(7) After a department finding of a violation for which a stop8
-placement or limited stop placement has been imposed, the department9
-shall make an on-site revisit of the provider within fifteen working10
-days from the date the provider notifies the department of the11
-correction to ensure correction of the violation. For violations that12
-are serious, recurring, or uncorrected following a previous citation13
-and that create actual or threatened harm to one or more clients'14
-well-being, including violations of clients' rights, the department15
-shall make an on-site revisit as soon as appropriate to ensure16
-correction of the violation. Verification of correction of all other17
-violations may be made by either a department on-site revisit or by18
-written or photographic documentation found by the department to be19
-credible. This subsection does not prevent the department from20
-enforcing certification suspensions or revocations. Nothing in this21
-subsection interferes with or diminishes the department's authority22
-and duty to ensure that a provider adequately cares for clients,23
-including making departmental on-site revisits as needed to ensure24
-that the provider protects clients and enforcing compliance with this25
-chapter.26
-(8) The provisions of chapter 34.05 RCW apply to enforcement27
-actions under this section. The certified provider or its designee28
-has the right to an informal dispute resolution process to dispute29
-any violation found or enforcement remedy imposed by the department30
-during a certification inspection or complaint investigation. The31
-purpose of the informal dispute resolution process is to provide an32
-opportunity for an exchange of information that may lead to the33
-modification, deletion, or removal of a violation, parts of a34
-violation, or an enforcement remedy imposed by the department. Except35
-for the imposition of civil penalties, the effective date of36
-enforcement actions may not be delayed or suspended pending any37
-hearing or informal dispute resolution process.38
-(9) The enforcement actions and penalties authorized in this39
-section are not exclusive or exhaustive and nothing in this section40
-p. 4 HB 1307.SL
+by a notice in writing, either by certified mail with return receipt1
+requested or by personal service, to the person incurring the same2
+from the council describing such violation with reasonable3
+particularity. The council may, upon written application therefor4
+received within fifteen days after notice imposing any penalty is5
+received by the person incurring the penalty, and when deemed in the6
+best interest to carry out the purposes of this chapter, remit or7
+mitigate any penalty provided in this section upon such terms as the8
+council shall deem proper, and shall have authority to ascertain the9
+facts upon all such applications in such manner and under such10
+regulations as it may deem proper. Any person incurring any penalty11
+under this section may appeal the same to the council. Such appeals12
+shall be filed within thirty days of receipt of notice imposing any13
+penalty unless an application for remission or mitigation is made to14
+the council. When an application for remission or mitigation is made,15
+such appeals shall be filed within thirty days of receipt of notice16
+from the council setting forth the disposition of the application.17
+Any penalty imposed under this section shall become due and payable18
+thirty days after receipt of a notice imposing the same unless19
+application for remission or mitigation is made or an appeal is20
+filed. When an application for remission or mitigation is made, any21
+penalty incurred hereunder shall become due and payable thirty days22
+after receipt of notice setting forth the disposition of the23
+application unless an appeal is filed from such disposition. Whenever24
+an appeal of any penalty incurred hereunder is filed, the penalty25
+shall become due and payable only upon completion of all review26
+proceedings and the issuance of a final order confirming the penalty27
+in whole or in part. If the amount of any penalty is not paid to the28
+council within thirty days after it becomes due and payable, the29
+attorney general, upon the request of the council, shall bring an30
+action in the name of the state of Washington in the superior court31
+of Thurston county or of any county in which such violator may do32
+business, to recover such penalty. In all such actions, the procedure33
+and rules of evidence shall be the same as an ordinary civil action34
+except as otherwise provided in this chapter. All penalties recovered35
+under this section shall be paid into the state treasury and credited36
+to the general fund.))37
+(6) Civil proceedings to enforce this chapter may be brought by38
+the attorney general or the prosecuting attorney of any county39
+affected by the violation on his or her own motion or at the request40
+p. 4 SB 5310.SL
 
-prohibits the department from taking any other action authorized in1
-statute, rule, or under the terms of a contract with the provider.2
-(10) A separate residential services and support account is3
-created in the custody of the state treasurer. All receipts from4
-civil penalties imposed under this section must be deposited into the5
-account. Only the director or the director's designee may authorize6
-expenditures from the account. The account is subject to allotment7
-procedures under chapter 43.88 RCW, but an appropriation is not8
-required for expenditures. The department shall use the special9
-account only for promoting the quality of life and care of clients10
-receiving care and services from the certified providers.11
-NEW SECTION.  Sec. 3.  RCW 71A.12.270 is recodified as a section12
-in chapter 71A.12 RCW, to be codified after RCW 71A.12.290.13
-Passed by the House March 9, 2015.
-Passed by the Senate April 8, 2015.
-Approved by the Governor April 21, 2015.
-Filed in Office of Secretary of State April 21, 2015.
---- END ---
-p. 5 HB 1307.SL
+of the council. Criminal proceedings to enforce this chapter may be1
+brought by the prosecuting attorney of any county affected by the2
+violation on his or her own motion or at the request of the council.3
+(7) The remedies and penalties in this ((section))chapter, both4
+civil and criminal, ((shall be))are cumulative and ((shall be))are in5
+addition to any other penalties and remedies available at law, or in6
+equity, to any person. 7
+NEW SECTION.  Sec. 3.  A new section is added to chapter 80.508
+RCW to read as follows: 9
+(1) Every person who violates the provisions of site10
+certification agreements or permits issued or administered by the11
+council shall incur, in addition to any other penalty as provided by12
+law, a penalty in an amount of up to ten thousand dollars a day for13
+every such violation. Each and every such violation is a separate and14
+distinct offense, and in case of a continuing violation, every day's15
+continuance is deemed to be a separate and distinct violation. Every16
+act of commission or omission which procures, aids, or abets in the17
+violation is considered a violation under the provisions of this18
+section and subject to the penalty provided in this section. The19
+penalty provided in this section shall be imposed by a notice in20
+writing, either by certified mail with return receipt requested or by21
+personal service, to the person incurring the same from the council22
+describing such violation with reasonable particularity.23
+(2) Any person incurring any penalty under this section must24
+appeal the same to the council before the person may appeal the25
+penalty to superior court. Such appeals with the council shall be26
+filed within thirty days of the date of receipt of notice imposing27
+any penalty. Any penalty imposed under this section shall become due28
+and payable thirty days after the date of receipt of a notice29
+imposing the same unless an appeal is filed with the council.30
+Whenever an appeal of any penalty incurred hereunder is filed with31
+the council, the penalty shall become due and payable only upon32
+completion of all review proceedings and the issuance of a final33
+order confirming the penalty in whole or in part. Judicial review of34
+any final decision of the council is governed by chapter 34.05 RCW.35
+All penalties recovered under this section shall be paid into the36
+state treasury and credited to the general fund. 37
+(3) For purposes of this subsection, "date of receipt" means:38
+(a) Five business days after the date of mailing; or39
+p. 5 SB 5310.SL
+
+(b) The date of actual receipt, when the actual receipt date can1
+be proven by a preponderance of the evidence. The date of actual2
+receipt, however, may not exceed forty-five days from the date of3
+mailing. 4
+Sec. 4.  RCW 90.56.330 and 2007 c 347 s 3 are each amended to5
+read as follows: 6
+(1) Except as otherwise provided in RCW 90.56.390, any person who7
+negligently discharges oil, or causes or permits the entry of the8
+same, shall incur, in addition to any other penalty as provided by9
+law, a penalty in an amount of up to one hundred thousand dollars for10
+every such violation, and for each day the spill poses risks to the11
+environment as determined by the director. Any person who12
+intentionally or recklessly discharges or causes or permits the entry13
+of oil into the waters of the state shall incur, in addition to any14
+other penalty authorized by law, a penalty of up to five hundred15
+thousand dollars for every such violation and for each day the spill16
+poses risks to the environment as determined by the director. The17
+amount of the penalty shall be determined by the director after18
+taking into consideration the size of the business of the violator,19
+the gravity of the violation, the previous record of the violator in20
+complying, or failing to comply, with the provisions of chapter 90.4821
+RCW, the speed and thoroughness of the collection and removal of the22
+oil, and such other considerations as the director deems appropriate.23
+Every act of commission or omission which procures, aids or abets in24
+the violation shall be considered a violation under the provisions of25
+this section and subject to the penalty herein provided for. The26
+penalty provided for in this section shall be imposed pursuant to RCW27
+43.21B.300. 28
+(2) The director may impose the penalty authorized under29
+subsection (1) of this section, in addition to any other assessment30
+for damages the director is authorized to impose pursuant to law, if31
+the discharge of oil is at an energy facility regulated by the energy32
+facility site evaluation council.33
+(3) Any penalty recovered pursuant to this section shall be34
+credited to the coastal protection fund created in RCW 90.48.390.35
+Passed by the Senate June 30, 2015.
+Passed by the House June 30, 2015.
+Approved by the Governor July 14, 2015.
+Filed in Office of Secretary of State July 14, 2015.
+p. 6 SB 5310.SL
