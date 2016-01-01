@@ -1,314 +1,543 @@
-# Chapter 17, Laws of 2015: (partial veto)
+# Chapter 17, Laws of 2015: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SECOND ENGROSSED SUBSTITUTE SENATE BILL 5996
+HOUSE BILL 1172
 Chapter 17, Laws of 2015
-(partial veto)
 64th Legislature
-2015 3rd Special Session
-DEPARTMENT OF TRANSPORTATION--PROJECTS
-EFFECTIVE DATE: 7/6/2015
-Passed by the Senate June 28, 2015
-  Yeas 41  Nays 4
-PAM ROACH
-President of the Senate
-Passed by the House June 30, 2015
-  Yeas 98  Nays 0
+2015 Regular Session
+INSURERS--RISK MANAGEMENT AND SOLVENCY ASSESSMENT
+EFFECTIVE DATE: 1/1/2016 - Except for section 11, which becomes
+effective 7/1/2017.
+Passed by the House March 2, 2015
+  Yeas 97  Nays 0
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate April 8, 2015
+  Yeas 48  Nays 0
+BRAD OWEN
+President of the Senate
 CERTIFICATE
-I, Hunter G. Goodman, Secretary of
-the Senate of the State of
-Washington, do hereby certify that
-the attached is SECOND ENGROSSED
-SUBSTITUTE SENATE BILL 5996  as
-passed by Senate and the House of
-Representatives on the dates hereon
-set forth.
-HUNTER G. GOODMAN
-Deputy Secretary
-Approved July 6, 2015 3:54 PM, with the
-exception of Section 9, which is
-vetoed.
-FILED
-July 7, 2015
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of the
+State of Washington, do hereby
+certify that the attached is HOUSE
+BILL 1172  as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved April 17, 2015 10:56 AM FILED
+April 17, 2015
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to Washington state department of transportation1
-projects; adding new sections to chapter 47.01 RCW; adding a new2
-section to chapter 77.95 RCW; adding a new chapter to Title 47 RCW;3
-and declaring an emergency. 4
+AN ACT Relating to the risk management and solvency assessment1
+act; amending RCW 42.56.400; reenacting and amending RCW 42.56.400;2
+adding a new chapter to Title 48 RCW; providing effective dates; and3
+providing an expiration date. 4
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
-NEW SECTION.  Sec. 1.  It is the intent of the legislature to6
-achieve transportation regulatory reform that expedites the delivery7
-of transportation projects through a streamlined approach to8
-environmental decision making. The department of transportation9
-should work cooperatively and proactively with state regulatory and10
-natural resource agencies, public and private sector interests, and11
-Indian tribes to avoid project delays. The department and state12
-regulatory and natural resource agencies should continue to implement13
-and improve upon the successful policies, guidance, tools, and14
-procedures that were created as a result of transportation permit15
-efficiency and accountability committee efforts. The department16
-should expedite project delivery and routine maintenance activities17
-through the use of programmatic agreements and permits where possible18
-and seek new opportunities to eliminate duplicative processes.19
-SECOND ENGROSSED SUBSTITUTE SENATE BILL 5996
-Passed Legislature - 2015 3rd Special Session
+NEW SECTION.  Sec. 1.  (1) The purpose of this chapter is to6
+provide the requirements for maintaining a risk management framework7
+and completing an own risk and solvency assessment and provide8
+guidance and instructions for filing an ORSA summary report with the9
+insurance commissioner of this state.10
+(2) The requirements of this chapter apply to all insurers11
+domiciled in this state unless exempt pursuant to section 6 of this12
+act. 13
+(3) The legislature finds and declares that the ORSA summary14
+report contains confidential and sensitive information related to an15
+insurer or insurance group's identification of risks material and16
+relevant to the insurer or insurance group filing the report. This17
+information includes proprietary and trade secret information that18
+has the potential for harm and competitive disadvantage to the19
+insurer or insurance group if the information is made public. It is20
+the intent of this legislature that the ORSA summary report is a21
+HOUSE BILL 1172
+Passed Legislature - 2015 Regular Session
 State of Washington 64th Legislature 2015 Regular Session
-By Senate Transportation (originally sponsored by Senators King,
-Hobbs, Fain, Liias, Litzow, Braun, Schoesler, Parlette, Dammeier,
-Warnick, Sheldon, O'Ban, Hewitt, Becker, and Brown)
-READ FIRST TIME 02/24/15.
-p. 1 2ESSB 5996.SL
+By Representatives Stanford, Vick, and Ryu; by request of Insurance
+Commissioner
+Read first time 01/14/15.   Referred to Committee on Business &
+Financial Services.
+p. 1 HB 1172.SL
 
-NEW SECTION.  Sec. 2.  The legislature recognizes the value that1
-tribal governments provide in the review of transportation projects.2
-The legislature expects the department to continue its efforts to3
-provide consistent consultation and communication during the4
-environmental review of proposed transportation projects.5
-NEW SECTION.   Sec. 3.  The department must streamline the6
-permitting process by developing and maintaining positive7
-relationships with the regulatory agencies and the Indian tribes. The8
-department can reduce the time it takes to obtain permits by9
-incorporating impact avoidance and minimization measures into project10
-design and by developing complete permit applications. To streamline11
-the permitting process, the department must:12
-(1) Implement a multiagency permit program, commensurate with13
-program funding levels, consisting of appropriate regulatory agency14
-staff with oversight and management from the department.15
-(a) The multiagency permit program must provide early project16
-coordination, expedited project review, project status updates,17
-technical and regulatory guidance, and construction support to ensure18
-compliance. 19
-(b) The multiagency permit program staff must assist department20
-project teams with developing complete biological assessments and21
-permit applications, provide suggestions for how the project can22
-avoid and minimize impacts, and provide input regarding mitigation23
-for unavoidable impacts; 24
-(2) Establish, implement, and maintain programmatic agreements25
-and permits with federal and state agencies to expedite the process26
-of ensuring compliance with the endangered species act, section 10627
-of the national historic preservation act, hydraulic project28
-approvals, the clean water act, and other federal acts as29
-appropriate; 30
-(3) Collaborate with permitting staff from the United States army31
-corps of engineers, Seattle district, department of ecology, and32
-department of fish and wildlife to develop, implement, and maintain33
-complete permit application guidance. The guidance must identify the34
-information that is required for agencies to consider a permit35
-application complete; and 36
-(4) Perform internal quality assurance and quality control to37
-ensure that permit applications are complete before submitting them38
-to the regulatory agencies. 39
-p. 2 2ESSB 5996.SL
+confidential document filed with the commissioner, that the ORSA1
+summary report may be shared only as stated in this chapter and to2
+assist the commissioner in the performance of his or her duties, and3
+that in no event may the ORSA summary report be subject to public4
+disclosure. 5
+NEW SECTION.   Sec. 2.  The definitions in this section apply6
+throughout this chapter unless the context clearly requires7
+otherwise.8
+(1) "Insurance group" means, for the purposes of conducting an9
+ORSA, those insurers and affiliates included within an insurance10
+holding company system as defined in RCW 48.31B.005.11
+(2) "Insurer" includes an insurer authorized under chapter 48.0512
+RCW, a fraternal mutual insurer or society holding a license under13
+RCW 48.36A.290, a health care service contractor registered under14
+chapter 48.44 RCW, a health maintenance organization registered under15
+chapter 48.46 RCW, and a self-funded multiple employer welfare16
+arrangement under chapter 48.125 RCW, as well as all persons engaged17
+as, or purporting to be engaged as insurers, fraternal benefit18
+societies, health care service contractors, health maintenance19
+organizations, or self-funded multiple employer welfare arrangements20
+in this state, and to persons in process of organization to become21
+insurers, fraternal benefit societies, health care service22
+contractors, health maintenance organizations, or self-funded23
+multiple employer welfare arrangements, except that it does not24
+include agencies, authorities, or instrumentalities of the United25
+States, its possessions and territories, the Commonwealth of Puerto26
+Rico, the District of Columbia, or a state or political subdivision27
+of a state. 28
+(3) "ORSA guidance manual" means the own risk and solvency29
+assessment guidance manual developed and adopted by the national30
+association of insurance commissioners. 31
+(4) "ORSA summary report" means a confidential high-level ORSA32
+summary of an insurer or insurance group. 33
+(5) "Own risk and solvency assessment" or "ORSA" means a34
+confidential internal assessment, appropriate to the nature, scale,35
+and complexity of an insurer or insurance group, conducted by that36
+insurer or insurance group of the material and relevant risks37
+associated with the insurer or insurance group's current business38
+p. 2 HB 1172.SL
 
-NEW SECTION.  Sec. 4.  The legislature finds that an essential1
-component of streamlined permit decision making is the ability of the2
-department to demonstrate the capacity to meet environmental3
-responsibilities. Therefore, the legislature directs that:4
-(1) Qualified environmental staff within the department must5
-supervise the development of all environmental documentation in6
-accordance with the department's project delivery tools;7
-(2) The department must conduct special prebid meetings for8
-projects that are environmentally complex. In addition, the9
-department must review environmental requirements related to these10
-projects during the preconstruction meeting held with the contractor11
-who is awarded the bid; 12
-(3) Environmental staff at the department, or consultant staff13
-hired directly by the department, must conduct field inspections to14
-ensure that project activities comply with permit conditions and15
-environmental commitments. These inspectors: 16
-(a) Must notify the department's project engineer when compliance17
-with permit conditions or environmental regulations are not being18
-met; and 19
-(b) Must immediately notify the regulatory agencies with20
-jurisdiction over the nonconforming work; and 21
-(4) When a project is not complying with a permit or22
-environmental regulation, the project engineer must immediately order23
-the contractor to stop all nonconforming work and implement measures24
-necessary to bring the project into compliance with permits and25
-regulations. 26
-NEW SECTION.  Sec. 5.  The legislature expects the department to27
-continue its efforts to improve training and compliance. The28
-department must:29
-(1) Provide training in environmental procedures and permit30
-requirements for those responsible for project delivery activities;31
-(2) Require wetland mitigation sites to be designed by qualified32
-technical specialists that meet training requirements developed by33
-the department in consultation with the department of ecology.34
-Environmental mitigation site improvements must have oversight by35
-environmental staff; 36
-(3) Develop, implement, and maintain an environmental compliance37
-data system to track permit conditions, environmental commitments,38
-and violations; 39
-p. 3 2ESSB 5996.SL
+plan, and the sufficiency of capital resources to support those1
+risks. 2
+NEW SECTION.  Sec. 3.  An insurer must maintain a risk management3
+framework to assist the insurer with identifying, assessing,4
+monitoring, managing, and reporting on its material and relevant5
+risks.  This requirement is satisfied if the insurance group of which6
+the insurer is a member maintains a risk management framework7
+applicable to the operations of the insurer.8
+NEW SECTION.   Sec. 4.  Subject to section 6 of this act, an9
+insurer, or the insurance group of which the insurer is a member,10
+must regularly conduct an ORSA consistent with a process comparable11
+to the ORSA guidance manual.  The ORSA must be conducted annually but12
+also at any time when there are significant changes to the risk13
+profile of the insurer or the insurance group of which the insurer is14
+a member.15
+NEW SECTION.  Sec. 5.  (1) Upon the commissioner's request, and16
+no more than once each year, an insurer must submit to the17
+commissioner an ORSA summary report or any combination of reports18
+that together contain the information described in the ORSA guidance19
+manual, applicable to the insurer or the insurance group of which it20
+is a member. Notwithstanding any request from the commissioner, if21
+the insurer is a member of an insurance group, the insurer must22
+submit the report or set of reports required by this subsection if23
+the commissioner is the lead state commissioner of the insurance24
+group as determined by the procedures within the financial analysis25
+handbook adopted by the national association of insurance26
+commissioners.27
+(2) The report must include a signature of the insurer or28
+insurance group's chief risk officer or other executive having29
+responsibility for the oversight of the insurer's enterprise risk30
+management process attesting to the best of his or her belief and31
+knowledge that the insurer applies the enterprise risk management32
+process described in the ORSA summary report and that a copy of the33
+report has been provided to the insurer's board of directors or the34
+appropriate governing committee. 35
+(3) An insurer may comply with subsection (1) of this section by36
+providing the most recent and substantially similar report or reports37
+p. 3 HB 1172.SL
 
-(4) Continue to implement the environmental compliance assurance1
-procedure to ensure that appropriate agencies are notified and that2
-action is taken to remedy noncompliant work as soon as possible. When3
-work occurs that does not comply with environmental permits or4
-regulations, the project engineer must document the lessons learned5
-to make other project teams within the department aware of the6
-violation to prevent reoccurrence; and 7
-(5) Provide an annual report summarizing violations of8
-environmental permits and regulations to the department of ecology9
-and the legislature on March 1st of each year for violations10
-occurring during the preceding year. 11
-NEW SECTION.  Sec. 6.  The legislature finds that local land use12
-reviews under chapter 90.58 RCW need to be harmonized with the13
-efficient accomplishment of necessary maintenance and improvement to14
-state transportation facilities. Local land use review procedures are15
-highly variable and pose distinct challenges for linear facility16
-maintenance and improvement projects sponsored by the department. In17
-particular, clearer procedures for local permitting under chapter18
-90.58 RCW are needed to meet the objectives of chapter 36.70A RCW19
-regarding department facilities designated as essential public20
-facilities.21
-NEW SECTION.  Sec. 7.  Nothing in this chapter may be interpreted22
-to create a private right of action or right of review. Judicial23
-review of the department's environmental review is limited to that24
-available under chapter 43.21C RCW or applicable federal law.25
-NEW SECTION.  Sec. 8.  A new section is added to chapter 47.0126
-RCW to read as follows: 27
-(1) The department shall submit a report to the transportation28
-committees of the legislature detailing engineering errors on highway29
-construction projects resulting in project cost increases in excess30
-of five hundred thousand dollars. The department must submit a full31
-report within ninety days of the negotiated change order resulting32
-from the engineering error. 33
-(2) The department's full report must include an assessment and34
-review of: 35
-(a) How the engineering error happened; 36
-p. 4 2ESSB 5996.SL
+provided by the insurer or another member of an insurance group of1
+which the insurer is a member to the commissioner of another state or2
+to a supervisor or regulator of a foreign jurisdiction, if that3
+report provides information that is comparable to the information4
+described in the ORSA guidance manual. Any such report in a language5
+other than English must be accompanied by a translation of that6
+report into the English language. 7
+NEW SECTION.   Sec. 6.  (1) An insurer is exempt from the8
+requirements of this chapter, if:9
+(a) The insurer has annual direct written and unaffiliated10
+assumed premium including international direct and assumed premium,11
+but excluding premium reinsured with the federal crop insurance12
+corporation and federal flood program, less than five hundred million13
+dollars; and 14
+(b) The insurance group of which the insurer is a member has15
+annual direct written and unaffiliated assumed premium including16
+international direct and assumed premium, but excluding premium17
+reinsured with the federal crop insurance corporation and federal18
+flood program, less than one billion dollars. 19
+(2) If an insurer qualifies for exemption pursuant to subsection20
+(1)(a) of this section, but the insurance group of which the insurer21
+is a member does not qualify for exemption pursuant to subsection22
+(1)(b) of this section, then the ORSA summary report that may be23
+required pursuant to section 5 of this act must include every insurer24
+within the insurance group. This requirement is satisfied by the25
+submission of more than one ORSA summary report for any combination26
+of insurers, provided any combination of reports includes every27
+insurer within the insurance group. 28
+(3) If an insurer does not qualify for exemption pursuant to29
+subsection (1)(a) of this section, but the insurance group of which30
+the insurer is a member does qualify for exemption pursuant to31
+subsection (1)(b) of this section, then the only ORSA summary report32
+that may be required pursuant to section 5 of this act is the report33
+applicable to that insurer. 34
+(4) If an insurer does not qualify for exemption pursuant to35
+subsection (1)(a) of this section, the insurer may apply to the36
+commissioner for a waiver from the requirements of this chapter based37
+upon unique circumstances. In deciding whether to grant the insurer's38
+request for waiver, the commissioner may consider the type and volume39
+p. 4 HB 1172.SL
 
-(b) The department of the employee or employees responsible for1
-the engineering error, without disclosing the name of the employee or2
-employees; 3
-(c) What corrective action was taken; 4
-(d) The estimated total cost of the engineering error and how the5
-department plans to mitigate that cost; 6
-(e) Whether the cost of the engineering error will impact the7
-overall project financial plan; and 8
-(f) What action the secretary has recommended to avoid similar9
-engineering errors in the future. 10
-*NEW SECTION.  Sec. 9.  A new section is added to chapter 47.0111
-RCW to read as follows:12
-Beginning in 2015-2017, the department shall include in its "Grey13
-Notebook" (the department's data driven performance-based reporting14
-structure) and provide an annual agency "LEAN & Performance &15
-Accountability Report." A summary of this report must be provided16
-annually to the office of financial management and the joint17
-transportation committee of the legislature. This report must include18
-progress made on achieving:19
-(1) Criteria to prioritize asset management for maintenance,20
-preservation, and capital improvements according to the legislatively21
-mandated transportation goals;22
-(2) The agency's strategic core values, goals, and outcomes to23
-meet the legislatively mandated goals;24
-(3) Results of LEAN efforts;25
-(4) Challenges in sustainable approaches to meeting statutory26
-policy goals;27
-(5) Status on specific reforms initiated by the secretary of28
-transportation and operational effectiveness; and29
-(6) Completion of a Baldrige assessment every three years with a30
-goal of achieving a score of sixty percent within seven years of the31
-first assessment.32
-*Sec. 9 was vetoed. See message at end of chapter.
-NEW SECTION.  Sec. 10.  A new section is added to chapter 77.9533
-RCW to read as follows: 34
-(1) The department of transportation, the department of ecology,35
-and the department of fish and wildlife must use their existing36
-authorities and guidance to provide a preference for the removal of37
-p. 5 2ESSB 5996.SL
+of business written, ownership and organizational structure, and any1
+other factor the commissioner considers relevant to the insurer or2
+insurance group of which the insurer is a member. If the insurer is a3
+part of an insurance group with insurers domiciled in more than one4
+state, the commissioner shall coordinate with the lead state5
+commissioner and with the other domiciliary commissioners in6
+considering whether to grant the insurer's request for a waiver.7
+(5) Notwithstanding the exemptions stated in this section, the8
+commissioner may require that an insurer maintain a risk management9
+framework, conduct an ORSA, and file an ORSA summary report (a) based10
+on unique circumstances including, but not limited to, the type and11
+volume of business written, ownership and organizational structure,12
+federal agency requests, and international supervisor requests; and13
+(b) if the insurer has risk-based capital at the company action level14
+event as set forth in RCW 48.05.440 or 48.43.310, meets one or more15
+of the standards of an insurer deemed to be in hazardous financial16
+condition as defined in WAC 284-16-310, or otherwise exhibits17
+qualities of a troubled insurer as determined by the commissioner.18
+(6) If an insurer that qualifies for exemption pursuant to19
+subsection (1)(a) of this section subsequently no longer qualifies20
+for that exemption due to changes in premium reflected in the21
+insurer's most recent annual statement or in the most recent annual22
+statements of the insurers within the insurance group of which the23
+insurer is a member, the insurer has one year following the year the24
+threshold is exceeded to comply with the requirement of this chapter.25
+NEW SECTION.   Sec. 7.  (1) The ORSA summary report shall be26
+prepared consistent with the ORSA guidance manual, subject to the27
+requirements of subsection (2) of this section. Documentation and28
+supporting information must be maintained and made available upon29
+examination or upon the request of the commissioner.30
+(2) The review of the ORSA summary report, and any additional31
+requests for information, must be made using similar procedures32
+currently used in the analysis and examination of multistate or33
+global insurers and insurance groups. 34
+NEW SECTION.   Sec. 8.  (1) Documents, materials, or other35
+information, including the ORSA summary report, in the possession or36
+control of the commissioner that are obtained by, created by, or37
+disclosed to the commissioner or any other person under this chapter,38
+p. 5 HB 1172.SL
 
-existing fish passage barriers owned by cities and counties as1
-compensatory mitigation for environmental impacts of transportation2
-projects where appropriate. 3
-(2)(a) The department of transportation, the department of4
-ecology, and the department of fish and wildlife must consult with5
-other relevant entities to develop a framework for encouraging off-6
-site and out-of-kind local fish passage barrier mitigation that7
-provides results that are consistent with habitat protection8
-priorities and are ecologically preferable to on-site mitigation.9
-(b) The implementation of this framework must:10
-(i) Not delay transportation project delivery;11
-(ii) Not be additive to the amount or cost of mitigation required12
-under existing regulations; 13
-(iii) Not preclude on-site or off-site and in-kind mitigation14
-when that is the most ecologically appropriate means to address15
-project impacts; 16
-(iv) Not alter the mitigation sequencing principles of first17
-avoidance and then minimization of impacts before compensatory18
-mitigation; 19
-(v) Provide for a mechanism that identifies whether environmental20
-impacts from projects are appropriate for local fish passage barrier21
-mitigation; 22
-(vi) Provide a mechanism for affected parties, including tribes,23
-to determine when and how to use off-site and out-of-kind mitigation24
-to address fish passage barriers in particular watersheds;25
-(vii) Consult the statewide fish passage barrier removal strategy26
-developed by the fish passage barrier removal board created in RCW27
-77.95.160 and information provided by affected tribes, salmon28
-recovery regional organizations, and local entities to identify29
-specific priority locations where removal of local barriers would30
-provide a net resource gain; and 31
-(viii) Consistent with existing mitigation regulations and32
-guidelines, provide a preference, where appropriate, for investment33
-in local fish passage barrier removal where greater environmental34
-benefit can be achieved with off-site and out-of-kind mitigation.35
-(c) In addition to the framework developed in (b) of this36
-subsection, the department of transportation, the department of37
-ecology, and the department of fish and wildlife must develop and38
-implement an umbrella statewide in lieu fee program or other formal39
-means to provide a streamlined mechanism to undertake priority local40
-p. 6 2ESSB 5996.SL
+is recognized by this state as being proprietary and to contain trade1
+secrets. All such documents, materials, or other information is2
+confidential by law and privileged, is not subject to chapter 42.563
+RCW, is not subject to subpoena, and is not subject to discovery or4
+admissible in evidence in any private civil action. However, the5
+commissioner is authorized to use the documents, materials, or other6
+information in the furtherance of any regulatory or legal action7
+brought as a part of the commissioner's official duties. The8
+commissioner may not otherwise make the documents, materials, or9
+other information public without the prior written consent of the10
+insurer. 11
+(2) Neither the commissioner nor any person who received12
+documents, materials, or other ORSA-related information, through13
+examination or otherwise, while acting under the authority of the14
+commissioner or with whom such documents, materials, or other15
+information are shared pursuant to this chapter, is permitted or16
+required to testify in any private civil action concerning any17
+confidential documents, materials, or information subject to18
+subsection (1) of this section. 19
+(3) In order to assist in the performance of the commissioner's20
+regulatory duties, the commissioner: 21
+(a) May share documents, materials, or other ORSA-related22
+information, including the confidential and privileged documents,23
+materials, or information subject to subsection (1) of this section,24
+including proprietary and trade secret documents and materials with25
+other state, federal, and international regulatory agencies,26
+including members of any supervisory college recognized by the27
+national association of insurance commissioners, with the national28
+association of insurance commissioners, and with any third-party29
+consultants designated by the commissioner, provided that the30
+recipient agrees in writing to maintain the confidentiality and31
+privileged status of the ORSA-related documents, materials, or other32
+information and has verified in writing the legal authority to33
+maintain confidentiality; 34
+(b) May receive documents, materials, or ORSA-related35
+information, including otherwise confidential and privileged36
+documents, materials, or information, including proprietary and trade37
+secret information or documents, from regulatory officials of other38
+foreign or domestic jurisdictions, including members of any39
+supervisory college recognized by the national association of40
+p. 6 HB 1172.SL
 
-fish passage barrier corrections throughout the watersheds of the1
-state as a preferred means of compensatory mitigation where2
-appropriate for state transportation that is consistent with the3
-principles in (a) and (b) of this subsection. 4
-(3) Nothing in this section is intended to create or expand the5
-state's obligation for fish passage barrier correction according to6
-existing law or court ruling. Nothing in this section is intended to7
-decrease funding or otherwise impede the state's efforts to meet its8
-obligation for fish passage barrier correction according to existing9
-law or court ruling. 10
-NEW SECTION.   Sec. 11.  Sections 1 through 7 of this act11
-constitute a new chapter in Title 47 RCW.12
-NEW SECTION.  Sec. 12.  This act is necessary for the immediate13
-preservation of the public peace, health, or safety, or support of14
-the state government and its existing public institutions, and takes15
-effect immediately.16
-Passed by the Senate June 28, 2015.
-Passed by the House June 30, 2015.
-Approved by the Governor July 6, 2015, with the exception of
-certain items that were vetoed.
-Filed in Office of Secretary of State July 7, 2015.
- 
-Note: Governor's explanation of partial veto is as follows:
-"I am returning herewith, without my approval as to Section 9,
-Second Engrossed Substitute Senate Bill No. 5996 entitled:
-"AN ACT Relating to Washington state department of
-transportation projects."
-This bill is one of several substantive transportation reform bills I
-am signing into law today. The goal of this particular bill is to
-streamline the environmental decision making process for
-transportation projects without sacrificing environmental
-protections. Section 9 contains additional reporting requirements for
-the Washington State Department of Transportation (WSDOT) on lean
-efforts and to complete a Baldridge assessment. I wholeheartedly
-support adequately measuring and reporting on performance metrics and
-lean management efforts. The transportation investment package,
-however, already includes a number of studies and reports WSDOT must
-complete and prioritize within available funding. The unfunded
-requirements in Section 9 of this bill unnecessarily hinder efforts
-to implement this and other reform bills.
-For these reasons I have vetoed Section 9 of Second Engrossed
-Substitute Senate Bill No. 5996.
-With the exception of Section 9, Second Engrossed Substitute Senate
-Bill No. 5996 is approved."
-p. 7 2ESSB 5996.SL
+insurance commissioners, from the national association of insurance1
+commissioners, and must maintain as confidential or privileged any2
+document, material, or information received with notice or the3
+understanding that it is confidential or privileged under the laws of4
+the jurisdiction that is the source of the document, material, or5
+information; 6
+(c) Shall enter into written agreements with the national7
+association of insurance commissioners or a third-party consultant8
+governing sharing and use of information provided pursuant to this9
+chapter, consistent with this subsection that shall:10
+(i) Specify procedures and protocols regarding the11
+confidentiality and security of information shared with the national12
+association of insurance commissioners or third-party consultant13
+pursuant to this chapter, including procedures and protocols for14
+sharing by the national association of insurance commissioners with15
+other state regulators from states in which the insurance group has16
+domiciled insurers. The agreement must provide that the recipient17
+agrees in writing to maintain the confidentiality and privileged18
+status of the ORSA-related documents, materials, or other information19
+and has verified in writing the legal authority to maintain20
+confidentiality; 21
+(ii) Specify that ownership of information shared with the22
+national association of insurance commissioners or third-party23
+consultants pursuant to this chapter remains with the commissioner24
+and the national association of insurance commissioners' or a third-25
+party consultant's use of the information is subject to the direction26
+of the commissioner; 27
+(iii) Prohibit the national association of insurance28
+commissioners or third-party consultant from storing the information29
+shared pursuant to this chapter in a permanent database after the30
+underlying analysis is completed; 31
+(iv) Require prompt notice to be given to an insurer whose32
+confidential information in the possession of the national33
+association of insurance commissioners or a third-party consultant34
+pursuant to this chapter is subject to a request or subpoena to the35
+national association of insurance commissioners or a third-party36
+consultant for disclosure or production; 37
+(v) Require the national association of insurance commissioners38
+or a third-party consultant to consent to intervention by an insurer39
+in any judicial or administrative action in which the national40
+p. 7 HB 1172.SL
+
+association of insurance commissioners or a third-party consultant1
+may be required to disclose confidential information about the2
+insurer shared with the national association of insurance3
+commissioners or a third-party consultant pursuant to this chapter;4
+and 5
+(vi) In the case of an agreement involving a third-party6
+consultant, provide the insurer's written consent. 7
+(4) The sharing of information by the commissioner pursuant to8
+this chapter does not constitute a delegation of regulatory authority9
+or rule making, and the commissioner is solely responsible for the10
+administration, execution, and enforcement of the provisions of this11
+chapter. 12
+(5) A waiver of any applicable privilege or claim of13
+confidentiality in the documents, materials, or information does not14
+occur as a result of disclosure to the commissioner under this15
+section or as a result of sharing as authorized in this chapter.16
+(6) Documents, materials, or other information in the possession17
+or control of the national association of insurance commissioners or18
+a third-party consultant pursuant to this chapter are confidential by19
+law and privileged, are not subject to chapter 42.56 RCW, are not20
+subject to subpoena, and are not subject to discovery or admissible21
+in evidence in any private civil action. 22
+NEW SECTION.  Sec. 9.  The commissioner must require any insurer23
+failing, without just cause, to file the ORSA summary report as24
+required in this chapter, after notice and hearing, to pay a fine of25
+five hundred dollars for each day's delay, to be recovered by the26
+commissioner and the fine collected must be transferred to the27
+treasurer for deposit into the state general fund. The maximum fine28
+under this section is one hundred thousand dollars. The commissioner29
+may reduce the fine if the insurer demonstrates to the commissioner30
+that the imposition of the fine would constitute a financial hardship31
+to the insurer.32
+Sec. 10.  RCW 42.56.400 and 2013 c 277 s 5 and 2013 c 65 s 5 are33
+each reenacted and amended to read as follows: 34
+The following information relating to insurance and financial35
+institutions is exempt from disclosure under this chapter:36
+p. 8 HB 1172.SL
+
+(1) Records maintained by the board of industrial insurance1
+appeals that are related to appeals of crime victims' compensation2
+claims filed with the board under RCW 7.68.110; 3
+(2) Information obtained and exempted or withheld from public4
+inspection by the health care authority under RCW 41.05.026, whether5
+retained by the authority, transferred to another state purchased6
+health care program by the authority, or transferred by the authority7
+to a technical review committee created to facilitate the8
+development, acquisition, or implementation of state purchased health9
+care under chapter 41.05 RCW; 10
+(3) The names and individual identification data of either all11
+owners or all insureds, or both, received by the insurance12
+commissioner under chapter 48.102 RCW; 13
+(4) Information provided under RCW 48.30A.045 through 48.30A.060;14
+(5) Information provided under RCW 48.05.510 through 48.05.535,15
+48.43.200 through 48.43.225, 48.44.530 through 48.44.555, and16
+48.46.600 through 48.46.625; 17
+(6) Examination reports and information obtained by the18
+department of financial institutions from banks under RCW19
+((30.04.075))30A.04.075, from savings banks under RCW 32.04.220, from20
+savings and loan associations under RCW 33.04.110, from credit unions21
+under RCW 31.12.565, from check cashers and sellers under RCW22
+31.45.030(3), and from securities brokers and investment advisers23
+under RCW 21.20.100, all of which is confidential and privileged24
+information; 25
+(7) Information provided to the insurance commissioner under RCW26
+48.110.040(3); 27
+(8) Documents, materials, or information obtained by the28
+insurance commissioner under RCW 48.02.065, all of which are29
+confidential and privileged; 30
+(9) Confidential proprietary and trade secret information31
+provided to the commissioner under RCW 48.31C.020 through 48.31C.05032
+and 48.31C.070; 33
+(10) Data filed under RCW 48.140.020, 48.140.030, 48.140.050, and34
+7.70.140 that, alone or in combination with any other data, may35
+reveal the identity of a claimant, health care provider, health care36
+facility, insuring entity, or self-insurer involved in a particular37
+claim or a collection of claims. For the purposes of this subsection:38
+(a) "Claimant" has the same meaning as in RCW 48.140.010(2).39
+p. 9 HB 1172.SL
+
+(b) "Health care facility" has the same meaning as in RCW1
+48.140.010(6). 2
+(c) "Health care provider" has the same meaning as in RCW3
+48.140.010(7). 4
+(d) "Insuring entity" has the same meaning as in RCW5
+48.140.010(8). 6
+(e) "Self-insurer" has the same meaning as in RCW 48.140.010(11);7
+(11) Documents, materials, or information obtained by the8
+insurance commissioner under RCW 48.135.060; 9
+(12) Documents, materials, or information obtained by the10
+insurance commissioner under RCW 48.37.060; 11
+(13) Confidential and privileged documents obtained or produced12
+by the insurance commissioner and identified in RCW 48.37.080;13
+(14) Documents, materials, or information obtained by the14
+insurance commissioner under RCW 48.37.140; 15
+(15) Documents, materials, or information obtained by the16
+insurance commissioner under RCW 48.17.595; 17
+(16) Documents, materials, or information obtained by the18
+insurance commissioner under RCW 48.102.051(1) and 48.102.140 (3) and19
+(7)(a)(ii); 20
+(17) Documents, materials, or information obtained by the21
+insurance commissioner in the commissioner's capacity as receiver22
+under RCW 48.31.025 and 48.99.017, which are records under the23
+jurisdiction and control of the receivership court. The commissioner24
+is not required to search for, log, produce, or otherwise comply with25
+the public records act for any records that the commissioner obtains26
+under chapters 48.31 and 48.99 RCW in the commissioner's capacity as27
+a receiver, except as directed by the receivership court;28
+(18) Documents, materials, or information obtained by the29
+insurance commissioner under RCW 48.13.151; 30
+(19) Data, information, and documents provided by a carrier31
+pursuant to section 1, chapter 172, Laws of 2010; 32
+(20) Information in a filing of usage-based insurance about the33
+usage-based component of the rate pursuant to RCW 48.19.040(5)(b);34
+(21) Data, information, and documents, other than those described35
+in RCW 48.02.210(2), that are submitted to the office of the36
+insurance commissioner by an entity providing health care coverage37
+pursuant to RCW 28A.400.275 and 48.02.210; ((and))38
+(22) Data, information, and documents obtained by the insurance39
+commissioner under RCW 48.29.017; ((and))40
+p. 10 HB 1172.SL
+
+(23) Information not subject to public inspection or public1
+disclosure under RCW 48.43.730(5); and2
+(23) Documents, materials, or information obtained by the3
+insurance commissioner under chapter 48.--- RCW (the new chapter4
+created in section 13 of this act). 5
+Sec. 11.  RCW 42.56.400 and 2013 c 65 s 5 are each amended to6
+read as follows: 7
+The following information relating to insurance and financial8
+institutions is exempt from disclosure under this chapter:9
+(1) Records maintained by the board of industrial insurance10
+appeals that are related to appeals of crime victims' compensation11
+claims filed with the board under RCW 7.68.110; 12
+(2) Information obtained and exempted or withheld from public13
+inspection by the health care authority under RCW 41.05.026, whether14
+retained by the authority, transferred to another state purchased15
+health care program by the authority, or transferred by the authority16
+to a technical review committee created to facilitate the17
+development, acquisition, or implementation of state purchased health18
+care under chapter 41.05 RCW; 19
+(3) The names and individual identification data of either all20
+owners or all insureds, or both, received by the insurance21
+commissioner under chapter 48.102 RCW; 22
+(4) Information provided under RCW 48.30A.045 through 48.30A.060;23
+(5) Information provided under RCW 48.05.510 through 48.05.535,24
+48.43.200 through 48.43.225, 48.44.530 through 48.44.555, and25
+48.46.600 through 48.46.625; 26
+(6) Examination reports and information obtained by the27
+department of financial institutions from banks under RCW28
+((30.04.075))30A.04.075, from savings banks under RCW 32.04.220, from29
+savings and loan associations under RCW 33.04.110, from credit unions30
+under RCW 31.12.565, from check cashers and sellers under RCW31
+31.45.030(3), and from securities brokers and investment advisers32
+under RCW 21.20.100, all of which is confidential and privileged33
+information; 34
+(7) Information provided to the insurance commissioner under RCW35
+48.110.040(3); 36
+(8) Documents, materials, or information obtained by the37
+insurance commissioner under RCW 48.02.065, all of which are38
+confidential and privileged; 39
+p. 11 HB 1172.SL
+
+(9) Confidential proprietary and trade secret information1
+provided to the commissioner under RCW 48.31C.020 through 48.31C.0502
+and 48.31C.070; 3
+(10) Data filed under RCW 48.140.020, 48.140.030, 48.140.050, and4
+7.70.140 that, alone or in combination with any other data, may5
+reveal the identity of a claimant, health care provider, health care6
+facility, insuring entity, or self-insurer involved in a particular7
+claim or a collection of claims. For the purposes of this subsection:8
+(a) "Claimant" has the same meaning as in RCW 48.140.010(2).9
+(b) "Health care facility" has the same meaning as in RCW10
+48.140.010(6). 11
+(c) "Health care provider" has the same meaning as in RCW12
+48.140.010(7). 13
+(d) "Insuring entity" has the same meaning as in RCW14
+48.140.010(8). 15
+(e) "Self-insurer" has the same meaning as in RCW 48.140.010(11);16
+(11) Documents, materials, or information obtained by the17
+insurance commissioner under RCW 48.135.060; 18
+(12) Documents, materials, or information obtained by the19
+insurance commissioner under RCW 48.37.060; 20
+(13) Confidential and privileged documents obtained or produced21
+by the insurance commissioner and identified in RCW 48.37.080;22
+(14) Documents, materials, or information obtained by the23
+insurance commissioner under RCW 48.37.140; 24
+(15) Documents, materials, or information obtained by the25
+insurance commissioner under RCW 48.17.595; 26
+(16) Documents, materials, or information obtained by the27
+insurance commissioner under RCW 48.102.051(1) and 48.102.140 (3) and28
+(7)(a)(ii); 29
+(17) Documents, materials, or information obtained by the30
+insurance commissioner in the commissioner's capacity as receiver31
+under RCW 48.31.025 and 48.99.017, which are records under the32
+jurisdiction and control of the receivership court. The commissioner33
+is not required to search for, log, produce, or otherwise comply with34
+the public records act for any records that the commissioner obtains35
+under chapters 48.31 and 48.99 RCW in the commissioner's capacity as36
+a receiver, except as directed by the receivership court;37
+(18) Documents, materials, or information obtained by the38
+insurance commissioner under RCW 48.13.151; 39
+p. 12 HB 1172.SL
+
+(19) Data, information, and documents provided by a carrier1
+pursuant to section 1, chapter 172, Laws of 2010; 2
+(20) Information in a filing of usage-based insurance about the3
+usage-based component of the rate pursuant to RCW 48.19.040(5)(b);4
+(21) Data, information, and documents, other than those described5
+in RCW 48.02.210(2), that are submitted to the office of the6
+insurance commissioner by an entity providing health care coverage7
+pursuant to RCW 28A.400.275 and 48.02.210; ((and))8
+(22) Data, information, and documents obtained by the insurance9
+commissioner under RCW 48.29.017; and10
+(23) Documents, materials, or information obtained by the11
+insurance commissioner under chapter 48.--- RCW (the new chapter12
+created in section 13 of this act). 13
+NEW SECTION.   Sec. 12.  If any provision of this act or its14
+application to any person or circumstance is held invalid, the15
+remainder of the act or the application of the provision to other16
+persons or circumstances is not affected.17
+NEW SECTION.  Sec. 13.  Sections 1 through 9 and 14 of this act18
+constitute a new chapter in Title 48 RCW.19
+NEW SECTION.  Sec. 14.  This chapter may be known and cited as20
+the risk management and solvency assessment act.21
+NEW SECTION.  Sec. 15.  Except for section 11 of this act, which22
+takes effect July 1, 2017, this act takes effect January 1, 2016.23
+NEW SECTION.  Sec. 16.  Section 10 of this act expires July 1,24
+2017.25
+Passed by the House March 2, 2015.
+Passed by the Senate April 8, 2015.
+Approved by the Governor April 17, 2015.
+Filed in Office of Secretary of State April 17, 2015.
+--- END ---
+p. 13 HB 1172.SL
