@@ -1,87 +1,94 @@
 # Chapter 34, Laws of 2016: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SUBSTITUTE HOUSE BILL 2988
+SUBSTITUTE SENATE BILL 6363
 Chapter 34, Laws of 2016
 64th Legislature
-2016 1st Special Session
-BUDGET STABILIZATION ACCOUNT--APPROPRIATIONS
-EFFECTIVE DATE: 4/18/2016
-Passed by the House March 29, 2016
-  Yeas 88  Nays 7
+2016 Regular Session
+STATE HIGHWAY PROJECTS--RIVERS AND WATERWAYS--PUBLIC ACCESS
+EFFECTIVE DATE: 6/9/2016
+Passed by the Senate February 17, 2016
+  Yeas 49  Nays 0
+BRAD OWEN
+President of the Senate
+Passed by the House March 3, 2016
+  Yeas 58  Nays 39
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate March 29, 2016
-  Yeas 39  Nays 4
-PAM ROACH
-President of the Senate
 CERTIFICATE
-I, Barbara Baker, Chief Clerk of
-the House of Representatives of the
-State of Washington, do hereby
-certify that the attached is
-ENGROSSED SUBSTITUTE HOUSE BILL
-2988 as passed by House of
-Representatives and the Senate on
-the dates hereon set forth.
-BARBARA BAKER
-Chief Clerk
-Approved April 18, 2016 1:30 PM FILED
-April 18, 2016
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is SUBSTITUTE SENATE
+BILL 6363  as passed by Senate and
+the House of Representatives on the
+dates hereon set forth.
+HUNTER G. GOODMAN
+Secretary
+Approved March 25, 2016 2:41 PM FILED
+March 25, 2016
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to making expenditures from the budget1
-stabilization account to make critical investments; creating new2
-sections; making appropriations; and declaring an emergency.3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-NEW SECTION.   Sec. 1.  The legislature finds that the 20155
-wildfires constituted a catastrophic event that resulted in a state6
-of emergency. The legislature intends to make appropriations from the7
-budget stabilization account to address this emergency.8
-NEW SECTION.  Sec. 2.  FOR THE DEPARTMENT OF NATURAL RESOURCES —9
-FIRES. The sum of $154,966,000 is appropriated from the budget10
-stabilization account for the fiscal year ending June 30, 2016, and11
-is provided solely for fire suppression costs incurred by the12
-department of natural resources during the 2015 fire season. Amounts13
-provided in this section may not be used to pay for the department's14
-indirect and administrative expenses. For purposes of RCW15
-43.88.055(4), the appropriation in this section does not suspend the16
-requirements of RCW 43.88.055(1).17
-NEW SECTION.  Sec. 3.  FOR THE DEPARTMENT OF FISH AND WILDLIFE —18
-FIRES. The sum of $155,000 is appropriated from the budget19
-ENGROSSED SUBSTITUTE HOUSE BILL 2988
-Passed Legislature - 2016 1st Special Session
+AN ACT Relating to the design and construction of certain1
+transportation facilities adjacent to or across a river or waterway;2
+adding a new section to chapter 47.01 RCW; and creating a new3
+section. 4
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
+NEW SECTION.   Sec. 1.  The legislature recognizes that the6
+department of transportation considers public access, including7
+recreational trails and paths, when planning and designing new8
+highway facilities consistent with chapters 47.30 and 90.58 RCW and9
+RCW 79A.35.120. The legislature directs the department of10
+transportation to explore the feasibility of providing access for11
+water-related recreation.12
+NEW SECTION.  Sec. 2.  A new section is added to chapter 47.0113
+RCW to read as follows: 14
+(1) During the design process for state highway projects that15
+include the construction of a new bridge or reconstruction of an16
+existing bridge across a navigable river or waterway, excluding17
+limited access highways and ferry terminals, the department must18
+consider and report on the feasibility of providing a means of public19
+access to the navigable river or waterway for public recreational20
+SUBSTITUTE SENATE BILL 6363
+Passed Legislature - 2016 Regular Session
 State of Washington 64th Legislature 2016 Regular Session
-By House Appropriations (originally sponsored by Representative
-Dunshee)
-READ FIRST TIME 02/24/16.
-p. 1 ESHB 2988.SL
+By Senate Transportation (originally sponsored by Senators Takko,
+Ericksen, Hobbs, and Parlette)
+READ FIRST TIME 02/09/16.
+p. 1 SSB 6363.SL
 
-stabilization account for the fiscal year ending June 30, 2016, and1
-is provided solely for the fire suppression costs incurred by the2
-department of fish and wildlife during the 2015 fire suppression3
-season. Amounts provided in this section may not be used to pay for4
-the department's indirect and administrative expenses. For purposes5
-of RCW 43.88.055(4), the appropriation in this section does not6
-suspend the requirements of RCW 43.88.055(1). 7
-NEW SECTION.  Sec. 4.  FOR THE WASHINGTON STATE PATROL—FIRES. The8
-sum of $34,365,000 is appropriated from the budget stabilization9
-account for the fiscal year ending June 30, 2016, and is provided10
-solely for Washington state fire service resource mobilization costs11
-incurred in response to an emergency or disaster authorized under RCW12
-43.43.960 through 43.43.964. For purposes of RCW 43.88.055(4), the13
-appropriation in this section does not suspend the requirements of14
-RCW 43.88.055(1).15
-NEW SECTION.  Sec. 5.  This act is necessary for the immediate16
-preservation of the public peace, health, or safety, or support of17
-the state government and its existing public institutions, and takes18
-effect immediately.19
-Passed by the House March 29, 2016.
-Passed by the Senate March 29, 2016.
-Approved by the Governor April 18, 2016.
-Filed in Office of Secretary of State April 18, 2016.
---- END ---
-p. 2 ESHB 2988.SL
+purposes. The report must document whether the proposed project is in1
+an area identified by state or local plans to be a priority for2
+recreational access to waterways. If the proposed project is in an3
+area identified by state or local plans to be a priority for4
+recreational access to waterways, the department must coordinate with5
+other relevant state agencies or local agencies to ensure consistency6
+with the identified recreational plan. 7
+(2) To the greatest extent practicable, when constructing a state8
+highway project, including a major improvement project, the9
+department must not adversely impact preexisting, lawful public10
+access to a waterway. 11
+(3) A consideration of feasibility must include a description of12
+the suitability for public use, implications associated with13
+potential access, and the availability of alternate public access14
+within a reasonable distance, if present. A consideration of15
+feasibility must not alter the purpose and need for the proposed16
+transportation project or create any legal obligation to modify17
+existing recreational access from state highway facilities. If public18
+access to waterways is deemed feasible, any subsequent development19
+must be conclusively deemed for recreational purposes notwithstanding20
+such facilities' relationship to transportation facilities. Findings21
+that improvements are not feasible do not require the alteration of22
+any existing or historic access. 23
+(4) This section must not be interpreted to: Delay decision24
+making or approvals on proposed state transportation improvement25
+projects, or limit the department's entitlement to recreational26
+immunity consistent with chapter 4.24 RCW. 27
+Passed by the Senate February 17, 2016.
+Passed by the House March 3, 2016.
+Approved by the Governor March 25, 2016.
+Filed in Office of Secretary of State March 25, 2016.
+p. 2 SSB 6363.SL
