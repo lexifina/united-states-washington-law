@@ -1,85 +1,97 @@
 # Chapter 4, Laws of 2016: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SENATE BILL 5342
+SENATE BILL 5549
 Chapter 4, Laws of 2016
 64th Legislature
-2016 Regular Session
-HUMAN TRAFFICKING--FORCED LABOR--DEFINITIONS
-EFFECTIVE DATE: 6/9/2016
-Passed by the Senate February 5, 2016
-  Yeas 49  Nays 0
+Veto Override 2016 1st Special Session
+PHARMACY ASSISTANTS--REGISTRATION AND DISCIPLINE
+EFFECTIVE DATE: 6/28/2016
+Passed by the Senate February 16, 2016
+  Yeas 47  Nays 2
 BRAD OWEN
 President of the Senate
 Passed by the House March 2, 2016
-  Yeas 97  Nays 0
+  Yeas 56  Nays 41
 FRANK CHOPP
 Speaker of the House of Representatives
 CERTIFICATE
 I, Hunter G. Goodman, Secretary of
 the Senate of the State of
 Washington, do hereby certify that
-the attached is SENATE BILL 5342 as
+the attached is SENATE BILL 5549 as
 passed by Senate and the House of
 Representatives on the dates hereon
 set forth.
 HUNTER G. GOODMAN
 Secretary
-Approved March 10, 2016 9:54 PM FILED
-March 11, 2016
+Vetoed March 10, 2016 10:07 PM
+FILED
+March 30, 2016
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to human trafficking definitions; and amending1
-RCW 19.320.010. 2
+AN ACT Relating to the registration and disciplining of pharmacy1
+assistants; and amending RCW 18.64A.030, 18.64A.050, and 18.64A.055.2
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
-Sec. 1.  RCW 19.320.010 and 2010 c 142 s 1 are each amended to4
+Sec. 1.  RCW 18.64A.030 and 2013 c 19 s 35 are each amended to4
 read as follows: 5
-The definitions in this section apply throughout this chapter6
-unless the context clearly requires otherwise. 7
-(1) "Any person" means adults and children of any nationality.8
-(2) "Domestic employers of foreign workers" or "domestic9
-employer" means a person or persons residing in the state of10
-Washington who recruit or employ a foreign worker to perform work in11
-Washington state. 12
-(((2)))(3) "Forced labor" means all work or service which is13
-exacted from any person under the menace of any penalty and to which14
-the person has not offered himself or herself voluntarily.15
-(4) "Foreign worker" or "worker" means a person who is not a16
-citizen of the United States, who comes to Washington state based on17
-an offer of employment, and who holds a nonimmigrant visa for18
-temporary visitors. 19
-(((3)))(5) "Human trafficking" or "trafficking" means an act20
-conducted for the purpose of exploitation, including forced labor, by21
-SENATE BILL 5342
-Passed Legislature - 2016 Regular Session
+The commission shall adopt, in accordance with chapter 34.05 RCW,6
+rules governing the extent to which pharmacy ancillary personnel may7
+perform services associated with the practice of pharmacy. These8
+rules shall provide for the certification of pharmacy technicians and9
+registration of pharmacy assistants  by the department at a fee10
+determined by the secretary under RCW 43.70.250: 11
+(1) "Pharmacy technicians" may assist in performing, under the12
+supervision and control of a licensed pharmacist, manipulative,13
+nondiscretionary functions associated with the practice of pharmacy14
+and other such duties and subject to such restrictions as the15
+commission may by rule adopt. 16
+(2) "Pharmacy assistants" may perform, under the supervision of a17
+licensed pharmacist, duties including , but not limited to, typing of18
+prescription labels, filing, refiling, bookkeeping, pricing,19
+stocking, delivery, nonprofessional phone inquiries, and20
+SENATE BILL 5549
+Passed Legislature - Veto Override 2016 1st Special Session
 State of Washington 64th Legislature 2015 Regular Session
-By Senators Hasegawa, Kohl-Welles, Padden, McAuliffe, Brown, Keiser,
-Roach, Chase, and Conway
-Read first time 01/20/15.  Referred to Committee on Commerce & Labor.
-p. 1 SB 5342.SL
+By Senators Jayapal, Angel, Keiser, and Cleveland; by request of
+Department of Health
+Read first time 01/23/15.  Referred to Committee on Health Care.
+p. 1 SB 5549.SL
 
-particular means, for example threat of use of force or other forms1
-of coercion, abduction, fraud or deception, abuse of power, or abuse2
-of position of vulnerability. 3
-(6) "International labor recruitment agency" means a corporation,4
-partnership, business, or other legal entity, whether or not5
-organized under the laws of the United States or any state, that does6
-business in the United States and offers Washington state entities7
-engaged in the employment or recruitment of foreign workers,8
-employment referral services involving citizens of a foreign country9
-or countries by acting as an intermediary between these foreign10
-workers and Washington employers. 11
-(7) "Menace of any penalty" means all forms of criminal sanctions12
-and other forms of coercion, including threats, violence, retention13
-of identity documents, confinement, nonpayment or illegal deduction14
-of wages, or debt bondage.15
-(8) "Work or service" means all types of work, employment, or16
-occupation, whether legal or not.17
-Passed by the Senate February 5, 2016.
+documentation of third-party reimbursements and other such duties and1
+subject to such restrictions as the commission may by rule adopt.2
+Sec. 2.  RCW 18.64A.050 and 2013 c 19 s 37 are each amended to3
+read as follows: 4
+In addition to the grounds under RCW 18.130.170 and 18.130.180,5
+the commission may take disciplinary action against the certificate6
+of any pharmacy technician or the registration of any pharmacy7
+assistant upon proof that: 8
+(1) His or her certificate or registration was procured through9
+fraud, misrepresentation, or deceit; 10
+(2) He or she has been found guilty of any offense in violation11
+of the laws of this state relating to drugs, poisons, cosmetics , or12
+drug sundries by any court of competent jurisdiction. Nothing herein13
+shall be construed to affect or alter the provisions of RCW14
+9.96A.020; 15
+(3) He or she has exhibited gross incompetency in the performance16
+of his or her duties; 17
+(4) He or she has willfully or repeatedly violated any of the18
+rules and regulations of the commission or of the department;19
+(5) He or she has willfully or repeatedly performed duties beyond20
+the scope of his or her certificate or registration in violation of21
+the provisions of this chapter; or 22
+(6) He or she has impersonated a licensed pharmacist.23
+Sec. 3.  RCW 18.64A.055 and 1993 c 367 s 16 are each amended to24
+read as follows: 25
+The uniform disciplinary act, chapter 18.130 RCW, governs the26
+issuance and denial of certificates and registrations  and the27
+discipline of certificants and registrants under this chapter.28
+Passed by the Senate February 16, 2016.
 Passed by the House March 2, 2016.
-Approved by the Governor March 10, 2016.
-Filed in Office of Secretary of State March 11, 2016.
-p. 2 SB 5342.SL
+Vetoed by the Governor March 10, 2016.
+Filed in Office of Secretary of State March 30, 2016.
+--- END ---
+p. 2 SB 5549.SL
