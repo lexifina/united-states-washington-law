@@ -1,211 +1,130 @@
 # Chapter 17, Laws of 2016: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-HOUSE BILL 2317
+SUBSTITUTE SENATE BILL 6341
 Chapter 17, Laws of 2016
 64th Legislature
-2016 Regular Session
-NEIGHBORHOOD AND MEDIUM-SPEED ELECTRIC VEHICLES--USE ON STATE
-HIGHWAYS
-EFFECTIVE DATE: 4/1/2016
-Passed by the House February 10, 2016
-  Yeas 97  Nays 0
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate March 2, 2016
-  Yeas 44  Nays 3
+Veto Override 2016 1st Special Session
+CANNABIS PRODUCERS, PROCESSORS, AND RETAILERS--PROMOTIONAL ITEMS AND
+SERVICES
+EFFECTIVE DATE: 6/28/2016
+Passed by the Senate February 11, 2016
+  Yeas 36  Nays 13
 BRAD OWEN
 President of the Senate
+Passed by the House March 2, 2016
+  Yeas 72  Nays 25
+FRANK CHOPP
+Speaker of the House of Representatives
 CERTIFICATE
-I, Barbara Baker, Chief Clerk of
-the House of Representatives of the
-State of Washington, do hereby
-certify that the attached is HOUSE
-BILL 2317  as passed by House of
-Representatives and the Senate on
-the dates hereon set forth.
-BARBARA BAKER
-Chief Clerk
-Approved March 25, 2016 2:16 PM FILED
-March 25, 2016
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is SUBSTITUTE SENATE
+BILL 6341  as passed by Senate and
+the House of Representatives on the
+dates hereon set forth.
+HUNTER G. GOODMAN
+Secretary
+Vetoed March 10, 2016 10:20 PM
+FILED
+March 30, 2016
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to expanding the use of neighborhood and medium-1
-speed electric vehicles; amending RCW 46.61.723 and 46.61.725;2
-providing an effective date; and declaring an emergency.3
+AN ACT Relating to the provision of personal services and1
+promotional items by cannabis producers and processors; and adding a2
+new section to chapter 69.50 RCW. 3
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1.  RCW 46.61.723 and 2011 c 171 s 82 are each amended to5
-read as follows: 6
-(1) Except as provided in subsection (3) of this section, a7
-person may operate a medium-speed electric vehicle upon a highway of8
-this state having a speed limit of thirty-five miles per hour or9
-less, or forty-five miles per hour or less as provided in subsection10
-(4) of this section, if: 11
-(a) The person does not operate a medium-speed electric vehicle12
-upon state highways that are listed in chapter 47.17 RCW along13
-segments where the posted speed limit exceeds thirty miles per hour;14
-(b) The person does not operate a medium-speed electric vehicle15
-upon a highway of this state without first having obtained and having16
-in full force and effect a current and proper vehicle ((license))17
-registration and display vehicle license ((number)) plates in18
-compliance with chapter 46.16A RCW. The department must track medium-19
-speed electric vehicles in a separate registration category for20
-reporting purposes; 21
-HOUSE BILL 2317
-Passed Legislature - 2016 Regular Session
+NEW SECTION.  Sec. 1.  A new section is added to chapter 69.505
+RCW to read as follows: 6
+(1)(a) Nothing in this chapter prohibits a producer or processor7
+from providing retailers branded promotional items which are of8
+nominal value, singly or in the aggregate. Such items include but are9
+not limited to: Lighters, postcards, pencils, matches, shirts, hats,10
+visors, and other similar items. Branded promotional items:11
+(i) Must be used exclusively by the retailer or its employees in12
+a manner consistent with its license; 13
+(ii) Must bear imprinted advertising matter of the producer or14
+processor only; 15
+(iii) May be provided by a producer or processor only to16
+retailers and their employees and may not be provided by or through17
+retailers or their employees to retail customers; and18
+(iv) May not be targeted to youth, including any: (A) Statement,19
+picture, or illustration that depicts a child or other person under20
+legal age for consuming cannabis; (B) objects, such as toys or21
+SUBSTITUTE SENATE BILL 6341
+Passed Legislature - Veto Override 2016 1st Special Session
 State of Washington 64th Legislature 2016 Regular Session
-By Representatives Van De Wege, Tharinger, Pettigrew, Moeller, and
-Magendanz
-Prefiled 12/18/15.  Read first time 01/11/16.   Referred to Committee
-on Transportation.
-p. 1 HB 2317.SL
+By Senate Commerce & Labor (originally sponsored by Senators Rivers
+and Conway)
+READ FIRST TIME 02/04/16.
+p. 1 SSB 6341.SL
 
-(c) The person does not operate a medium-speed electric vehicle1
-upon a highway of this state without first obtaining a valid driver's2
-license issued to Washington residents in compliance with chapter3
-46.20 RCW; 4
-(d) The person does not operate a medium-speed electric vehicle5
-subject to registration under chapter 46.16A RCW on a highway of this6
-state unless the person is insured under a motor vehicle liability7
-policy in compliance with chapter 46.30 RCW; and 8
-(e) The person operating a medium-speed electric vehicle does not9
-cross a roadway with a speed limit in excess of thirty-five miles per10
-hour, or forty-five miles per hour as provided in subsection (4) of11
-this section, unless the crossing begins and ends on a roadway with a12
-speed limit of thirty-five miles per hour or less, or forty-five13
-miles per hour or less as provided in subsection (4) of this section,14
-and occurs at an intersection of approximately ninety degrees, except15
-that the operator of a medium-speed electric vehicle must not cross16
-an uncontrolled intersection of streets and highways that are part of17
-the state highway system subject to Title 47 RCW unless that18
-intersection has been authorized by local authorities under19
-subsection (3) of this section. 20
-(2) Any person who violates this section commits a traffic21
-infraction. 22
-(3) This section does not prevent local authorities, with respect23
-to streets and highways under their jurisdiction and within the24
-reasonable exercise of their police power, from regulating the25
-operation of medium-speed electric vehicles on streets and highways26
-under their jurisdiction by resolution or ordinance of the governing27
-body, if the regulation is consistent with this title, except that:28
-(a) Local authorities may not authorize the operation of medium-29
-speed electric vehicles on streets and highways that are part of the30
-state highway system subject to Title 47 RCW along segments where the31
-posted speed limit exceeds thirty miles per hour; 32
-(b) Local authorities may not prohibit the operation of medium-33
-speed electric vehicles upon highways of this state having a speed34
-limit of thirty-five miles per hour or less; and 35
-(c) Local authorities may not establish requirements for the36
-registration ((and licensing)) of medium-speed electric vehicles.37
-(4) In counties consisting of islands whose only connection to38
-the mainland are ferry routes, a person may operate a medium-speed39
-electric vehicle upon a highway of this state having a speed limit of40
-p. 2 HB 2317.SL
+characters, suggesting the presence of a child, or any other1
+depiction designed in any manner to be especially appealing to2
+children or other persons under legal age to consume cannabis; (C)3
+advertising designed in any manner that would be especially appealing4
+to children or other persons under twenty-one years of age; or (D)5
+advertising implying that the consumption of cannabis is fashionable6
+or the accepted course of behavior for persons under twenty-one years7
+of age. 8
+(b) A producer or processor is not obligated to provide any such9
+branded promotional items, and a retailer may not require a producer10
+or processor to provide such branded promotional items as a condition11
+for selling any cannabis to the retailer. 12
+(c) Any producer, processor, or retailer or any other person13
+asserting that the provision of branded promotional items as allowed14
+in (a) of this subsection has resulted or is more likely than not to15
+result in undue influence or an adverse impact on public health and16
+safety, or is otherwise inconsistent with the criteria in (a) of this17
+subsection may file a complaint with the state liquor and cannabis18
+board. Upon receipt of a complaint the state liquor and cannabis19
+board may conduct such investigation as it deems appropriate in the20
+circumstances. If the investigation reveals the provision of branded21
+promotional items has resulted in or is more likely than not to22
+result in undue influence or has resulted or is more likely than not23
+to result in an adverse impact on public health and safety or is24
+otherwise inconsistent with (a) of this subsection the state liquor25
+and cannabis board may issue an administrative violation notice to26
+the producer, processor, or retailer. The recipient of the27
+administrative violation notice may request a hearing under chapter28
+34.05 RCW. 29
+(2) Nothing in this chapter prohibits: 30
+(a) Producers or processors from listing on their internet web31
+sites information related to retailers who sell or promote their32
+products, including direct links to the retailers' internet web33
+sites; and 34
+(b) Retailers from listing on their internet web sites35
+information related to producers or processors whose products those36
+retailers sell or promote, including direct links to the producers or37
+processors' web sites; or 38
+(c) Producers, processors, and retailers from producing, jointly39
+or together with regional, state, or local industry associations,40
+p. 2 SSB 6341.SL
 
-forty-five miles per hour or less. A person operating a medium-speed1
-electric vehicle as authorized under this subsection must not cross a2
-roadway with a speed limit in excess of forty-five miles per hour,3
-unless the crossing begins and ends on a roadway with a speed limit4
-of forty-five miles per hour or less and occurs at an intersection of5
-approximately ninety degrees, except that the operator of a medium-6
-speed electric vehicle must not cross an uncontrolled intersection of7
-streets and highways that are part of the state highway system8
-subject to Title 47 RCW unless that intersection has been authorized9
-by local authorities under subsection (3) of this section.10
-(5) Accidents must be recorded and tracked in compliance with11
-chapter 46.52 RCW. An accident report must indicate and be tracked12
-separately when any of the vehicles involved are a medium-speed13
-electric vehicle. 14
-Sec. 2.  RCW 46.61.725 and 2011 c 171 s 83 are each amended to15
-read as follows: 16
-(1) Absent prohibition by local authorities authorized under this17
-section and except as prohibited elsewhere in this section, a person18
-may operate a neighborhood electric vehicle upon a highway of this19
-state having a speed limit of thirty-five miles per hour or less, or20
-forty-five miles per hour or less as provided in subsection (4) of21
-this section, if: 22
-(a) The person does not operate a neighborhood electric vehicle23
-upon state highways that are listed in chapter 47.17 RCW along24
-segments where the posted speed limit exceeds thirty miles per hour;25
-(b) The person does not operate a neighborhood electric vehicle26
-upon a highway of this state without first having obtained and having27
-in full force and effect a current and proper vehicle ((license))28
-registration and display vehicle license ((number)) plates in29
-compliance with chapter 46.16A RCW. The department must track30
-neighborhood electric vehicles in a separate registration category31
-for reporting purposes; 32
-(c) The person does not operate a neighborhood electric vehicle33
-upon a highway of this state without first obtaining a valid driver's34
-license issued to Washington residents in compliance with chapter35
-46.20 RCW; 36
-(d) The person does not operate a neighborhood electric vehicle37
-subject to registration under chapter 46.16A RCW on a highway of this38
-p. 3 HB 2317.SL
-
-state unless the person is insured under a motor vehicle liability1
-policy in compliance with chapter 46.30 RCW; and 2
-(e) The person operating a neighborhood electric vehicle does not3
-cross a roadway with a speed limit in excess of thirty-five miles per4
-hour, or forty-five miles per hour as provided in subsection (4) of5
-this section, unless the crossing begins and ends on a roadway with a6
-speed limit of thirty-five miles per hour or less, or forty-five7
-miles per hour or less as provided in subsection (4) of this section,8
-and occurs at an intersection of approximately ninety degrees, except9
-that the operator of a neighborhood electric vehicle must not cross10
-an uncontrolled intersection of streets and highways that are part of11
-the state highway system subject to Title 47 RCW unless that12
-intersection has been authorized by local authorities provided13
-elsewhere in this section. 14
-(2) Any person who violates this section commits a traffic15
-infraction. 16
-(3) This section does not prevent local authorities, with respect17
-to streets and highways under their jurisdiction and within the18
-reasonable exercise of their police power, from regulating the19
-operation of neighborhood electric vehicles on streets and highways20
-under their jurisdiction by resolution or ordinance of the governing21
-body, if the regulation is consistent with the provisions of this22
-title, except that: 23
-(a) Local authorities may not authorize the operation of24
-neighborhood electric vehicles on streets and highways that are part25
-of the state highway system subject to the provisions of Title 47 RCW26
-along segments where the posted speed limit exceeds thirty miles per27
-hour; 28
-(b) Local authorities may not prohibit the operation of29
-neighborhood electric vehicles upon highways of this state having a30
-speed limit of twenty-five miles per hour or less; and31
-(c) Local authorities are prohibited from establishing any32
-requirements for the registration ((and licensing)) of neighborhood33
-electric vehicles. 34
-(4) In counties consisting of islands whose only connection to35
-the mainland are ferry routes, a person may operate a neighborhood36
-electric vehicle upon a highway of this state having a speed limit of37
-forty-five miles per hour or less. A person operating a neighborhood38
-electric vehicle as authorized under this subsection must not cross a39
-roadway with a speed limit in excess of forty-five miles per hour,40
-p. 4 HB 2317.SL
-
-unless the crossing begins and ends on a roadway with a speed limit1
-of forty-five miles per hour or less and occurs at an intersection of2
-approximately ninety degrees, except that the operator of a3
-neighborhood electric vehicle must not cross an uncontrolled4
-intersection of streets and highways that are part of the state5
-highway system subject to Title 47 RCW unless that intersection has6
-been authorized by local authorities under subsection (3) of this7
-section. 8
-(5) Accidents must be recorded and tracked in compliance with9
-chapter 46.52 RCW. An accident report must indicate and be tracked10
-separately when any of the vehicles involved are a neighborhood11
-electric vehicle. 12
-NEW SECTION.  Sec. 3.  This act is necessary for the immediate13
-preservation of the public peace, health, or safety, or support of14
-the state government and its existing public institutions, and takes15
-effect April 1, 2016.16
-Passed by the House February 10, 2016.
-Passed by the Senate March 2, 2016.
-Approved by the Governor March 25, 2016.
-Filed in Office of Secretary of State March 25, 2016.
+brochures and materials promoting tourism in Washington state which1
+contain information regarding retail licensees, producers,2
+processors, and their products. 3
+(3) Nothing in this chapter prohibits the performance of personal4
+services offered from time to time by a producer or processor to5
+retailers when the personal services are (a) conducted at a licensed6
+premises, and (b) intended to inform, educate, or enhance customers'7
+knowledge or experience of the manufacturer's products. The8
+performance of personal services may include participation in events9
+and the use of informational or educational activities at the10
+premises of a retailer holding a license under this chapter. A11
+producer or processor is not obligated to perform any such personal12
+services, and a retail licensee may not require a producer or13
+processor to conduct any personal service as a condition for selling14
+cannabis to the retail licensee. 15
+(4) For the purposes of this section, "nominal value" means a16
+value of thirty dollars or less. 17
+Passed by the Senate February 11, 2016.
+Passed by the House March 2, 2016.
+Vetoed by the Governor March 10, 2016.
+Filed in Office of Secretary of State March 30, 2016.
 --- END ---
-p. 5 HB 2317.SL
+p. 3 SSB 6341.SL
