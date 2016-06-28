@@ -1,110 +1,110 @@
 # Chapter 25, Laws of 2016: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED HOUSE BILL 2745
+SUBSTITUTE SENATE BILL 6569
 Chapter 25, Laws of 2016
 64th Legislature
-2016 Regular Session
-FERRY ADVISORY COMMITTEES--FAILURE OF VASHON/MAURY ISLAND COMMUNITY
-COUNCIL TO FILL VACANCY
-EFFECTIVE DATE: 6/9/2016
-Passed by the House February 17, 2016
-  Yeas 98  Nays 0
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate March 1, 2016
-  Yeas 44  Nays 3
+Veto Override 2016 1st Special Session
+PATIENT OUT-OF-POCKET COSTS--TASK FORCE
+EFFECTIVE DATE: 6/28/2016
+Passed by the Senate February 17, 2016
+  Yeas 49  Nays 0
 BRAD OWEN
 President of the Senate
+Passed by the House March 2, 2016
+  Yeas 78  Nays 19
+FRANK CHOPP
+Speaker of the House of Representatives
 CERTIFICATE
-I, Barbara Baker, Chief Clerk of
-the House of Representatives of the
-State of Washington, do hereby
-certify that the attached is
-ENGROSSED HOUSE BILL 2745  as passed
-by House of Representatives and the
-Senate on the dates hereon set
-forth.
-BARBARA BAKER
-Chief Clerk
-Approved March 25, 2016 2:26 PM FILED
-March 25, 2016
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is SUBSTITUTE SENATE
+BILL 6569  as passed by Senate and
+the House of Representatives on the
+dates hereon set forth.
+HUNTER G. GOODMAN
+Secretary
+Vetoed March 10, 2016 10:28 PM
+FILED
+March 30, 2016
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to ferry advisory committees; and amending RCW1
-47.60.310. 2
+AN ACT Relating to the creation of a task force on patient out-1
+of-pocket costs; and creating new sections. 2
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
-Sec. 1.  RCW 47.60.310 and 2010 c 8 s 10020 are each amended to4
-read as follows: 5
-(1) The department is further directed to conduct such review by6
-soliciting and obtaining expressions from local community groups in7
-order to be properly informed as to problems being experienced within8
-the area served by the Washington state ferries. In order that local9
-representation may be established, the department shall give prior10
-notice of the review to the ferry advisory committees.11
-(2) The legislative authorities of San Juan, Skagit, Clallam, and12
-Jefferson counties shall each appoint a committee to consist of five13
-members to serve as an advisory committee to the department or its14
-designated representative in such review. The legislative authorities15
-of other counties that contain ferry terminals shall appoint ferry16
-advisory committees consisting of three members for each terminal17
-area in each county, except for Vashon Island, which shall have one18
-committee, and its members shall be appointed by the Vashon/Maury19
-Island community council . If the Vashon/Maury Island community20
-council fails to appoint a qualified person to fill a vacancy within21
-ENGROSSED HOUSE BILL 2745
-Passed Legislature - 2016 Regular Session
+NEW SECTION.  Sec. 1.  An issue of vital significance in health4
+care is the high out-of-pocket costs for patients, especially for5
+those with the greatest needs. When patients have extreme out-of-6
+pocket expenses for their medications, many are more likely to7
+experience problems paying for their prescriptions or forgo them8
+altogether because of the cost. Patients that must take multiple9
+prescriptions have the greatest problems paying for them. A recent10
+survey shows that forty-three percent of people in fair or poor11
+health and thirty-eight percent of those taking four or more drugs a12
+year say it is somewhat or very difficult to pay for their13
+medications. Forty-three percent of those in fair or poor health and14
+thirty-five percent of those taking four or more drugs say they did15
+not fill a prescription or say they cut pills in half or skipped16
+doses because of cost. The legislature acknowledges the role that17
+some pharmaceutical companies play in helping certain patients with18
+assistance in paying for their medications. These programs, however,19
+do not provide relief from extraordinary out-of-pocket costs for all20
+affected patients. The legislature recognizes many parties impact the21
+SUBSTITUTE SENATE BILL 6569
+Passed Legislature - Veto Override 2016 1st Special Session
 State of Washington 64th Legislature 2016 Regular Session
-By Representatives Fitzgibbon and Cody
-Read first time 01/20/16.  Referred to Committee on Transportation.
-p. 1 EHB 2745.SL
+By Senate Health Care (originally sponsored by Senators Cleveland,
+Becker, Carlyle, Keiser, and Ranker)
+READ FIRST TIME 02/05/16.
+p. 1 SSB 6569.SL
 
-ninety days of the occurrence of the vacancy, the legislative1
-authority of King county shall appoint a qualified person to fill the2
-vacancy. At least one person appointed to each ferry advisory3
-committee shall be representative of an established ferry user group4
-or of frequent users of the ferry system. Each member shall reside in5
-the vicinity of the terminal that the advisory committee represents.6
-(3) The members of the San Juan, Clallam, and Jefferson county7
-ferry advisory committees shall be appointed for four-year terms. The8
-initial terms shall commence on July 1, 1982, and end on June 30,9
-1986. Any vacancy shall be filled for the remainder of the unexpired10
-term by the appointing authority. At least one person appointed to11
-the advisory committee shall be representative of an established12
-ferry-user group or of frequent users of the ferry system, at least13
-one shall be representative of persons or firms using or depending14
-upon the ferry system for commerce, and one member shall be15
-representative of a local government planning body or its staff.16
-Every member shall be a resident of the county upon whose advisory17
-committee he or she sits, and not more than three members shall at18
-the time of their appointment be members of the same major political19
-party. 20
-(4) The members of each terminal area committee shall be21
-appointed for four-year terms. The initial terms of the members of22
-each terminal area committee shall be staggered as follows: All terms23
-shall commence September 1, 1988, with one member's term expiring24
-August 31, 1990, one member's term expiring August 31, 1991, and the25
-remaining member's term expiring August 31, 1992. Any vacancy shall26
-be filled for the remainder of the unexpired term by the appointing27
-authority. Not more than two members of any terminal-area committee28
-may be from the same political party at the time of their29
-appointment, and in a county having more than one committee, the30
-overall party representation shall be as nearly equal as possible.31
-(5) The ((chair[s])) chairs of the several committees constitute32
-an executive committee of the Washington state ferry users. The33
-executive committee shall meet twice each year with representatives34
-of the marine division of the department to review ferry system35
-issues. 36
-(6) The committees to be appointed by the county legislative37
-authorities shall serve without fee or compensation.38
-Passed by the House February 17, 2016.
-Passed by the Senate March 1, 2016.
-p. 2 EHB 2745.SL
+prices of prescriptions, including pharmaceutical manufacturers,1
+pharmacy benefit managers, wholesalers, and health plan benefit2
+designs, with specialty tiers and cost-sharing as a percent of the3
+cost of prescriptions. It is therefore the intent of the legislature4
+to create a task force with all parties to focus on fairness for5
+patients and examine opportunities to address the high out-of-pocket6
+costs for patients. 7
+NEW SECTION.  Sec. 2.  (1) The task force on patient out-of-8
+pocket costs is created. By July 1, 2016, the department of health9
+shall convene the task force and coordinate task force meetings. The10
+task force shall include representatives from all participants with a11
+role in determining prescription drug costs and out-of-pocket costs12
+for patients, such as, but not limited to the following: Patient13
+groups, insurance carriers operating in Washington state,14
+pharmaceutical companies, prescribers, pharmacists, pharmacy benefit15
+managers, hospitals, the office of the insurance commissioner, the16
+health care authority and other purchasers, the office of financial17
+management, unions, a Taft-Hartley trust, a business association, and18
+biotechnology. Letters of interest from potential participants shall19
+be submitted to the department of health, and the secretary, or his20
+or her designee, shall invite representatives of interested groups to21
+participate in the task force.22
+(2) The task force shall evaluate factors contributing to the23
+out-of-pocket costs for patients, particularly in the first quarter24
+of each year, including but not limited to: Prescription drug cost25
+trends and plan benefit design. The task force shall consider patient26
+treatment adherence and the impacts on chronic illness and acute27
+disease, with consideration of the long-term outcomes and costs for28
+the patient. The discussion must also consider the impact when29
+patients cannot maintain access to their prescription drugs and the30
+implications of adverse health impacts including the potential need31
+for more expensive medical interventions or hospitalizations and the32
+impact on the workforce with the loss of productivity. The discussion33
+must also consider the impact of the factors on the affordability of34
+health care coverage. 35
+(3) The task force recommendations, or a summary of the36
+discussions, must be provided to the appropriate committees of the37
+legislature by December 1, 2016. 38
+p. 2 SSB 6569.SL
 
-Approved by the Governor March 25, 2016.
-Filed in Office of Secretary of State March 25, 2016.
+Passed by the Senate February 17, 2016.
+Passed by the House March 2, 2016.
+Vetoed by the Governor March 10, 2016.
+Filed in Office of Secretary of State March 30, 2016.
 --- END ---
-p. 3 EHB 2745.SL
+p. 3 SSB 6569.SL
