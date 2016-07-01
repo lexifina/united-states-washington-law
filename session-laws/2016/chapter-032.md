@@ -1,201 +1,318 @@
 # Chapter 32, Laws of 2016: 64th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SENATE BILL 6299
+SECOND ENGROSSED SUBSTITUTE HOUSE BILL 2778
 Chapter 32, Laws of 2016
 64th Legislature
-2016 Regular Session
-TRANSPORTATION REVENUE--MANIFEST 2015 DRAFTING ERRORS
-EFFECTIVE DATE: 3/25/2016
-Passed by the Senate February 9, 2016
-  Yeas 48  Nays 0
-BRAD OWEN
-President of the Senate
-Passed by the House March 3, 2016
-  Yeas 87  Nays 10
+2016 1st Special Session
+CLEAN ALTERNATIVE FUEL VEHICLES--SALES AND USE TAX EXEMPTION--
+MODIFICATION
+EFFECTIVE DATE: 7/1/2016
+Passed by the House March 29, 2016
+  Yeas 66  Nays 29
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate March 29, 2016
+  Yeas 28  Nays 15
+PAM ROACH
+President of the Senate
 CERTIFICATE
-I, Hunter G. Goodman, Secretary of
-the Senate of the State of
-Washington, do hereby certify that
-the attached is SENATE BILL 6299 as
-passed by Senate and the House of
-Representatives on the dates hereon
-set forth.
-HUNTER G. GOODMAN
-Secretary
-Approved March 25, 2016 2:39 PM FILED
-March 25, 2016
+I, Barbara Baker, Chief Clerk of
+the House of Representatives of the
+State of Washington, do hereby
+certify that the attached is SECOND
+ENGROSSED SUBSTITUTE HOUSE BILL
+2778 as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
+BARBARA BAKER
+Chief Clerk
+Approved April 18, 2016 1:28 PM FILED
+April 18, 2016
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to correcting certain manifest drafting errors in1
-chapter 44, Laws of 2015 3rd sp. sess. (transportation revenue);2
-amending RCW 46.20.202 and 82.70.040; creating new sections; and3
-declaring an emergency. 4
+AN ACT Relating to retail sales and use tax exemption criteria1
+for certain clean alternative fuel vehicles; amending RCW 82.08.8092
+and 82.12.809; creating a new section; and providing an effective3
+date. 4
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
-NEW SECTION.   Sec. 1.  During the third special legislative6
-session of 2015, the legislature passed Second Engrossed Substitute7
-Senate Bill No. 5987 (chapter 44, Laws of 2015 3rd sp. sess.), a8
-significant transportation revenue bill intended to provide needed9
-transportation funding throughout the state. However, since the10
-enactment of that legislation, certain drafting errors were11
-discovered within the bill resulting in some provisions being enacted12
-contrary to legislative intent. Therefore, it is the intent of the13
-legislature to simply correct manifest drafting errors in order to14
-conform certain provisions with the original legislative intent of15
-Second Engrossed Substitute Senate Bill No. 5987. It is not the16
-intent of the legislature to alter the intended substantive policy17
-enacted in Second Engrossed Substitute Senate Bill No. 5987, but18
-rather to make technical changes that correct certain drafting19
-errors.20
-SENATE BILL 6299
-Passed Legislature - 2016 Regular Session
+NEW SECTION.   Sec. 1.  This section is the tax preference6
+performance statement for the tax preferences contained in sections 27
+and 3 of this act. The performance statement is only intended to be8
+used for subsequent evaluation of the tax preference. It is not9
+intended to create a private right of action by any party or be used10
+to determine eligibility for preferential tax treatment.11
+(1) The legislature categorizes the tax preference as one12
+intended to induce certain designated behavior by taxpayers, as13
+indicated in RCW 82.32.808(2)(a). 14
+(2) It is the legislature's specific public policy objective to15
+increase the use of clean alternative fuel vehicles in Washington. It16
+is the legislature's intent to extend the existing sales and use tax17
+exemption on certain clean alternative fuel vehicles in order to18
+reduce the price charged to customers for clean alternative fuel19
+vehicles. 20
+SECOND ENGROSSED SUBSTITUTE HOUSE BILL 2778
+Passed Legislature - 2016 1st Special Session
 State of Washington 64th Legislature 2016 Regular Session
-By Senators King and Hobbs
-Read first time 01/14/16.  Referred to Committee on Transportation.
-p. 1 SB 6299.SL
+By House Transportation (originally sponsored by Representatives Fey,
+Orcutt, Clibborn, McBride, Moscoso, Hickel, Stambaugh, Bergquist,
+Tharinger, and Tarleton)
+READ FIRST TIME 02/09/16.
+p. 1 2ESHB 2778.SL
 
-Sec. 2.  RCW 46.20.202 and 2015 3rd sp.s. c 44 s 209 are each1
-amended to read as follows: 2
-(1) The department may enter into a memorandum of understanding3
-with any federal agency for the purposes of facilitating the crossing4
-of the border between the state of Washington and the Canadian5
-province of British Columbia. 6
-(2) The department may enter into an agreement with the Canadian7
-province of British Columbia for the purposes of implementing a8
-border-crossing initiative. 9
-(3)(a) The department may issue an enhanced driver's license or10
-identicard for the purposes of crossing the border between the state11
-of Washington and the Canadian province of British Columbia to an12
-applicant who provides the department with proof of: United States13
-citizenship, identity, and state residency. The department shall14
-continue to offer a standard driver's license and identicard. If the15
-department chooses to issue an enhanced driver's license, the16
-department must allow each applicant to choose between a standard17
-driver's license or identicard, or an enhanced driver's license or18
-identicard. 19
-(b) The department shall implement a one-to-many biometric20
-matching system for the enhanced driver's license or identicard. An21
-applicant for an enhanced driver's license or identicard shall submit22
-a biometric identifier as designated by the department. The biometric23
-identifier must be used solely for the purpose of verifying the24
-identity of the holders and for any purpose set out in RCW 46.20.037.25
-Applicants are required to sign a declaration acknowledging their26
-understanding of the one-to-many biometric match. 27
-(c) The enhanced driver's license or identicard must include28
-reasonable security measures to protect the privacy of Washington29
-state residents, including reasonable safeguards to protect against30
-unauthorized disclosure of data about Washington state residents. If31
-the enhanced driver's license or identicard includes a radio32
-frequency identification chip, or similar technology, the department33
-shall ensure that the technology is encrypted or otherwise secure34
-from unauthorized data access. 35
-(d) The requirements of this subsection are in addition to the36
-requirements otherwise imposed on applicants for a driver's license37
-or identicard. The department shall adopt such rules as necessary to38
-meet the requirements of this subsection. From time to time the39
-department shall review technological innovations related to the40
-p. 2 SB 6299.SL
+(3) To measure the effectiveness of the tax preferences in1
+sections 2 and 3 of this act in achieving the public policy2
+objectives described in subsection (2) of this section, the joint3
+legislative audit and review committee must evaluate the number of4
+clean alternative fuel vehicles titled in the state.5
+(4) In order to obtain the data necessary to perform the review6
+in subsection (3) of this section, the department of licensing must7
+provide data needed for the joint legislative audit and review8
+committee analysis. In addition to the data source described under9
+this subsection, the joint legislative audit and review committee may10
+use any other data it deems necessary. 11
+Sec. 2.  RCW 82.08.809 and 2015 3rd sp.s. c 44 s 408 are each12
+amended to read as follows: 13
+(1)(a) Except as provided in subsection (4) of this section, the14
+tax levied by RCW 82.08.020 does not apply to sales of new passenger15
+cars, light duty trucks, and medium duty passenger vehicles, which16
+(((a))) (i) are exclusively powered by a clean alternative fuel or17
+(((b))) (ii) use at least one method of propulsion that is capable of18
+being reenergized by an external source of electricity and are19
+capable of traveling at least thirty miles using only battery power.20
+(b) Beginning with sales made or lease agreements signed on or21
+after July 1, 2016, the exemption in this section is only applicable22
+for up to thirty-two thousand dollars of a vehicle's selling price or23
+the total lease payments made plus the selling price of the leased24
+vehicle if the original lessee purchases the leased vehicle before25
+the expiration of the exemption as described in subsection (6) of26
+this section.27
+(2) The seller must keep records necessary for the department to28
+verify eligibility under this section. 29
+(3) As used in this section, "clean alternative fuel" means30
+natural gas, propane, hydrogen, or electricity, when used as a fuel31
+in a motor vehicle that meets the California motor vehicle emission32
+standards in Title 13 of the California code of regulations,33
+effective January 1, 2005, and the rules of the Washington state34
+department of ecology. 35
+(4)(a) A sale, other than a lease, of a vehicle identified in36
+subsection (1)(a) of this section made on or after July 15, 2015, and37
+before July 1, 2016, is not exempt from sales tax as described under38
+subsection (1) of this section if the selling price of the vehicle39
+p. 2 2ESHB 2778.SL
 
-security of identity cards and amend the rules related to enhanced1
-driver's licenses and identicards as the director deems consistent2
-with this section and appropriate to protect the privacy of3
-Washington state residents. 4
-(e) Notwithstanding RCW 46.20.118, the department may make images5
-associated with enhanced drivers' licenses or identicards from the6
-negative file available to United States customs and border agents7
-for the purposes of verifying identity. 8
-(4)(a) Between July 15, 2015, and June 30, 2016, the fee for an9
-enhanced driver's license or enhanced identicard is eighteen dollars,10
-which is in addition to the fees for any regular driver's license or11
-identicard. If the enhanced driver's license or enhanced identicard12
-is issued, renewed, or extended for a period other than six years,13
-the fee for each class is three dollars for each year that the14
-enhanced driver's license or enhanced identicard is issued, renewed,15
-or extended.16
-(b) Beginning July 1, 2016, the fee for an enhanced driver's17
-license or enhanced identicard is fifty-four dollars, which is in18
-addition to the fees for any regular driver's license or identicard.19
-If the enhanced driver's license or enhanced identicard is issued,20
-renewed, or extended for a period other than six years, the fee for21
-each class is nine dollars for each year that the enhanced driver's22
-license or enhanced identicard is issued, renewed, or extended.23
-(5) The enhanced driver's license and enhanced identicard fee24
-under this section must be deposited into the highway safety fund25
-unless prior to July 1, 2023, the actions described in (a) or (b) of26
-this subsection occur, in which case the portion of the revenue that27
-is the result of the fee increased in section 209, chapter 44, Laws28
-of 2015 3rd sp. sess. must be distributed to the connecting29
-Washington account created under RCW 46.68.395. 30
-(a) Any state agency files a notice of rule making under chapter31
-34.05 RCW for a rule regarding a fuel standard based upon or defined32
-by the carbon intensity of fuel, including a low carbon fuel standard33
-or clean fuel standard. 34
-(b) Any state agency otherwise enacts, adopts, orders, or in any35
-way implements a fuel standard based upon or defined by the carbon36
-intensity of fuel, including a low carbon fuel standard or clean fuel37
-standard. 38
-(c) Nothing in this subsection acknowledges, establishes, or39
-creates legal authority for the department of ecology or any other40
-p. 3 SB 6299.SL
+plus trade-in property of like kind exceeds thirty-five thousand1
+dollars. 2
+(b) A sale, other than a lease, of a vehicle identified in3
+subsection (1)(a) of this section made on or after July 1, 2016, and4
+before the expiration of the exemption as described in subsection (6)5
+of this section, is not exempt from sales tax as described under6
+subsection (1)(b) of this section if, at the time of sale, the lowest7
+manufacturer's suggested retail price, as determined in rule by the8
+department of licensing pursuant to chapter 34.05 RCW, for the base9
+model is more than forty-two thousand five hundred dollars.10
+(c) For leased vehicles for which the lease agreement was signed11
+before July 1, 2015, lease payments are exempt from sales tax as12
+described under subsection (1)(a) of this section regardless of the13
+vehicle's fair market value at the inception of the lease.14
+(d) For leased vehicles identified in subsection (1)(a) of this15
+section for which the lease agreement is signed on or after July 15,16
+2015, and before July 1, 2016,  lease payments are not exempt from17
+sales tax ((as described under subsection (1) of this section )) if18
+the fair market value of the vehicle being leased exceeds thirty-five19
+thousand dollars at the inception of the lease. For the purposes of20
+this subsection (4)(((b))), "fair market value" has the same meaning21
+as "value of the article used" in RCW 82.12.010. 22
+(((c) For leased vehicles for which the lease agreement was23
+signed before July 15, 2015, lease payments are exempt from sales tax24
+as described under subsection (1) of this section regardless of the25
+vehicle's fair market value at the inception of the lease.))26
+(e) For leased vehicles identified in subsection (1)(a) of this27
+section for which the lease agreement is signed on or after July 1,28
+2016, and before the expiration of the exemption as described in29
+subsection (6) of this section, lease payments are not exempt from30
+sales tax as described under subsection (1)(b) of this section if, at31
+the inception of the lease, the lowest manufacturer's suggested32
+retail price, as determined in rule by the department of licensing33
+pursuant to chapter 34.05 RCW, for the base model is more than forty-34
+two thousand five hundred dollars.35
+(f) The department of licensing must maintain and publish a list36
+of all vehicle models qualifying for the sales tax exemption under37
+this section until the expiration of the exemption as described in38
+subsection (6) of this section.39
+p. 3 2ESHB 2778.SL
 
-state agency to enact, adopt, order, or in any way implement a fuel1
-standard based upon or defined by the carbon intensity of fuel,2
-including a low carbon fuel standard or clean fuel standard.3
-Sec. 3.  RCW 82.70.040 and 2015 3rd sp.s. c 44 s 414 are each4
-amended to read as follows: 5
-(1)(a)(((i))) The department must keep a running total of all6
-credits allowed under RCW 82.70.020 during each fiscal year. The7
-department may not allow any credits that would cause the total8
-amount allowed to exceed two million seven hundred fifty thousand9
-dollars in any fiscal year. 10
-(((ii) The department shall not allow any credits that would11
-cause the total amount allowed to exceed one million five hundred12
-thousand dollars in any fiscal year.))13
-(b) If the total amount of credit applied for by all applicants14
-in any year exceeds the limit in this subsection, the department must15
-ratably reduce the amount of credit allowed for all applicants so16
-that the limit in this subsection is not exceeded. If a credit is17
-reduced under this subsection, the amount of the reduction may not be18
-carried forward and claimed in subsequent fiscal years.19
-(2)(a) Tax credits under RCW 82.70.020 may not be claimed in20
-excess of the amount of tax otherwise due under chapter 82.04 or21
-82.16 RCW. 22
-(b) Through June 30, 2005, a person with taxes equal to or in23
-excess of the credit under RCW 82.70.020, and therefore not subject24
-to the limitation in (a) of this subsection, may elect to defer tax25
-credits for a period of not more than three years after the year in26
-which the credits accrue. For credits approved by the department27
-through June 30, 2015, the approved credit may be carried forward and28
-used for tax reporting periods through December 31, 2016. Credits29
-approved after June 30, 2015, must be used for tax reporting periods30
-within the calendar year for which they are approved by the31
-department and may not be carried forward to subsequent tax reporting32
-periods. Credits carried forward as authorized by this subsection are33
-subject to the limitation in subsection (1)(a) of this section for34
-the fiscal year for which the credits were originally approved.35
-(3) No person may be approved for tax credits under RCW 82.70.02036
-in excess of one hundred thousand dollars in any fiscal year. This37
-limitation does not apply to credits carried forward from prior years38
-under subsection (2)(b) of this section. 39
-p. 4 SB 6299.SL
+(5) On the last day of January, April, July, and October  of each1
+year, the state treasurer, based upon information provided by the2
+department, must transfer from the multimodal transportation account3
+to the general fund a sum equal to the dollar amount that would4
+otherwise have been deposited into the general fund during the prior5
+calendar quarter but for the exemption provided in this section.6
+Information provided by the department to the state treasurer must be7
+based on the best available data, except that the department may8
+provide estimates of taxes exempted under this section until such9
+time as retailers are able to report such exempted amounts on their10
+tax returns. For purposes of this section, the first transfer for the11
+calendar quarter after July 15, 2015, must be calculated assuming12
+only those revenues that should have been deposited into the general13
+fund beginning July 1, 2015. 14
+(6) ((Lease payments due on or after July 1, 2019, are subject to15
+the taxes imposed under this chapter.16
+(7) This section expires July 1, 2019. )) (a) The exemption under17
+this section expires, effective with sales of vehicles delivered to18
+the buyer or leased vehicles for which the lease agreement was19
+signed, after the last day of the calendar month immediately20
+following the month the department receives notice from the21
+department of licensing under subsection (7)(b) of this section. All22
+leased vehicles that qualified for the exemption before the23
+expiration of the exemption must continue to receive the exemption as24
+described under subsection (1)(b) of this section on lease payments25
+due through the remainder of the lease.26
+(b) Upon receiving notice from the department of licensing under27
+subsection (7)(b) of this section, the department must provide notice28
+as soon as is practicable on its web site of the expiration date of29
+the exemption under this section.30
+(c) For purposes of this subsection, even if the department of31
+licensing provides the department with notice under subsection (7)(b)32
+of this section before the end of the fifth working day of the month33
+notice is required, the notice is deemed to have been received by the34
+department at the end of the fifth working day of the month notice is35
+required.36
+(d) If, by the end of the fifth working day of May 2019, the37
+department has not received notice from the department of licensing38
+under subsection (7)(b) of this section, the exemption under this39
+section expires effective with sales of vehicles delivered to the40
+p. 4 2ESHB 2778.SL
 
-(4) No person may claim tax credits after June 30, 2024.1
-(5) No person is eligible for tax credits under RCW 82.70.020 if2
-the additional revenues for the multimodal transportation account3
-created by chapter 361, Laws of 2003 are terminated.4
-NEW SECTION.  Sec. 4.  This act is remedial in nature and applies5
-retroactively to July 15, 2015.6
-NEW SECTION.  Sec. 5.  This act is necessary for the immediate7
-preservation of the public peace, health, or safety, or support of8
-the state government and its existing public institutions, and takes9
-effect immediately.10
-Passed by the Senate February 9, 2016.
-Passed by the House March 3, 2016.
-Approved by the Governor March 25, 2016.
-Filed in Office of Secretary of State March 25, 2016.
-p. 5 SB 6299.SL
+buyer or leased vehicles for which the lease agreement was signed1
+after June 30, 2019. 2
+(e) Nothing in this subsection (6) may be construed to affect the3
+validity of any exemption properly allowed by a seller under this4
+section before the expiration of the exemption as described in (a) of5
+this subsection and reported to the department on returns filed after6
+the expiration of the exemption.7
+(f) Nothing in this subsection (6) may be construed to allow an8
+exemption under this section for the purchase of a qualifying vehicle9
+by the original lessee of the vehicle after the expiration of the10
+exemption as provided in (a) of this subsection.11
+(7)(a) By the end of the fifth working day of each month, until12
+the expiration of the exemption as described in subsection (6) of13
+this section, the department of licensing must determine the14
+cumulative number of qualifying vehicles titled on or after July 15,15
+2015, and provide notice of the cumulative number of these vehicles16
+to the department.17
+(b) The department of licensing must notify the department once18
+the cumulative number of qualifying vehicles titled in the state on19
+or after July 15, 2015, equals or exceeds seven thousand five20
+hundred.21
+(8) By the last day of July 2016, and every six months thereafter22
+until the expiration of the exemption as described in subsection (6)23
+of this section, based on the best available data, the department24
+must report the following information to the transportation25
+committees of the legislature: The cumulative number of qualifying26
+vehicles titled in the state on or after July 15, 2015, as reported27
+to it by the department of licensing; and the dollar amount of all28
+state retail sales and use taxes exempted on or after July 15, 2015,29
+under this section and RCW 82.12.809.30
+(9) For purposes of this section, "qualifying vehicle" means a31
+vehicle qualifying for the exemption under this section or RCW32
+82.12.809 in which the sale was made or the lease agreement was33
+signed on or after July 15, 2015.34
+Sec. 3.  RCW 82.12.809 and 2015 3rd sp.s. c 44 s 409 are each35
+amended to read as follows: 36
+(1)(a) Except as provided in subsection (4) of this section,37
+((until July 1, 2019, )) the provisions of this chapter do not apply38
+in respect to the use of new passenger cars, light duty trucks, and39
+p. 5 2ESHB 2778.SL
+
+medium duty passenger vehicles, which (((a))) (i) are exclusively1
+powered by a clean alternative fuel or (((b))) (ii) use at least one2
+method of propulsion that is capable of being reenergized by an3
+external source of electricity and are capable of traveling at least4
+thirty miles using only battery power. 5
+(b) Beginning with purchases made or lease agreements signed on6
+or after July 1, 2016, the exemption in this section is only7
+applicable for up to thirty-two thousand dollars of a vehicle's8
+purchase price or the total lease payments made plus the purchase9
+price of the leased vehicle if the original lessee purchases the10
+leased vehicle before the expiration of the exemption as described in11
+RCW 82.08.809(6).12
+(2) The definitions in RCW 82.08.809 apply to this section.13
+(3) A taxpayer is not liable for the tax imposed in RCW 82.12.02014
+on the use, on or after ((July 1, 2019 )) the expiration of the15
+exemption as described in RCW 82.08.809(6), of a passenger car, light16
+duty truck, or medium duty passenger vehicle that is exclusively17
+powered by a clean alternative fuel or uses at least one method of18
+propulsion that is capable of being reenergized by an external source19
+of electricity and is capable of traveling at least thirty miles20
+using only battery power, if the taxpayer used such vehicle in this21
+state before ((July 1, 2019 )) the expiration of the exemption as22
+described in RCW 82.08.809(6), and the use was exempt under this23
+section from the tax imposed in RCW 82.12.020. 24
+(4)(a) For vehicles identified in subsection (1)(a) of this25
+section purchased on or after July 1, 2016, and before the expiration26
+of the exemption as described in RCW 82.08.809(6), or for leased27
+vehicles identified in subsection (1)(a) of this section for which28
+the lease agreement was signed on or after July 1, 2016, and before29
+the expiration of the exemption as described in RCW 82.08.809(6), a30
+vehicle is not exempt from use tax as described under subsection31
+(1)(b) of this section if, at the time the tax is imposed for32
+purchased vehicles or at the inception of the lease for leased33
+vehicles, the lowest manufacturer's suggested retail price, as34
+determined in rule by the department of licensing pursuant to chapter35
+34.05 RCW, for the base model is more than forty-two thousand five36
+hundred dollars.37
+(b) For vehicles identified in subsection (1)(a) of this section38
+purchased on or after July 15, 2015, and before July 1, 2016,  or for39
+leased vehicles identified in subsection (1)(a) of this section  for40
+p. 6 2ESHB 2778.SL
+
+which the lease agreement was signed on or after July 15, 2015, and1
+before July 1, 2016,  a vehicle is not exempt from use tax ((as2
+described under subsection (1) of this section )) if the fair market3
+value of the vehicle exceeds thirty-five thousand dollars at the time4
+the tax is imposed for purchased vehicles, or at the inception of the5
+lease for leased vehicles. 6
+(((b))) (c) For leased vehicles for which the lease agreement was7
+signed before July ((15)) 1, 2015, lease payments are exempt from use8
+tax as described under subsection (1)(a) of this section regardless9
+of the vehicle's fair market value at the inception of the lease.10
+(5) On the last day of January, April, July, and October of each11
+year, the state treasurer, based upon information provided by the12
+department, must transfer from the multimodal transportation account13
+to the general fund a sum equal to the dollar amount that would14
+otherwise have been deposited into the general fund during the prior15
+calendar quarter but for the exemption provided in this section.16
+Information provided by the department to the state treasurer must be17
+based on the best available data. For purposes of this section, the18
+first transfer for the calendar quarter after July 15, 2015, must be19
+calculated assuming only those revenues that should have been20
+deposited into the general fund beginning July 1, 2015.21
+(6) ((Lease payments due on or after July 1, 2019, are subject to22
+the taxes imposed under this chapter. )) (a) The exemption provided23
+under this section does not apply to the use of new passenger cars,24
+light duty trucks, and medium duty passenger vehicles, or lease25
+payments due on such vehicles, if the date of sale of the vehicle26
+from the seller to the buyer occurred or the lease agreement was27
+signed after the expiration of the exemption as provided in RCW28
+82.08.809(6).29
+(b) All leased vehicles that qualified for the exemption before30
+the expiration of the exemption must continue to receive the31
+exemption as described under subsection (1)(b) of this section on32
+lease payments due through the remainder of the lease.33
+(c) Nothing in this subsection (6) may be construed to allow an34
+exemption under this section for the purchase of a qualifying vehicle35
+by the original lessee of the vehicle after the expiration of the36
+exemption.37
+NEW SECTION.  Sec. 4.  This act takes effect July 1, 2016.38
+p. 7 2ESHB 2778.SL
+
+Passed by the House March 29, 2016.
+Passed by the Senate March 29, 2016.
+Approved by the Governor April 18, 2016.
+Filed in Office of Secretary of State April 18, 2016.
+--- END ---
+p. 8 2ESHB 2778.SL
