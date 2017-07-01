@@ -1,319 +1,213 @@
-# Chapter 2, Laws of 2017: LABOR STANDARDS--MINIMUM WAGE INCREASE--PAID SICK LEAVE
+# Chapter 2, Laws of 2017: 65th Legislature
 
-INITIATIVE 1433
-To the People
+CERTIFICATION OF ENROLLMENT
+HOUSE BILL 1140
 Chapter 2, Laws of 2017
-LABOR STANDARDS--MINIMUM WAGE INCREASE--PAID SICK LEAVE
-EFFECTIVE DATE: January 1, 2017
-Approved by the
-People of the State of Washington
-in the General Election on
-November 8, 2016
-ORIGINALLY FILED
-January 22, 2016
+65th Legislature
+2017 3rd Special Session
+JUDICIAL STABILIZATION TRUST ACCOUNT--COURT FILING FEE SURCHARGE--
+EXPIRATION
+EFFECTIVE DATE: 7/1/2017
+Passed by the House June 29, 2017
+  Yeas 79  Nays 15
+FRANK CHOPP
+Speaker of the House of Representatives
+Passed by the Senate June 30, 2017
+  Yeas 40  Nays 9
+CYRUS HABIB
+President of the Senate
+CERTIFICATE
+I, Bernard Dean, Chief Clerk of the
+House of Representatives of the
+State of Washington, do hereby
+certify that the attached is HOUSE
+BILL 1140  as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
+BERNARD DEAN
+Chief Clerk
+Approved June 30, 2017 11:52 PM FILED
+July 3, 2017
+JAY INSLEE
+Governor of the State of Washington
 Secretary of State
+ State of Washington
 
-AN ACT Relating to fair labor standards; amending RCW 49.46.005,1
-49.46.020, 49.46.090, 49.46.100, and 49.46.120; adding new sections2
-to chapter 49.46 RCW; prescribing penalties; and providing an3
-effective date. 4
-BE IT ENACTED BY THE PEOPLE OF THE STATE OF WASHINGTON:5
-NEW SECTION.   Sec. 1.  It is the intent of the people to6
-establish fair labor standards and protect the rights of workers by7
-increasing the hourly minimum wage to $11.00 (2017), $11.50 (2018),8
-$12.00 (2019) and $13.50 (2020), and requiring employers to provide9
-employees with paid sick leave to care for the health of themselves10
-and their families.11
-Sec. 2.  RCW 49.46.005 and 1961 ex.s. c 18 s 1 are each amended12
-to read as follows: 13
-(1) Whereas the establishment of a minimum wage for employees is14
-a subject of vital and imminent concern to the people of this state15
-and requires appropriate action by the legislature to establish16
-minimum standards of employment within the state of Washington,17
-therefore the legislature declares that in its considered judgment18
-the health, safety and the general welfare of the citizens of this19
-state require the enactment of this measure, and exercising its20
-p. 1 INITIATIVE 1433.SL
+AN ACT Relating to judicial stabilization trust account1
+surcharges; amending RCW 3.62.060, 36.18.018, and 36.18.020;2
+providing an effective date; and declaring an emergency.3
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
+Sec. 1.  RCW 3.62.060 and 2013 2nd sp.s. c 7 s 1 are each amended5
+to read as follows: 6
+(1) Clerks of the district courts shall collect the following7
+fees for their official services: 8
+(a) In any civil action commenced before or transferred to a9
+district court, the plaintiff shall, at the time of such commencement10
+or transfer, pay to such court a filing fee of forty-three dollars11
+plus any surcharge authorized by RCW 7.75.035. Any party filing a12
+counterclaim, cross-claim, or third-party claim in such action shall13
+pay to the court a filing fee of forty-three dollars plus any14
+surcharge authorized by RCW 7.75.035. No party shall be compelled to15
+pay to the court any other fees or charges up to and including the16
+rendition of judgment in the action other than those listed.17
+(b) For issuing a writ of garnishment or other writ, or for18
+filing an attorney issued writ of garnishment, a fee of twelve19
+dollars. 20
+(c) For filing a supplemental proceeding a fee of twenty dollars.21
+HOUSE BILL 1140
+Passed Legislature - 2017 3rd Special Session
+State of Washington 65th Legislature 2017 Regular Session
+By Representatives Jinkins, Rodne, and Ormsby; by request of Board
+For Judicial Administration
+Read first time 01/12/17.  Referred to Committee on Judiciary.
+p. 1 HB 1140.SL
 
-police power, the legislature endeavors by this chapter to establish1
-a minimum wage for employees of this state to encourage employment2
-opportunities within the state. The provisions of this chapter are3
-enacted in the exercise of the police power of the state for the4
-purpose of protecting the immediate and future health, safety and5
-welfare of the people of this state. 6
-(2) Since the enactment of Washington's original minimum wage7
-act, the legislature and the people have repeatedly amended this8
-chapter to establish and enforce modern fair labor standards,9
-including periodically updating the minimum wage and establishing the10
-forty-hour workweek and the right to overtime pay.11
-(3) The people hereby amend this chapter to conform to modern12
-fair labor standards by establishing a fair minimum wage and the13
-right to paid sick leave to protect public health and allow workers14
-to care for the health of themselves and their families.15
-PART I16
-ESTABLISHING FAIR LABOR STANDARDS BY INCREASING THE MINIMUM HOURLY17
-WAGE TO $11.00 (2017), $11.50 (2018), $12.00 (2019) AND $13.50 (2020)18
-Sec. 3.  RCW 49.46.020 and 1999 c 1 s 1 are each amended to read19
-as follows: 20
-(1) ((Until January 1, 1999, every employer shall pay to each of21
-his or her employees who has reached the age of eighteen years wages22
-at a rate of not less than four dollars and ninety cents per hour.23
-(2) Beginning January 1, 1999, and until January 1, 2000, every24
-employer shall pay to each of his or her employees who has reached25
-the age of eighteen years wages at a rate of not less than five26
-dollars and seventy cents per hour.27
-(3) Beginning January 1, 2000, and until January 1, 2001, every28
-employer shall pay to each of his or her employees who has reached29
-the age of eighteen years wages at a rate of not less than six30
-dollars and fifty cents per hour.31
-(4))) (a) Beginning January 1, 2017, and until January 1, 2018,32
-every employer shall pay to each of his or her employees who has33
-reached the age of eighteen years wages at a rate of not less than34
-eleven dollars per hour.35
-(b) Beginning January 1, 2018, and until January 1, 2019, every36
-employer shall pay to each of his or her employees who has reached37
-p. 2 INITIATIVE 1433.SL
+(d) For demanding a jury in a civil case a fee of one hundred1
+twenty-five dollars to be paid by the person demanding a jury.2
+(e) For preparing a transcript of a judgment a fee of twenty3
+dollars. 4
+(f) For certifying any document on file or of record in the5
+clerk's office a fee of five dollars. 6
+(g) At the option of the district court: 7
+(i) For preparing a certified copy of an instrument on file or of8
+record in the clerk's office, for the first page or portion of the9
+first page, a fee of five dollars, and for each additional page or10
+portion of a page, a fee of one dollar; 11
+(ii) For authenticating or exemplifying an instrument, a fee of12
+two dollars for each additional seal affixed; 13
+(iii) For preparing a copy of an instrument on file or of record14
+in the clerk's office without a seal, a fee of fifty cents per page;15
+(iv) When copying a document without a seal or file that is in an16
+electronic format, a fee of twenty-five cents per page;17
+(v) For copies made on a compact disc, an additional fee of18
+twenty dollars for each compact disc. 19
+(h) For preparing the record of a case for appeal to superior20
+court a fee of forty dollars including any costs of tape duplication21
+as governed by the rules of appeal for courts of limited jurisdiction22
+(RALJ). 23
+(i) At the option of the district court, for clerk's services24
+such as processing ex parte orders, performing historical searches,25
+compiling statistical reports, and conducting exceptional record26
+searches, a fee not to exceed twenty dollars per hour or portion of27
+an hour. 28
+(j) For duplication of part or all of the electronic recording of29
+a proceeding ten dollars per tape or other electronic storage medium.30
+(k) For filing any abstract of judgment or transcript of judgment31
+from a municipal court or municipal department of a district court32
+organized under the laws of this state a fee of forty-three dollars.33
+(l) At the option of the district court, a service fee of up to34
+three dollars for the first page and one dollar for each additional35
+page for receiving faxed documents, pursuant to Washington state36
+rules of court, general rule 17. 37
+(2)(a) Until July 1, ((2017)) 2021, in addition to the fees38
+required to be collected under this section, clerks of the district39
+p. 2 HB 1140.SL
 
-the age of eighteen years wages at a rate of not less than eleven1
-dollars and fifty cents per hour. 2
-(c) Beginning January 1, 2019, and until January 1, 2020, every3
-employer shall pay to each of his or her employees who has reached4
-the age of eighteen years wages at a rate of not less than twelve5
-dollars per hour.6
-(d) Beginning January 1, 2020, and until January 1, 2021, every7
-employer shall pay to each of his or her employees who has reached8
-the age of eighteen years wages at a rate of not less than thirteen9
-dollars and fifty cents per hour.10
-(2)(a) Beginning on January 1, ((2001)) 2021, and each following11
-January 1st as set forth under (b) of this subsection, every employer12
-shall pay to each of his or her employees who has reached the age of13
-eighteen years wages at a rate of not less than the amount14
-established under (b) of this subsection. 15
-(b) On September 30, ((2000)) 2020, and on each following16
-September 30th, the department of labor and industries shall17
-calculate an adjusted minimum wage rate to maintain employee18
-purchasing power by increasing the current year's minimum wage rate19
-by the rate of inflation. The adjusted minimum wage rate shall be20
-calculated to the nearest cent using the consumer price index for21
-urban wage earners and clerical workers, CPI-W, or a successor index,22
-for the twelve months prior to each September 1st as calculated by23
-the United States department of labor. Each adjusted minimum wage24
-rate calculated under this subsection (((4))) (2)(b) takes effect on25
-the following January 1st. 26
-(((5))) (3) An employer must pay to its employees: (a) All tips27
-and gratuities; and (b) all service charges as defined under RCW28
-49.46.160 except those that, pursuant to RCW 49.46.160, are itemized29
-as not being payable to the employee or employees servicing the30
-customer. Tips and service charges paid to an employee are in31
-addition to, and may not count towards, the employee's hourly minimum32
-wage.33
-(4) Beginning January 1, 2018, every employer must provide to34
-each of its employees paid sick leave as provided in Part II of this35
-act.36
-(5) The director shall by regulation establish the minimum wage37
-for employees under the age of eighteen years. 38
-PART II39
-p. 3 INITIATIVE 1433.SL
+courts must collect a surcharge of thirty dollars on all fees1
+required to be collected under subsection (1)(a) of this section.2
+(b) Seventy-five percent of each surcharge collected under this3
+subsection (2) must be remitted to the state treasurer for deposit in4
+the judicial stabilization trust account. 5
+(c) Twenty-five percent of each surcharge collected under this6
+subsection (2) must be retained by the county. 7
+(3) The fees or charges imposed under this section shall be8
+allowed as court costs whenever a judgment for costs is awarded.9
+Sec. 2.  RCW 36.18.018  and 2013 2nd sp.s. c 7 s 2 are each10
+amended to read as follows: 11
+(1) State revenue collected by county clerks under subsection (2)12
+of this section must be transmitted to the appropriate state court.13
+The administrative office of the courts shall retain fees collected14
+under subsection (3) of this section. 15
+(2) For appellate review under RAP 5.1 (b), two hundred fifty16
+dollars must be charged. 17
+(3) For all copies and reports produced by the administrative18
+office of the courts as permitted under RCW 2.68.020 and supreme19
+court policy, a variable fee must be charged. 20
+(4) Until July 1, ((2017)) 2021, in addition to the fee21
+established under subsection (2) of this section, a surcharge of22
+forty dollars is established for appellate review. The county clerk23
+shall transmit seventy-five percent of this surcharge to the state24
+treasurer for deposit in the judicial stabilization trust account and25
+twenty-five percent must be retained by the county.26
+Sec. 3.  RCW 36.18.020 and 2015 c 265 s 28 are each amended to27
+read as follows: 28
+(1) Revenue collected under this section is subject to division29
+with the state under RCW 36.18.025 and with the county or regional30
+law library fund under RCW 27.24.070, except as provided in31
+subsection (5) of this section. 32
+(2) Clerks of superior courts shall collect the following fees33
+for their official services: 34
+(a) In addition to any other fee required by law, the party35
+filing the first or initial document in any civil action, including,36
+but not limited to an action for restitution, adoption, or change of37
+name, and any party filing a counterclaim, cross-claim, or third-38
+p. 3 HB 1140.SL
 
-ESTABLISHING FAIR LABOR STANDARDS BY REQUIRING EMPLOYERS TO1
-PROVIDE PAID SICK LEAVE TO EMPLOYEES2
-NEW SECTION.   Sec. 4.  The demands of the workplace and of3
-families need to be balanced to promote public health, family4
-stability, and economic security. It is in the public interest to5
-provide reasonable paid sick leave for employees to care for the6
-health of themselves and their families. Such paid sick leave shall7
-be provided at the greater of the newly increased minimum wage or the8
-employee's regular and normal wage.9
-NEW SECTION.   Sec. 5.  (1) Beginning January 1, 2018, every10
-employer shall provide each of its employees paid sick leave as11
-follows:12
-(a) An employee shall accrue at least one hour of paid sick leave13
-for every forty hours worked as an employee. An employer may provide14
-paid sick leave in advance of accrual provided that such front-15
-loading meets or exceeds the requirements of this section for16
-accrual, use, and carryover of paid sick leave. 17
-(b) An employee is authorized to use paid sick leave for the18
-following reasons: 19
-(i) An absence resulting from an employee's mental or physical20
-illness, injury, or health condition; to accommodate the employee's21
-need for medical diagnosis, care, or treatment of a mental or22
-physical illness, injury, or health condition; or an employee's need23
-for preventive medical care; 24
-(ii) To allow the employee to provide care for a family member25
-with a mental or physical illness, injury, or health condition; care26
-of a family member who needs medical diagnosis, care, or treatment of27
-a mental or physical illness, injury, or health condition; or care28
-for a family member who needs preventive medical care; and29
-(iii) When the employee's place of business has been closed by30
-order of a public official for any health-related reason, or when an31
-employee's child's school or place of care has been closed for such a32
-reason. 33
-(c) An employee is authorized to use paid sick leave for absences34
-that qualify for leave under the domestic violence leave act, chapter35
-49.76 RCW. 36
-p. 4 INITIATIVE 1433.SL
+party claim in any such civil action, shall pay, at the time the1
+document is filed, a fee of two hundred dollars except, in an2
+unlawful detainer action under chapter 59.18 or 59.20 RCW for which3
+the plaintiff shall pay a case initiating filing fee of forty-five4
+dollars, or in proceedings filed under RCW 28A.225.030 alleging a5
+violation of the compulsory attendance laws where the petitioner6
+shall not pay a filing fee. The forty-five dollar filing fee under7
+this subsection for an unlawful detainer action shall not include an8
+order to show cause or any other order or judgment except a default9
+order or default judgment in an unlawful detainer action.10
+(b) Any party, except a defendant in a criminal case, filing the11
+first or initial document on an appeal from a court of limited12
+jurisdiction or any party on any civil appeal, shall pay, when the13
+document is filed, a fee of two hundred dollars. 14
+(c) For filing of a petition for judicial review as required15
+under RCW 34.05.514 a filing fee of two hundred dollars.16
+(d) For filing of a petition for unlawful harassment under RCW17
+10.14.040 a filing fee of fifty-three dollars. 18
+(e) For filing the notice of debt due for the compensation of a19
+crime victim under RCW 7.68.120(2)(a) a fee of two hundred dollars.20
+(f) In probate proceedings, the party instituting such21
+proceedings, shall pay at the time of filing the first document22
+therein, a fee of two hundred dollars. 23
+(g) For filing any petition to contest a will admitted to probate24
+or a petition to admit a will which has been rejected, or a petition25
+objecting to a written agreement or memorandum as provided in RCW26
+11.96A.220, there shall be paid a fee of two hundred dollars.27
+(h) Upon conviction or plea of guilty, upon failure to prosecute28
+an appeal from a court of limited jurisdiction as provided by law, or29
+upon affirmance of a conviction by a court of limited jurisdiction,30
+an adult defendant in a criminal case shall be liable for a fee of31
+two hundred dollars. 32
+(i) With the exception of demands for jury hereafter made and33
+garnishments hereafter issued, civil actions and probate proceedings34
+filed prior to midnight, July 1, 1972, shall be completed and35
+governed by the fee schedule in effect as of January 1, 1972.36
+However, no fee shall be assessed if an order of dismissal on the37
+clerk's record be filed as provided by rule of the supreme court.38
+p. 4 HB 1140.SL
 
-(d) An employee is entitled to use accrued paid sick leave1
-beginning on the ninetieth calendar day after the commencement of his2
-or her employment. 3
-(e) Employers are not prevented from providing more generous paid4
-sick leave policies or permitting use of paid sick leave for5
-additional purposes. 6
-(f) An employer may require employees to give reasonable notice7
-of an absence from work, so long as such notice does not interfere8
-with an employee's lawful use of paid sick leave. 9
-(g) For absences exceeding three days, an employer may require10
-verification that an employee's use of paid sick leave is for an11
-authorized purpose. If an employer requires verification,12
-verification must be provided to the employer within a reasonable13
-time period during or after the leave. An employer's requirements for14
-verification may not result in an unreasonable burden or expense on15
-the employee and may not exceed privacy or verification requirements16
-otherwise established by law. 17
-(h) An employer may not require, as a condition of an employee18
-taking paid sick leave, that the employee search for or find a19
-replacement worker to cover the hours during which the employee is on20
-paid sick leave. 21
-(i) For each hour of paid sick leave used, an employee shall be22
-paid the greater of the minimum hourly wage rate established in this23
-chapter or his or her normal hourly compensation. The employer is24
-responsible for providing regular notification to employees about the25
-amount of paid sick leave available to the employee.26
-(j) Unused paid sick leave carries over to the following year,27
-except that an employer is not required to allow an employee to carry28
-over paid sick leave in excess of forty hours. 29
-(k) This section does not require an employer to provide30
-financial or other reimbursement for accrued and unused paid sick31
-leave to any employee upon the employee's termination, resignation,32
-retirement, or other separation from employment. When there is a33
-separation from employment and the employee is rehired within twelve34
-months of separation by the same employer, whether at the same or a35
-different business location of the employer, previously accrued36
-unused paid sick leave shall be reinstated and the previous period of37
-employment shall be counted for purposes of determining the38
-employee's eligibility to use paid sick leave under subsection (1)(d)39
-of this section. 40
-p. 5 INITIATIVE 1433.SL
-
-(2) For purposes of this section, "family member" means any of1
-the following: 2
-(a) A child, including a biological, adopted, or foster child,3
-stepchild, or a child to whom the employee stands in loco parentis,4
-is a legal guardian, or is a de facto parent, regardless of age or5
-dependency status; 6
-(b) A biological, adoptive, de facto, or foster parent,7
-stepparent, or legal guardian of an employee or the employee's spouse8
-or registered domestic partner, or a person who stood in loco9
-parentis when the employee was a minor child; 10
-(c) A spouse; 11
-(d) A registered domestic partner; 12
-(e) A grandparent; 13
-(f) A grandchild; or 14
-(g) A sibling. 15
-(3) An employer may not adopt or enforce any policy that counts16
-the use of paid sick leave time as an absence that may lead to or17
-result in discipline against the employee. 18
-(4) An employer may not discriminate or retaliate against an19
-employee for his or her exercise of any rights under this chapter20
-including the use of paid sick leave. 21
-PART III22
-MISCELLANEOUS23
-NEW SECTION.   Sec. 6.  (1) Beginning January 1, 2017, all24
-existing rights and remedies available under state or local law for25
-enforcement of the minimum wage shall be applicable to enforce all of26
-the rights established under this act.27
-(2) The state shall pay individual providers, as defined in RCW28
-74.39A.240, in accordance with the minimum wage, overtime, and paid29
-sick leave requirements of this chapter. 30
-Sec. 7.  RCW 49.46.090 and 2010 c 8 s 12043 are each amended to31
-read as follows: 32
-(1) Any employer who pays any employee less than ((wages)) the33
-amounts to which such employee is entitled under or by virtue of this34
-chapter, shall be liable to such employee affected for the full35
-amount ((of such wage rate)) due to such employee under this chapter,36
-less any amount actually paid to such employee by the employer, and37
-p. 6 INITIATIVE 1433.SL
-
-for costs and such reasonable attorney's fees as may be allowed by1
-the court. Any agreement between such employee and the employer ((to2
-work for)) allowing the employee to receive  less than ((such wage3
-rate)) what is due under this chapter  shall be no defense to such4
-action. 5
-(2) At the written request of any employee paid less than the6
-((wages)) amounts to which he or she is entitled under or by virtue7
-of this chapter, the director may take an assignment under this8
-chapter or as provided in RCW 49.48.040 of such ((wage)) claim in9
-trust for the assigning employee and may bring any legal action10
-necessary to collect such claim, and the employer shall be required11
-to pay the costs and such reasonable attorney's fees as may be12
-allowed by the court. 13
-Sec. 8.  RCW 49.46.100 and 2010 c 8 s 12044 are each amended to14
-read as follows: 15
-(1) Any employer who hinders or delays the director or his or her16
-authorized representatives in the performance of his or her duties in17
-the enforcement of this chapter, or refuses to admit the director or18
-his or her authorized representatives to any place of employment, or19
-fails to make, keep, and preserve any records as required under the20
-provisions of this chapter, or falsifies any such record, or refuses21
-to make any record accessible to the director or his or her22
-authorized representatives upon demand, or refuses to furnish a sworn23
-statement of such record or any other information required for the24
-proper enforcement of this chapter to the director or his or her25
-authorized representatives upon demand, or pays or agrees to pay26
-((wages at a rate less than the rate applicable )) an employee less27
-than the employee is entitled to  under this chapter, or otherwise28
-violates any provision of this chapter or of any regulation issued29
-under this chapter shall be deemed in violation of this chapter and30
-shall, upon conviction therefor, be guilty of a gross misdemeanor.31
-(2) Any employer who discharges or in any other manner32
-discriminates against any employee because such employee has made any33
-complaint to his or her employer, to the director, or his or her34
-authorized representatives that he or she has not been paid wages in35
-accordance with the provisions of this chapter, or that the employer36
-has violated any provision of this chapter, or because such employee37
-has caused to be instituted or is about to cause to be instituted any38
-proceeding under or related to this chapter, or because such employee39
-p. 7 INITIATIVE 1433.SL
-
-has testified or is about to testify in any such proceeding shall be1
-deemed in violation of this chapter and shall, upon conviction2
-therefor, be guilty of a gross misdemeanor. 3
-Sec. 9.  RCW 49.46.120 and 1961 ex.s. c 18 s 4 are each amended4
-to read as follows: 5
-This chapter establishes ((a)) minimum standards for wages, paid6
-sick leave, and working conditions of all employees in this state,7
-unless exempted herefrom, and is in addition to and supplementary to8
-any other federal, state, or local law or ordinance, or any rule or9
-regulation issued thereunder. Any standards relating to wages, hours,10
-paid sick leave,  or other working conditions established by any11
-applicable federal, state, or local law or ordinance, or any rule or12
-regulation issued thereunder, which are more favorable to employees13
-than the minimum standards applicable under this chapter, or any rule14
-or regulation issued hereunder, shall not be affected by this chapter15
-and such other laws, or rules or regulations, shall be in full force16
-and effect and may be enforced as provided by law.17
-NEW SECTION.   Sec. 10.  The state department of labor and18
-industries must adopt and implement rules to carry out and enforce19
-this act, including but not limited to procedures for notification to20
-employees and reporting regarding sick leave, and protecting21
-employees from retaliation for the lawful use of sick leave and22
-exercising other rights under this chapter. The department's rules23
-for enforcement of rights under this act shall be at least equal to24
-enforcement of the minimum wage.25
-NEW SECTION.  Sec. 11.  The provisions of this act are to be26
-liberally construed to effectuate the intent, policies, and purposes27
-of this act. Nothing in the act precludes local jurisdictions from28
-enacting additional local fair labor standards that are more29
-favorable to employees, including but not limited to more generous30
-minimum wage or paid sick leave requirements.31
-NEW SECTION.  Sec. 12.  This act shall be codified in chapter32
-49.46 RCW and is subject to RCW 49.46.040 (Investigation, etc.) and33
-RCW 49.46.070 (Recordkeeping).34
-p. 8 INITIATIVE 1433.SL
-
-NEW SECTION.   Sec. 13.  If any provision of this act or its1
-application to any person or circumstance is held invalid, the2
-remainder of the act or the application of the provision to other3
-persons or circumstances is not affected.4
-NEW SECTION.  Sec. 14.  This act takes effect on January 1, 2017.5
-p. 9 INITIATIVE 1433.SL
+(3) No fee shall be collected when a petition for relinquishment1
+of parental rights is filed pursuant to RCW 26.33.080 or for forms2
+and instructional brochures provided under RCW 26.50.030.3
+(4) No fee shall be collected when an abstract of judgment is4
+filed by the county clerk of another county for the purposes of5
+collection of legal financial obligations. 6
+(5)(a) Until July 1, ((2017)) 2021, in addition to the fees7
+required to be collected under this section, clerks of the superior8
+courts must collect surcharges as provided in this subsection (5) of9
+which seventy-five percent must be remitted to the state treasurer10
+for deposit in the judicial stabilization trust account and twenty-11
+five percent must be retained by the county. 12
+(b) On filing fees required to be collected under subsection13
+(2)(b) of this section, a surcharge of thirty dollars must be14
+collected. 15
+(c) On all filing fees required to be collected under this16
+section, except for fees required under subsection (2)(b), (d), and17
+(h) of this section, a surcharge of forty dollars must be collected.18
+NEW SECTION.  Sec. 4.  This act is necessary for the immediate19
+preservation of the public peace, health, or safety, or support of20
+the state government and its existing public institutions, and takes21
+effect July 1, 2017.22
+Passed by the House June 29, 2017.
+Passed by the Senate June 30, 2017.
+Approved by the Governor June 30, 2017.
+Filed in Office of Secretary of State July 3, 2017.
+--- END ---
+p. 5 HB 1140.SL
