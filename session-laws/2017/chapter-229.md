@@ -1,0 +1,162 @@
+# Chapter 229, Laws of 2017: 65th Legislature
+
+CERTIFICATION OF ENROLLMENT
+ENGROSSED SENATE BILL 5834
+Chapter 229, Laws of 2017
+65th Legislature
+2017 Regular Session
+BONDED AND NONBONDED SPIRITS WAREHOUSE LICENSE
+EFFECTIVE DATE: 7/23/2017
+Passed by the Senate April 17, 2017
+  Yeas 47  Nays 1
+CYRUS HABIB
+President of the Senate
+Passed by the House April 11, 2017
+  Yeas 97  Nays 0
+FRANK CHOPP
+Speaker of the House of Representatives
+CERTIFICATE
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is ENGROSSED SENATE
+BILL 5834  as passed by Senate and
+the House of Representatives on the
+dates hereon set forth.
+HUNTER G. GOODMAN
+Secretary
+Approved May 5, 2017 11:04 AM FILED
+May 5, 2017
+JAY INSLEE
+Governor of the State of Washington
+Secretary of State
+ State of Washington
+
+AN ACT Relating to licensing of bonded spirits warehouses;1
+amending RCW 66.24.640; and adding a new section to chapter 66.242
+RCW. 3
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
+NEW SECTION.  Sec. 1.  A new section is added to chapter 66.245
+RCW to read as follows: 6
+(1) There shall be a bonded and nonbonded spirits warehouse7
+license for spirits warehouses that authorizes the storage and8
+handling of bonded bulk spirits and, to the extent allowed under9
+federal law and under rules adopted by the board, bottled spirits and10
+the storage of tax-paid spirits not in bond. Under this license a11
+licensee may maintain a warehouse for the storage of federally12
+authorized spirits off the premises of a distillery for distillers13
+qualified under RCW 66.24.140, 66.24.145, or 66.24.150, or entities14
+otherwise licensed and permitted in this state, or bulk spirits15
+transferred in bond from out-of-state distilleries and, to the extent16
+allowed by federal law and under rules adopted by the board, bottled17
+spirits, if the storage of the federally authorized spirits18
+transferred into the state is for storage only and not for processing19
+or bottling in the bonded spirits warehouse. A licensee must20
+designate clearly in its license application to the board the21
+ENGROSSED SENATE BILL 5834
+AS AMENDED BY THE HOUSE
+Passed Legislature - 2017 Regular Session
+State of Washington 65th Legislature 2017 Regular Session
+By Senator Baumgartner
+Read first time 02/16/17.  Referred to Committee on Commerce, Labor &
+Sports.
+p. 1 ESB 5834.SL
+
+sections of the warehouse that are bonded and nonbonded with a1
+physical separation between such spaces. Only spirits in bond may be2
+stored in the bonded sections of the warehouse and only spirits that3
+have been removed from bond tax-paid may be stored in nonbonded areas4
+of the warehouse. The proprietor of the warehouse must maintain a5
+plan for tracking spirits being stored in the warehouse to ensure6
+compliance with relevant bonding and tax obligations.7
+(2) The board must adopt similar qualifications for a spirits8
+warehouse licensed under this section as required for obtaining a9
+distillery license as specified in RCW 66.24.140, 66.24.145, and10
+66.24.150. A licensee must be a sole proprietor, a partnership, a11
+limited liability company, a corporation, a port authority, a city, a12
+county, or any other public entity or subdivision of the state that13
+elects to license a bonded spirits warehouse as an agricultural or14
+economic development activity. One or more domestic distilleries or15
+manufacturers may operate as a partnership, corporation, business co-16
+op, cotenant, or agricultural co-op for the purpose of obtaining a17
+bonded and nonbonded spirits warehouse license or storing spirits in18
+the facility under a common management and oversight agreement free19
+of charge or for a fee. 20
+(3) Spirits in bond may be removed from a bonded spirits21
+warehouse for the purpose of being: 22
+(a) Exported from the state; 23
+(b) Returned to a distillery or spirits warehouse licensed under24
+this section; or 25
+(c) Transferred to a distillery, spirits warehouse licensed under26
+this section, or a licensed bottling or packaging facility.27
+(4) Bottled spirits that are being removed from a spirits28
+warehouse licensed under this section tax-paid may be:29
+(a) Transferred back to the distillery that produced them;30
+(b) Shipped to a licensed Washington spirits distributor;31
+(c) Shipped to a licensed Washington spirits retailer;32
+(d) Exported from the state; or 33
+(e) Removed for direct shipping to a consumer pursuant to RCW34
+66.20.410. 35
+(5) The ownership and operation of a spirits warehouse facility36
+licensed under this section may be by a person or entity other than37
+those described in this section acting in a commercial warehouse38
+management position under contract for such licensed persons or39
+entities on their behalf. 40
+p. 2 ESB 5834.SL
+
+(6) A license applicant must demonstrate the right to have1
+warehoused spirits under a valid federal permit held by a licensee2
+who maintains ownership and title to the spirits while they are in3
+storage in the spirits warehouse licensed under this section. The fee4
+for this license is one hundred dollars per year. 5
+(7) The board must adopt rules requiring a spirits warehouse6
+licensed under this section to be physically secure, zoned for the7
+intended use, and physically separated from any other use.8
+(8) The operator or licensee operating a spirits warehouse9
+licensed under this section must submit to the board a monthly report10
+of movement of spirits to and from a warehouse licensed under this11
+section in a form prescribed by the board. The board may adopt other12
+necessary procedures by which such warehouses are licensed and13
+regulated. 14
+(9) The board may require a single annual permit valid for a full15
+calendar year issued to each licensee or entity warehousing spirits16
+under this section that allows for unlimited transfers to and from17
+such warehouse within that year. The fee for this permit is one18
+hundred dollars per year. 19
+(10) Handling of bottled spirits that have been removed from bond20
+tax-paid and that reside in the spirits warehouse licensed under this21
+section includes packaging and repackaging services; bottle labeling22
+services; creating baskets or variety packs that may or may not23
+include nonspirits products; and picking, packing, and shipping24
+spirits orders on behalf of a licensed distillery direct to consumers25
+in accordance with RCW 66.20.410. A distillery contracting with the26
+operator of a spirits warehouse licensed under this section for27
+handling bottled spirits must comply with all applicable state and28
+federal laws and is responsible for financial transactions in direct29
+to consumer shipping activities. 30
+Sec. 2.  RCW 66.24.640 and 2012 c 2 s 206 are each amended to31
+read as follows: 32
+Any distiller licensed under this title may act as a retailer33
+and/or distributor to retailers selling for consumption on or off the34
+licensed premises of spirits of its own production, and any35
+manufacturer, importer, or bottler of spirits holding a certificate36
+of approval may act as a distributor of spirits it is entitled to37
+import into the state under such certificate. The board must by rule38
+provide for issuance of certificates of approval to spirits39
+p. 3 ESB 5834.SL
+
+suppliers. An industry member operating as a distributor and/or1
+retailer under this section must comply with the applicable laws and2
+rules relating to distributors and/or retailers, except that an3
+industry member operating as a distributor under this section may4
+maintain a warehouse off the distillery premises for the distribution5
+of bottled spirits of its own production to spirits retailers within6
+the state and for bottled foreign-made spirits that such distillery7
+is entitled to distribute under this title , if the warehouse is8
+within the United States and has been approved by the board.9
+Passed by the Senate April 17, 2017.
+Passed by the House April 11, 2017.
+Approved by the Governor May 5, 2017.
+Filed in Office of Secretary of State May 5, 2017.
+--- END ---
+p. 4 ESB 5834.SL
