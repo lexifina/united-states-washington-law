@@ -1,166 +1,172 @@
-# Chapter 1, Laws of 2017: 65th Legislature
+# Chapter 1, Laws of 2017: [Filed by Washington Citizens' Commission
 
-CERTIFICATION OF ENROLLMENT
-HOUSE BILL 2213
-Chapter 1, Laws of 2017
-65th Legislature
-2017 2nd Special Session
-BIOMETRIC IDENTIFIERS--STATE AGENCIES--CORRECTION
-EFFECTIVE DATE: 7/23/2017
-Passed by the House May 25, 2017
-  Yeas 94  Nays 0
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate June 13, 2017
-  Yeas 47  Nays 1
-CYRUS HABIB
-President of the Senate
-CERTIFICATE
-I, Bernard Dean, Chief Clerk of the
-House of Representatives of the
-State of Washington, do hereby
-certify that the attached is HOUSE
-BILL 2213  as passed by House of
-Representatives and the Senate on
-the dates hereon set forth.
-BERNARD DEAN
-Chief Clerk
-Approved June 27, 2017 2:16 PM FILED
-June 27, 2017
-JAY INSLEE
-Governor of the State of Washington
+Chapter 1, Laws of 2017 1st Special Session
+[Filed by Washington Citizens' Commission
+on Salaries for Elected Officials]
+SALARIES—STATE ELECTED OFFICIALS
+EFFECTIVE DATE: August 22, 2017
+ORIGINALLY FILED
+May 23, 2017
 Secretary of State
- State of Washington
 
-AN ACT Relating to state agency collection, use, and retention of1
-biometric identifiers; amending RCW 40.--.---; providing a contingent2
-effective date; and declaring an emergency. 3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1.  RCW 40.--.--- and 2017 1st sp.s. c ... (SHB 1717) s 25
-are each amended to read as follows: 6
-(1) Unless authorized by law, an agency may not collect, capture,7
-purchase, or otherwise obtain a biometric identifier without first8
-providing notice and obtaining the individual's consent, as follows:9
-(a) The notice provided must clearly specify the purpose and use10
-of the biometric identifier; and 11
-(b) The consent obtained must be specific to the terms of the12
-notice, and must be recorded and maintained by the agency for the13
-duration of the retention of the biometric identifier.14
-(2) Any biometric identifier obtained by an agency:15
-(a) May not be sold; 16
-(b) May only be used consistent with the terms of the notice and17
-consent obtained under subsection (1) of this section , or as18
-authorized by law; and 19
-(c) May be shared, including with other state agencies or local20
-governments, only: 21
-HOUSE BILL 2213
-Passed Legislature - 2017 2nd Special Session
-State of Washington 65th Legislature 2017 1st Special Session
-By Representatives Smith, Haler, and Morris
-Read first time 05/12/17.  Referred to Committee on Rules.
-p. 1 HB 2213.SL
+AN ACT Relating to salaries of elected officials; and amending1
+RCW 43.03.011, 43.03.012, and 43.03.013. 2
+BE IT ENACTED BY THE WASHINGTON CITIZENS' COMMISSION ON SALARIES FOR3
+ELECTED OFFICIALS OF THE STATE OF WASHINGTON: 4
+Sec. 1.  RCW 43.03.011  and 2015 1st sp.s. c 1 s 1 are each5
+amended to read as follows: 6
+Pursuant to Article XXVIII, section 1 of the state Constitution7
+and RCW 43.03.010 and 43.03.310, the annual salaries of the state8
+elected officials of the executive branch shall be as follows:9
+(1) Effective September 1, ((2014)) 2016: 10
+(a) Governor. . . . . . . . . . . . . . . . . . . . $ ((166,891))11
+173,61712
+(b) Lieutenant governor. . . . . . . . . . . . . . $  ((97,000))13
+101,88914
+(c) Secretary of state. . . . . . . . . . . . . . . $ ((116,950))15
+121,66316
+(d) Treasurer. . . . . . . . . . . . . . . . . . . $ ((125,000))17
+140,43818
+(e) Auditor. . . . . . . . . . . . . . . . . . . . $ ((116,950))19
+121,66320
+(f) Attorney general. . . . . . . . . . . . . . . . $ ((151,718))21
+p. 1 2017SALARYSCHEDULE.SL
 
-(i) As needed to execute the purposes of the collection,1
-consistent with the notice and consent obtained under subsection (1)2
-of this section, or as authorized by law; or 3
-(ii) If such sharing is specified within the original consent.4
-(3) An agency that collects, purchases, or otherwise obtains5
-biometric identifiers must: 6
-(a) Establish security policies that ensure the integrity and7
-appropriate confidentiality of the biometric identifiers;8
-(b) Address biometric identifiers in the agency's privacy9
-policies; 10
-(c) Only retain biometric identifiers necessary to fulfill the11
-original purpose and use, as specified in the notice and consent12
-obtained under subsection (1) of this section , or as authorized by13
-law; 14
-(d) Set record retention schedules tailored to the original15
-purpose of the collection of biometric identifiers;16
-(e) Otherwise minimize the review and retention of the biometric17
-identifiers, consistent with state record retention requirements; and18
-(f) Design a biometric policy to ensure that the agency is19
-minimizing the collection of biometric identifiers to the fewest20
-number necessary to accomplish the agency mission.21
-(4) The use and storage of biometric identifiers obtained by an22
-agency must comply with all other applicable state and federal laws23
-and regulations, including the health insurance portability and24
-accountability act (HIPAA), the family educational rights and privacy25
-act (FERPA), regulations regarding data breach notifications and26
-individual privacy protections, and any policies or standards27
-published by the office of the chief information officer.28
-(5) Biometric identifiers ((used or retained by an agency or a29
-general authority Washington law enforcement agency )) may not be30
-disclosed under the public records act, chapter 42.56 RCW.31
-(6) Agency policies, regulations, guidance, and retention32
-schedules regarding biometric identifiers must be reviewed annually33
-to incorporate any new technology, as appropriate, and respond to34
-citizen complaints. 35
-(7) ((The following definitions apply for purposes of this36
-section:)) The definitions in this subsection apply throughout this37
-section unless the context requires otherwise.38
-(a) "Agency" means every state office, department, division,39
-bureau, board, commission, or other state agency ((, except that it40
-p. 2 HB 2213.SL
+159,3951
+(g) Superintendent of public instruction. . . . . . $ ((127,772))2
+134,2123
+(h) Commissioner of public lands. . . . . . . . . . $ ((124,050))4
+132,8585
+(i) Insurance commissioner. . . . . . . . . . . . . $ ((116,950))6
+124,0617
+(2) Effective September 1, ((2015)) 2017: 8
+(a) Governor. . . . . . . . . . . . . . . . . . . . $ ((171,898))9
+175,35310
+(b) Lieutenant governor. . . . . . . . . . . . . . $ ((100,880))11
+102,90812
+(c) Secretary of state. . . . . . . . . . . . . . . $ ((120,459))13
+122,88014
+(d) Treasurer. . . . . . . . . . . . . . . . . . . $ ((133,750))15
+143,24716
+(e) Auditor. . . . . . . . . . . . . . . . . . . . $ ((120,459))17
+122,88018
+(f) Attorney general. . . . . . . . . . . . . . . . $ ((156,270))19
+160,98920
+(g) Superintendent of public instruction. . . . . . $ ((132,883))21
+135,55422
+(h) Commissioner of public lands. . . . . . . . . . $ ((130,253))23
+135,51524
+(i) Insurance commissioner. . . . . . . . . . . . . $ ((121,628))25
+125,30226
+(3) Effective September 1, ((2016)) 2018: 27
+(a) Governor. . . . . . . . . . . . . . . . . . . . $ ((173,617))28
+177,10729
+(b) Lieutenant governor. . . . . . . . . . . . . . $ ((101,889))30
+103,93731
+(c) Secretary of state. . . . . . . . . . . . . . . $ ((121,663))32
+124,10833
+(d) Treasurer. . . . . . . . . . . . . . . . . . . $ ((140,438))34
+144,67935
+(e) Auditor. . . . . . . . . . . . . . . . . . . . $ ((121,663))36
+124,10837
+(f) Attorney general. . . . . . . . . . . . . . . . $ ((159,395))38
+162,59939
+(g) Superintendent of public instruction. . . . . . $ ((134,212))40
+p. 2 2017SALARYSCHEDULE.SL
 
-does not include a general authority Washington law enforcement1
-agency)). 2
-(b) "Biometric identifier" means any information, regardless of3
-how it is captured, converted, stored, or shared, based on an4
-individual's retina or iris scan, fingerprint, voiceprint, DNA, or5
-scan of hand or face geometry, except when such information is6
-derived from: 7
-(i) Writing samples, written signatures, photographs, human8
-biological samples used for valid scientific testing or screening,9
-demographic data, tattoo descriptions, or physical descriptions such10
-as height, weight, hair color, or eye color; 11
-(ii) Donated organ tissues or parts, or blood or serum stored on12
-behalf of recipients or potential recipients of living or cadaveric13
-transplants and obtained or stored by a federally designated organ14
-procurement agency; 15
-(iii) Information captured from a patient in a health care16
-setting or information collected, used, or stored for health care17
-treatment, payment, or operations under the federal health insurance18
-portability and accountability act of 1996; or 19
-(iv) X-ray, roentgen process, computed tomography, magnetic20
-resonance imaging (MRI), positron emission tomography (PET) scan,21
-mammography, or other image or film of the human anatomy used to22
-diagnose, ((prognose)) develop a prognosis for , or treat an illness23
-or other medical condition or to further validate scientific testing24
-or screening. 25
-(((c) "General authority Washington law enforcement agency" has26
-the definition given in RCW 10.93.020.))27
-(8) Subsection (1) of this section does not apply to general28
-authority Washington law enforcement agencies, as defined under RCW29
-10.93.020.30
-(9)(a) For purposes of the restrictions and obligations in31
-subsection (1) of this section, "biometric identifier" does not32
-include fingerprints or DNA for the following:33
-(i) Limited authority Washington law enforcement agencies, as34
-defined under RCW 10.93.020;35
-(ii) Agencies authorized by statute to confine a person36
-involuntarily, or to petition for such confinement; and37
-(iii) The attorney general's office when obtaining or using38
-biometric identifiers is necessary for law enforcement, legal advice,39
-or legal representation.40
-p. 3 HB 2213.SL
+136,9101
+(h) Commissioner of public lands. . . . . . . . . . $ ((132,858))2
+138,2253
+(i) Insurance commissioner. . . . . . . . . . . . . $ ((124,061))4
+126,5555
+(4) The lieutenant governor shall receive the fixed amount of his6
+or her salary plus 1/260th of the difference between his or her7
+salary and that of the governor for each day that the lieutenant8
+governor is called upon to perform the duties of the governor by9
+reason of the absence from the state, removal, resignation, death, or10
+disability of the governor. 11
+Sec. 2.  RCW 43.03.012  and 2015 1st sp.s. c 1 s 2 are each12
+amended to read as follows: 13
+Pursuant to Article XXVIII, section 1 of the state Constitution14
+and RCW 2.04.092, 2.06.062, 2.08.092, 3.58.010, and 43.03.310, the15
+annual salaries of the judges of the state shall be as follows:16
+(1) Effective September 1, ((2014)) 2016: 17
+(a) Chief justice of the supreme court. . . . . . . $ ((172,531))18
+185,66119
+(b) Justices of the supreme court. . . . . . . . . $ ((172,531))20
+183,02121
+(c) Judges of the court of appeals. . . . . . . . . $ ((164,238))22
+174,22423
+(d) Judges of the superior court. . . . . . . . . . $ ((156,363))24
+165,87025
+(e) Full-time judges of the district court. . . . . $ ((148,881))26
+157,93327
+(2) Effective September 1, ((2015)) 2017: 28
+(a) Chief justice of the supreme court. . . . . . . $ ((182,020))29
+189,37430
+(b) Justices of the supreme court. . . . . . . . . $ ((179,432))31
+186,68132
+(c) Judges of the court of appeals. . . . . . . . . $ ((170,808))33
+177,70834
+(d) Judges of the superior court. . . . . . . . . . $ ((162,618))35
+169,18736
+(e) Full-time judges of the district court. . . . . $ ((154,836))37
+161,09238
+(3) Effective September 1, ((2016)) 2018: 39
+p. 3 2017SALARYSCHEDULE.SL
 
-(b) When an agency listed under (a) of this subsection has a need1
-to collect, capture, purchase, or otherwise obtain a biometric2
-identifier other than a fingerprint or DNA to fulfill a purpose3
-authorized by law, for either an individual circumstance or a4
-categorical circumstance, the requirements of subsection (1) of this5
-section are waived upon such agency providing prompt written notice6
-to the state's chief privacy officer and to the appropriate7
-committees of the legislature, stating the type of biometric8
-identifier at issue and the general circumstances requiring the9
-waiver.10
-NEW SECTION.  Sec. 2.  This act is necessary for the immediate11
-preservation of the public peace, health, or safety, or support of12
-the state government and its existing public institutions, and takes13
-effect on the date that Substitute House Bill No. 1717 takes effect.14
-Passed by the House May 25, 2017.
-Passed by the Senate June 13, 2017.
-Approved by the Governor June 27, 2017.
-Filed in Office of Secretary of State June 27, 2017.
---- END ---
-p. 4 HB 2213.SL
+(a) Chief justice of the supreme court. . . . . . . $ ((185,661))1
+193,1622
+(b) Justices of the supreme court. . . . . . . . . $ ((183,021))3
+190,4154
+(c) Judges of the court of appeals. . . . . . . . . $ ((174,224))5
+181,2636
+(d) Judges of the superior court. . . . . . . . . . $ ((165,870))7
+172,5718
+(e) Full-time judges of the district court. . . . . $ ((157,933))9
+164,31310
+(4) The salary for a part-time district court judge shall be the11
+proportion of full-time work for which the position is authorized,12
+multiplied by the salary for a full-time district court judge.13
+Sec. 3.  RCW 43.03.013  and 2015 1st sp.s. c 1 s 3 are each14
+amended to read as follows: 15
+Pursuant to Article XXVIII, section 1 of the state Constitution16
+and RCW 43.03.010 and 43.03.310, the annual salary of members of the17
+legislature shall be: 18
+(1) Effective September 1, ((2014)) 2016: 19
+(a) Legislators. . . . . . . . . . . . . . . . . . . $ ((42,106))20
+46,83921
+(b) Speaker of the house. . . . . . . . . . . . . . $ ((50,106))22
+55,73823
+(c) Senate majority leader. . . . . . . . . . . . . $ ((50,106))24
+55,73825
+(d) House minority leader. . . . . . . . . . . . . . $ ((46,106))26
+51,28827
+(e) Senate minority leader. . . . . . . . . . . . . $ ((46,106))28
+51,28829
+(2) Effective September 1, ((2015)) 2017: 30
+(a) Legislators. . . . . . . . . . . . . . . . . . . $ ((45,474))31
+47,77632
+(b) Speaker of the house. . . . . . . . . . . . . . $ ((54,114))33
+56,85334
+(c) Senate majority leader. . . . . . . . . . . . . $ ((54,114))35
+56,85336
+(d) House minority leader. . . . . . . . . . . . . . $ ((49,794))37
+52,31438
+(e) Senate minority leader. . . . . . . . . . . . . $ ((49,794))39
+p. 4 2017SALARYSCHEDULE.SL
+
+52,3141
+(3) Effective September 1, ((2016)) 2018: 2
+(a) Legislators. . . . . . . . . . . . . . . . . . . $ ((46,839))3
+48,7314
+(b) Speaker of the house. . . . . . . . . . . . . . $ ((55,738))5
+57,9906
+(c) Senate majority leader. . . . . . . . . . . . . $ ((55,738))7
+57,9908
+(d) House minority leader. . . . . . . . . . . . . . $ ((51,288))9
+53,36010
+(e) Senate minority leader. . . . . . . . . . . . . $ ((51,288))11
+53,36012
+Originally filed in Office of Secretary of State May 23, 2017.
+p. 5 2017SALARYSCHEDULE.SL
