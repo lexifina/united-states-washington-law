@@ -1,117 +1,114 @@
 # Chapter 19, Laws of 2017: 65th Legislature
 
 CERTIFICATION OF ENROLLMENT
-HOUSE BILL 1001
+ENGROSSED SENATE BILL 5646
 Chapter 19, Laws of 2017
 65th Legislature
-2017 Regular Session
-UTILITY EASEMENTS ON STATE-OWNED AQUATIC LANDS--FEE STRUCTURE
-EXPIRATION--LEGISLATIVE REVIEW
-EFFECTIVE DATE: 7/23/2017
-Passed by the House March 7, 2017
-  Yeas 97  Nays 0
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate March 30, 2017
-  Yeas 49  Nays 0
+2017 3rd Special Session
+RESIDENTIAL HABILITATION CENTERS--YAKIMA VALLEY SCHOOL--RESPITE CARE
+EFFECTIVE DATE: October 19, 2017
+Passed by the Senate June 27, 2017
+  Yeas 46  Nays 1
 CYRUS HABIB
 President of the Senate
+Passed by the House June 29, 2017
+  Yeas 93  Nays 1
+FRANK CHOPP
+Speaker of the House of Representatives
 CERTIFICATE
-I, Bernard Dean, Chief Clerk of the
-House of Representatives of the
-State of Washington, do hereby
-certify that the attached is HOUSE
-BILL 1001  as passed by House of
-Representatives and the Senate on
-the dates hereon set forth.
-BERNARD DEAN
-Chief Clerk
-Approved April 17, 2017 11:06 AM FILED
-April 17, 2017
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is ENGROSSED SENATE
+BILL 5646  as passed by Senate and
+the House of Representatives on the
+dates hereon set forth.
+HUNTER G. GOODMAN
+Secretary
+Approved July 6, 2017 2:43 PM FILED
+July 7, 2017
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to utility easements on state-owned aquatic1
-lands; and amending RCW 79.110.240. 2
+AN ACT Relating to services provided by residential habilitation1
+centers; and amending RCW 71A.20.180. 2
 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
-Sec. 1.  RCW 79.110.240 and 2008 c 55 s 2 are each amended to4
-read as follows: 5
-(1) Until July 1, ((2017)) 2030, the charge for the term of an6
-easement granted under RCW 79.110.230(2) will be determined as7
-follows and will be paid in advance upon grant of the easement:8
-(a) Five thousand dollars for individual easement crossings that9
-are no longer than one mile in length; 10
-(b) Twelve thousand five hundred dollars for individual easement11
-crossings that are more than one mile but less than five miles in12
-length; or 13
-(c) Twenty thousand dollars for individual easement crossings14
-that are five miles or more in length. 15
-(2) The charge for easements under subsection (1) of this section16
-must be adjusted annually by the rate of yearly ((increase)) change17
-in the most recently published Seattle-Tacoma-Bremerton consumer18
-price index, all urban consumers (CPI-U), ((for the Seattle-Everett19
-SMSA,)) over the consumer price index for the same period of the20
-preceding year, as compiled by the bureau of labor statistics, United21
-HOUSE BILL 1001
-Passed Legislature - 2017 Regular Session
+Sec. 1.  RCW 71A.20.180 and 2011 1st sp.s. c 30 s 6 are each4
+amended to read as follows: 5
+(((1) By December 31, 2011, the department shall:6
+(a) Close Frances Haddon Morgan residential rehabilitation center7
+and relocate current residents consistent with the requirements of8
+section 7 of this act; and9
+(b) Establish at least two state operating living alternatives on10
+the campus of the Frances Haddon Morgan center, if residents have11
+chosen to receive care in such a setting and subject to federal12
+requirements related to the receipt of federal medicaid matching13
+funds.14
+(2)(a) Upon August 24, 2011, the department shall not permit any15
+new admission to Yakima Valley School unless such admission is16
+limited to the provision of short-term respite or crisis17
+stabilization services. Except as provided in (b) of this subsection,18
+no current permanent resident of Yakima Valley School shall be19
+required or compelled to relocate to a different care setting as a20
+result of chapter 30, Laws of 2011 1st sp. sess.21
+ENGROSSED SENATE BILL 5646
+Passed Legislature - 2017 3rd Special Session
 State of Washington 65th Legislature 2017 Regular Session
-By Representatives Morris, Smith, Tarleton, Haler, and Doglio
-Prefiled 12/05/16.  Read first time 01/09/17.   Referred to Committee
-on Technology & Economic Development.
-p. 1 HB 1001.SL
+By Senators Honeyford, King, Chase, Keiser, and Conway
+Read first time 02/01/17.  Referred to Committee on Health Care.
+p. 1 ESB 5646.SL
 
-States department of labor for the state of Washington rounded up to1
-the nearest fifty dollars. 2
-(3) The term of the easement is thirty years or a period of less3
-than thirty years if requested by the person or entity seeking the4
-easement. 5
-(4) In addition to the charge for the easement under subsection6
-(1) of this section, the department may recover its administrative7
-costs incurred in receiving an application for the easement,8
-approving the easement, and reviewing plans for and construction of9
-the public utility lines. For the purposes of this subsection,10
-"administrative costs" is equivalent to twenty percent of the fee for11
-the easement as determined under subsection (1) of this section and12
-adjusted under subsection (2) of this section. For public utility13
-lines owned by a governmental entity, the administrative costs will14
-be calculated based on the length of the easement and the fee that it15
-would be charged if it were subject to the easement charges in this16
-section. When multiple public utility lines are owned by the same17
-entity and are authorized under the same easement, the administrative18
-fee for the easement shall be equal to twenty percent of the easement19
-fee for the single longest public utility line. Administrative costs20
-recovered by the department must be deposited into the resource21
-management cost account. 22
-(5) Applicants under RCW 79.110.230(2) providing a residence with23
-an individual service connection for electrical, natural gas, cable24
-television, or telecommunications service are not required to pay the25
-charge for the easement under subsection (1) of this section but26
-shall pay administrative costs under subsection (4) of this section.27
-(6) A final decision on applications for an easement must be made28
-within one hundred twenty days after the department receives the29
-completed application and after all applicable regulatory permits for30
-the aquatic easement have been acquired. This subsection applies to31
-applications submitted before June 13, 2002, as well as to32
-applications submitted on or after June 13, 2002. Upon request of the33
-applicant, the department may reach a decision on an application34
-within sixty days and charge an additional fee for an expedited35
-processing. The fee for an expedited processing is ten percent of the36
-combined total of the easement charge and administrative costs.37
-(7) ((By)) Beginning December 31, ((2016)) 2021, every four years38
-the legislature shall review the granting of easements on state-owned39
-aquatic lands under this chapter and determine whether all40
-p. 2 HB 1001.SL
+(b))) (1)(a) The Yakima Valley School shall continue to operate1
+as a residential habilitation center until such time that the census2
+of permanent residents has reached ((sixteen)) eight persons. ((As3
+part of the closure plan, at least two cottages will be converted to4
+state-operated living alternatives, subject to federal requirements5
+related to the receipt of federal medicaid matching funds )) Upon such6
+time as the facility closes to full residential care, the facility7
+must thereafter operate crisis stabilization beds and only so many8
+respite service beds as the needs of the department-identified9
+catchment area or as emergency placement needs require, subject to10
+the availability of amounts appropriated for this specific purpose.11
+(b) As of the effective date of this section, no new long-term12
+admissions are permitted. 13
+(((3) To assure the successful implementation of subsections (1)14
+and (2) of this section, )) (2) The department, within available15
+funds: 16
+(a) Shall establish state-operated living alternatives , within17
+funds specifically provided in the omnibus appropriations act,  to18
+provide community residential services to residential habilitation19
+center residents transitioning to the community under chapter 30,20
+Laws of 2011 1st sp. sess. who prefer a state-operated living21
+alternative. The department shall offer residential habilitation22
+center employees opportunities to work in state-operated living23
+alternatives as they are established; 24
+(b) May use existing supported living program capacity in the25
+community for former residential habilitation center residents who26
+prefer and choose a supported living program; 27
+(c) ((Shall continue to staff and operate at Yakima Valley School28
+crisis stabilization beds and respite service beds at the existing29
+bed capacity as of June 1, 2011, for individuals with developmental30
+disabilities requiring such services;31
+(d))) Shall establish up to eight state-staffed crisis32
+stabilization beds and up to eight state-staffed respite beds based33
+upon funding provided in the omnibus appropriations act and the34
+geographic areas with the greatest need for those services; ((and35
+(e))) (d) Shall establish regional or mobile specialty services36
+evenly distributed throughout the state, such as dental care,37
+physical therapy, occupational therapy, and specialized nursing care,38
+which can be made available to former residents of residential39
+p. 2 ESB 5646.SL
 
-applications for easements are processed within one hundred twenty1
-days for normal processing of applications and sixty days for2
-expedited processing of applications, and whether the granting of3
-easements on state-owned aquatic lands generates reasonable income4
-for the aquatic lands enhancement account. 5
-Passed by the House March 7, 2017.
-Passed by the Senate March 30, 2017.
-Approved by the Governor April 17, 2017.
-Filed in Office of Secretary of State April 17, 2017.
+habilitation centers and, within available funds, other individuals1
+with developmental disabilities residing in the community; and2
+(e) Shall continue to provide respite services in residential3
+habilitation centers and continue to develop respite care in the4
+community. 5
+Passed by the Senate June 27, 2017.
+Passed by the House June 29, 2017.
+Approved by the Governor July 6, 2017.
+Filed in Office of Secretary of State July 7, 2017.
 --- END ---
-p. 3 HB 1001.SL
+p. 3 ESB 5646.SL
