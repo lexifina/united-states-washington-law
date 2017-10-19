@@ -1,110 +1,110 @@
 # Chapter 27, Laws of 2017: 65th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SENATE BILL 5097
+HOUSE BILL 1406
 Chapter 27, Laws of 2017
 65th Legislature
-2017 Regular Session
-CHEHALIS BOARD--APPOINTMENTS
-EFFECTIVE DATE: 4/17/2017
-Passed by the Senate March 3, 2017
-  Yeas 44  Nays 0
-CYRUS HABIB
-President of the Senate
-Passed by the House April 5, 2017
-  Yeas 96  Nays 1
+2017 3rd Special Session
+SURFACE MINING--FEES
+EFFECTIVE DATE: October 19, 2017
+Passed by the House June 29, 2017
+  Yeas 94  Nays 0
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate June 30, 2017
+  Yeas 41  Nays 8
+CYRUS HABIB
+President of the Senate
 CERTIFICATE
-I, Hunter G. Goodman, Secretary of
-the Senate of the State of
-Washington, do hereby certify that
-the attached is ENGROSSED SENATE
-BILL 5097  as passed by Senate and
-the House of Representatives on the
-dates hereon set forth.
-HUNTER G. GOODMAN
-Secretary
-Approved April 17, 2017 11:17 AM FILED
-April 17, 2017
+I, Bernard Dean, Chief Clerk of the
+House of Representatives of the
+State of Washington, do hereby
+certify that the attached is HOUSE
+BILL 1406  as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
+BERNARD DEAN
+Chief Clerk
+Approved July 7, 2017 1:36 PM FILED
+July 7, 2017
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to clarifying procedures for appointment to the1
-Chehalis board created by chapter 194, Laws of 2016; amending RCW2
-43.21A.731; and declaring an emergency. 3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1.  RCW 43.21A.731 and 2016 c 194 s 2 are each amended to5
-read as follows: 6
-(1) The Chehalis board is created consisting of seven voting7
-members. 8
-(2)(a) Four members of the board must be voting members who are9
-appointed ((by)) through the governor((, subject to confirmation by10
-the senate. One member must represent the Chehalis Indian tribe and11
-one member must represent the Quinault Indian nation )). The governor12
-shall invite the Confederated Tribes of the Chehalis Reservation and13
-the Quinault Indian Nation to each designate a voting member of the14
-board. In addition, the governor shall appoint two members of the15
-board, subject to confirmation by the senate.  Three board members16
-must be selected by the Chehalis basin flood authority. No member may17
-have a direct financial ((or regulatory)) interest in the ((work))18
-actions of the board. The governor shall appoint one of the flood19
-authority appointees as the chair. The voting members of the board20
-must be appointed for terms of four years, except that ((two21
-ENGROSSED SENATE BILL 5097
-Passed Legislature - 2017 Regular Session
+AN ACT Relating to adjusting the surface mining funding1
+structure; and amending RCW 78.44.085. 2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
+Sec. 1.  RCW 78.44.085 and 2006 c 341 s 1 are each amended to4
+read as follows: 5
+(1) An applicant for an expansion of a permitted surface mine, a6
+new reclamation permit under RCW 78.44.081, or for combining existing7
+public or private reclamation permits, shall pay a nonrefundable8
+application fee to the department before being granted the requested9
+permit or permit expansion. The amount of the application fee shall10
+be ((two)) four thousand five hundred dollars. 11
+(2) Permit holders submitting a revision to an application for an12
+existing reclamation plan that is not an expansion shall pay a13
+nonrefundable reclamation plan revision fee of ((one)) two thousand14
+five hundred dollars. 15
+(3) After June 30, ((2006)) 2017, each public or private permit16
+holder shall pay an annual permit fee in an amount pursuant to this17
+section. The annual permit fee shall be payable to the department18
+prior to the reclamation permit being issued and on the anniversary19
+of the permit date each year thereafter. 20
+HOUSE BILL 1406
+Passed Legislature - 2017 3rd Special Session
 State of Washington 65th Legislature 2017 Regular Session
-By Senators Braun and Takko; by request of Department of Ecology
-Read first time 01/12/17.   Referred to Committee on Energy,
-Environment & Telecommunications.
-p. 1 ESB 5097.SL
+By Representatives Barkis, Blake, Chandler, Fitzgibbon, and Wilcox;
+by request of Department of Natural Resources
+Read first time 01/19/17.   Referred to Committee on Agriculture &
+Natural Resources.
+p. 1 HB 1406.SL
 
-members)) one member appointed by the governor and one member1
-appointed by the flood authority  initially must be appointed for2
-terms of two years, and ((three members)) one member appointed by the3
-governor and two members appointed by the flood authority  must4
-initially be appointed for terms of three years. In making the5
-appointments, ((the governor)) each appointing authority shall seek a6
-board membership that collectively provides the expertise necessary7
-to provide strong oversight for implementation of the Chehalis basin8
-strategy, that provides extensive knowledge of local government9
-processes and functions, and that has an understanding of issues10
-relevant to reducing flood damages and restoring aquatic species.11
-(b) In addition to the seven voting members of the board, the12
-following five state officials must serve as ex officio nonvoting13
-members of the board: The director of the department of fish and14
-wildlife, the executive director of the Washington state conservation15
-commission, the secretary of the department of transportation, the16
-director of the department of ecology, and the commissioner of public17
-lands. The state officials serving in an ex officio capacity may18
-designate a representative of their respective agencies to serve on19
-the board in their behalf. These designations must be made in writing20
-and in such a manner as is specified by the board.21
-(3) Staff support to the board must be provided by the22
-department. For administrative purposes, the board is located within23
-the department. 24
-(4) Members of the board who do not represent state agencies must25
-be compensated as provided by RCW 43.03.250. Members of the board26
-shall be reimbursed for travel expenses as provided by RCW 43.03.05027
-and 43.03.060. 28
-(5) The board is responsible for oversight of a long-term29
-strategy resulting from the department's programmatic environmental30
-impact statement for the Chehalis river basin to reduce flood damages31
-and restore aquatic species habitat. 32
-(6) The board is responsible for overseeing the implementation of33
-the strategy and developing biennial and supplemental budget34
-recommendations to the governor. 35
-NEW SECTION.  Sec. 2.  This act is necessary for the immediate36
-preservation of the public peace, health, or safety, or support of37
-the state government and its existing public institutions, and takes38
-effect immediately.39
-p. 2 ESB 5097.SL
+(4)(a) Except as otherwise provided in this subsection, each1
+public or private permit holder must pay an annual fee ((under this2
+section based on the categories of aggregate or mineral mined or3
+extracted during the previous twelve months, as follows:4
+(i) Zero to fifty thousand tons: A fee of one thousand two5
+hundred fifty dollars;6
+(ii) More than fifty thousand tons to three hundred fifty7
+thousand tons: A fee of two thousand five hundred dollars;8
+(iii) More than three hundred fifty thousand tons: A fee of three9
+thousand five hundred)) of two thousand dollars. 10
+(b) Annual fees paid by a county for mines used exclusively for11
+public works projects and having less than seven acres of disturbed12
+area per mine shall not exceed one thousand dollars.13
+(c) Annual fees are waived for all mines used primarily for14
+public works projects if the mines are owned and primarily operated15
+by counties with 1993 populations of less than twenty thousand16
+persons, and if each mine has less than seven acres of disturbed17
+area. 18
+(5) Any production records, mineral assessments, and trade19
+secrets submitted by a permit holder, mine operator, or landowner to20
+the department are to be held as confidential and not released as21
+part of a public records request under chapter 42.56 RCW.22
+(6) Appeals from any determination of the department shall not23
+stay the requirement to pay any annual permit fee. Failure to pay the24
+annual fees may constitute grounds for an order to suspend surface25
+mining, pay fines, or cancel the reclamation permit as provided in26
+this chapter. 27
+(7) All fees collected by the department shall be deposited into28
+the surface mining reclamation account created in RCW 78.44.045.29
+(8) If the department delegates enforcement responsibilities to a30
+county, city, or town, the department may allocate funds collected31
+under this section to the county, city, or town. 32
+(9) Within sixty days after receipt of an application for a new33
+or expanded permit, the department shall advise applicants of any34
+information necessary to successfully complete the application.35
+(10) In addition to other enforcement authority, the department36
+may refer matters to a collection agency licensed under chapter 19.1637
+RCW when permit fees or fines are past due. The collection agency may38
+impose its own fees for collecting delinquent permit fees or fines.39
+p. 2 HB 1406.SL
 
-Passed by the Senate March 3, 2017.
-Passed by the House April 5, 2017.
-Approved by the Governor April 17, 2017.
-Filed in Office of Secretary of State April 17, 2017.
+Passed by the House June 29, 2017.
+Passed by the Senate June 30, 2017.
+Approved by the Governor July 7, 2017.
+Filed in Office of Secretary of State July 7, 2017.
 --- END ---
-p. 3 ESB 5097.SL
+p. 3 HB 1406.SL
