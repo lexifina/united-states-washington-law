@@ -1,195 +1,145 @@
 # Chapter 7, Laws of 2017: 65th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE HOUSE BILL 2106
+HOUSE BILL 1042
 Chapter 7, Laws of 2017
 65th Legislature
-2017 Regular Session
-LEGISLATORS--ETHICS--ELECTION YEAR RESTRICTIONS
-EFFECTIVE DATE: 3/31/2017
-Passed by the House March 15, 2017
-  Yeas 95  Nays 1
+2017 3rd Special Session
+INSURANCE COMMISSIONER--SCHOOL DISTRICT AND EDUCATIONAL SERVICE
+DISTRICT ANNUAL REPORT--ELIMINATION
+EFFECTIVE DATE: October 19, 2017
+Passed by the House June 30, 2017
+  Yeas 94  Nays 0
 FRANK CHOPP
 Speaker of the House of Representatives
-Passed by the Senate March 1, 2017
+Passed by the Senate June 30, 2017
   Yeas 49  Nays 0
-TIM SHELDON
+CYRUS HABIB
 President of the Senate
 CERTIFICATE
 I, Bernard Dean, Chief Clerk of the
 House of Representatives of the
 State of Washington, do hereby
-certify that the attached is
-SUBSTITUTE HOUSE BILL 2106  as
-passed by House of Representatives
-and the Senate on the dates hereon
-set forth.
+certify that the attached is HOUSE
+BILL 1042  as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
 BERNARD DEAN
 Chief Clerk
-Approved March 31, 2017 11:02 AM FILED
-March 31, 2017
+Approved July 6, 2017 1:50 PM FILED
+July 7, 2017
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to election year restrictions on state1
-legislators; amending RCW 42.52.180 and 42.52.185; creating a new2
-section; and declaring an emergency. 3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-NEW SECTION.  Sec. 1.  The legislature finds that the prohibition5
-on the use of public resources for campaign purposes serves an6
-important purpose, but that the period prohibiting state legislators7
-from communicating with constituents at public expense is unnecessary8
-once the election, and the campaign itself, has ended. Furthermore,9
-the delay in constituent outreach after the election only hinders a10
-legislator's ability to quickly and effectively respond to requests11
-and keep the public informed about current state issues, and the12
-various deadlines relating to mailed, emailed, and web site13
-communications are confusing and need to be harmonized. For these14
-reasons, the legislature intends to change mailed, emailed, and web15
-site communication deadlines to the same time periods, in order to16
-allow legislators to actively engage with the public on official17
-legislative business in a timely and effective manner.18
-Sec. 2.  RCW 42.52.180 and 2011 c 60 s 30 are each amended to19
-read as follows: 20
-SUBSTITUTE HOUSE BILL 2106
-AS AMENDED BY THE SENATE
-Passed Legislature - 2017 Regular Session
+AN ACT Relating to eliminating the office of the insurance1
+commissioner's school district or educational service district annual2
+report; amending RCW 28A.400.275; and repealing RCW 48.02.210 and3
+48.62.181. 4
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
+Sec. 1.  RCW 28A.400.275 and 2012 2nd sp.s. c 3 s 4 are each6
+amended to read as follows: 7
+(1) Any contract or agreement for employee benefits executed8
+after April 13, 1990, between a school district and a benefit9
+provider or employee bargaining unit is null and void unless it10
+contains an agreement to abide by state laws relating to school11
+district employee benefits. The term of the contract or agreement may12
+not exceed one year. 13
+(2) ((School districts and their benefit providers shall annually14
+submit, by a date determined by the office of the insurance15
+commissioner, the following information and data for the prior16
+calendar year to the office of the insurance commissioner:17
+(a) Progress by the district and its benefit providers toward18
+greater affordability for full family coverage, health care cost19
+savings, and significantly reduced administrative costs;20
+HOUSE BILL 1042
+Passed Legislature - 2017 3rd Special Session
 State of Washington 65th Legislature 2017 Regular Session
-By House State Government, Elections & Information Technology
-(originally sponsored by Representatives Koster, Hudgins, Taylor, and
-Shea)
-READ FIRST TIME 02/17/17.
-p. 1 SHB 2106.SL
+By Representatives Springer, Harris, Jinkins, Fitzgibbon, Tharinger,
+and Sawyer; by request of Insurance Commissioner
+Prefiled 12/15/16.  Read first time 01/09/17.   Referred to Committee
+on Appropriations.
+p. 1 HB 1042.SL
 
-(1) No state officer or state employee may use or authorize the1
-use of facilities of an agency, directly or indirectly, for the2
-purpose of assisting a campaign for election of a person to an office3
-or for the promotion of or opposition to a ballot proposition.4
-Knowing acquiescence by a person with authority to direct, control,5
-or influence the actions of the state officer or state employee using6
-public resources in violation of this section constitutes a violation7
-of this section. Facilities of an agency include, but are not limited8
-to, use of stationery, postage, machines, and equipment, use of state9
-employees of the agency during working hours, vehicles, office space,10
-publications of the agency, and clientele lists of persons served by11
-the agency. 12
-(2) This section shall not apply to the following activities:13
-(a) Action taken at an open public meeting by members of an14
-elected legislative body to express a collective decision, or to15
-actually vote upon a motion, proposal, resolution, order, or16
-ordinance, or to support or oppose a ballot proposition as long as17
-(i) required notice of the meeting includes the title and number of18
-the ballot proposition, and (ii) members of the legislative body or19
-members of the public are afforded an approximately equal opportunity20
-for the expression of an opposing view; 21
-(b) A statement by an elected official in support of or in22
-opposition to any ballot proposition at an open press conference or23
-in response to a specific inquiry. For the purposes of this24
-subsection, it is not a violation of this section for an elected25
-official to respond to an inquiry regarding a ballot proposition, to26
-make incidental remarks concerning a ballot proposition in an27
-official communication, or otherwise comment on a ballot proposition28
-without an actual, measurable expenditure of public funds. The ethics29
-boards shall adopt by rule a definition of measurable expenditure;30
-(c) The maintenance of official legislative web sites throughout31
-the year, regardless of pending elections. The web sites may contain32
-any discretionary material which was also specifically prepared for33
-the legislator in the course of his or her duties as a legislator,34
-including newsletters and press releases. The official legislative35
-web sites of legislators seeking reelection or election to any office36
-shall not be altered ((between June 30th and November 15th )), other37
-than during a special legislative session, beginning on the first day38
-of the declaration of candidacy filing period specified in RCW39
-29A.24.050 through the date of certification of the general election40
-p. 2 SHB 2106.SL
+(b) Compliance with the requirement to provide a high deductible1
+health plan option with a health savings account;2
+(c) An overall plan summary including the following:3
+(i) The financial plan structure and overall performance of each4
+health plan including:5
+(A) Total premium expenses;6
+(B) Total claims expenses;7
+(C) Claims reserves; and8
+(D) Plan administration expenses, including compensation paid to9
+brokers;10
+(ii) A description of the plan's use of innovative health plan11
+features designed to reduce health benefit premium growth and reduce12
+utilization of unnecessary health services including but not limited13
+to the use of enrollee health assessments or health coach services,14
+care management for high cost or high-risk enrollees, medical or15
+health home payment mechanisms, and plan features designed to create16
+incentives for improved personal health behaviors;17
+(iii) Data to provide an understanding of employee health benefit18
+plan coverage and costs, including: The total number of employees19
+and, for each employee, the employee's full-time equivalent status,20
+types of coverage or benefits received including numbers of covered21
+dependents, the number of eligible dependents, the amount of the22
+district's contribution to premium, additional premium costs paid by23
+the employee through payroll deductions, and the age and sex of the24
+employee and each dependent;25
+(iv) Data necessary for school districts to more effectively and26
+competitively manage and procure health insurance plans for27
+employees. The data must include, but not be limited to, the28
+following:29
+(A) A summary of the benefit packages offered to each group of30
+district employees, including covered benefits, employee deductibles,31
+coinsurance, and copayments, and the number of employees and their32
+dependents in each benefit package;33
+(B) Aggregated employee and dependent demographic information,34
+including age band and gender, by insurance tier and by benefit35
+package;36
+(C) Total claim payments by benefit package, including premiums37
+paid, inpatient facility claims paid, outpatient facility claims38
+paid, physician claims paid, pharmacy claims paid, capitation amounts39
+paid, and other claims paid;40
+p. 2 HB 1042.SL
 
-of the election year. The web site shall not be used for campaign1
-purposes; 2
-(d) Activities that are part of the normal and regular conduct of3
-the office or agency; and 4
-(e) De minimis use of public facilities by statewide elected5
-officials and legislators incidental to the preparation or delivery6
-of permissible communications, including written and verbal7
-communications initiated by them of their views on ballot8
-propositions that foreseeably may affect a matter that falls within9
-their constitutional or statutory responsibilities.10
-(3) As to state officers and employees, this section operates to11
-the exclusion of RCW 42.17A.555. 12
-Sec. 3.  RCW 42.52.185 and 2011 c 60 s 31 are each amended to13
-read as follows: 14
-(1) During the ((twelve-month)) period beginning on December 1st15
-of the year before a general election for a state legislator's16
-election to office and continuing through ((November 30th immediately17
-after)) the date of certification of the  general election, the18
-legislator may not mail, either by regular mail or ((electronic19
-mail))email, to a constituent at public expense a letter, newsletter,20
-brochure, or other piece of literature, except for routine21
-legislative correspondence, such as scheduling, and as follows:22
-(a) The legislator may mail two mailings of newsletters to23
-constituents. All newsletters within each mailing of newsletters must24
-be identical as to their content but not as to the constituent name25
-or address. ((One such mailing may be mailed no later than thirty26
-days after the start of a regular legislative session, except that a27
-legislator appointed during a regular legislative session to fill a28
-vacant seat may have up to thirty days from the date of appointment29
-to send out the first mailing. The other ))Both mailings((may))must be30
-mailed ((no later than sixty days after the end of a regular31
-legislative session ))before the first day of the declaration of32
-candidacy filing period specified in RCW 29A.24.050.33
-(b) The legislator may mail an individual letter to (i) an34
-individual constituent who has contacted the legislator regarding the35
-subject matter of the letter during the legislator's current term of36
-office; (ii) an individual constituent who holds a governmental37
-office with jurisdiction over the subject matter of the letter; or38
-(iii) an individual constituent who has received an award or honor of39
-p. 3 SHB 2106.SL
-
-extraordinary distinction of a type that is sufficiently infrequent1
-to be noteworthy to a reasonable person, including, but not limited2
-to: (A) An international or national award such as the Nobel prize or3
-the Pulitzer prize; (B) a state award such as Washington scholar; (C)4
-an Eagle Scout award; and (D) a Medal of Honor. 5
-(c) In those cases where constituents have specifically indicated6
-that they would like to be contacted to receive regular or periodic7
-updates on legislative matters or been added to a distribution list8
-and provided regular opportunities to unsubscribe from that mailing9
-list, legislators may provide such updates by ((electronic10
-mail))email throughout the legislative session and up until ((thirty11
-days from the conclusion of a legislative session ))the first day of12
-the declaration of candidacy filing period specified in RCW13
-29A.24.050. Legislators may also provide these updates by email14
-during any special legislative session. 15
-(2) ((For purposes of subsection (1) of this section,16
-"legislator" means a legislator who is a "candidate," as defined by17
-RCW 42.17A.005, for any public office.18
-(3))) A violation of this section constitutes use of the19
-facilities of a public office for the purpose of assisting a campaign20
-under RCW 42.52.180. 21
-(((4)))(3) The house of representatives and senate shall22
-specifically limit expenditures per member for the total cost of23
-mailings. Those costs include, but are not limited to, production24
-costs, printing costs, and postage costs. The limits imposed under25
-this subsection apply only to the total expenditures on mailings per26
-member and not to any categorical cost within the total.27
-(((5)))(4) For purposes of this section((,)):28
-(a) "Legislator" means a legislator who is a "candidate," as29
-defined in RCW 42.17A.005, for any public office; and30
-(b) Persons residing outside the legislative district represented31
-by the legislator are not considered to be constituents, but32
-students, military personnel, or others temporarily employed outside33
-of the district who normally reside in the district are considered to34
-be constituents. 35
-NEW SECTION.  Sec. 4.  This act is necessary for the immediate36
-preservation of the public peace, health, or safety, or support of37
-the state government and its existing public institutions, and takes38
-effect immediately.39
-p. 4 SHB 2106.SL
-
-Passed by the House March 15, 2017.
-Passed by the Senate March 1, 2017.
-Approved by the Governor March 31, 2017.
-Filed in Office of Secretary of State March 31, 2017.
+(D) Total premiums paid by benefit package;1
+(E) A listing of large claims defined as annual amounts paid in2
+excess of one hundred thousand dollars including the amount paid, the3
+member enrollment status, and the primary diagnosis.4
+(3) Annually, school districts and their benefit providers shall5
+jointly report to the office of the insurance commissioner on their6
+health insurance-related efforts and achievements to:7
+(a) Significantly reduce administrative costs for school8
+districts;9
+(b) Improve customer service;10
+(c) Reduce differential plan premium rates between employee only11
+and family health benefit premiums;12
+(d) Protect access to coverage for part-time K-12 employees.13
+(4) The information and data shall be submitted in a format and14
+according to a schedule established by the office of the insurance15
+commissioner under RCW 48.02.210 to enable the commissioner to meet16
+the reporting obligations under that section.17
+(5))) Any benefit provider offering a benefit plan by contract or18
+agreement with a school district under subsection (1) of this section19
+shall make available to the school district the benefit plan20
+descriptions and, where available, the demographic information on21
+plan subscribers that the district and benefit provider are required22
+to report to the office of the insurance commissioner under this23
+section. 24
+(((6) This section shall not apply to benefit plans offered in25
+the 1989-90 school year.))26
+NEW SECTION.  Sec. 2.  The following acts or parts of acts are27
+each repealed:28
+(1) RCW 48.02.210  (School district health insurance benefits —29
+Annual report) and 2012 2nd sp.s. c 3 s 5; and 30
+(2) RCW 48.62.181  (School district or educational service31
+district self-insured health and welfare benefits programs —32
+Noncompliance—Notification—Termination) and 2012 2nd sp.s. c 3 s 9.33
+Passed by the House June 30, 2017.
+Passed by the Senate June 30, 2017.
+Approved by the Governor July 6, 2017.
+Filed in Office of Secretary of State July 7, 2017.
 --- END ---
-p. 5 SHB 2106.SL
+p. 3 HB 1042.SL
