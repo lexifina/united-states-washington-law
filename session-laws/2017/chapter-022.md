@@ -1,79 +1,78 @@
 # Chapter 22, Laws of 2017: 65th Legislature
 
 CERTIFICATION OF ENROLLMENT
-HOUSE BILL 1198
+SUBSTITUTE SENATE BILL 5901
 Chapter 22, Laws of 2017
 65th Legislature
-2017 Regular Session
-IMPAIRED PODIATRIC PRACTICING PROGRAM--SUBSTANCE ABUSE MONITORING
-PROGRAM CONTRACT
-EFFECTIVE DATE: 7/23/2017
-Passed by the House February 9, 2017
-  Yeas 92  Nays 6
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate April 6, 2017
-  Yeas 47  Nays 2
+2017 3rd Special Session
+EARLY CHILDHOOD EDUCATION AND ASSISTANCE PROGRAM--FULL IMPLEMENTATION
+DATE
+EFFECTIVE DATE: October 19, 2017
+Passed by the Senate June 29, 2017
+  Yeas 37  Nays 12
 CYRUS HABIB
 President of the Senate
+Passed by the House June 29, 2017
+  Yeas 93  Nays 1
+FRANK CHOPP
+Speaker of the House of Representatives
 CERTIFICATE
-I, Bernard Dean, Chief Clerk of the
-House of Representatives of the
-State of Washington, do hereby
-certify that the attached is HOUSE
-BILL 1198  as passed by House of
-Representatives and the Senate on
-the dates hereon set forth.
-BERNARD DEAN
-Chief Clerk
-Approved April 17, 2017 11:10 AM FILED
-April 17, 2017
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is SUBSTITUTE SENATE
+BILL 5901  as passed by Senate and
+the House of Representatives on the
+dates hereon set forth.
+HUNTER G. GOODMAN
+Secretary
+Approved July 6, 2017 2:48 PM FILED
+July 7, 2017
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to substance abuse monitoring for podiatric1
-physicians and surgeons; and adding a new section to chapter 18.222
-RCW. 3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-NEW SECTION.  Sec. 1.  A new section is added to chapter 18.225
-RCW to read as follows: 6
-(1) To implement an impaired podiatric practitioner program as7
-authorized by RCW 18.130.175, the board shall enter into a contract8
-with a voluntary substance abuse monitoring program. The impaired9
-podiatric practitioner program may include any or all of the10
-following: 11
-(a) Contracting with providers of treatment programs;12
-(b) Receiving and evaluating reports of suspected impairment from13
-any source; 14
-(c) Intervening in cases of verified impairment;15
-(d) Referring impaired podiatric practitioners to treatment16
-programs; 17
-(e) Monitoring the treatment and rehabilitation of impaired18
-podiatric practitioners including those ordered by the board;19
-HOUSE BILL 1198
-Passed Legislature - 2017 Regular Session
+AN ACT Relating to eligibility for the early childhood education1
+and assistance program; and amending RCW 43.215.456.2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
+Sec. 1.  RCW 43.215.456 and 2015 3rd sp.s. c 7 s 12 are each4
+amended to read as follows: 5
+(1) Funding for the program of early learning established under6
+this chapter must be appropriated to the department. Allocations must7
+be made on the basis of eligible children enrolled with eligible8
+providers. 9
+(2) The program shall be implemented in phases, so that full10
+implementation is achieved in the ((2020-21)) 2022-23 school year.11
+(3) For the initial phase of the early learning program in school12
+years 2011-12 and 2012-13, the legislature shall appropriate funding13
+to the department for implementation of the program in an amount not14
+less than the 2009-2011 enacted budget for the early childhood15
+education and assistance program. The appropriation shall be16
+sufficient to fund an equivalent number of slots as funded in the17
+2009-2011 enacted budget. 18
+(4) Beginning in the 2013-14 school year, additional funding for19
+the program must be phased in beginning in school districts providing20
+all-day kindergarten programs under RCW 28A.150.315.21
+SUBSTITUTE SENATE BILL 5901
+Passed Legislature - 2017 3rd Special Session
 State of Washington 65th Legislature 2017 Regular Session
-By Representatives Harris, Cody, and Riccelli
-Read first time 01/13/17.   Referred to Committee on Health Care &
-Wellness.
-p. 1 HB 1198.SL
+By Senate Ways & Means (originally sponsored by Senator Braun)
+READ FIRST TIME 03/23/17.
+p. 1 SSB 5901.SL
 
-(f) Providing education, prevention of impairment, posttreatment1
-monitoring, and support of rehabilitated impaired podiatric2
-practitioners; and 3
-(g) Performing other related activities as determined by the4
-board. 5
-(2) A contract entered into under subsection (1) of this section6
-shall be financed by a surcharge of fifty dollars on each license7
-issuance or renewal to be collected by the department from every8
-podiatric practitioner licensed under this chapter. These moneys must9
-be placed in the health professions account to be used solely for10
-implementation of the impaired podiatric practitioner program.11
-Passed by the House February 9, 2017.
-Passed by the Senate April 6, 2017.
-Approved by the Governor April 17, 2017.
-Filed in Office of Secretary of State April 17, 2017.
+(5) Funding shall continue to be phased in each year until full1
+statewide implementation of the early learning program is achieved in2
+the ((2020-21)) 2022-23 school year, at which time any eligible child3
+shall be entitled to be enrolled in the program. 4
+(6) School districts and approved community -based early learning5
+providers may contract with the department to provide services under6
+the program. The department shall collaborate with school districts,7
+community-based providers, and educational service districts to8
+promote an adequate supply of approved providers. 9
+Passed by the Senate June 29, 2017.
+Passed by the House June 29, 2017.
+Approved by the Governor July 6, 2017.
+Filed in Office of Secretary of State July 7, 2017.
 --- END ---
-p. 2 HB 1198.SL
+p. 2 SSB 5901.SL
