@@ -1,122 +1,108 @@
 # Chapter 32, Laws of 2017: 65th Legislature
 
 CERTIFICATION OF ENROLLMENT
-ENGROSSED SENATE BILL 5042
+HOUSE BILL 2243
 Chapter 32, Laws of 2017
 65th Legislature
-2017 Regular Session
-GROUP LIFE AND DISABILITY INSURANCE--FUNERAL BENEFITS
-EFFECTIVE DATE: 7/23/2017
-Passed by the Senate March 1, 2017
-  Yeas 49  Nays 0
-CYRUS HABIB
-President of the Senate
-Passed by the House April 5, 2017
-  Yeas 97  Nays 0
+2017 3rd Special Session
+GROWTH MANAGEMENT ACT--RURAL SCHOOLS--PUBLIC FACILITIES AND UTILITIES
+EFFECTIVE DATE: October 19, 2017
+Passed by the House June 30, 2017
+  Yeas 78  Nays 15
 FRANK CHOPP
 Speaker of the House of Representatives
+Passed by the Senate June 30, 2017
+  Yeas 30  Nays 19
+CYRUS HABIB
+President of the Senate
 CERTIFICATE
-I, Hunter G. Goodman, Secretary of
-the Senate of the State of
-Washington, do hereby certify that
-the attached is ENGROSSED SENATE
-BILL 5042  as passed by Senate and
-the House of Representatives on the
-dates hereon set forth.
-HUNTER G. GOODMAN
-Secretary
-Approved April 17, 2017 11:23 AM FILED
-April 17, 2017
+I, Bernard Dean, Chief Clerk of the
+House of Representatives of the
+State of Washington, do hereby
+certify that the attached is HOUSE
+BILL 2243  as passed by House of
+Representatives and the Senate on
+the dates hereon set forth.
+BERNARD DEAN
+Chief Clerk
+Approved July 7, 2017 1:44 PM FILED
+July 7, 2017
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to authorizing funeral planning and funeral1
-services as noninsurance benefits under group life and disability2
-insurance policies; and amending RCW 48.24.280 and 48.21.380.3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1.  RCW 48.24.280 and 2016 c 143 s 1 are each amended to5
-read as follows: 6
-(1) A life insurer may include the following noninsurance7
-benefits as part of a policy or certificate of group life insurance,8
-with the prior approval of the commissioner: 9
-(a) Will preparation services; 10
-(b) Financial planning and estate planning services;11
-(c) Probate and estate settlement services; 12
-(d) Grief counseling; ((and))13
-(e) Funeral planning and funeral services, but it must be14
-disclosed that this noninsurance benefit does not constitute an15
-insurance funded prearrangement contract, pursuant to RCW 18.39.255;16
-and17
-(f) Such other services as the commissioner may identify by rule.18
-(2) The commissioner may adopt rules to regulate the disclosure19
-of noninsurance benefits permitted under this section, including but20
-ENGROSSED SENATE BILL 5042
-Passed Legislature - 2017 Regular Session
-State of Washington 65th Legislature 2017 Regular Session
-By Senators Angel, Hobbs, and Wellman
-Read first time 01/11/17.   Referred to Committee on Financial
-Institutions & Insurance.
-p. 1 ESB 5042.SL
+AN ACT Relating to the siting of schools and school facilities;1
+and adding a new section to chapter 36.70A RCW. 2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
+NEW SECTION.  Sec. 1.  A new section is added to chapter 36.70A4
+RCW to read as follows: 5
+(1) This chapter does not prohibit a county planning under RCW6
+36.70A.040 from authorizing the extension of public facilities and7
+utilities to serve a school sited in a rural area that serves8
+students from a rural area and an urban area so long as the following9
+requirements are met: 10
+(a) The applicable school district board of directors has adopted11
+a policy addressing school service area and facility needs and12
+educational program requirements; 13
+(b) The applicable school district has made a finding, with the14
+concurrence of the county legislative authority and the legislative15
+authorities of any affected cities, that the district's proposed site16
+is suitable to site the school and any associated recreational17
+facilities that the district has determined cannot reasonably be18
+collocated on an existing school site, taking into consideration the19
+policy adopted in (a) of this subsection and the extent to which20
+HOUSE BILL 2243
+Passed Legislature - 2017 3rd Special Session
+State of Washington 65th Legislature 2017 3rd Special Session
+By Representatives McCaslin and Barkis
+p. 1 HB 2243.SL
 
-not limited to guidelines regarding the coverage provided under the1
-policy or certificate of insurance. 2
-(3) Those providing the services listed in subsection (1) of this3
-section must be appropriately licensed. 4
-(4) This section does not require the commissioner to approve any5
-particular proposed noninsurance benefit. The commissioner may6
-disapprove any proposed noninsurance benefit that the commissioner7
-determines may tend to promote or facilitate the violation of any8
-other section of this title. 9
-(5) This section does not expand, limit, or otherwise affect the10
-authority and ethical obligations of those who are authorized by the11
-state supreme court to practice law in this state. This section does12
-not limit the prohibition against the unauthorized practice of law13
-under chapter 2.48 RCW. 14
-(6) This section does not affect the application of chapter 21.2015
-RCW. 16
-Sec. 2.  RCW 48.21.380 and 2016 c 143 s 2 are each amended to17
-read as follows: 18
-(1) A disability insurer may include the following noninsurance19
-benefits as part of a policy or certificate of group disability20
-insurance, with the prior approval of the commissioner and where such21
-benefits bear a reasonable relationship to the disability insurance22
-with which they are intended to be offered: 23
-(a) Will preparation services; 24
-(b) Financial planning and estate planning services;25
-(c) Probate and estate settlement services; 26
-(d) Grief counseling; ((and))27
-(e) Funeral planning and funeral services, but it must be28
-disclosed that this noninsurance benefit does not constitute an29
-insurance funded prearrangement contract, pursuant to RCW 18.39.255;30
-and31
-(f) Such other services as the commissioner may identify by rule.32
-(2) The commissioner may adopt rules to regulate the disclosure33
-of noninsurance benefits permitted under this section, including but34
-not limited to guidelines regarding the coverage provided under the35
-policy or certificate of insurance. 36
-(3) Those providing the services listed in subsection (1) of this37
-section must be appropriately licensed. 38
-p. 2 ESB 5042.SL
+vacant or developable land within the growth area meets those1
+requirements; 2
+(c) The county and any affected cities agree to the extension of3
+public facilities and utilities to serve the school sited in a rural4
+area that serves urban and rural students at the time of concurrence5
+in (b) of this subsection; 6
+(d) If the public facility or utility is extended beyond the7
+urban growth area to serve a school, the public facility or utility8
+must serve only the school and the costs of such extension must be9
+borne by the applicable school district based on a reasonable nexus10
+to the impacts of the school, except as provided in subsection (3) of11
+this section; and 12
+(e) Any impacts associated with the siting of the school are13
+mitigated as required by the state environmental policy act, chapter14
+43.21C RCW. 15
+(2) This chapter does not prohibit either the expansion or16
+modernization of an existing school in the rural area or the17
+placement of portable classrooms at an existing school in the rural18
+area. 19
+(3) Where a public facility or utility has been extended beyond20
+the urban growth area to serve a school, the public facility or21
+utility may, where consistent with RCW 36.70A.110(4), serve a22
+property or properties in addition to the school if the property23
+owner so requests, provided that the county and any affected cities24
+agree with the request and provided that the property is located no25
+further from the public facility or utility than the distance that,26
+if the property were within the urban growth area, the property would27
+be required to connect to the public facility or utility. In such an28
+instance, the school district may, for a period not to exceed twenty29
+years, require reimbursement from a requesting property owner for a30
+proportional share of the construction costs incurred by the school31
+district for the extension of the public facility or utility.32
+(4) By December 1, 2023, the department shall report to the33
+governor and the appropriate committees of the legislature about34
+schools outside of urban growth areas that have been built, are under35
+construction, or are planned as a result of the requirements of this36
+act. The report shall include the number, location, and37
+characteristics of the schools; the number of urban and rural38
+students served; and a cost analysis of schools built outside of39
+urban growth boundaries. 40
+p. 2 HB 2243.SL
 
-(4) This section does not require the commissioner to approve any1
-particular proposed noninsurance benefit. The commissioner may2
-disapprove any proposed noninsurance benefit that the commissioner3
-determines may tend to promote or facilitate the violation of any4
-other section of this title. 5
-(5) This section does not expand, limit, or otherwise affect the6
-authority and ethical obligations of those who are authorized by the7
-state supreme court to practice law in this state. This section does8
-not limit the prohibition against the unauthorized practice of law9
-under chapter 2.48 RCW. 10
-(6) This section does not affect the application of chapter 21.2011
-RCW. 12
-(7) This section does not affect wellness programs as described13
-in RCW 48.30.140(6). 14
-Passed by the Senate March 1, 2017.
-Passed by the House April 5, 2017.
-Approved by the Governor April 17, 2017.
-Filed in Office of Secretary of State April 17, 2017.
+Passed by the House June 30, 2017.
+Passed by the Senate June 30, 2017.
+Approved by the Governor July 7, 2017.
+Filed in Office of Secretary of State July 7, 2017.
 --- END ---
-p. 3 ESB 5042.SL
+p. 3 HB 2243.SL
