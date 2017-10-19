@@ -1,388 +1,443 @@
 # Chapter 23, Laws of 2017: 65th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE HOUSE BILL 1266
+SENATE BILL 5969
 Chapter 23, Laws of 2017
 65th Legislature
-2017 Regular Session
-PETROLEUM STORAGE TANK SYSTEMS
-EFFECTIVE DATE: 7/23/2017
-Passed by the House March 6, 2017
-  Yeas 98  Nays 0
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate April 6, 2017
+2017 3rd Special Session
+PUBLIC EMPLOYEE COLLECTIVE BARGAINING--PUBLIC WEBSITE--JOINT
+COMMITTEE ON EMPLOYMENT RELATIONS
+EFFECTIVE DATE: October 19, 2017
+Passed by the Senate June 29, 2017
   Yeas 49  Nays 0
 CYRUS HABIB
 President of the Senate
+Passed by the House June 29, 2017
+  Yeas 93  Nays 1
+FRANK CHOPP
+Speaker of the House of Representatives
 CERTIFICATE
-I, Bernard Dean, Chief Clerk of the
-House of Representatives of the
-State of Washington, do hereby
-certify that the attached is
-SUBSTITUTE HOUSE BILL 1266  as
-passed by House of Representatives
-and the Senate on the dates hereon
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is SENATE BILL 5969 as
+passed by Senate and the House of
+Representatives on the dates hereon
 set forth.
-BERNARD DEAN
-Chief Clerk
-Approved April 17, 2017 11:12 AM FILED
-April 17, 2017
+HUNTER G. GOODMAN
+Secretary
+Approved July 6, 2017 2:49 PM FILED
+July 7, 2017
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to petroleum storage tank systems; amending RCW1
-70.149.010, 70.149.020, 70.149.030, 70.149.040, 70.149.070, and2
-64.70.020; and creating new sections. 3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1.  RCW 70.149.010 and 1995 c 20 s 1 are each amended to5
-read as follows: 6
-It is the intent of the legislature to establish a temporary7
-regulatory program to assist owners and operators of ((heating oil8
-tanks)) petroleum storage tank systems. The legislature finds that it9
-is in the best interests of all citizens for ((heating oil tanks ))10
-petroleum storage tank systems  to be operated safely and for tank11
-leaks or spills to be dealt with expeditiously. The legislature12
-further finds that it is necessary to protect tank owners from the13
-financial hardship related to damaged heating oil tanks. The problem14
-is especially acute because owners and operators of heating oil tanks15
-used for space heating have been unable to obtain pollution liability16
-insurance or insurance has been unaffordable. 17
-Sec. 2.  RCW 70.149.020 and 1995 c 20 s 2 are each amended to18
-read as follows: 19
-SUBSTITUTE HOUSE BILL 1266
-Passed Legislature - 2017 Regular Session
-State of Washington 65th Legislature 2017 Regular Session
-By House Environment (originally sponsored by Representatives
-Peterson, Young, and Fitzgibbon)
-READ FIRST TIME 02/09/17.
-p. 1 SHB 1266.SL
+AN ACT Relating to increasing transparency in public employee1
+collective bargaining through the posting of the content of2
+bargaining agreements and meetings of the joint committee of3
+employment relations; amending RCW 41.80.010; adding a new section to4
+chapter 43.88 RCW; and adding a new section to chapter 41.80 RCW.5
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:6
+NEW SECTION.  Sec. 1.  A new section is added to chapter 43.887
+RCW to read as follows: 8
+(1) To facilitate public inspection of state collective9
+bargaining agreements, the office of financial management must10
+maintain a web site that is accessible to the public of all11
+agreements collectively bargained with state employees under the12
+authority of chapters 28B.52, 41.56, 41.76, 41.80, and 47.64 RCW. In13
+addition, the web site must contain all agreements collectively14
+bargained with persons who are state employees solely for the purpose15
+of collective bargaining under RCW 41.56.026, 41.56.028, 41.56.029,16
+41.56.473, 41.56.510, and 74.39A.270. Tentatively agreed to17
+collective bargaining agreements must be posted to the web site in a18
+searchable format within forty-five days of being submitted to the19
+office of financial management. Revisions and modification to20
+SENATE BILL 5969
+Passed Legislature - 2017 3rd Special Session
+State of Washington 65th Legislature 2017 3rd Special Session
+By Senators Keiser, Braun, Hobbs, Mullet, and Conway; by request of
+Office of Financial Management
+Read first time 06/28/17.
+p. 1 SB 5969.SL
 
-This chapter may be known and cited as the Washington state1
-((heating oil)) pollution liability protection act.2
-Sec. 3.  RCW 70.149.030 and 1995 c 20 s 3 are each amended to3
-read as follows: 4
-((Unless the context clearly requires otherwise, )) The5
-definitions in this section apply throughout this chapter unless the6
-context clearly requires otherwise. 7
-(1) "Accidental release" means a sudden or nonsudden release of8
-heating oil, occurring after July 23, 1995, from operating a heating9
-oil tank that results in bodily injury, property damage, or a need10
-for corrective action, neither expected nor intended by the owner or11
-operator. 12
-(2) "Bodily injury" means bodily injury, sickness, or disease13
-sustained by a person, including death at any time, resulting from14
-the injury, sickness, or disease. 15
-(3)(a) "Corrective action" means those actions reasonably16
-required to be undertaken by the insured to remove, treat,17
-neutralize, contain, or clean up an accidental release in order to18
-comply with a statute, ordinance, rule, regulation, directive, order,19
-or similar legal requirement, in effect at the time of an accidental20
-release, of the United States, the state of Washington, or a21
-political subdivision of the United States or the state of22
-Washington. "Corrective action" includes, where agreed to in writing,23
-in advance by the insurer, action to remove, treat, neutralize,24
-contain, or clean up an accidental release to avert, reduce, or25
-eliminate the liability of the insured for corrective action, bodily26
-injury, or property damage. "Corrective action" also includes actions27
-reasonably necessary to monitor, assess, and evaluate an accidental28
-release. 29
-(b) "Corrective action" does not include: 30
-(i) Replacement or repair of heating oil tanks or other31
-receptacles; or 32
-(ii) Replacement or repair of piping, connections, and valves of33
-tanks or other receptacles. 34
-(4) "Defense costs" include the costs of legal representation,35
-expert fees, and related costs and expenses incurred in defending36
-against claims or actions brought by or on behalf of:37
-p. 2 SHB 1266.SL
+agreements must be posted to the web site within fifteen days of the1
+agreement being signed by both parties. 2
+(2) To facilitate public understanding of state collective3
+bargaining agreements, the office of financial management must4
+prepare a summary of each agreement subject to subsection (1) of this5
+section for posting on the web site by December 20th of the year in6
+which the agreement was negotiated, but no later than the date that7
+the governor submits a request for funding to the legislature. The8
+summary must identify the following information for each agreement:9
+(a) The term of the agreement; 10
+(b) The bargaining units covered by the agreement by state11
+agency; 12
+(c) Base compensation; 13
+(d) Provisions for and rate of overtime pay; 14
+(e) Provisions for and rate of compensatory time;15
+(f) Provisions for and rate of any other compensation including,16
+but not limited to, shift premium pay, on-call pay, stand-by pay,17
+assignment pay, special pay, or employer-provided housing or meals;18
+(g) Provisions for and rate of pay for each paid leave provision;19
+(h) Provisions for and rate of pay for any cash out provisions20
+for compensatory time or paid leave; 21
+(i) Temporary layoff provision; 22
+(j) Any impasse procedure subject to bargaining;23
+(k) Health care benefits provisions expressed as a percentage of24
+cost or as a dollar amount, or in the case of contributions to a25
+third-party benefit fund, the hourly contribution rate to the fund;26
+(l) Any retirement benefit subject to bargaining, or in the case27
+of contributions to a third-party benefit fund, the hourly28
+contribution rate to the fund; 29
+(m) For compensation or fringe benefits with an anticipated cost30
+of fifty thousand dollars or more, a brief description of each31
+component and its cost that comprises the amount funded by the32
+legislature to implement in accordance with RCW 41.80.010(3);33
+(n) Number of bargaining unit members covered by the agreement as34
+of the date submitted to the office of financial management;35
+(o) Content of any agency-specific supplemental agreements36
+affecting (a) through (m) of this subsection; and 37
+(p) Any contract provisions that allow the contract to be38
+reopened during the contract term. 39
+p. 2 SB 5969.SL
 
-(a) The United States, the state of Washington, or a political1
-subdivision of the United States or state of Washington to require2
-corrective action or to recover costs of corrective action; or3
-(b) A third party for bodily injury or property damage caused by4
-an accidental release. 5
-(5) "Director" means the director of the Washington state6
-pollution liability insurance agency or the director's appointed7
-representative. 8
-(6) "Environmental covenant" has the same meaning as defined in9
-RCW 64.70.020.10
-(7) "Facility" has the same meaning as defined in RCW11
-70.105D.020.12
-(8) "Heating oil" means any petroleum product used for space13
-heating in oil-fired furnaces, heaters, and boilers, including stove14
-oil, diesel fuel, or kerosene. "Heating oil" does not include15
-petroleum products used as fuels in motor vehicles, marine vessels,16
-trains, buses, aircraft, or any off-highway equipment not used for17
-space heating, or for industrial processing or the generation of18
-electrical energy. 19
-(((7))) (9) "Heating oil tank" means a tank and its connecting20
-pipes, whether above or below ground, or in a basement, with pipes21
-connected to the tank for space heating of human living or working22
-space on the premises where the tank is located. "Heating oil tank"23
-does not include a decommissioned or abandoned heating oil tank, or a24
-tank used solely for industrial process heating purposes or25
-generation of electrical energy. 26
-(((8))) (10) "Independent remedial action" has the same meaning27
-as defined in RCW 70.105D.020.28
-(11) "Occurrence" means an accident, including continuous or29
-repeated exposure to conditions, that results in a release from a30
-heating oil tank. 31
-(((9))) (12) "Owner or operator" means a person in control of, or32
-having responsibility for, the daily operation of a ((heating oil33
-tank)) petroleum storage tank system. 34
-(((10))) (13) "Petroleum" means any petroleum-based substance35
-including crude oil or any fraction that is liquid at standard36
-conditions of temperature and pressure. The term "petroleum"37
-includes, but is not limited to, petroleum and petroleum-based38
-substances comprised of a complex blend of hydrocarbons, such as39
-motor fuels, jet fuels, distillate fuel oils, residual fuel oils,40
-p. 3 SHB 1266.SL
+(3) For collective bargaining agreements negotiated by1
+institutions of higher education, the institution of higher education2
+must: 3
+(a) Provide the office of financial management with a searchable4
+version of the tentatively agreed to collective bargaining agreements5
+to be posted on the web site identified in subsection (1) of this6
+section to within forty days of submitting the agreements to the7
+office of financial management. 8
+(b) Submit revisions and modifications to agreements to the9
+office of financial management to be posted to the web site10
+identified in subsection (1) of this section within ten days of the11
+agreement being signed by both parties. 12
+(c) Submit a summary of each agreement to the office of financial13
+management by December 10th of the year in which a master agreement14
+was negotiated or within fifteen days of a contract revision. The15
+summary must include the information identified in subsection (2)(a)16
+through (p) of this section. 17
+(4) The office of financial management must also include on the18
+web site any additional information identified in budget instructions19
+developed by the office of financial management or that is otherwise20
+required under RCW 43.88.030. 21
+(5) Information on the web site may include links to salary22
+schedules, pay ranges, and other information on state or federal23
+agency web sites to summarize information. Information may include24
+links to specific language within an agreement to summarize25
+information. 26
+(6) By January 1, 2018, the information under this section must27
+be incorporated into the state expenditure information web site28
+maintained by the legislative evaluation and accountability program29
+committee under RCW 44.48.150. 30
+(7) The summaries of collective bargaining agreements created31
+under this section must not disclose personally identifiable32
+information of any bargaining unit member. 33
+(8) The summaries of collective bargaining agreements created34
+under this section have no legal effect on the interpretation of the35
+agreements. 36
+NEW SECTION.  Sec. 2.  A new section is added to chapter 41.8037
+RCW to read as follows: 38
+p. 3 SB 5969.SL
 
-lubricants, petroleum solvents, used oils, and heating oils. The term1
-"petroleum" does not include propane, asphalt, or any other petroleum2
-product that is not liquid at standard conditions of temperature and3
-pressure. Standard conditions of temperature and pressure are at4
-sixty degrees Fahrenheit and 14.7 pounds per square inch absolute.5
-(14) "Petroleum storage tank system" means a storage tank system6
-that contains petroleum or a mixture of petroleum with de minimis7
-quantities of other substances. The systems include those containing8
-motor fuels, jet fuels, distillate fuel oils, residual fuel oils,9
-lubricants, petroleum solvents, used oils, and heating oils.10
-"Petroleum storage tank system" does not include any storage tank11
-system regulated under chapter 70.105 RCW.12
-(15) "Pollution liability insurance agency" means the Washington13
-state pollution liability insurance agency. 14
-(((11))) (16) "Property damage" means: 15
-(a) Physical injury to, destruction of, or contamination of16
-tangible property, including the loss of use of the property17
-resulting from the injury, destruction, or contamination; or18
-(b) Loss of use of tangible property that has not been physically19
-injured, destroyed, or contaminated but has been evacuated, withdrawn20
-from use, or rendered inaccessible because of an accidental release.21
-(((12))) (17) "Release" means a spill, leak, emission, escape, or22
-leaching into the environment. 23
-(((13))) (18) "Remedial action" has the same meaning as defined24
-in RCW 70.105D.020.25
-(19) "Remedial action costs" means reasonable costs that are26
-attributable to or associated with a remedial action.27
-(((14))) (20) "Tank" means a stationary device, designed to28
-contain an accumulation of heating oil, that is constructed primarily29
-of nonearthen materials such as concrete, steel, fiberglass, or30
-plastic that provides structural support. 31
-(((15))) (21) "Third-party liability" means the liability of a32
-heating oil tank owner to another person due to property damage or33
-personal injury that results from a leak or spill.34
-Sec. 4.  RCW 70.149.040 and 2009 c 560 s 11 are each amended to35
-read as follows: 36
-The director shall: 37
-(1) Design a program, consistent with RCW 70.149.120, for38
-providing pollution liability insurance for heating oil tanks that39
-p. 4 SHB 1266.SL
+(1) A joint committee on employment relations is established,1
+composed of the following members: 2
+(a) Two members with leadership positions in the house of3
+representatives, representing each of the two largest caucuses;4
+(b) The chair and ranking minority member of the house5
+appropriations committee, or its successor, representing each of the6
+two largest caucuses; 7
+(c) Two members with leadership positions in the senate,8
+representing each of the two largest caucuses; 9
+(d) The chair and ranking minority member of the senate ways and10
+means committee, or its successor, representing each of the two11
+largest caucuses; and 12
+(e) One nonvoting member, appointed by the governor, representing13
+the office of financial management. 14
+(2) The committee shall elect a chairperson and a vice15
+chairperson. 16
+(3) The governor or a designee shall convene meetings of the17
+committee. The committee must meet at least six times, generally18
+every two months, for the purpose of consulting with the governor or19
+the governor's designee and institutions of higher education on20
+matters related to collective bargaining with state employees21
+conducted under the authority of this chapter and chapters 41.56,22
+47.64, and 74.39A RCW. The governor or the governor's designee or the23
+institution of higher education may not share internal bargaining24
+notes. 25
+(4) In years when master collective bargaining agreements are26
+negotiated, the committee must meet prior to the start of bargaining27
+to identify goals and objectives for public employee collective28
+bargaining that the governor may take into consideration during29
+negotiations. 30
+(5) One meeting must be convened following the governor's budget31
+submittal to the legislature to consult with the committee regarding32
+the appropriations necessary to implement the compensation and fringe33
+benefit provisions in the master collective bargaining agreements and34
+to advise the committee on the elements of the agreements and on any35
+legislation necessary to implement the agreements.36
+(6) The committee shall, by a majority of the members, adopt37
+rules to govern its conduct as may be necessary or appropriate,38
+including reasonable procedures for calling and conducting meetings39
+of the committee, ensuring reasonable advance notice of each meeting,40
+p. 4 SB 5969.SL
 
-provides up to sixty thousand dollars per occurrence coverage and1
-aggregate limits, and protects the state of Washington from unwanted2
-or unanticipated liability for accidental release claims;3
-(2) Administer, implement, and enforce the provisions of this4
-chapter. To assist in administration of the program, the director is5
-authorized to appoint up to two employees who are exempt from the6
-civil service law, chapter 41.06 RCW, and who shall serve at the7
-pleasure of the director; 8
-(3) Administer the heating oil pollution liability trust account,9
-as established under RCW 70.149.070; 10
-(4) Employ and discharge, at his or her discretion, agents,11
-attorneys, consultants, companies, organizations, and employees as12
-deemed necessary, and to prescribe their duties and powers, and fix13
-their compensation; 14
-(5) Adopt rules under chapter 34.05 RCW as necessary to carry out15
-the provisions of this chapter; 16
-(6) Design and from time to time revise a reinsurance contract17
-providing coverage to an insurer or insurers meeting the requirements18
-of this chapter. The director is authorized to provide reinsurance19
-through the pollution liability insurance program trust account;20
-(7) Solicit bids from insurers and select an insurer to provide21
-pollution liability insurance for third-party bodily injury and22
-property damage, and corrective action to owners and operators of23
-heating oil tanks; 24
-(8) Register, and design a means of accounting for, operating25
-heating oil tanks; 26
-(9) Implement a program to provide advice and technical27
-assistance ((to owners and operators of active and abandoned heating28
-oil tanks if contamination from an active or abandoned heating oil29
-tank is suspected. Advice and assistance regarding administrative and30
-technical requirements may include observation of testing or site31
-assessment and review of the results of reports. If the director32
-finds that contamination is not present or that the contamination is33
-apparently minor and not a threat to human health or the environment,34
-the director may provide written opinions and conclusions on the35
-results of the investigation to owners and operators of active and36
-abandoned heating oil tanks )) on the administrative and technical37
-requirements of this chapter and chapter 70.105D RCW to persons who38
-are conducting or otherwise interested in independent remedial39
-actions at facilities where there is a suspected or confirmed release40
-p. 5 SHB 1266.SL
+and providing for the right of the public to attend each such meeting1
+with enumerated exceptions designed to protect the public's interest,2
+the privacy of individuals, and confidential information used or to3
+be used in collective bargaining, including the specific details of4
+bargaining proposals. 5
+(7) The committee may, by a majority of the members, meet more or6
+less frequently. A quorum of the joint committee is not required for7
+the meeting to take place. Meetings may take place by conference8
+telephone or similar communications equipment so that all persons9
+participating in the meeting can hear each other at the same time.10
+Participation by that method constitutes presence in person at a11
+meeting. 12
+Sec. 3.  RCW 41.80.010 and 2016 sp.s. c 36 s 923 are each amended13
+to read as follows: 14
+(1) For the purpose of negotiating collective bargaining15
+agreements under this chapter, the employer shall be represented by16
+the governor or governor's designee, except as provided for17
+institutions of higher education in subsection (4) of this section.18
+(2)(a) If an exclusive bargaining representative represents more19
+than one bargaining unit, the exclusive bargaining representative20
+shall negotiate with each employer representative as designated in21
+subsection (1) of this section one master collective bargaining22
+agreement on behalf of all the employees in bargaining units that the23
+exclusive bargaining representative represents. For those exclusive24
+bargaining representatives who represent fewer than a total of five25
+hundred employees each, negotiation shall be by a coalition of all26
+those exclusive bargaining representatives. The coalition shall27
+bargain for a master collective bargaining agreement covering all of28
+the employees represented by the coalition. The governor's designee29
+and the exclusive bargaining representative or representatives are30
+authorized to enter into supplemental bargaining of agency-specific31
+issues for inclusion in or as an addendum to the master collective32
+bargaining agreement, subject to the parties' agreement regarding the33
+issues and procedures for supplemental bargaining. This section does34
+not prohibit cooperation and coordination of bargaining between two35
+or more exclusive bargaining representatives. 36
+(b) This subsection (2) does not apply to exclusive bargaining37
+representatives who represent employees of institutions of higher38
+education, except when the institution of higher education has39
+p. 5 SB 5969.SL
 
-from the following petroleum storage tank systems: A heating oil1
-tank; a decommissioned heating oil tank; an abandoned heating oil2
-tank; or a petroleum storage tank system identified by the department3
-of ecology based on the relative risk posed by the release to human4
-health and the environment, as determined under chapter 70.105D RCW,5
-or other factors identified by the department of ecology.6
-(a) Such advice or assistance is advisory only, and is not7
-binding on the pollution liability insurance agency or the department8
-of ecology. As part of this advice and assistance, the pollution9
-liability insurance agency may provide written opinions on whether10
-independent remedial actions or proposals for these actions meet the11
-substantive requirements of chapter 70.105D RCW, or whether the12
-pollution liability insurance agency believes further remedial action13
-is necessary at the facility. As part of this advice and assistance,14
-the pollution liability insurance agency may also observe independent15
-remedial actions. 16
-(b) The agency is authorized to collect, from persons requesting17
-advice and assistance, the costs incurred by the agency in providing18
-such advice and assistance. The costs may include travel costs and19
-expenses associated with review of reports and preparation of written20
-opinions and conclusions. Funds from cost reimbursement must be21
-deposited in the heating oil pollution liability trust account.22
-(c) The state of Washington, the pollution liability insurance23
-agency, and its officers and employees are immune from all liability,24
-and no cause of action arises from any act or omission in providing,25
-or failing to provide, such advice, opinion, conclusion, or26
-assistance; 27
-(10) Establish a public information program to provide28
-information regarding liability, technical, and environmental29
-requirements associated with active and abandoned heating oil tanks;30
-(11) Monitor agency expenditures and seek to minimize costs and31
-maximize benefits to ensure responsible financial stewardship;32
-(12) Study if appropriate user fees to supplement program funding33
-are necessary and develop recommendations for legislation to34
-authorize such fees;35
-(13) Establish requirements, including deadlines not to exceed36
-ninety days, for reporting to the pollution liability insurance37
-agency a suspected or confirmed release from a heating oil tank,38
-including a decommissioned or abandoned heating oil tank, that may39
-pose a threat to human health or the environment by the owner or40
-p. 6 SHB 1266.SL
+elected to exercise its option under subsection (4) of this section1
+to have its negotiations conducted by the governor or governor's2
+designee under the procedures provided for general government3
+agencies in subsections (1) through (3) of this section.4
+(c) If five hundred or more employees of an independent state5
+elected official listed in RCW 43.01.010 are organized in a6
+bargaining unit or bargaining units under RCW 41.80.070, the official7
+shall be consulted by the governor or the governor's designee before8
+any agreement is reached under (a) of this subsection concerning9
+supplemental bargaining of agency specific issues affecting the10
+employees in such bargaining unit. 11
+(3) The governor shall submit a request for funds necessary to12
+implement the compensation and fringe benefit provisions in the13
+master collective bargaining agreement or for legislation necessary14
+to implement the agreement. Requests for funds necessary to implement15
+the provisions of bargaining agreements shall not be submitted to the16
+legislature by the governor unless such requests: 17
+(a) Have been submitted to the director of the office of18
+financial management by October 1 prior to the legislative session at19
+which the requests are to be considered; and 20
+(b) Have been certified by the director of the office of21
+financial management as being feasible financially for the state.22
+The legislature shall approve or reject the submission of the23
+request for funds as a whole. The legislature shall not consider a24
+request for funds to implement a collective bargaining agreement25
+unless the request is transmitted to the legislature as part of the26
+governor's budget document submitted under RCW 43.88.030 and27
+43.88.060. If the legislature rejects or fails to act on the28
+submission, either party may reopen all or part of the agreement or29
+the exclusive bargaining representative may seek to implement the30
+procedures provided for in RCW 41.80.090. 31
+(4)(a)(i) For the purpose of negotiating agreements for32
+institutions of higher education, the employer shall be the33
+respective governing board of each of the universities, colleges, or34
+community colleges or a designee chosen by the board to negotiate on35
+its behalf. 36
+(ii) A governing board of a university or college may elect to37
+have its negotiations conducted by the governor or governor's38
+designee under the procedures provided for general government39
+agencies in subsections (1) through (3) of this section, except that:40
+p. 6 SB 5969.SL
 
-operator of the heating oil tank or the owner of the property where1
-the release occurred; 2
-(14) Within ninety days of receiving information and having a3
-reasonable basis to believe that there may be a release from a4
-heating oil tank, including decommissioned or abandoned heating oil5
-tanks, that may pose a threat to human health or the environment,6
-perform an initial investigation to determine at a minimum whether7
-such a release has occurred and whether further remedial action is8
-necessary under chapter 70.105D RCW. The initial investigation may9
-include, but is not limited to, inspecting, sampling, or testing. The10
-director may retain contractors to perform an initial investigation11
-on the agency's behalf;12
-(15) For any written opinion issued under subsection (9) of this13
-section requiring an environmental covenant as part of the remedial14
-action, consult with, and seek comment from, a city or county15
-department with land use planning authority for real property subject16
-to the environmental covenant prior to the property owner recording17
-the environmental covenant; and18
-(16) For any property where an environmental covenant has been19
-established as part of the remedial action approved under subsection20
-(9) of this section, periodically review the environmental covenant21
-for effectiveness. The director shall perform a review at least once22
-every five years after an environmental covenant is recorded.23
-Sec. 5.  RCW 70.149.070 and 2004 c 203 s 2 are each amended to24
-read as follows: 25
-(1) The heating oil pollution liability trust account is created26
-in the custody of the state treasurer. All receipts from the27
-pollution liability insurance fee collected under RCW 70.149.080 and28
-reinsurance premiums shall be deposited into the account.29
-Expenditures from the account may be used only for the purposes set30
-out under this chapter. Only the director or the director's designee31
-may authorize expenditures from the account. The account is subject32
-to allotment procedures under chapter 43.88 RCW, but no appropriation33
-is required for expenditures. ((Any residue in the account in excess34
-of funds needed to meet administrative costs for January of the35
-following year shall be transferred at the end of the calendar year36
-to the pollution liability insurance program trust account.))37
-(2) Money in the account may be used by the director for the38
-following purposes: 39
-p. 7 SHB 1266.SL
+(A) The governor or the governor's designee and an exclusive1
+bargaining representative shall negotiate one master collective2
+bargaining agreement for all of the bargaining units of employees of3
+a university or college that the representative represents; or4
+(B) If the parties mutually agree, the governor or the governor's5
+designee and an exclusive bargaining representative shall negotiate6
+one master collective bargaining agreement for all of the bargaining7
+units of employees of more than one university or college that the8
+representative represents. 9
+(iii) A governing board of a community college may elect to have10
+its negotiations conducted by the governor or governor's designee11
+under the procedures provided for general government agencies in12
+subsections (1) through (3) of this section. 13
+(b) Prior to entering into negotiations under this chapter, the14
+institutions of higher education or their designees shall consult15
+with the director of the office of financial management regarding16
+financial and budgetary issues that are likely to arise in the17
+impending negotiations. 18
+(c)(i) In the case of bargaining agreements reached between19
+institutions of higher education other than the University of20
+Washington and exclusive bargaining representatives agreed to under21
+the provisions of this chapter, if appropriations are necessary to22
+implement the compensation and fringe benefit provisions of the23
+bargaining agreements, the governor shall submit a request for such24
+funds to the legislature according to the provisions of subsection25
+(3) of this section, except as provided in (c)(iii) of this26
+subsection. 27
+(ii) In the case of bargaining agreements reached between the28
+University of Washington and exclusive bargaining representatives29
+agreed to under the provisions of this chapter, if appropriations are30
+necessary to implement the compensation and fringe benefit provisions31
+of a bargaining agreement, the governor shall submit a request for32
+such funds to the legislature according to the provisions of33
+subsection (3) of this section, except as provided in this subsection34
+(4)(c)(ii) and as provided in (c)(iii) of this subsection.35
+(A) If appropriations of less than ten thousand dollars are36
+necessary to implement the provisions of a bargaining agreement, a37
+request for such funds shall not be submitted to the legislature by38
+the governor unless the request has been submitted to the director of39
+p. 7 SB 5969.SL
 
-(a) Corrective action costs; 1
-(b) Third-party liability claims; 2
-(c) Costs associated with claims administration;3
-(d) Purchase of an insurance policy to cover all registered4
-heating oil tanks, and reinsurance of the policy; and5
-(e) Administrative expenses of the program, including personnel,6
-equipment, supplies, and providing advice and technical assistance.7
-Sec. 6.  RCW 64.70.020 and 2007 c 104 s 3 are each amended to8
-read as follows: 9
-The definitions in this section apply throughout this chapter10
-unless the context clearly requires otherwise. 11
-(1) "Activity or use limitations" means restrictions or12
-obligations created under this chapter with respect to real property.13
-(2) "Agency" means either the department of ecology , the14
-pollution liability insurance agency,  or the United States15
-environmental protection agency, whichever determines or approves the16
-environmental response project pursuant to which the environmental17
-covenant is created. 18
-(3)(a) "Common interest community" means a condominium,19
-cooperative, or other real property with respect to which a person,20
-by virtue of the person's ownership of a parcel of real property, is21
-obligated to pay property taxes or insurance premiums, or for22
-maintenance, or improvement of other real property described in a23
-recorded covenant that creates the common interest community.24
-(b) "Common interest community" includes but is not limited to:25
-(i) An association of apartment owners as defined in RCW26
-64.32.010; 27
-(ii) A unit owners' association as defined in RCW 64.34.020 and28
-organized under RCW 64.34.300; 29
-(iii) A master association as provided in RCW 64.34.276;30
-(iv) A subassociation as provided in RCW 64.34.278; and31
-(v) A homeowners' association as defined in RCW 64.38.010.32
-(4) "Environmental covenant" means a servitude arising under an33
-environmental response project that imposes activity or use34
-limitations. 35
-(5) "Environmental response project" means a plan or work36
-performed for environmental remediation of real property and37
-conducted: 38
-p. 8 SHB 1266.SL
+the office of financial management by October 1 prior to the1
+legislative session at which the request is to be considered.2
+(B) If appropriations of ten thousand dollars or more are3
+necessary to implement the provisions of a bargaining agreement, a4
+request for such funds shall not be submitted to the legislature by5
+the governor unless the request: 6
+(I) Has been submitted to the director of the office of financial7
+management by October 1 prior to the legislative session at which the8
+request is to be considered; and 9
+(II) Has been certified by the director of the office of10
+financial management as being feasible financially for the state.11
+(C) If the director of the office of financial management does12
+not certify a request under (c)(ii)(B) of this subsection as being13
+feasible financially for the state, the parties shall enter into14
+collective bargaining solely for the purpose of reaching a mutually15
+agreed upon modification of the agreement necessary to address the16
+absence of those requested funds. The legislature may act upon the17
+compensation and fringe benefit provisions of the modified collective18
+bargaining agreement if those provisions are agreed upon and19
+submitted to the office of financial management and legislative20
+budget committees before final legislative action on the biennial or21
+supplemental operating budget by the sitting legislature.22
+(iii) In the case of a bargaining unit of employees of23
+institutions of higher education in which the exclusive bargaining24
+representative is certified during or after the conclusion of a25
+legislative session, the legislature may act upon the compensation26
+and fringe benefit provisions of the unit's initial collective27
+bargaining agreement if those provisions are agreed upon and28
+submitted to the office of financial management and legislative29
+budget committees before final legislative action on the biennial or30
+supplemental operating budget by the sitting legislature.31
+(5) ((There is hereby created a joint committee on employment32
+relations, which consists of two members with leadership positions in33
+the house of representatives, representing each of the two largest34
+caucuses; the chair and ranking minority member of the house35
+appropriations committee, or its successor, representing each of the36
+two largest caucuses; two members with leadership positions in the37
+senate, representing each of the two largest caucuses; and the chair38
+and ranking minority member of the senate ways and means committee,39
+or its successor, representing each of the two largest caucuses. The40
+p. 8 SB 5969.SL
 
-(a) Under a federal or state program governing environmental1
-remediation of real property, including chapters 43.21C, 64.44,2
-70.95, 70.98, 70.105, 70.105D, 90.48, and 90.52 RCW;3
-(b) Incident to closure of a solid or hazardous waste management4
-unit, if the closure is conducted with approval of an agency; or5
-(c) Under the state voluntary clean -up program authorized under6
-chapter 70.105D RCW or technical assistance program authorized under7
-chapter 70.149 RCW. 8
-(6) "Holder" means the grantee of an environmental covenant as9
-specified in RCW 64.70.030(1). 10
-(7) "Person" means an individual, corporation, business trust,11
-estate, trust, partnership, limited liability company, association,12
-joint venture, public corporation, government, governmental13
-subdivision, agency, or instrumentality, or any other legal or14
-commercial entity. 15
-(8) "Record," used as a noun, means information that is inscribed16
-on a tangible medium or that is stored in an electronic or other17
-medium and is retrievable in perceivable form. 18
-(9) "State" means a state of the United States, the District of19
-Columbia, Puerto Rico, the United States Virgin Islands, or any20
-territory or insular possession subject to the jurisdiction of the21
-United States. 22
-NEW SECTION.  Sec. 7.  To ensure the adoption of rules will not23
-delay the implementation of remedial actions, the pollution liability24
-insurance agency may implement the technical advice and assistance25
-program expansion to include petroleum storage tank systems through26
-interpretive guidance pending adoption of rules.27
-NEW SECTION.  Sec. 8.  The pollution liability insurance agency28
-may not expand the technical advice and assistance program to include29
-petroleum storage tank systems until January 1, 2018. The pollution30
-liability insurance agency may include heating oil tanks, including31
-abandoned and decommissioned tanks, in the technical advice and32
-assistance program as of the effective date of this section.33
-Passed by the House March 6, 2017.
-Passed by the Senate April 6, 2017.
-Approved by the Governor April 17, 2017.
-Filed in Office of Secretary of State April 17, 2017.
+governor shall periodically consult with the committee regarding1
+appropriations necessary to implement the compensation and fringe2
+benefit provisions in the master collective bargaining agreements,3
+and upon completion of negotiations, advise the committee on the4
+elements of the agreements and on any legislation necessary to5
+implement the agreements. 6
+(6))) If, after the compensation and fringe benefit provisions of7
+an agreement are approved by the legislature, a significant revenue8
+shortfall occurs resulting in reduced appropriations, as declared by9
+proclamation of the governor or by resolution of the legislature,10
+both parties shall immediately enter into collective bargaining for a11
+mutually agreed upon modification of the agreement.12
+(((7))) (6) After the expiration date of a collective bargaining13
+agreement negotiated under this chapter, all of the terms and14
+conditions specified in the collective bargaining agreement remain in15
+effect until the effective date of a subsequently negotiated16
+agreement, not to exceed one year from the expiration date stated in17
+the agreement. Thereafter, the employer may unilaterally implement18
+according to law. 19
+(((8))) (7) For the 2013 -2015 fiscal biennium, a collective20
+bargaining agreement related to employee health care benefits21
+negotiated between the employer and coalition pursuant to RCW22
+41.80.020(3) regarding the dollar amount expended on behalf of each23
+employee shall be a separate agreement for which the governor may24
+request funds necessary to implement the agreement. The legislature25
+may act upon a 2013 -2015 collective bargaining agreement related to26
+employee health care benefits if an agreement is reached and27
+submitted to the office of financial management and legislative28
+budget committees before final legislative action on the biennial or29
+supplemental operating appropriations act by the sitting legislature.30
+(((9))) (8)(a) For the 2015-2017 fiscal biennium, the governor31
+may request funds to implement: 32
+(i) Modifications to collective bargaining agreements as set33
+forth in a memorandum of understanding negotiated between the34
+employer and the service employees international union healthcare35
+1199nw, an exclusive bargaining representative, that was necessitated36
+by an emergency situation or an imminent jeopardy determination by37
+the center for medicare and medicaid services that relates to the38
+safety or health of the clients, employees, or both the clients and39
+employees. 40
+p. 9 SB 5969.SL
+
+(ii) Unilaterally implemented modifications to collective1
+bargaining agreements, resulting from the employer being prohibited2
+from negotiating with an exclusive bargaining representative due to a3
+pending representation petition, necessitated by an emergency4
+situation or an imminent jeopardy determination by the center for5
+medicare and medicaid services that relates to the safety or health6
+of the clients, employees, or both the clients and employees.7
+(iii) Modifications to collective bargaining agreements as set8
+forth in a memorandum of understanding negotiated between the9
+employer and the union of physicians of Washington, an exclusive10
+bargaining representative, that was necessitated by an emergency11
+situation or an imminent jeopardy determination by the center for12
+medicare and medicaid services that relates to the safety or health13
+of the clients, employees, or both the clients and employees. If the14
+memorandum of understanding submitted to the legislature as part of15
+the governor's budget document is rejected by the legislature, and16
+the parties reach a new memorandum of understanding by June 30, 2016,17
+within the funds, conditions, and limitations provided in section18
+204, chapter 36, Laws of 2016 sp. sess., the new memorandum of19
+understanding shall be considered approved by the legislature and may20
+be retroactive to December 1, 2015. 21
+(iv) Modifications to collective bargaining agreements as set22
+forth in a memorandum of understanding negotiated between the23
+employer and the teamsters union local 117, an exclusive bargaining24
+representative, for salary adjustments for the state employee job25
+classifications of psychiatrist, psychiatric social worker (([,])),26
+and psychologist. 27
+(b) For the 2015-2017 fiscal biennium, the legislature may act28
+upon the request for funds for modifications to a 2015-201729
+collective bargaining agreement under (a)(i), (ii), (iii), and (iv)30
+of this subsection if funds are requested by the governor before31
+final legislative action on the supplemental omnibus appropriations32
+act by the sitting legislature. 33
+(c) The request for funding made under this subsection and any34
+action by the legislature taken pursuant to this subsection is35
+limited to the modifications described in this subsection and may not36
+otherwise affect the original terms of the 2015-2017 collective37
+bargaining agreement. 38
+p. 10 SB 5969.SL
+
+(d) ((Subsections [Subsection] )) Subsection (3)(a) and (b) of1
+this section do not apply to requests for funding made pursuant to2
+this subsection. 3
+Passed by the Senate June 29, 2017.
+Passed by the House June 29, 2017.
+Approved by the Governor July 6, 2017.
+Filed in Office of Secretary of State July 7, 2017.
 --- END ---
-p. 9 SHB 1266.SL
+p. 11 SB 5969.SL
