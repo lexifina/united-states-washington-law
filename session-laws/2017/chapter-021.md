@@ -1,153 +1,223 @@
 # Chapter 21, Laws of 2017: 65th Legislature
 
 CERTIFICATION OF ENROLLMENT
-SUBSTITUTE HOUSE BILL 1130
+ENGROSSED SUBSTITUTE SENATE BILL 5898
 Chapter 21, Laws of 2017
 65th Legislature
-2017 Regular Session
-CUSTOMIZED EMPLOYMENT TRAINING PROGRAM--EXPIRATION
-EFFECTIVE DATE: 6/30/2017
-Passed by the House February 15, 2017
-  Yeas 97  Nays 0
-FRANK CHOPP
-Speaker of the House of Representatives
-Passed by the Senate April 6, 2017
-  Yeas 48  Nays 1
+2017 3rd Special Session
+TEMPORARY ASSISTANCE FOR NEEDY FAMILIES--WORKFIRST WORK
+REQUIREMENTS--PARENTS
+EFFECTIVE DATE: October 19, 2017
+Passed by the Senate June 30, 2017
+  Yeas 49  Nays 0
 CYRUS HABIB
 President of the Senate
+Passed by the House June 30, 2017
+  Yeas 92  Nays 1
+FRANK CHOPP
+Speaker of the House of Representatives
 CERTIFICATE
-I, Bernard Dean, Chief Clerk of the
-House of Representatives of the
-State of Washington, do hereby
-certify that the attached is
-SUBSTITUTE HOUSE BILL 1130  as
-passed by House of Representatives
-and the Senate on the dates hereon
+I, Hunter G. Goodman, Secretary of
+the Senate of the State of
+Washington, do hereby certify that
+the attached is ENGROSSED
+SUBSTITUTE SENATE BILL 5898  as
+passed by Senate and the House of
+Representatives on the dates hereon
 set forth.
-BERNARD DEAN
-Chief Clerk
-Approved April 17, 2017 11:09 AM FILED
-April 17, 2017
+HUNTER G. GOODMAN
+Secretary
+Approved July 6, 2017 2:47 PM FILED
+July 7, 2017
 JAY INSLEE
 Governor of the State of Washington
 Secretary of State
  State of Washington
 
-AN ACT Relating to making the customized training program1
-permanent; amending RCW 28B.67.020 and 28B.67.030; repealing RCW2
-28B.67.902; providing an effective date; and declaring an emergency.3
-BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:4
-Sec. 1.  RCW 28B.67.020 and 2012 c 46 s 1 are each amended to5
-read as follows: 6
-(1) The Washington customized employment training program is7
-hereby created to provide training assistance to employers locating8
-or expanding in the state. 9
-(2)(a) Application to receive funding under this program must be10
-made to the board in a form and manner as specified by the board.11
-Successful applicants must receive a training allowance from the12
-board to cover the costs of training at a qualified training13
-institution. Employers may not receive an allowance for training14
-costs which exceed the maximum annual training cost per employee, as15
-established by the board, and are not eligible to receive an16
-allowance or allowances of over five hundred thousand dollars per17
-calendar year. 18
-(b) Allowances must be granted for applicants who meet the19
-following criteria: 20
-SUBSTITUTE HOUSE BILL 1130
-Passed Legislature - 2017 Regular Session
+AN ACT Relating to eligibility for public assistance programs;1
+and amending RCW 74.08A.260 and 74.08A.270. 2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:3
+Sec. 1.  RCW 74.08A.260 and 2011 1st sp.s. c 42 s 2 are each4
+amended to read as follows: 5
+(1) Each recipient shall be assessed after determination of6
+program eligibility and before referral to job search. Assessments7
+shall be based upon factors that are critical to obtaining8
+employment, including but not limited to education, availability of9
+child care, history of family violence, history of substance abuse,10
+and other factors that affect the ability to obtain employment.11
+Assessments may be performed by the department or by a contracted12
+entity. The assessment shall be based on a uniform, consistent,13
+transferable format that will be accepted by all agencies and14
+organizations serving the recipient. 15
+(2) Based on the assessment, an individual responsibility plan16
+shall be prepared that: (a) Sets forth an employment goal and a plan17
+for maximizing the recipient's success at meeting the employment18
+goal; (b) considers WorkFirst educational and training programs from19
+which the recipient could benefit; (c) contains the obligation of the20
+recipient to participate in the program by complying with the plan;21
+ENGROSSED SUBSTITUTE SENATE BILL 5898
+Passed Legislature - 2017 3rd Special Session
 State of Washington 65th Legislature 2017 Regular Session
-By House Higher Education (originally sponsored by Representatives
-Haler, Pollet, and Ryu; by request of State Board for Community and
-Technical Colleges)
-READ FIRST TIME 01/27/17.
-p. 1 SHB 1130.SL
+By Senate Ways & Means (originally sponsored by Senator Braun)
+READ FIRST TIME 03/23/17.
+p. 1 ESSB 5898.SL
 
-(i) The employer must have entered into an agreement with a1
-qualified training institution to engage in customized training and2
-the employer must agree to: (A) Upon completion of the training, make3
-a payment to the employment training finance account created in RCW4
-28B.67.030 in an amount equal to one-quarter of the amount of the5
-training allowance; and (B) over the subsequent eighteen months, make6
-monthly or quarterly payments, as specified in the agreement, to the7
-employment training finance account created in RCW 28B.67.030 in an8
-amount equal to three-quarters of the amount of the training9
-allowance. During calendar years 2009 and 2010, participants may10
-delay payments due under this section for up to eighteen months. The11
-payments into the employment training finance account provided for in12
-this section do not constitute payment to the institution.13
-(ii) When hiring, the employer must make good faith efforts, as14
-determined by the board, to hire from trainees in the participant's15
-training program. The agreement with the qualified training16
-institution provided for in (b)(i) of this subsection must specify17
-terms for reimbursement or additional payment to the employment18
-training finance account by the employer if the participant does not,19
-when hiring, make good faith efforts to hire from trainees in the20
-participant's training program. 21
-(iii) The training allowance may not be used to train workers who22
-have been hired as a result of a strike or lockout.23
-(c) Preference is given to employers with fewer than fifty24
-employees. 25
-(d) Preference is given to training that leads to transferable26
-skills that are interchangeable among different jobs, employers, or27
-workplaces. 28
-(3) Qualified training institutions may enter into agreements29
-with four-year institutions of higher education, as defined in RCW30
-28B.10.016, in accordance with the interlocal cooperation act,31
-chapter 39.34 RCW. 32
-(4) The board and qualified training institutions may solicit and33
-receive gifts, grants, funds, fees, and endowments, in trust or34
-otherwise, from tribal, local, federal, or other governmental35
-entities, as well as private sources, for the purpose of providing36
-training allowances under chapter 112, Laws of 2006. All revenue thus37
-solicited and received must be deposited into the employment training38
-finance account created in RCW 28B.67.030. 39
-p. 2 SHB 1130.SL
+(d) moves the recipient into full-time WorkFirst activities as1
+quickly as possible; and (e) describes the services available to the2
+recipient either during or after WorkFirst to enable the recipient to3
+obtain and keep employment and to advance in the workplace and4
+increase the recipient's wage earning potential over time.5
+(3) Recipients who are not engaged in work and work activities,6
+and do not qualify for a good cause exemption under RCW 74.08A.270,7
+shall engage in self-directed service as provided in RCW 74.08A.330.8
+(4) If a recipient refuses to engage in work and work activities9
+required by the department, the family's grant shall be reduced by10
+the recipient's share, and may, if the department determines it11
+appropriate, be terminated. 12
+(5) The department may waive the penalties required under13
+subsection (4) of this section, subject to a finding that the14
+recipient refused to engage in work for good cause provided in RCW15
+74.08A.270. 16
+(6) In consultation with the recipient, the department or17
+contractor shall place the recipient into a work activity that is18
+available in the local area where the recipient resides.19
+(7) Assessments conducted under this section shall include a20
+consideration of the potential benefit to the recipient of engaging21
+in financial literacy activities. The department shall consider the22
+options for financial literacy activities available in the community,23
+including information and resources available through the financial24
+education public-private partnership created under RCW 28A.300.450.25
+The department may authorize up to ten hours of financial literacy26
+activities as a core activity or an optional activity under27
+WorkFirst. 28
+(8)(a) ((From July 1, 2011, through June 30, 2012, )) Subsections29
+(2) through (6) of this section are suspended for a recipient who is30
+a parent or other relative personally providing care for ((one)) a31
+child under the age of two years((, or two or more children under the32
+age of six years )). This suspension applies to both one and two33
+parent families. However, both parents in a two-parent family cannot34
+use the suspension during the same month. ((Beginning July 1, 2012,35
+the department shall phase in the work activity requirements that36
+were suspended, beginning with those recipients closest to reaching37
+the sixty-month limit of receiving temporary assistance for needy38
+families under RCW 74.08A.010(1). The phase in shall be accomplished39
+so that a fairly equal number of recipients required to participate40
+p. 2 ESSB 5898.SL
 
-(5) Qualified training institutions must make good faith efforts1
-to develop training programs using trainers preferred by2
-participants. 3
-(6) For employers who (a) have requested training under the job4
-skills program created under chapter 28C.04 RCW but are not able to5
-participate in the job skills program because the funds have all been6
-committed, and (b) desire to become participants in the Washington7
-customized employment training program, the board shall ensure a8
-seamless process toward participation. 9
-(7) The board may adopt rules to implement this section.10
-(((8) This section expires July 1, 2017.))11
-Sec. 2.  RCW 28B.67.030 and 2013 2nd sp.s. c 4 s 961 are each12
-amended to read as follows: 13
-(1) All payments received from a participant in the Washington14
-customized employment training program created in RCW 28B.67.020 must15
-be deposited into the employment training finance account, which is16
-hereby created in the custody of the state treasurer. Only the state17
-board for community and technical colleges may authorize expenditures18
-from the account and no appropriation is required for expenditures.19
-The money in the account must be used solely for training allowances20
-under the Washington customized employment training program created21
-in RCW 28B.67.020 and for providing up to seventy-five thousand22
-dollars per year for training, marketing, and facilitation services23
-to increase the use of the program. The deposit of payments under24
-this section from a participant ceases when the board specifies that25
-the participant has met the monetary obligations of the program.26
-During the 2013-2015 fiscal biennium, the legislature may transfer27
-from the employment training finance account to the state general28
-fund such amounts as reflect the excess fund balance in the account.29
-(2) All revenue solicited and received under the provisions of30
-RCW 28B.67.020(4) must be deposited into the employment training31
-finance account to provide training allowances. 32
-(3) The definitions in RCW 28B.67.010 apply to this section.33
-(((4) This section expires July 1, 2017.))34
-NEW SECTION.  Sec. 3.  RCW 28B.67.902 (Expiration date—2006 c 11235
-§§ 1-4 and 8) and 2012 c 46 s 4 & 2006 c 112 s 11 are each repealed.36
-p. 3 SHB 1130.SL
+in work activities are returned to those activities each month until1
+the total number required to participate is participating by June 30,2
+2013.)) Nothing in this subsection shall prevent a recipient from3
+participating in the WorkFirst program on a voluntary basis.4
+((Recipients who participate in the WorkFirst program on a voluntary5
+basis shall be provided an option to participate in the program on a6
+part-time basis, consisting of sixteen or fewer hours of activities7
+per week. Recipients also may participate voluntarily on a full-time8
+basis.))9
+(b)(i) The period of suspension of work activities under this10
+subsection provides an opportunity for the legislative and executive11
+branches to oversee redesign of the WorkFirst program. To realize12
+this opportunity, both during the period of suspension and following13
+reinstatement of work activity requirements as redesign is being14
+implemented, a legislative-executive WorkFirst oversight task force15
+is established, with members as provided in this subsection (8)(b).16
+(ii) The president of the senate shall appoint two members from17
+each of the two largest caucuses of the senate. 18
+(iii) The speaker of the house of representatives shall appoint19
+two members from each of the two largest caucuses of the house of20
+representatives. 21
+(iv) The governor shall appoint members representing the22
+department of social and health services, the department of early23
+learning, the department of commerce, the employment security24
+department, the office of financial management, and the state board25
+for community and technical colleges. 26
+(v) The task force shall choose cochairs, one from among the27
+legislative members and one from among the executive branch members.28
+The legislative members shall convene the initial meeting of the task29
+force. 30
+(c) The task force shall: 31
+(i) Oversee the partner agencies' implementation of the redesign32
+of the WorkFirst program and operation of the temporary assistance33
+for needy families program to ensure that the programs are achieving34
+desired outcomes for their clients; 35
+(ii) Determine evidence-based outcome measures for the WorkFirst36
+program, including measures related to equitably serving the needs of37
+historically underrepresented populations, such as English language38
+learners, immigrants, refugees, and other diverse communities;39
+p. 3 ESSB 5898.SL
 
-NEW SECTION.  Sec. 4.  This act is necessary for the immediate1
-preservation of the public peace, health, or safety, or support of2
-the state government and its existing public institutions, and takes3
-effect June 30, 2017.4
-Passed by the House February 15, 2017.
-Passed by the Senate April 6, 2017.
-Approved by the Governor April 17, 2017.
-Filed in Office of Secretary of State April 17, 2017.
+(iii) Develop accountability measures for WorkFirst recipients1
+and the state agencies responsible for their progress toward self-2
+sufficiency; 3
+(iv) Make recommendations to the governor and the legislature4
+regarding: 5
+(A) Policies to improve the effectiveness of the WorkFirst6
+program over time; 7
+(B) Early identification of those recipients most likely to8
+experience long stays on the program and strategies to improve their9
+ability to achieve progress toward self-sufficiency; and10
+(C) Necessary changes to the program, including taking into11
+account federal changes to the temporary assistance for needy12
+families program. 13
+(d) The partner agencies must provide the task force with regular14
+reports on: 15
+(i) The partner agencies' progress toward meeting the outcome and16
+performance measures established under (c) of this subsection;17
+(ii) Caseload trends and program expenditures, and the impact of18
+those trends and expenditures on client services, including services19
+to historically underrepresented populations; and 20
+(iii) The characteristics of families who have been unsuccessful21
+on the program and have lost their benefits either through sanction22
+or the sixty-month time limit. 23
+(e) Staff support for the task force must be provided by senate24
+committee services, the house of representatives office of program25
+research, and the state agency members of the task force.26
+(f) The task force shall meet on a quarterly basis beginning27
+September 2011, or as determined necessary by the task force28
+cochairs. 29
+(g) During its tenure, the state agency members of the task force30
+shall respond in a timely manner to data requests from the cochairs.31
+Sec. 2.  RCW 74.08A.270 and 2007 c 289 s 1 are each amended to32
+read as follows: 33
+(1) Good cause reasons for failure to participate in WorkFirst34
+program components include: (a) Situations where the recipient is a35
+parent or other relative personally providing care for a child under36
+the age of six years, and formal or informal child care, or day care37
+for an incapacitated individual living in the same home as a38
+dependent child, is necessary for an individual to participate or39
+p. 4 ESSB 5898.SL
+
+continue participation in the program or accept employment, and such1
+care is not available, and the department fails to provide such care;2
+or (b) the recipient is a parent with a child under the age of3
+((one)) two years. 4
+(2) A parent claiming a good cause exemption from WorkFirst5
+participation under subsection (1)(b) of this section may be required6
+to participate in one or more of the following, up to a maximum total7
+of twenty hours per week, if such treatment, services, or training is8
+indicated by the comprehensive evaluation or other assessment:9
+(a) Mental health treatment; 10
+(b) Alcohol or drug treatment; 11
+(c) Domestic violence services; or 12
+(d) Parenting education or parenting skills training, if13
+available. 14
+(3) The department shall: (a) Work with a parent claiming a good15
+cause exemption under subsection (1)(b) of this section to identify16
+and access programs and services designed to improve parenting skills17
+and promote child well-being, including but not limited to home18
+visitation programs and services; and (b) provide information on the19
+availability of home visitation services to temporary assistance for20
+needy families caseworkers, who shall inform clients of the21
+availability of the services. If desired by the client, the22
+caseworker shall facilitate appropriate referrals to providers of23
+home visitation services. 24
+(4) Nothing in this section shall prevent a recipient from25
+participating in the WorkFirst program on a voluntary basis.26
+(5) A parent is eligible for a good cause exemption under27
+subsection (1)(b) of this section for a maximum total of ((twelve))28
+twenty-four months over the parent's lifetime. 29
+Passed by the Senate June 30, 2017.
+Passed by the House June 30, 2017.
+Approved by the Governor July 6, 2017.
+Filed in Office of Secretary of State July 7, 2017.
 --- END ---
-p. 4 SHB 1130.SL
+p. 5 ESSB 5898.SL
