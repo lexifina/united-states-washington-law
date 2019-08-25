@@ -1,0 +1,3 @@
+# 23.55.056 Application of regulations
+
+Land located within the Seattle Center Sign Overlay District, as shown on Map A for 23.55.054, is subject to the sign regulations of Chapter 23.55, except as provided in this Part 4 of Chapter 23.55. In the event of a conflict between the provisions of this Part 4 of Chapter 23.55 and other provisions of Chapter 23.55, the provisions of this Part 4 of Chapter 23.55 apply. For a project that vested to Chapter 23.55 prior to August 25, 2019, the provisions of this Part 4 of Chapter 23.55 may be applied to the project at the election of the project applicant as provided by subsection 23.76.026.E. (Ord. 126685, § 46, 2022 [cross-reference and style update]; Ord. 125869, § 4, 2019.)
