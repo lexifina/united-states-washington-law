@@ -1,0 +1,10 @@
+# CCR 6.4A - PETITION FOR ONE HUNDRED EIGHTY-DAY INVOLUNTARY
+
+CCR 6.4A 
+PETITION FOR ONE HUNDRED EIGHTY-DAY INVOLUNTARY 
+TREATMENT OF A MINOR 
+ 
+[RESERVED.] 
+ 
+[Adopted effective January 1, 1974; Amended effective July 31, 1987; Amended effective 
+October 31, 2023.]
