@@ -1,0 +1,9 @@
+# CCR 6.2A - PETITION FOR FOURTEEN-DAY COMMITMENT OF MINORS
+
+CCR 6.2A 
+PETITION FOR FOURTEEN-DAY COMMITMENT OF MINORS 
+ 
+[RESERVED.] 
+ 
+[Adopted effective January 1, 1974; Amended effective July 1, 1987; Amended effective 
+October 31, 2023.]
