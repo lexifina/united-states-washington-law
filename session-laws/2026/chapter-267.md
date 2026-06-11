@@ -1,0 +1,488 @@
+# Chapter 267, Laws of 2026: 69th Legislature
+
+CERTIFICATION OF ENROLLMENT
+ENGROSSED SUBSTITUTE SENATE BILL 6260
+Chapter 267, Laws of 2026
+69th Legislature
+2026 Regular Session
+PUBLIC EDUCATION —FUNDING
+EFFECTIVE DATE: June 11, 2026 —Except for sections 5 and 6, which are 
+contingent.
+Passed by the Senate March 12, 2026
+  Yeas 26  Nays 23
+DENNY HECK
+President of the Senate
+Passed by the House March 11, 2026
+  Yeas 50  Nays 47
+LAURIE JINKINS
+Speaker of the House of 
+Representatives
+CERTIFICATE
+I, Sarah Bannister, Secretary of 
+the Senate of the State of 
+Washington, do hereby certify that 
+the attached is ENGROSSED 
+SUBSTITUTE SENATE BILL 6260  as 
+passed by the Senate and the House 
+of Representatives on the dates 
+hereon set forth.
+SARAH BANNISTER
+Secretary
+Approved April 1, 2026 9:59 AM FILED
+April 1, 2026
+BOB FERGUSON
+Governor of the State of Washington
+Secretary of State
+ State of Washington
+
+AN ACT Relating to efficiencies and programming changes in public 1
+education; amending RCW 28A.160.200, 28A.300.072, 28A.405.415, 2
+28A.600.402, and 28A.600.402; reenacting and amending RCW 3
+28A.500.015; and providing contingent effective dates.4
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:5
+Sec. 1.  RCW 28A.160.200  and 1995 1st sp.s. c 10 s 2 are each 6
+amended to read as follows: 7
+(1) The superintendent shall develop a reimbursement schedule to 8
+pay districts for the cost of student transportation vehicles 9
+purchased after September 1, 1982. While it is the responsibility of 10
+each district to select and pay for each student transportation 11
+vehicle purchased by the district, each district shall be paid a sum 12
+based on the category of vehicle, anticipated lifetime of vehicles of 13
+this category, and state reimbursement rate for the category plus 14
+inflation as recognized by the reimbursement schedule established in 15
+this section as set by the superintendent. Categories and 16
+reimbursement rates of vehicles shall be those established under RCW 17
+28A.160.195. The accumulated value of the payments and the potential 18
+investment return thereon shall be designed to be equal to the 19
+replacement cost of the vehicle less its salvage value at the end of 20
+its anticipated lifetime. Beginning with buses that are scheduled for 21
+ENGROSSED SUBSTITUTE SENATE BILL 6260
+AS AMENDED BY THE HOUSE
+Passed Legislature - 2026 Regular Session
+State of Washington 69th Legislature 2026 Regular Session
+By Senate Ways & Means (originally sponsored by Senators Wellman and 
+C. Wilson; by request of Office of Financial Management)
+READ FIRST TIME 03/02/26.
+p. 1 ESSB 6260.SL
+
+depreciation payments as of September 2025 and those qualifying for 1
+payments after that date, the superintendent shall use a minimum 2
+anticipated lifetime of 120 months for category A buses and 180 3
+months for category C and D buses.  The superintendent shall revise at 4
+least annually the reimbursement payments based on the current and 5
+anticipated future cost of comparable categories of transportation 6
+equipment. Reimbursements to school districts for approved 7
+transportation equipment shall be placed in a separate transportation 8
+vehicle fund established for each school district under RCW 9
+28A.160.130. However, educational service districts providing student 10
+transportation services pursuant to RCW 28A.310.180(4) and receiving 11
+moneys generated pursuant to this section shall establish and 12
+maintain a separate transportation vehicle account in the educational 13
+service district's general expense fund for the purposes and subject 14
+to the conditions under RCW 28A.160.130 and 28A.320.300.15
+(2) To the extent possible, districts shall operate vehicles 16
+acquired under this section not less than the number of years or 17
+useful lifetime now, or hereafter, assigned to the category of 18
+vehicles by the superintendent. School districts shall properly 19
+maintain the transportation equipment acquired under the provisions 20
+of this section, in accordance with rules established by the office 21
+of the superintendent of public instruction. If a district fails to 22
+follow generally accepted standards of maintenance and operation, the 23
+superintendent of public instruction shall penalize the district by 24
+deducting from future reimbursements under this section an amount 25
+equal to the original cost of the vehicle multiplied by the fraction 26
+of the useful lifetime or miles the vehicle failed to operate.27
+(3) The superintendent shall annually develop a depreciation 28
+schedule to recognize the cost of depreciation to districts 29
+contracting with private carriers for student transportation. 30
+Payments on this schedule shall be a straight line depreciation based 31
+on the original cost of the appropriate category of vehicle.32
+(4) For a zero-emission school bus, the superintendent shall 33
+adjust the district's reimbursement payments generated by that 34
+purchase by reducing the quote for that category of vehicle to 33 35
+percent of the quote in the 2025-26 through 2027-28 school years. 36
+Nothing in this subsection shall be construed to prevent the final 37
+depreciation payment from being based on the lowest bid in the 38
+appropriate bus category for zero emission buses for that school 39
+year.40
+p. 2 ESSB 6260.SL
+
+Sec. 2.  RCW 28A.300.072  and 2025 c 342 s 1 are each amended to 1
+read as follows: 2
+(1) The intent of the legislature is to continue and rename 3
+transitional kindergarten as the transition to kindergarten program 4
+and that the program be established in statute with the goal of 5
+assisting eligible children in need of additional preparation to be 6
+successful kindergarten students in the following school year. The 7
+transition to kindergarten program is not part of the state's 8
+statutory program of basic education under RCW 28A.150.200.9
+(2)(a)(i) The office of the superintendent of public instruction 10
+shall administer the transition to kindergarten program and shall 11
+adopt rules under chapter 34.05 RCW for the administration of, the 12
+allocation of state funding for, and minimum standards and 13
+requirements for the transition to kindergarten program in accordance 14
+with this section. 15
+(ii) When developing rules related to the allocation of state 16
+funding, the office of the superintendent of public instruction shall 17
+establish criteria for prioritizing:18
+(A) Schools located within extreme child care access deserts as 19
+determined by the department of children, youth, and families, except 20
+that the office of the superintendent of public instruction must 21
+prioritize funding for existing programs that serve students under 22
+subsection (2)(a)(ii)(B) of this section before providing funding for 23
+new programs located within extreme child care access deserts; and24
+(B) Students who :25
+(I) Qualify for free or reduced-price meals or have a household 26
+income at or below 185 percent of the federal poverty level and lack 27
+access to licensed child care;28
+(II) Are eligible but not scheduled for enrollment in the early 29
+childhood education and assistance program or head start program;30
+(III) Are eligible for or receiving special education in 31
+accordance with the federal individuals with disabilities education 32
+act and chapter 28A.155 RCW; or33
+(IV) Are English learners or multilingual learners.34
+(b) School districts, charter schools ((as allowed by subsection 35
+(7) of this section )), and state-tribal education compact schools 36
+operating a transition to kindergarten program shall adopt policies 37
+regarding eligibility, recruitment, and enrollment for this program 38
+that, at a minimum, meet the requirements of subsection (3) of this 39
+section. 40
+p. 3 ESSB 6260.SL
+
+(3) The rules adopted under subsection (2) of this section must 1
+include, at a minimum, the following requirements for school 2
+districts, charter schools ((as allowed by subsection (7) of this 3
+section)), and state-tribal education compact schools operating a 4
+transition to kindergarten program: 5
+(a)(i) A limitation on program enrollment to eligible children. 6
+Eligible children include only those who: 7
+(A) Have been determined to benefit from additional preparation 8
+for kindergarten; and 9
+(B) Are at least four years old by August 31st of the school year 10
+they enroll in the transition to kindergarten program;11
+(ii) A requirement, as practicable, for school districts, charter 12
+schools ((as allowed by subsection (7) of this section )), and state-13
+tribal education compact schools to prioritize families with the 14
+lowest incomes and children most in need for additional preparation 15
+to be successful in kindergarten when enrolling eligible children in 16
+a transition to kindergarten program; 17
+(iii) Access to the transition to kindergarten program does not 18
+constitute an individual entitlement for any particular child.19
+(b) Except for children who have been excused from participation 20
+by their parents or legal guardians, a requirement that the 21
+Washington kindergarten inventory of developing skills as established 22
+by RCW 28A.655.080 be administered to all eligible children enrolled 23
+in a transition to kindergarten program at the beginning of the 24
+child's enrollment in the program and at least one more time during 25
+the school year ((.));26
+(c) A requirement that all eligible children enrolled in a 27
+transition to kindergarten program be assigned a statewide student 28
+identifier and that the transition to kindergarten program be 29
+considered a separate class or course for the purposes of data 30
+reporting requirements in RCW 28A.320.175((.));31
+(d) A requirement that a local child care and early learning 32
+needs assessment is conducted before beginning or expanding a 33
+transition to kindergarten program that considers the existing 34
+availability and affordability of early learning providers, such as 35
+the early childhood education and assistance programs, head start 36
+programs, and licensed child care centers and family home providers 37
+in the region. Data available through the regionalized data dashboard 38
+maintained by the department of children, youth, and families or any 39
+p. 4 ESSB 6260.SL
+
+other appropriate sources may be used to inform the needs assessment 1
+required by this subsection ((.));2
+(e)(i) A requirement that school districts, charter schools ((as 3
+allowed by subsection (7) of this section )), and state-tribal 4
+education compact schools adhere to guidelines, as developed by the 5
+office of the superintendent of public instruction, related to:6
+(A) Best practices for site readiness of facilities that are used 7
+for the program; 8
+(B) Developmentally appropriate curricula designed to assist in 9
+maintaining high quality programs; and 10
+(C) Professional development opportunities ((.));11
+(ii) The office of the superintendent of public instruction must 12
+develop a process for conducting site visits of any school district, 13
+charter school ((as allowed by subsection (7) of this section )), or 14
+state-tribal education compact school operating a transition to 15
+kindergarten program and provide feedback on elements listed in this 16
+subsection (3)(e)((.));17
+(f) ((A prohibition on charging tuition or other fees to state-18
+funded eligible children for enrollment in a transition to 19
+kindergarten program. )) Authorization to charge sliding scale fees 20
+for enrollment in a transition to kindergarten program, except for 21
+students who are eligible for but not yet placed in the early 22
+childhood education and assistance program or the head start program, 23
+or for children with disabilities entitled to a free appropriate 24
+public education in accordance with the federal individuals with 25
+disabilities education act and chapter 28A.155 RCW; and26
+(g) A prohibition on establishing a policy of excluding an 27
+eligible child due only to the presence of a disability.28
+(4)(a) The office of the superintendent of public instruction, in 29
+collaboration with the department of children, youth, and families, 30
+shall develop statewide coordinated eligibility, recruitment, 31
+enrollment, and selection best practices and provide technical 32
+assistance to those implementing a transition to kindergarten program 33
+to support connections with local early learning providers.34
+(b) School districts, charter schools ((as allowed by subsection 35
+(7) of this section )), and state-tribal education compact schools 36
+must consider the best practices developed under this subsection (4) 37
+when adopting the policies required under subsection (2)(b) of this 38
+section. 39
+p. 5 ESSB 6260.SL
+
+(5) Nothing in this section prohibits school districts, charter 1
+schools ((as allowed by subsection (7) of this section )), and state-2
+tribal education compact schools from blending or colocating a 3
+transition to kindergarten program with other early learning 4
+programs. 5
+(6)(a) Funding for the transition to kindergarten program ((must 6
+be)) is limited to the amounts provided in the omnibus appropriations 7
+act and must be allocated to school districts, charter schools, and 8
+state-tribal education compact schools based on the prioritized 9
+criteria developed by the office of the superintendent of public 10
+instruction under subsection (2)(a)(ii) of this section.11
+(b) Allocations for the transition to kindergarten program are 12
+based on the following formulas: 13
+(i) The distribution formula established under RCW 28A.150.260 14
+(4)(a), (5), (6), (8), and (10)(a) and (b), calculated using the 15
+actual number of annual average full-time equivalent eligible 16
+children enrolled in the program ((. A transition to kindergarten 17
+child must be counted as a kindergarten student for purposes of the 18
+funding calculations referenced in this subsection, but must be 19
+reported separately. )); and20
+(ii) The distribution formula developed in RCW 28A.160.150 21
+through 28A.160.192, calculated using reported ridership for eligible 22
+children enrolled in the program. 23
+(b) ((Beginning in the 2025-26 school year, the annual average 24
+full-time equivalent eligible children enrolled in the program funded 25
+in (a) of this subsection may not exceed the state-funded annual 26
+average full-time equivalent specified in the omnibus appropriations 27
+act. During the 2025-26 and 2026-27 school years, the office of the 28
+superintendent of public instruction must prioritize funding for 29
+programs funded under (a) of this subsection that operated during the 30
+2024-25 school year )) A transition to kindergarten child must be 31
+counted as a kindergarten student for purposes of the funding 32
+calculations referenced in this subsection and for purposes of 33
+calculating special education funding under RCW 28A.150.390(2)(b), 34
+but children enrolled in this program must be reported separately .35
+(c) Funding provided for the transition to kindergarten program 36
+is not part of the state's statutory program of basic education under 37
+RCW 28A.150.200 and must be expended only for the support of 38
+operating a transition to kindergarten program. 39
+p. 6 ESSB 6260.SL
+
+(7) ((Charter schools authorized under RCW 28A.710.080(2) are 1
+immediately permitted to operate a transition to kindergarten program 2
+under this section. Beginning with the 2025-26 school year, any 3
+charter school authorized under RCW 28A.710.080 (1) or (2) is 4
+permitted to operate a transition to kindergarten program under this 5
+section)) Beginning June 30, 2026, and annually thereafter, the 6
+office of the superintendent of public instruction must report to the 7
+office of the governor and the appropriate committees of the 8
+legislature on the planned transition to kindergarten program slot 9
+allotment for the upcoming school year. The report must include the 10
+following information for each school district, charter school, and 11
+state-tribal education compact school that will receive funding for 12
+the program during the upcoming school year:13
+(a) The number of program slots funded;14
+(b) The percentage of students eligible for free or reduced-price 15
+meals during the previous school year; and16
+(c) Whether the school district, charter school, or state-tribal 17
+education compact school is located within, or includes a zip code 18
+defined as, an extreme child care access desert as determined by the 19
+department of children, youth, and families . 20
+Sec. 3.  RCW 28A.500.015  and 2025 c 405 s 1 and 2025 c 404 s 2 21
+are each reenacted and amended to read as follows:22
+(1) Beginning in calendar year 2020 and each calendar year 23
+thereafter, the state must provide state local effort assistance 24
+funding to supplement school district enrichment levies as provided 25
+in this section. 26
+(2)(a) For an eligible school district with an actual enrichment 27
+levy rate that is less than $1.50 per $1,000 of assessed value in the 28
+school district, the annual local effort assistance funding is equal 29
+to the school district's maximum local effort assistance multiplied 30
+by a fraction equal to the school district's actual enrichment levy 31
+rate divided by $1.50 per $1,000 of assessed value in the school 32
+district. 33
+(b) For an eligible school district with an actual enrichment 34
+levy rate that is equal to or greater than $1.50 per $1,000 of 35
+assessed value in the school district, the annual local effort 36
+assistance funding is equal to the school district's maximum local 37
+effort assistance. 38
+p. 7 ESSB 6260.SL
+
+(c) Beginning in calendar year 2022, for state-tribal education 1
+compact schools established under chapter 28A.715 RCW, the annual 2
+local effort assistance funding is equal to the actual enrichment 3
+levy per student as calculated by the superintendent of public 4
+instruction for the previous year for the school district in which 5
+the state-tribal education compact school is located, up to a maximum 6
+per-student amount of $1,550 as increased by inflation from the 2019 7
+calendar year, multiplied by the student enrollment of the state-8
+tribal education compact school in the prior school year.9
+(3) The state local effort assistance funding provided under this 10
+section is not part of the state's program of basic education deemed 11
+by the legislature to comply with the requirements of Article IX, 12
+section 1 of the state Constitution. 13
+(4) The definitions in this subsection apply throughout this 14
+section unless the context clearly requires otherwise.15
+(a) "Eligible school district" means a school district where the 16
+amount generated by a levy of $1.50 per $1,000 of assessed value in 17
+the school district, divided by the school district's total student 18
+enrollment in the prior school year, is less than the state local 19
+effort assistance threshold. 20
+(b) "Inflation" means the implicit price deflator for the 21
+previous calendar year using the official current base, compiled by 22
+the bureau of economic analysis, United States department of 23
+commerce. 24
+(c) "Maximum local effort assistance" means the difference 25
+between the following: 26
+(i) The school district's actual prior school year enrollment 27
+multiplied by the state local effort assistance threshold; and28
+(ii) The amount generated by a levy of $1.50 per $1,000 of 29
+assessed value in the school district. 30
+(d) "Prior school year" means the most recent school year 31
+completed prior to the year in which the state local effort 32
+assistance funding is to be distributed. 33
+(e) "State local effort assistance threshold" means $1,550 per 34
+student, increased for inflation beginning in calendar year 2020.35
+(f) "Student enrollment" means the average annual full-time 36
+equivalent student enrollment, reduced by the alternative learning 37
+experience adjustment. Alternative learning experience adjustment 38
+equals (f)(i) of this subsection minus (f)(ii) of this subsection if 39
+a school district's full-time equivalent student enrollment in 40
+p. 8 ESSB 6260.SL
+
+alternative learning experience courses exceeds ((33)) 25 percent of 1
+average annual full-time equivalent student enrollment.2
+(i) The full-time equivalent students enrolled in an alternative 3
+learning experience course. 4
+(ii) Average annual full-time equivalent student enrollment 5
+multiplied by ((33)) 25 percent. 6
+(5) For districts in a high/nonhigh relationship, the enrollments 7
+of the nonhigh students attending the high school shall only be 8
+counted by the nonhigh school districts for purposes of funding under 9
+this section. 10
+(6) For school districts participating in an innovation academy 11
+cooperative established under RCW 28A.340.080, enrollments of 12
+students attending the academy shall be adjusted so that each 13
+participant district receives its proportional share of student 14
+enrollments for purposes of funding under this section.15
+Sec. 4.  RCW 28A.405.415  and 2023 c 379 s 7 are each amended to 16
+read as follows: 17
+(1) Certificated instructional staff who have attained 18
+certification from the national board for professional teaching 19
+standards shall receive a bonus each year in which they maintain the 20
+certification. The bonus shall be calculated as follows: The annual 21
+bonus shall be $5,000 in the 2007-08 school year. Thereafter, the 22
+annual bonus shall increase by inflation ((, except that the bonus 23
+shall not be increased during the 2013-14 and 2014-15 school years )) 24
+through the 2025-26 school year . 25
+(2)(a) Certificated instructional staff who have attained 26
+certification from the national board for professional teaching 27
+standards shall be eligible for bonuses in addition to that provided 28
+by subsection (1) of this section if the individual is in an 29
+instructional assignment in a school in which at least 70 percent of 30
+the students qualify for the free and reduced-price lunch program.31
+(b) An individual is eligible for bonuses authorized under this 32
+subsection (2) if he or she is in an instructional assignment in a 33
+school that meets the definition of high poverty school as defined in 34
+rule by the office of the superintendent of public instruction in the 35
+school year immediately preceding the school's participation in the 36
+United States department of agriculture's community eligibility 37
+provision. 38
+p. 9 ESSB 6260.SL
+
+(c) For the 2024-25 and 2025-26 school years, individuals are 1
+eligible for bonuses under this subsection if they are in an 2
+instructional assignment in a school providing meals at no charge to 3
+students under RCW 28A.235.135 that met the definition of high 4
+poverty school as defined in rule by the office of the superintendent 5
+of public instruction during the 2022-23 school year.6
+(3) The amount of the additional bonus under subsection (2) of 7
+this section for those meeting the qualifications of subsection (2) 8
+of this section is $5,000. 9
+(4) The bonuses provided under this section are in addition to 10
+compensation received under a district's salary schedule adopted in 11
+accordance with RCW 28A.405.200 and shall not be included in 12
+calculations of a district's average salary and associated salary 13
+limitations under RCW 28A.400.200. 14
+(5) The bonuses provided under this section shall be paid in a 15
+lump sum amount. 16
+Sec. 5.  RCW 28A.600.402  and 2023 c 350 s 1 are each amended to 17
+read as follows: 18
+(1) Students participating in running start programs may be 19
+funded up to a combined maximum enrollment of ((1.4)) 1.2 full-time 20
+equivalents, including school district and institution of higher 21
+education enrollment. 22
+(2) In calculating the combined full-time equivalents, the office 23
+of the superintendent of public instruction: 24
+(a) Must adopt rules to fund the participating student's 25
+enrollment in running start courses provided by the institution of 26
+higher education during the summer academic term, up to a maximum of 27
+10 college credits per student per summer academic term; and28
+(b) May average the participating student's September through 29
+June enrollment to account for differences in the start and end dates 30
+for courses provided by the high school and the institution of higher 31
+education. 32
+(3) Running start programs as a service delivery model and 33
+associated funding levels beyond 1.0 full-time equivalent per student 34
+are not part of the state's statutory program of basic education 35
+under chapter 28A.150 RCW . 36
+(4) The office of the superintendent of public instruction, in 37
+consultation with the state board for community and technical 38
+colleges, the participating institutions of higher education, the 39
+p. 10 ESSB 6260.SL
+
+student achievement council, and the education data center, must 1
+annually track, and report to the fiscal committees of the 2
+legislature, the combined full-time equivalent experience of students 3
+participating in running start programs, including course load 4
+analyses and enrollments by high school and participating 5
+institutions of higher education. 6
+Sec. 6.  RCW 28A.600.402  and 2023 c 350 s 1 are each amended to 7
+read as follows: 8
+(1) Students participating in running start programs may be 9
+funded up to a combined maximum enrollment of 1.4 full-time 10
+equivalents, including school district and institution of higher 11
+education enrollment , except in the 2026-27 and 2027-28 school years, 12
+in which the combined maximum enrollment is 1.3 full-time 13
+equivalents. 14
+(2) In calculating the combined full-time equivalents, the office 15
+of the superintendent of public instruction: 16
+(a) Must adopt rules to fund the participating student's 17
+enrollment in running start courses provided by the institution of 18
+higher education during the summer academic term, up to a maximum of 19
+10 college credits per student per summer academic term; and20
+(b) May average the participating student's September through 21
+June enrollment to account for differences in the start and end dates 22
+for courses provided by the high school and the institution of higher 23
+education. 24
+(3) Running start programs as a service delivery model and 25
+associated funding levels beyond 1.0 full-time equivalent per student 26
+are not part of the state's statutory program of basic education 27
+under chapter 28A.150 RCW . 28
+(4) The office of the superintendent of public instruction, in 29
+consultation with the state board for community and technical 30
+colleges, the participating institutions of higher education, the 31
+student achievement council, and the education data center, must 32
+annually track, and report to the fiscal committees of the 33
+legislature, the combined full-time equivalent experience of students 34
+participating in running start programs, including course load 35
+analyses and enrollments by high school and participating 36
+institutions of higher education. 37
+p. 11 ESSB 6260.SL
+
+NEW SECTION.   Sec. 7.  Section 5 of this act takes effect only if 1
+chapter . . . (Senate Bill No. 6346), Laws of 2026 is not enacted by 2
+June 30, 2026.3
+NEW SECTION.   Sec. 8.  Section 6 of this act takes effect only if 4
+chapter . . . (Senate Bill No. 6346), Laws of 2026 is enacted by June 5
+30, 2026.6
+Passed by the Senate March 12, 2026.
+Passed by the House March 11, 2026.
+Approved by the Governor April 1, 2026.
+Filed in Office of Secretary of State April 1, 2026.
+--- END ---
+p. 12 ESSB 6260.SL
