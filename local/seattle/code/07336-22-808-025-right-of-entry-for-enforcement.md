@@ -1,0 +1,5 @@
+# 22.808.025 Right of entry for enforcement
+
+With the consent of the owner or occupant of a building, premises, or property, or pursuant to a lawfully issued warrant, the Director may enter a building, premises, or property at any reasonable time to perform the duties imposed by this code.
+
+(Ord. 123105, § 4, 2009.)
