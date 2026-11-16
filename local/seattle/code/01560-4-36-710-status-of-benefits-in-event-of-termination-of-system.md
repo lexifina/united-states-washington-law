@@ -1,0 +1,5 @@
+# 4.36.710 Status of benefits in event of termination of system
+
+If the City terminates or partially terminates the retirement system, members shall have a nonforfeitable right to benefits accrued prior to the date of such termination or partial terminations to the extent funded as of that date, or the amounts credited to the employees' accounts. As used in this Section 4.36.710, "terminate" means to discontinue the system completely without a comparable replacement plan; "partially terminate" means to exclude a segment of employees from coverage without the provision of a comparable replacement; and "nonforfeitable" means that a member's or beneficiary's right to an immediate or deferred benefit that arises from the member's City service is unconditional and legally enforceable against the retirement system to the extent then accrued, except that rights to a benefit based upon the City's contribution and completion of a minimum term of City service may be lost by death of the member before the term has expired.
+
+(Ord. 125109, § 53, 2016; Ord. 124574, § 49, 2014; Ord. 111992 § 5, 1984.)
