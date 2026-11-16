@@ -1,0 +1,8 @@
+# 21.28.010 Sewerage system a public utility.
+
+It is necessary for the public health, safety and welfare that the existing sewerage system of the City, in conjunction with the storm and surface water sewers, together with such extensions, additions and improvements thereto as may from time to time be authorized, continue to be maintained, conducted and operated as a public utility of the City within the Seattle Public Utilities. The Seattle Public Utilities shall have jurisdiction over those properties, interests, and physical and intangible rights of every kind and nature
+
+(Seattle 3-18) 21-68
+owned or held by the City within its boundaries which comprise or relate to storm and surface water sewers, including all facilities constructed and to be constructed with moneys from the Drainage and Wastewater Fund, formerly the Sewer Improvement Fund, but excepting such properties, interests and rights under the jurisdiction of the Parks and Recreation Department, the Seattle Center Department, the City Light Department and the Department of Finance and Administrative Services. Nothing contained in this chapter is intended to be nor shall be construed to create or form the basis for any liability on the part of the City, or its officers, employees or agents, for any injury or damage resulting from or by reason of any act or omission in connection with the implementation or enforcement of this chapter on the part of the City by its officers, employees or agents.
+
+(Ord. 123361, § 351, 2010; Ord. 120794, § 279, 2002; Ord. 118396, § 125, 1996; Ord. 118176, § 2(part), 1996; Ord. 84390, § 1, 1955.)
