@@ -1,0 +1,3 @@
+# 15.72.020 Notice—Information
+
+The notice provided for in Section 15.72.010 shall specify a reasonable time, to be stated therein, within which such clearing, cleaning, repair or renewal shall be done, and shall state that in case the owner shall fail to do such clearing or cleaning or to make such repairs or renewals within the time therein specified, the Seattle Department of Transportation will clear or clean the walk or make such repairs or renewal forthwith, and will report to the City Council at its next regular meeting, or as soon thereafter as possible, the date to be definitely stated, an assessment roll showing the lot or parcel of land immediately abutting on that portion of the sidewalk so improved, the cost of such improvement
