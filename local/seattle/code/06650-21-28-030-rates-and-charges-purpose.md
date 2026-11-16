@@ -1,0 +1,5 @@
+# 21.28.030 Rates and charges—Purpose.
+
+The public health, safety, and welfare require that the City fix and collect wastewater rates and charges measured by water consumption and impose the same upon premises in the City for the carrying and discharge of all wastewater and drainage into the municipal sewerage system of the City as presently maintained and operated, together with additions and improvements thereto and extensions thereof, and for the payment of charges of King County Department of Natural Resources (herein called "King County" and formerly Municipality of Metropolitan Seattle ("Metro")) and of Southwest Suburban Sewer District (herein called "Southwest Suburban") for wastewater interception, treatment, and disposal, which sewerage utility rates and charges are fixed in the Seattle Municipal Code; provided that the local improvement district method of providing for the construction of sewers and trunk sewers to serve abutting property shall be continued in the manner provided by law.
+
+(Ord. 118176 § 2(part), 1996; Ord. 111425 § 1, 1983; Ord. 110201, § 1, 1981; Ord. 99454 § 1, 1970; Ord. 91208, § 1, 1962; Ord. 84390, § 3, 1955.)
