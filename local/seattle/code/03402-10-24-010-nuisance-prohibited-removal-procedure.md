@@ -1,0 +1,4 @@
+# 10.24.010 Nuisance prohibited—Removal procedure.
+
+It shall be unlawful for any person to have or permit upon any premises owned, occupied or controlled by them, any nuisance detrimental to health, or any accumulation of filth, garbage, decaying animal or vegetable matter or any animal or human excrement, and it shall be the duty of the Health Officer of the City to cause any such person to be notified to abolish, abate and remove such nuisance, and in case such person shall fail, neglect or refuse to remove the same within three (3) days after receiving such notice, such nuisance may be removed and abated under and by order of the Health Officer, and the person whose duty it was to abate or remove such nuisance, in addition to incurring the penalties in this chapter provided, shall become indebted to the City for the damages, costs and charges incurred by the City by reason of the existence and removal of such nuisance.
+(Ord. 15957 § 13, 1907.)
