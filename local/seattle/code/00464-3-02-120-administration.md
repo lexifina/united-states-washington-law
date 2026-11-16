@@ -1,0 +1,5 @@
+# 3.02.120 ADMINISTRATION
+
+ing Examiner is authorized, on behalf of the City and without further ordinance, to enter into one or more contracts with other public entities, whether pursuant to RCW 39.34.080 or otherwise, under which the Hearing Examiner will provide, and The City of Seattle will be compensated for, those services. Before entering into any contract under this subsection 3.02.120.C, the Hearing Examiner shall obtain the advice of the City Attorney and the Risk Manager as to the contract’s provisions for liability and indemnification. The compensation called for in each contract shall be established by the Hearing Examiner as he or she deems appropriate in each instance, but shall always be designed, at a minimum, to recover the Hearing Examiner’s marginal costs of performing the services. The Hearing Examiner is authorized to accept all monetary compensation received under these contracts for deposit in the General Fund.
+
+(Ord. 125492, § 1, 2017; Ord. 121542 § 1, 2004; Ord. 102228 § 11, 1973.)
