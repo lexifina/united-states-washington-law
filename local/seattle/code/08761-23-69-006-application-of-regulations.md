@@ -1,0 +1,7 @@
+# 23.69.006 Application of regulations.
+
+A. All land located within the Major Institution Overlay District shall be subject to the regulations and requirements of the underlying zone unless specifically modified by this chapter or an adopted master plan. In the event of irreconcilable differences between the provisions of this chapter and the underlying zoning regulations, the provisions of this chapter shall apply.
+
+B. For the University of Washington, notwithstanding subsection A of this section above, the 1998 agreement between The City of Seattle and the University of Washington, or its successor, shall govern relations between the City and the University of Washington, the master plan process (formulation, approval and amendment), uses on campus, uses outside the campus boundaries, off-campus land acquisition and leasing, membership responsibilities of CUCAC, transportation policies, coordinated traffic planning for special events, permit acquisition and conditioning, relationship of current and future master plans to the agreement, zoning and environmental review authority, resolution of disputes, and amendment or termination of the agreement itself. Within the Major Institution Overlay (MIO) Boundaries for the University of Washington, development standards of the underlying zoning may be modified by an adopted master plan, or by an amendment or replacement of the 1998 agreement between the City of Seattle and University of Washington.
+
+(Ord. 120691, § 22, 2001; Ord. 118981 § 3, 1998: Ord. 115002 § 23(part), 1990.)
