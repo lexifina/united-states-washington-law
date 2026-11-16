@@ -1,0 +1,3 @@
+# 11.82.600 Mounting of reflectors.
+
+Every reflector required in Section 11.82.580 shall be mounted on the vehicle at a height not less than twenty inches (20") nor more than sixty inches (60") measured from the center of such lamp or device to the level ground upon which the vehicle stands when such vehicle is without load and shall be of such size and characteristics and so mounted as to be visible at night from all distances within three hundred fifty feet (350') to one hundred feet (100') from such vehicle when directly in front of lawful upper beams of headlamps, except that visibility from a greater distance is herein required of reflectors on certain types of vehicles. (RCW 46.37.060(2)) (Ord. 108200, § 2(11.82.600), 1979.)
