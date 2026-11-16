@@ -1,0 +1,7 @@
+# 18.12.045 Terms and conditions.
+
+The Superintendent may condition the permit or impose such terms and conditions as appropriate to protect the health, safety and welfare of the public and/or the park; to avoid or limit unnecessary interference with other uses or users of the park; to minimize disturbance of the surrounding neighborhood; and to require the user to leave the area under permit in a condition after the activity or event as it was beforehand. For this purpose, the Superintendent may require the user to furnish public liability and property damage insurance, naming the City as an additional insured, in such amounts as reasonably necessary to provide recompense for personal injury or death or property damage to a member of the public as a result of the event or activity; execute an indemnity and/or hold harmless agreement; and/or make a reasonable security deposit or provide a bond.
+
+The terms and conditions of a permit (including providing insurance and/or security deposit) shall not infringe upon rights of petition, assembly, or free expression protected by the First Amendment of the United States Constitution and/or Article I, Sections 3, 4 and 5 of the Washington Constitution. If an applicant asserts that a term or condition proposed by the Superintendent infringes upon a constitutional right, the Superintendent shall have the burden of showing that the proposed term or condition is a reasonable restriction on the time, place and manner of exercising the right and is valid.
+
+(Ord. 113860 § 1(part), 1988.)
