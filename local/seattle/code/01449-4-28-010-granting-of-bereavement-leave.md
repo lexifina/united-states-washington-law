@@ -1,0 +1,5 @@
+# 4.28.010 Granting of bereavement leave
+
+All City employees, including temporary workers who qualify pursuant to subsection 4.20.055.C, and excluding employees covered by that certain collective bargaining agreement entered into between the City and Seattle Police Officers’ Guild, shall be allowed 40 hours off (prorated for part-time employees), usable in full-day increments or increments of one hour, without salary reduction for bereavement purposes in the event of the death of any relative to such officer or employee. Employees shall use their bereavement leave benefit within one year of the death of such relative; however, employees may request, and appointing authorities may grant, extensions of ability to use such leave if the employees submit such request within 30 days of the relative’s death.
+
+(Ord. 127006, § 7, 2024; Ord. 126558, § 4, 2022; Ord. 126010, § 5, 2019; Ord. 122063, § 6, 2006 [cross-reference update]; Ord. 121771, § 8, 2005; Ord. 107905, § 11, 1978; Ord. 100916, § 1, 1972; Ord. 99963, § 1, 1971; Ord. 99753, § 1, 1971.)
