@@ -1,0 +1,5 @@
+# 3.28.830 Confidentiality of files and records.
+
+The Director shall, in the case of unsustained complaints, prepare a summary of the investigation, including a description of the number of witnesses interviewed, the investigative methods employed, and a brief explanation of why the complaint was not sustained. The Director shall provide a copy of the summary to the complainant. The Director shall protect the confidentiality of Department files and records to which s/he has been provided access to the extent permitted by applicable law, in accordance with the provisions of this chapter, and in the same manner and to the same degree as s/he would be obligated to protect attorney-client privileged materials under legal and ethical requirements. The Director shall also be bound by the confidentiality provisions of the Criminal Records Privacy Act (RCW Chapter 10.97) and Public Disclosure Act (RCW Section 42.17.250 et seq.) The Director shall not identify the subject of an investigation in any public report required by this chapter.
+
+(Ord. 120728 § 2(part), 2002.)
