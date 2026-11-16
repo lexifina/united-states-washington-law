@@ -1,0 +1,7 @@
+# 3.126.030 Defense for agent of City in event of accident.
+
+A. Whenever a City owned or leased motor vehicle shall be rented or loaned to or used by a person or persons providing service to the City as an employee or volunteer, the employee or volunteer will be considered an agent of the City and afforded a defense for any action or claim arising from the accident and the City shall pay any proper claims or judgments against the employee or volunteer in connection therewith. In executing agreement(s) for the performance of volunteer services, City department directors shall have authority to provide in such agreement(s), in accordance with rules and regulations adopted by the Director of Finance and Administrative Services, that in the event of an accident arising out of an authorized use of the vehicle, the volunteer will be considered an agent of the City and afforded a defense for any action or claim arising from the accident and the City shall pay any proper claims or judgments against the volunteer in connection therewith.
+
+B. Procedures for investigating and processing or defending the claims or actions shall be those set forth by ordinance authorizing the representation and defense of City officers and employees in connection with any claims for damage and/or litigation arising from conduct, acts or omissions of such officers and employees in the scope and course of employment.
+
+(Ord. 123361, § 66, 2010)
