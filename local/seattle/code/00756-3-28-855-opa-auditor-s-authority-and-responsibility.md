@@ -1,0 +1,24 @@
+# 3.28.855 OPA Auditor's Authority and Responsibility.
+
+A. The OPA Auditor shall review OPA complaint classifications and complaint investigations. Every week the OPA shall notify the Auditor of the complaint classifications made and complaint investigations completed in the previous week, and shall make the case files available to the Auditor. The Auditor may recommend to the OPA that it change a complaint classification or further investigate a complaint, or, as specified elsewhere in this section, require further investigation. If within 10 days after being notified that a case file has been completed the Auditor has not advised the Department of concerns with the investigation, the OPA shall forward the case file to the subject officer's chain of command for review and recommendations. The OPA Auditor may review a completed case file after the OPA has referred the case file to the subject officer's chain of command, but in these instances the OPA Auditor shall not require further investigation.
+
+B. The OPA Auditor may audit any and all OPA records. The purpose of such audits is to support the Auditor's recommendations on the thoroughness, fairness and timeliness of OPA investigations, and on any other Police Department or City policies and practices related to police accountability and police professional conduct. The Auditor shall issue public reports on the results of such audits. The Auditor shall determine the topics, scope and frequency of such audits after consulting at least annually with the OPA Director and OPA Review Board.
+
+C. OPA Auditor May Require Further Investigation of OPA Complaints.
+
+1. The OPA Auditor shall use best efforts to complete audits under subsections A and B of this section without unreasonably delaying review of the case file by the subject officer's chain of command. After reviewing the file, the OPA Auditor may request the Office of Professional Accountability to conduct further investigation. The OPA Auditor shall provide a written statement to the OPA Director identifying the reasons for his or her request for further investigation. Criteria the OPA Auditor should consider include but are not limited to: (1) whether witnesses were contacted and evidence collected; (2) whether interviews were thorough; and (3) whether applicable OPA procedures were followed. In the event the OPA Director disagrees with this recommendation, he or she shall within five days provide the OPA Auditor with a written explanation of the reasons. After giving due consideration to the OPA Director's explanation, the Auditor may require the OPA to conduct the specified further investigation.
+
+D. Secure Temporary Space. The Department shall, upon request of the OPA Auditor, provide secure temporary space for the OPA Auditor to conduct the audits close to the records to be reviewed.
+
+[E. Reserved.]
+
+F. OPA Auditor's Access to Records; Restriction on Access When Criminal Investigation Pending; Return of Records.
+
+1. The OPA Auditor shall have access to all OPA files and records, provided, however, that the OPA Auditor shall not have access to files designated by the OPA as relating to an active criminal investigation of an officer until such time as the Department has given the subject officer written notification of the investigation. The OPA Director shall provide the OPA Auditor with quarterly status reports regarding OPA cases in which criminal investigations are also being undertaken. These status reports shall include the number of ongoing OPA criminal investigations and the month during which each investigation was originated, and the number of new criminal investigations initiated that quarter.
+2. OPA files and records made available to the OPA Auditor are the property of the Police Department and shall not, by operation of this sub-chapter, become the property of the OPA Auditor. The OPA Auditor shall make every reasonable effort to maintain the security of files belonging to the Department while in the OPA Auditor’s possession. Any requests made to the OPA Auditor for OPA files or records, whether through litigation discovery or pursuant to public disclosure, shall be referred to the Chief of Police for response.
+
+3. Upon completion of an audit, the OPA Auditor shall return to the OPA all section files, reports, and records to which he or she has been provided access pursuant to these audit procedures and standards. Following completion of an audit, the OPA Auditor may, however, continue to have access to closed OPA files.
+
+G. OPA Auditor Access to Caseload, Workload and Procedural Information. The OPA Auditor is authorized to request any information on OPA cases, workload, or procedures that he or she finds necessary in order to conduct an ongoing analysis of the Department’s OPA process. The Department shall make the requested information available to the Auditor.
+
+(Ord. 122744, § 7, 2008; Ord. 120728 § 2(part), 2002.)
