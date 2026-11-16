@@ -1,0 +1,5 @@
+# 10.13.200 Invoices required from MPRAF dispensers operating without permit pursuant to RCW 36.71.090.
+
+Every person who dispenses, within the City, MPRAF or any MPRAF food product without a permit, pursuant to RCW 36.71.090 and subsection D of Section 10.13.110, hereof, shall issue to every consumer, food-service establishment, and MPRAF establishment receiving any MPRAF or MPRAF food product from or through such person, a sales invoice containing the following information: the name and business address of the dispenser, the date of the dispensing, the name of the person to whom or the entity to which such MPRAF or MPRAF food product was dispensed, and the quantity and cut (if any) of each species of MPRAF or MPRAF food product dispensed. A copy of each such invoice shall be retained by such person for not less than three (3) years following the date of such invoice and shall be made available to the Director for inspection upon his/her request therefor.
+
+(Ord. 110052 § 1(part), 1981.)
