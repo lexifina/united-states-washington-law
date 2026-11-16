@@ -1,0 +1,15 @@
+# 21.68.080 Area described.
+
+Everyone engaged in the distribution of electrical energy by overhead wires and appurtenances or using or maintaining wires and appurtenances for telephone, telegraph, CATV or other electrical service shall at their own expense remove and place underground all wires and appurtenances used for the purposes stated in this section in the streets, alleys, and other public places within the boundaries of the district described in this section and at the direction, under the supervision of, and in accordance with plans and specifications approved by the Seattle City Council, said district being bounded and described as follows:
+
+Starting at the intersection of the centerline of Pike Street and the east margin of Boren Avenue; thence south along the east margin of Boren Avenue to the north margin of Columbia Street; thence west along the north margin of Columbia Street to the east margin of 7th—8th alley; thence south along the east margin of 7th—8th alley to the south margin of Cherry Street; thence west along the south margin of Cherry Street to the east boundary of the Freeway; thence north along the east boundary of the Freeway to the centerline of Pike Street; thence east along the centerline of Pike Street to the point of beginning;
+
+and as illustrated by the blueprint map marked Exhibit "A," attached to Ordinance 96796 and by this reference made a part of this subchapter.
+
+Also starting at the intersection of the west margin of Broadway and the north margin of East Union Street; thence north along the west margin of Broadway and Broadway East to the south margin of East Roy Street; thence west along the south margin of East Roy Street to the west margin of Belmont Avenue East; thence northerly along the west margin of Belmont Avenue East to the east margin of the State Freeway right-of-way; thence south along the Freeway right-of-way to the centerline of Pike Street; thence easterly along the centerline of Pike Street to the east margin of Boren Avenue; thence southerly along the east margin of Boren Avenue to the north margin of East Union Street; thence easterly along the north margin of East Union Street to the point of beginning;
+
+and as illustrated by the map marked Exhibit "B," attached hereto and by this reference made a part hereof.
+
+Also beginning at the west line of Broadway and the south line of East Pine Street; thence, east along the south line of East Pine Street to the west line of 13th Avenue; thence, south to the north line of East Madison Street; thence, southwesterly along said north line of East Madison Street and Madison Street to the intersection with the east line of Boren Avenue; thence, northwesterly along the east line of Boren Avenue to the east line of SR5; thence along said east line of SR5 to the northeasterly line of Minor Avenue; thence, southeasterly along the northeasterly line of Minor Avenue to the north line of East Union Street; thence, along said north line of East Union Street to
+
+(Seattle 9-23)
