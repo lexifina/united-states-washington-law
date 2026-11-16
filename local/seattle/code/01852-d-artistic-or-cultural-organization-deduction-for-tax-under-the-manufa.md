@@ -1,0 +1,3 @@
+# D. Artistic or Cultural Organization—Deduction for Tax Under the Manufacturing Classification—Value of Articles for Use in Displaying Art Objects or Presenting Artistic or Cultural Exhibitions, Performances, or Programs.
+
+In computing tax, there may be deducted from the measure of tax by persons subject to payment of the tax under the manufacturing classification, the value of articles to the extent manufacturing activities are undertaken by an artistic or cultural organization, as defined in Section 5.30.020, solely for the purpose of manufacturing articles for use by the organization in displaying art objects or presenting artistic or cultural exhibitions, performances, or programs for attendance or viewing by the general public.
