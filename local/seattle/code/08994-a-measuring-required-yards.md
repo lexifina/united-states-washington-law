@@ -1,0 +1,3 @@
+# A. Measuring required yards.
+
+Required yard dimensions shall be horizontal distances, measured perpendicular to the appropriate lot lines (Exhibit A for 23.86.010). For lots with no street frontage, the applicant may designate the front lot line, provided that under the resulting orientation, the area of the front yard is at least 20 percent of the area of the lot or 1,000 square feet whichever is less. If a lot with frontage on more than one street is developed with an existing principal structure, the orientation of the lot for the purpose of current yard requirements shall be the orientation under which the existing structure is most conforming to current yard standards.
