@@ -1,0 +1,11 @@
+# 4.16.090 Complaints, investigations, hearings, and enforcement.
+
+In addition to the powers of the Commission and its Executive Director under SMC Sections 3.70.100 and 3.70.160 to initiate an investigation, an investigation may also be initiated by filing a complaint.
+
+A. Any person may file a complaint alleging a violation of this chapter. If such complaint is filed by a member of the Commission, he or she is then disqualified from participating in any proceedings that may arise from the complaint.
+
+B. The complaint shall be in writing and shall be signed by the complainant. The written complaint shall state the nature of the alleged violation(s), the date(s), time and place of each occurrence, and name of the person(s) alleged to have violated this chapter. The complaint shall be filed with the Executive Director. The complainant shall provide the Executive Director with all available documentation or other evidence to demonstrate a reason for believing that a violation has occurred.
+
+C. Within 30 days after receipt of a complaint, the Executive Director shall review the complaint to determine whether a complaint, on its face, alleges facts that, if true, would constitute a violation of Chapter 4.16. At the request of the Executive Director, the Commission may, for good cause shown, extend the time for completion of the review. If the Commission determines that the review must be completed in less than 30 days in order to avoid prejudice or irreparable harm to the person alleged to have violated this chapter, the Commission shall order the Executive Director to complete the review in a shorter period of time, and the Executive Director shall comply.
+
+D. If the Executive Director determines, after investigation, that there are no reasonable grounds to believe that a violation has occurred, or determines that the violation was inadvertent and minor, the Executive Director shall dismiss the complaint. If the Executive Director does so dismiss the complaint, he or she shall do so in writing, setting forth the facts and the provisions of law upon which the dismissal is based, and shall provide a copy of the written dismissal to the complainant, to the person named in the complaint as the alleged violator and to the Commis-
