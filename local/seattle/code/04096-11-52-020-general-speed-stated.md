@@ -1,0 +1,5 @@
+# 11.52.020 General speed stated.
+
+A. No person shall drive a vehicle on a street, alley or way open to the public at a speed greater than is reasonable and prudent under the conditions and having regard for the actual and potential hazards then existing. In every event speed shall be so controlled as may be necessary to avoid colliding with any person, vehicle or other conveyance on or entering such street, alley or way open to the public in compliance with legal requirements and the duty of all persons to use due care.
+
+B. The driver of every vehicle shall, consistent with the requirements of this section, drive at an appropriate reduced speed when approaching and crossing an intersection or railway grade crossing, when approaching and going around a curve, when approaching a hill crest, when traveling upon any narrow or winding roadway, and when special hazard exists with respect to pedestrians or other traffic or by reason of weather or roadway conditions. (RCW 46.61.400(1) and (3)) (Ord. 108200, § 2(11.52.020), 1979.)
