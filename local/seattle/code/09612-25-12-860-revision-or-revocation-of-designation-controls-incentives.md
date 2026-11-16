@@ -1,0 +1,5 @@
+# 25.12.860 Revision or revocation of designation, controls, incentives
+
+At the end of four years after the effective date of a designating ordinance, the owner may file with the Board an application to revoke designation of a site, improvement, or object as a landmark or an application to modify or revoke the controls or economic incentives previously established with respect thereto. Proceedings with respect to any such application shall proceed in the manner specified in Sections 25.12.370 through 25.12.640; provided that the burden shall be on the owner to demonstrate that a substantial change in circumstances has occurred to justify revision or revocation. Revocation of designation shall have the further effect of the termination of all controls and all present and future benefits from granted economic incentives. Termination of revocation or revision proceedings shall have the effects specified in Section 25.12.850.
+
+(Ord. 126685, § 85, 2022 [cross-reference and style update]; Ord. 118012 § 120A, 1996: Ord. 106348 § 14.03, 1977.)
