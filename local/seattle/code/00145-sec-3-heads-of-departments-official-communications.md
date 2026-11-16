@@ -1,0 +1,3 @@
+# Sec. 3. HEADS OF DEPARTMENTS; OFFICIAL COMMUNICATIONS:
+
+The Mayor shall head the Executive Department; the President of the City Council, the Legislative Department; the Librarian, the Library Department, and the members of the commissions or boards created by this Charter, and the principal unsubordinated officers in departments wherein there is no commission or board shall head their respective departments, but no head of department shall have or exercise any power or authority not provided for elsewhere in this Charter. Official communications between different departments, except as in this Charter otherwise provided, shall be through, or by authority of, the heads of the departments.
