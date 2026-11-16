@@ -1,0 +1,9 @@
+# 2.14.040 Committees to prepare arguments.
+
+A. The City Council President shall appoint committees to prepare arguments on City measures in the election pamphlet. Each committee shall be comprised of three (3) members, who are known to support the argument to be made. The Executive Director shall make a recommendation for the membership of the committees to the President of the City Council. If a political committee has filed a statement of organization as contemplated by SMC Section 2.04.160 for or against a measure, the Executive Director shall first solicit recommendations from the committee.
+
+B. Each committee shall prepare and submit to the Executive Director an opening argument, and, if an opposing argument is submitted, after reviewing the opposing argument, the committee shall submit a rebuttal. The opening argument and the rebuttal argument shall be submitted within the respective deadlines established pursuant to SMC Section 2.14.100. The Committee may also submit an address, phone number, e-mail address, and web address for publication in the election pamphlet that the public may use in communicating with the committee or, with the organization’s consent, an organization selected by the committee.
+
+C. Each committee shall elect its own presiding officer and arrange for the conduct of its affairs. A committee may fill a vacancy occurring in its membership by appointment. A committee may appoint a nonvoting advisory committee containing not more than five (5) members. Neither the members of a committee appointed to prepare an argument nor the members of an advisory committee shall be compensated for their service. The term of office of a committee member shall expire and the committee shall be dissolved upon completion of its task.
+
+(Ord. 120833 § 3, 2002; Ord. 117629 § 4, 1995; Ord. 112213 § 1(part), 1985.)
