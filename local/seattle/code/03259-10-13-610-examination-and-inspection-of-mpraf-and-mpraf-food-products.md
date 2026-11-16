@@ -1,0 +1,7 @@
+# 10.13.610 Examination and inspection of MPRAF and MPRAF food products.
+
+A. Examination and Inspection. The Director may examine and inspect, as frequently as may be necessary, all MPRAF and MPRAF food products in MPRAF establishments to ensure that the same has been prepared, processed, dispensed, and otherwise handled in a manner conforming to the requirements of this chapter and is appropriately labeled, and is wholesome and not adulterated.
+
+B. Taking of Samples. MPRAF and MPRAF food products, whether fresh or frozen, and prepackaged or otherwise, may be examined and sampled by the Director as often as may be necessary to determine whether they are appropriately labeled, and are wholesome and not adulterated; and such samples as may reasonably be required by the Director shaft be given to the Department without compensation therefor. Whenever a sample is obtained by the Department in the course of any inspection, prior to the use, destruction, or consumption of the sample or prior to the removal of the sample from the MPRAF establishment, whichever is earlier, the person in charge of the MPRAF establishment shall be given a receipt describing the sample obtained. Whenever an analysis is made of such sample, a copy of the results of such analysis shall be
+furnished promptly to the person in charge of the MPRAF establishment from which such sample was obtained.
+(Ord. 110052 § 1(part), 1981.)
