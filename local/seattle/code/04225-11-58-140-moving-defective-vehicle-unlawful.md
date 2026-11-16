@@ -1,0 +1,4 @@
+# 11.58.140 Moving defective vehicle unlawful.
+
+No person shall drive or move, and no vehicle owner shall cause or knowingly permit to be driven or moved, upon any street, alley or way open to the public any vehicle or combination of vehicles that is in such unsafe condition as to endanger any person, is not at all times equipped in the manner required by Chapters 11.80, 11.82, 11.84, 11.86, and 11.88 or the equipment of which is not in a proper working condition and adjustment as required by those chapters or by rules issued by the Washington state patrol or contains any parts in violation of this title or rules issued by the Washington state patrol. This section shall not be construed to prevent the operation of any such defective vehicle to a place for correction of defective equipment in the manner directed by any peace officer or representative of the State Patrol. (RCW 46.32.060 and 46.37.010)
+(Ord. 122742, § 22, 2008; Ord. 108200, § 2(11.58.140), 1979.)
