@@ -1,0 +1,10 @@
+# 3.28.920 Access to and confidentiality of files and records.
+
+A. For the purpose of reviewing the OPA complaint handling process, the OPA Review Board shall have access to unredacted complaint forms of all OPA complaints and unredacted files of all closed OPA investigations, except for information the OPA would be required to withhold from persons not members of criminal justice agencies pursuant to the Criminal Records Privacy Act (Chapter 10.97 RCW) as it now exists and may hereafter be amended. The OPA Review Board shall have access to summary information necessary for its reporting obligations as set forth in Section 3.28.910 of this chapter.
+
+B. In discharging their responsibilities, OPA Review Board members shall protect the confidentiality of Department files to which they have been provided access. OPA Review Board members shall not disclose information in these Department files and records except in the reports required by ordinance. OPA Review Board reports shall not contain identifying information about anyone involved in an OPA complaint or OPA investigation other than the OPA Director. “Identifying information” is defined as name, badge number, physical description, address, telephone number, email address, photographs or drawings, or any other unique identifying numbers such as driver’s license, employee, vehicle or social security numbers. In the event of a public disclosure request pursuant to the Public Disclosure Act (RCW 42.17.250 et seq.), the OPA Review Board shall not disclose any information contained in OPA complaint forms or in files on closed OPA investigations, and shall transmit all such requests to the OPA Director for response.
+
+C. Indemnification and defense of OPA Review Board members is governed by Chapter 4.64 SMC. It is outside the scope of OPA Review Board members’ assignments to disclose information in Department files and records other than as allowed in subsection B of this section.
+(Ord. 122126 § 1, 2006; Ord. 120728 § 2(part), 2002.)
+
+---
