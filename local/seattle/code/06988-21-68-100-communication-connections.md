@@ -1,0 +1,5 @@
+# 21.68.100 Communication connections
+
+Upon receipt of notice of intent to underground electric facilities from the City Light Department, any affected owners or operators of telephone, telegraph, CATV, fiber optic cables, or other services within the district described in Section 21.68.080 shall notify each of their customers and/or property owners within the district that the service shall be thereafter available only from such underground facilities. When the construction of undergrounded facilities is completed, facility owners shall notify each of their customers and/or property owners of the date that overhead services will be terminated. Property owners and/or customers desiring continued electric services within the district shall, within 90 days of receiving notice that overhead services will be terminated, provide at their own expense on their own property necessary underground facilities for conducting such services from such underground facilities to any building and structure on their property.
+
+(Ord. 126853, § 3, 2023; Ord. 123361, § 369, 2010; Ord. 96796, § 4, 1968.)
