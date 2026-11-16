@@ -1,0 +1,5 @@
+# 11.25.150 Alternative terms; agreement.
+
+If the Chief of Police denies a specific request in a timely submitted parade permit application, he or she shall issue a permit with alternative terms or conditions that are consistent with this Chapter. The Chief shall state in writing the reasons for denying or modifying the requested terms. The Chief or the Special Events Committee may attempt to reach agreement with the applicant on the terms of the permit. Should agreement not be reached, the Chief of Police shall issue a permit as provided in this Chapter, and shall notify the applicant of the applicant’s rights to administrative or judicial review as provided in SMC 11.25.180. Nothing in this section requires an applicant to meet, confer with or speak with the Chief of Police. Applicants are also not required to reach agreement with the Chief. An applicant may timely request an administrative review whether or not any attempts at agreement have been made by any party.
+
+(Ord. 122999, § 2, 2009)
