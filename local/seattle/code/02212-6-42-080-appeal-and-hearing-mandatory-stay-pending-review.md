@@ -1,0 +1,22 @@
+# 6.42.080 Appeal and hearing—Mandatory stay pending review.
+
+A. Any person aggrieved by the action of the Director in refusing to issue or renew any license under this chapter or in temporarily or permanently suspending or revoking any license issued under this chapter shall have the right to appeal such action to the Hearing Examiner by filing a notice of appeal with the Director within ten (10) days of receiving notice of the action from which appeal is taken.
+
+B. The Hearing Examiner, upon receipt of a timely notice of appeal, shall set a date for hearing such appeal. The Examiner shall hear testimony, take evidence, and may hear oral argument and receive written briefs. Except in cases of summary suspension or revocation of licenses because of immediate threat of serious injury or damage to person or property pursuant to Section 6.42.070 B of this chapter, the filing of such appeal shall stay the action of the Director, pending the decision of the Hearing Examiner. If the Department denies a license application, and if the license applicant files a notice of appeal with the Hearing Examiner, the Director shall immediately issue the license applicant a temporary license. The temporary license shall authorize the license applicant to operate a panoram in the same manner as if the license had been granted, pending the Hearing Examiner’s decision. If a license applicant is issued a temporary license, the license applicant shall pay the fee charged for a panoram license under SMC Section 6.42.030 at the time the applicant receives the temporary license. If the temporary license issued under this subsection is still in effect at the end of a calendar year, then the license applicant must pay the fee charged for a panoram license under SMC Section 6.42.030 for the next calendar year.
+
+1. If the Hearing Examiner affirms the Director’s license denial, the temporary license shall remain in effect pending a motion for reconsideration before the Hearing Examiner and, in addition (a) if the license applicant does not timely file for judicial review, then only until the expiration of the time allowed to file an application for a writ of review under Chapter 7.16 RCW; or (b) if the license applicant does timely file an application for a writ of review, then only until the court either issues a writ or denies the writ application.
+
+2. If the Hearing Examiner dismisses the license denial with prejudice, the Department shall immediately issue a panoram license.
+
+3. If the Hearing Examiner dismisses the license denial without prejudice, the temporary license shall remain in effect the five (5) additional business days, at the end of which time the Department must either reissue a denial or issue a panoram license. If the Director reissues the denial, then the temporary license will continue in effect according to the procedures set forth in subsection B of this section.
+
+C. In the conduct of such hearing the Hearing Examiner shall have authority to issue subpoenas for the attendance of witnesses and/or production of documents, hold conferences for the settlement or simplification of issues, administer oaths and affirmations, examine witnesses, receive and rule upon the admissibility of evidence, and take notice of judicially cognizable facts and other general, technical or scientific facts within his or her specialized knowledge. In ruling upon the admissibility of evidence, the Hearing Examiner shall give effect to rules of privilege recognized by law and may exclude incompetent, irrel-
+
+(Seattle 12-15)
+evant, immaterial, and unduly repetitious evidence, but may admit and consider any evidence which possesses probative value commonly accepted by reasonably prudent persons in the conduct of their affairs.
+
+D. The decision of the Hearing Examiner on an appeal from a decision of the Director shall be based upon a preponderance of the evidence. The burden of proof shall be upon the Director.
+
+E. The Director shall stay enforcement of a decision of the Hearing Examiner affirming suspension or revocation of a license pending a motion for reconsideration before the Hearing Examiner, and shall stay enforcement of such decision (1) if no application for judicial review is timely filed, then only until the expiration of time allowed to file such application under RCW Chapter 7.16; or (2) if an application for judicial review is timely filed, then only until a writ is issued or the application for writ has been denied.
+
+(Ord. 117585 § 1, 1995: Ord. 112900 § 7(part), 1986.)
