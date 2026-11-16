@@ -1,0 +1,10 @@
+# 25.21.054 Relationship between Landmark Board review and responsibilities of other City departments
+
+The function of the Landmarks Board under Section 25.21.060 is to review public or private applications for certificates of approval to demolish, alter, or construct buildings, structures, and site elements located within the District, for consistency with the landmarks criteria prescribed in Section 25.21.110. It is not the function of the Landmarks Board to regulate the use of property within the District, which is the responsibility of the Seattle Department of Construction and Inspections, or to manage the use of City owned property within the District, which is the responsibility of the Department of Parks and Recreation.
+
+Privately owned properties located in the Landmark District are not located in Discovery Park, and therefore are not subject to the Discovery Park Long Range Development Plan or to the authority of the Department of Parks and Recreation.
+
+City owned properties located in the Landmark District are within the boundaries of Discovery Park and their management and use shall be consistent with the Discovery Park Long Range Development Plan. The Superintendent of Parks, with the advice of the Seattle Board of Parks and Recreation Commissioners, is the principal authority in matters relating to implementation of the Discovery Park Long-Range Development Plan, including City-owned properties within the Landmark District. The Superintendent of Parks has the primary responsibility for managing and maintaining these properties within the District, subject to the authority of the Landmarks Board as described in this Chapter 25.21. Therefore, all matters affecting the use and operation of these City-owned properties shall be approved by the Superintendent of Parks with advice from the Board of Parks and Recreation Commissioners.
+(Ord. 126380, § 3, 2021 [board name change]; Ord. 124919, § 212, 2015 [department name change and style update]; Ord. 122750, § 1, 2008.)
+
+(Seattle 12-24)
