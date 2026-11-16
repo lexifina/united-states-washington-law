@@ -1,0 +1,3 @@
+# 4.20.130 Substitution of lower classification position
+
+The heads of departments, at their discretion and with approval of the Seattle Human Resources Director or his/her designee may, when a position is provided for herein substitute a lower level classification in the same line of work temporarily, and may fill that position as provided by personnel rules. The heads of departments, at their discretion, may terminate this substitution of the lower level classification and reinstate the higher position as originally provided herein; such position also to be filled in accordance with personnel rules. (Ord. 124567, § 37, 2014 [department head name change]; Ord. 123361, § 80, 2010; Ord. 97330, § 47.2, 1968.)
