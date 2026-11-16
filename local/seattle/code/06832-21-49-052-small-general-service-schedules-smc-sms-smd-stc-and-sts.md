@@ -1,0 +1,3 @@
+# 21.49.052 Small general service (Schedules SMC, SMS, SMD, STC, and STS)
+
+A. Small general service is general service provided to customers who are not demand metered or, if demand metered, have had in the previous calendar year more than half of their normal billings at less than 50 kW of maximum demand. Classification of new customers as small general service customers will be based on the Department’s estimate of maximum demand in the current year. Customers who are assigned flat rate bills shall be charged according to small general service energy charges. Schedule SMS and STS rates will be increased for applicable municipal utility taxes, franchise rate differentials, and undergrounding charges specific to each location.
