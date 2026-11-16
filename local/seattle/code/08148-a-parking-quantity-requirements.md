@@ -1,0 +1,11 @@
+# A. Parking quantity requirements
+
+1. No parking, either long-term or short-term, is required for uses on lots in Downtown zones, except as follows:
+
+a. In the International District Mixed and International District Residential zones, parking requirements for restaurants, motion picture theaters, and other entertainment uses are as prescribed by Section 23.66.342.
+
+b. In the International District Mixed and International District Residential zones, the Director of the Department of Neighborhoods, upon the recommendation of the International District Special Review District Board, may waive or reduce required parking according to the provisions of Section 23.66.342, Parking and access.
+
+c. Bicycle parking is required as specified in subsection 23.54.015.K.
+
+2. Reduction or elimination of parking required by permits. A property owner may apply to the Director for the reduction or elimination of parking required by any permit issued under this Title 23 or Title 24, except for a condition contained in or required pursuant to any Council conditional use, contract rezone, planned community development, or other Type IV decision. The Director may grant reduction or elimination of required parking as a Type I decision, either as part of a Master Use Permit for the establishment of any new use or structure, or as an independent application for reduction or elimination of parking required by permit. Parking for bicycles may not be reduced or eliminated under this subsection 23.49.019.A.2. Any Transportation Management Plan (TMP) required by permit for the development for which a parking reduction or elimination is proposed shall remain in effect, except that the Director may change the conditions of the TMP to reflect current conditions and to mitigate any parking and traffic impacts of the proposed changes. If any bonus floor area was granted for the parking, then reduction or elimination shall not be permitted except in compliance with applicable provisions regarding the elimination or reduction of bonus features. If any required parking that is allowed to be reduced or eliminated under this subsection 23.49.019.A.2 is the subject of a recorded parking covenant, the Director may authorize modification or release of the covenant.
