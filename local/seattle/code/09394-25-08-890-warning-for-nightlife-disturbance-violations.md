@@ -1,0 +1,5 @@
+# 25.08.890 Warning for Nightlife disturbance violations.
+
+If after investigation the Administrator determines that the provisions of Section 25.08.501 have been violated, the Administrator may issue a citation, but only if a written warning has been issued to the person by the City within the previous three hundred and sixty-five (365) days. A warning shall be served upon the persons responsible for the condition or violation by personal service or by first class mail, addressed to the person’s last known address. If the address of the responsible person is unknown and cannot be found after a reasonable search, the warning may be served by posting a copy at a conspicuous place on the property where the violation occurred. If a warning is directed to a person responsible for the violation who is not the owner of the property where the violation is occurring, a copy of the warning may be sent to the owner of the property. The warning is effective on the earliest date of:
+the date of personal service, the date of posting, three days after mailing by the City, or the day the notice is actually received.
+(Ord. 122614, § 4, 2007.)
