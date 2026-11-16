@@ -1,0 +1,5 @@
+# 25.16.050 District Board—Rules of procedure
+
+The District Board shall elect its own chairperson and adopt in accordance with Chapter 3.02 such rules of procedure as shall be necessary in the conduct of its business, including: (A) a code of ethics, (B) rules for reasonable notification of public hearings on applications for certificates of approval and applications for permits requiring certificates of approval in accordance with Sections 25.16.070 through 25.16.110, and (C) rules for reasonable notification of public hearings on development and design review guidelines and amendment thereof. A majority of the currently qualified and acting members of the District Board shall constitute a quorum necessary for the purpose of transacting business. All decisions shall be made by majority vote of those members present, and in case of a tie vote, the motion shall be lost. The District Board shall keep minutes of all of its official meetings, which shall be filed with the Director.
+
+(Ord. 126685, § 86, 2022 [gender neutrality and cross-reference update]; Ord. 105462 § 4(b), 1976.)
