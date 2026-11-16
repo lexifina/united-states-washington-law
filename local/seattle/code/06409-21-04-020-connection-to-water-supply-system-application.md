@@ -1,0 +1,5 @@
+# 21.04.020 Connection to water supply system—Application
+
+Any person desiring connection to the water supply system of the City shall make application to Seattle Public Utilities. The application, provided by Seattle Public Utilities, shall require, at a minimum, the legal property owner's name, the address(es) as assigned by the permitting agency for which water is desired, and a site plan. The legal owner of the parcel to be served or the owner's authorized representative shall sign and file the application with the office of the Director. At the time of filing the application the applicant shall pay to the Director the fees for installation of water services.
+
+(Ord. 126268, § 2, 2021; Ord. 124919, § 65, 2015 [department name change and other cleanup]; Ord. 123361, § 341, 2010 [department head name change]; Ord. 121276, § 37, 2003 [department name change]; Ord. 120794, § 268, 2002 [department head name change]; Ord. 118396, § 17, 1996 [department/department head name change]; Ord. 116368, § 273, 1992 [department/department head name change and other cleanup]; Ord. 65877, § 2, 1935.)
