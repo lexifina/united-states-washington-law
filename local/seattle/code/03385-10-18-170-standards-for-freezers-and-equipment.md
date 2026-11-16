@@ -1,0 +1,3 @@
+# 10.18.170 Standards for freezers and equipment.
+
+All freezers and other processing equipment installed after the effective date of the ordinance codified in this chapter† shall comply with the standards of the National Sanitation Foundation for soft-serve and shake machines and related equipment used in frozen dairy food establishments. Frozen dairy food plant equipment shall comply with the standards of the 3A Standards Committee for dairy equipment or additional standards as may hereafter be determined as acceptable by the Health Officer. Approval of specific equipment by the National Sanitation Foundation or the 3A Standards Committee shall constitute compliance with their standards. (Ord. 94524 § 7(part), 1966.)
