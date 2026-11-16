@@ -1,0 +1,5 @@
+# 11.53.140 Interval between trucks
+
+A. The driver of any motor truck or motor vehicle drawing another vehicle when traveling upon a roadway outside of a business or residence district and which is following another motor truck or motor vehicle drawing another vehicle shall, whenever conditions permit, leave sufficient space so that an overtaking vehicle may enter and occupy such space without danger, except that this shall not prevent a motor truck or motor vehicle drawing another vehicle from overtaking and passing any like vehicle or other vehicle.
+
+B. When the vehicle being followed is a vulnerable user of a public way, a driver of a motor vehicle found to be in violation of subsection 11.53.140.A must be assessed an additional fine equal to the base penalty assessed under Section 11.31.120. This fine may not be waived, reduced, or suspended, unless the court finds the offender to be indigent, and shall be collected by the clerk of the court and transmitted to the state for deposit into the vulnerable roadway user education account created in RCW 46.61.145. (Ord. 126517, § 16, 2021; Ord. 108200, § 2(11.53.140), 1979.)
