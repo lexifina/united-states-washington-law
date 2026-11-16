@@ -1,0 +1,3 @@
+# 21.49.055 Medium general service (Schedules MDC, MDS, MDD, MTC, MTD, MTS, MCC, MCD, and MCS)
+
+A. Medium general service is general service provided to customers who have in the previous calendar year half or more than half of their normal billings at 50 kW of maximum demand or greater and have more than half of their normal billings at less than 1,000 kW of maximum demand. Classification of new customers will be based on the Department's estimate of maximum demand in the current year. Schedule MDS rates will be increased for applicable municipal utility taxes, franchise rate differentials, and undergrounding charges specific to each location.
