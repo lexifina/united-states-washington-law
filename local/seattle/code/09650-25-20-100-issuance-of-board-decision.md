@@ -1,0 +1,7 @@
+# 25.20.100 Issuance of Board decision.
+
+A. The Board shall issue a written decision either granting or denying a certificate of approval or granting it with conditions not later than 45 days after the application for a certificate of approval is determined to be complete and shall serve a copy thereof upon the owner, the applicant and the Director of the Seattle Department of Construction and Inspections within three working days after such grant or denial. Notice of the Board’s decision shall be provided to any person who, prior to the rendering of the decision, made a written request to receive notice of the decision or submitted written substantive comments on the application. A decision denying a certificate of approval shall contain an explanation of the reasons for the Board’s decision and specific findings with respect to this Chapter 25.20 and adopted guidelines for the District.
+
+B. A certificate of approval shall be valid for 18 months from the date of issuance of the Board’s decision granting it unless the Board grants an extension in writing; provided however, that certificates of approval for actions subject to permits issued by the Seattle Department of Construction and Inspections shall be valid for the life of the permit, including any extensions granted in writing by the Seattle Department of Construction and Inspections.
+
+(Ord. 124919, § 208, 2015; Ord. 118012 § 130, 1996; Ord. 107679 § 10, 1978)
