@@ -1,0 +1,3 @@
+# F. Report of Director of Housing on Request for Administrative Relief.
+
+When administrative relief is sought pursuant to Section 22.220.120, the Director shall request from the Director of Housing a report and recommendation analyzing whether application of the duties from which relief is sought would constitute an unconstitutional taking and the nature of the relief which would be appropriate, if any. The Housing Director’s report shall be made available to the owner and to any member of the public who requests it. The owner and any member of the public shall have fourteen (14) days from the date the report is published to make comments to the Director concerning the appropriateness of the relief requests.
