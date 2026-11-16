@@ -1,0 +1,4 @@
+# 23.60A.018 Non-regulated actions
+
+Except as specifically provided otherwise, the regulations of this Chapter 23.60A do not apply to the operation of boats, ships and other vessels designed and used for navigation, other than moorage of vessels and uses on vessels unrelated to navigation; nor to the vacation and closure, removal or demolition of buildings determined by the Director to be unfit for human habitation pursuant to the Seattle Housing Code; nor to correction of conditions found by the Director to be in violation of the minimum standards of Chapters 22.200, et seq., of the Seattle Housing Code; nor to the demolition of a structure pursuant to an ordinance declaring it to be a public nuisance and providing for summary abatement; nor to actions taken pursuant to environmental excellence program agreements entered into under RCW 43.21K.
+(Ord. 124105, § 3, 2013)
