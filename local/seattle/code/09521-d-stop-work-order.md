@@ -1,0 +1,3 @@
+# D. Stop work order
+
+Whenever a continuing violation of this Chapter 25.11 will materially impair the Director’s ability to secure compliance with this Chapter 25.11, when the continuing violation threatens the health or safety of the public, or when the continuing violation threatens or harms the environment, the Director may issue a stop work order specifying the violation and prohibiting any work or other activity at the site. The posting of the stop work order on the site shall be deemed adequate notice of the stop work order. A failure to comply with a stop work order shall constitute a violation of Chapter 25.11.
