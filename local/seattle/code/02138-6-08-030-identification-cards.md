@@ -1,0 +1,10 @@
+# 6.08.030 Identification cards.
+
+A. Every person engaged in the installation, servicing, or selling of an alarm or alarm system at a location other than the address of the applicant stated on the burglar alarm dealer's license, under the authority of which he is working, shall apply to the Chief of Police for an identification card which shall be of such form, design, and material as shall be prescribed by the Chief of Police and which shall be carried by each such person and upon request displayed to any customer, police officer, or license officer. Every person required to have a burglar alarm dealer's license or a license required by the laws of the state to install wires or equipment to convey electric current or apparatus or appliances to be operated by such current shall submit with his application for an identification card proof that he is a holder of such license. No identification card shall be issued to any person who has within ten (10) years of the date of such application been convicted of any felony, or any misdemeanor involving moral turpitude or intent to defraud. A temporary identification card shall be granted any person not having such a conviction on Seattle Police Department records. A permanent identification card shall be issued following a complete review of available criminal record sources.
+
+B. Identification cards shall be nontransferable and shall at all times be kept in the possession of the person to whom issued. Identification cards shall be valid for a period of two (2) years from the date of issue.
+
+C. Any identification card issued to a person who ceases to be employed by any licensee, or in connection with a license which has been suspended or revoked, or in connection with a license the holder of which has ceased to engage in the business licensed under this chapter, as well as expired identification cards, shall be immediately surrendered to the Chief of Police.
+(Ord. 101523, § 1(part), 1972; Ord. 101371, § 1 (part), 1972; Ord. 48022, 1924.)
+
+---
