@@ -1,0 +1,20 @@
+# 25.16.110 Certificate of approval—Appeal if denied
+
+A. The applicant may appeal the final denial of any such application to the Hearing Examiner within 14 days of the date of notice of the denials. When the proposed action that is the subject of the certificate of approval is also the subject of one or more related permit applications under review by the Seattle Department of Construction and Inspections, then the appellant must also file notice of the appeal with the Seattle Department of Construction and Inspections, and the appeal of the certificate of approval shall not be heard until all of the time periods for filing administrative appeals on the other permits have expired, except that an appeal of a certificate of approval for the preliminary design or for subsequent design phases may proceed immediately according to Section 25.16.080 without being consolidated. If one or more appeals are filed regarding the other permits, then the appeal of the certificate of approval shall be consolidated with them and shall be heard according to the same timelines established for the other appeals, except that appeals to the State Shoreline Hearings Board shall proceed independently according to the timelines set by the state for such appeals, and except that an appeal of a certificate of approval for a preliminary design or for a subsequent design phase may proceed according to Section 25.16.080 without being consolidated. If the related permit decisions would not be appealable, then the appeal of the certificate of approval decision shall proceed immediately after it is filed.
+
+B. The applicant for the certificate of approval may elect to have the appeal proceed immediately rather than postponed for consolidation with appeals of related permit applications, if the applicant agrees in writing that the Seattle Department of Construction and Inspections may suspend its review of the related permits, and that the time period for review of those permits
+
+(Seattle 12-24)
+shall be suspended until the Hearing Examiner issues a decision on the appeal of the certificate of approval.
+
+C. The time period to consider and decide the appeal of a certificate of approval shall be exempt from the deadlines for review and decision on both the certificate of approval and any related permit applications.
+
+D. The Hearing Examiner after a public hearing in accordance with the procedure for hearings in contested cases in the Seattle Administrative Code, Chapter 3.02 of the Seattle Municipal Code, and in accordance with the Hearing Examiner’s Rules of Practice and Procedure (unless all parties of record affected by such Board’s decision consent to the review and decision without a public hearing) may affirm, reverse or modify the denial, but may reverse or modify only if the Hearing Examiner finds that:
+
+1. Such denial violates the terms of this chapter or guidelines adopted pursuant to the authority of this chapter; or
+
+2. Such denial is based upon a recommendation made in violation of the procedures set forth in this chapter or procedures adopted pursuant to the authority of this chapter and such procedural violation operates unfairly against the applicant.
+
+E. The Hearing Examiner shall issue a decision not later than 90 days after the last of the appeals of related permit decisions is filed, or, if the applicant chooses to proceed immediately with the appeal of the certificate of approval, as provided in subsection B, then not later than 90 days from the filing of that appeal. The decision of the Hearing Examiner shall be final. Any judicial review must be commenced within 21 days of issuance of the Hearing Examiner’s decision, as provided by RCW 36.70C.040. Copies of the decision shall be provided to all parties of record and transmitted to the Director, the District Board, and the property owner if the owner is not a party of record.
+
+(Ord. 124919, § 204, 2015; Ord. 123899, § 30, 2012; Ord. 120157 § 14, 2000; Ord. 119121 § 9, 1998; Ord. 118012 § 125, 1996; Ord. 109125 § 11(part), 1980; Ord. 105462 § 5(e), 1976)
