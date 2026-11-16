@@ -1,0 +1,7 @@
+# 3.15.008 Grants and donations—Information and education projects—Account in trust fund
+
+A. The Director of the Office of Labor Standards is authorized from time to time for and on behalf of The City of Seattle to solicit, apply for, accept and expend donations, grants and other funds and in-kind services or materials from individuals, corporations and associations, foundations and nonprofit organizations, other governments, and the public-at-large in order to produce, provide or disseminate public information and educational or advocacy materials, projects, or programs on issues relating to the enforcement and administration of the ordinances that the Office of Labor Standards administers, and to provide an acknowledgement in any of its publications to those whose assistance enabled its preparation or distribution.
+
+B. All donations, grants or other funds received shall be deposited into the "OLS Public Information and Educational Materials/Projects" Account, which is hereby created, in the General Donation and Gift Trust Fund. The account shall also be credited with a pro rata share of the earnings of investment of Fund balances, refunds due on expenditures from the account, and other payments that the Director and the Director of Finance and Administrative Services determine to be due. Disbursements shall be made in accordance with Section 3.15.009.
+
+(Ord. 125203, § 2, 2016.)
