@@ -1,0 +1,7 @@
+# 11.27.020 Collision reports.
+
+A. Unless a report is to be made by a law enforcement officer under subsection B of this section, the operator of any vehicle involved in a collision resulting in injury to or death of any person or damage to the property of any one (1) person to an apparent extent equal to or greater than the minimum amount established by rule adopted by the Chief of the Washington State Patrol in accordance with RCW 46.52.030 shall, within four (4) days after such collision make a written report of such collision to the Chief of Police on forms furnished by him; the original of such report to be immediately forwarded by the Chief of Police to the Chief of the Washington State Patrol at Olympia, Washington, and the second copy of such report to be forwarded to the Department of Licensing at Olympia, Washington. The Chief of Police may require any operator of any vehicle involved in a collision, of which report must be made as provided in this Section 11.27.020, to file supplemental reports whenever the original report in his opinion is insufficient and may likewise require witnesses of any such collision to render reports.
+
+B. Any law enforcement officer present at the scene of a collision or in possession of any facts concerning a collision shall submit an investigator’s report as required by RCW 46.52.070. (RCW 46.52.030)
+
+(Ord. 119011 § 8, 1998; Ord. 108200, § 2(11.27.020), 1979.)
