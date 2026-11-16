@@ -1,0 +1,7 @@
+# 21.04.061 Water mains required before connections
+
+A. In case of application to supply water service to a parcel not abutting a street(s) in which there is a standard or suitable City distribution water main to the extent of the parcel boundary, the Director will require construction of a standard distribution water main abutting the property before a connection is made, unless otherwise approved by the Director. The standard distribution water main shall be constructed in the abutting street to the extent of the parcel boundary, as required by the utility for the orderly extension or efficient gridding of the public water system. The standard distribution water main shall be constructed in accordance with the City's Standard Plans and Specifications and other applicable design standards and guidelines. The Director, pursuant to Chapter 3.02, shall establish criteria, rules, and procedures to implement this subsection 21.04.061.A.
+
+B. Where water main construction is required and the applicant and/or other property owners jointly wish to construct the required water mains and appurtenances, the Director is authorized to enter into a water main addition or extension agreement as set forth in application and agreement forms provided by Seattle Public Utilities.
+
+(Ord. 126268, § 5, 2021 [renumbered from 21.04.060.B-C]; Ord. 123538, § 2, 2011; Ord. 119688, § 2, 1999; Ord. 118605, § 2, 1997; Ord. 118396, § 19, 1996 [department head name change]; Ord. 116368, § 275, 1992; Ord. 112035, § 1, 1984; Ord. 65877, § 5, 1935.)
