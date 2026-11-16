@@ -1,0 +1,5 @@
+# 22.903.050 Certification of repairs.
+
+For the protection of the general public, the Department shall inspect the repairs of defective conditions identified in the inspection report within seven (7) days after a request from the declarant stating that the violations have been corrected, unless the developer or declarant fails to provide or refuses access to the Department. If the Department finds that the violations have been corrected, it shall issue a certification to that effect within seven (7) days after re-inspection. The certification shall state that only those defects discovered by the Housing and Building Maintenance Code inspection and listed on the inspection report have been re-inspected and that the certification does not guarantee that all Housing and Building Maintenance Code violations have been corrected. No person shall use the Department’s certificate in any advertising or indicate to anyone, in any fashion, for the purpose of inducing a person to purchase, rent, or finance a condominium unit, that the City or any of its departments has "approved" the premises or any unit for sale.
+
+(Ord. 122728, § 6, 2008; Ord. 115103 § 1(part), 1990.)
