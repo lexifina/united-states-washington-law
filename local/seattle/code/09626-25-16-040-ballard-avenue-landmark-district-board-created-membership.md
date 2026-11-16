@@ -1,0 +1,8 @@
+# 25.16.040 Ballard Avenue Landmark District Board—Created—Membership.
+
+There is created the Ballard Avenue Landmark District Board (hereinafter called the "District Board"), which shall consist of seven (7) members, five (5) of whom shall be chosen at annual elections called and conducted by the Director of the Department of Neighborhoods (hereinafter called the "Director") for such purpose and at which all residents, tenants, persons who operate businesses and property owners of the Ballard Avenue Landmark District, of legal voting age, shall be eligible to vote. The elected membership of the District Board shall include two (2) property owners, two (2) property owner-district business persons, and one (1) tenant or resident. The remaining two (2) members of the District Board shall be appointed by the Mayor and approved by the City Council, and shall be an architect and a Ballard historian or a person having a demonstrated interest in the Ballard
+
+(Seattle 12-24)
+community. Initial terms for two (2) of the elected and one (1) of the appointed members shall be for one (1) year, and initial terms for the remaining four (4) persons shall be for two (2) years; thereafter all terms shall be for two (2) years. In the event of a vacancy an appointment shall be made by the Mayor subject to Council confirmation for the remainder of the unexpired term. The Director shall consult with the District Board regarding the scheduling and conduct of elections and shall adopt rules and procedures regarding the conduct of elections and shall file the same with the City Clerk.
+
+(Ord. 115958, § 34, 1991; Ord. 105462 § 4(a), 1976)
