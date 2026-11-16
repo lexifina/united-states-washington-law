@@ -1,0 +1,5 @@
+# 4.04.045 Temporary employment service
+
+The Seattle Human Resources Director is authorized to develop and implement a temporary employment service to provide temporary workers to City employing units upon request therefor and upon payment by the requesting employing unit of the cost of such service. Because an arbitrary limitation on the number of temporary workers to be hired to implement this authorization would impede the operation of such service, all positions to be occupied by such temporary workers are hereby created, and the Seattle Human Resources Director is authorized, with approval of the City Budget Director or his/her designee, to fill whatever number of positions he/she determines is necessary to operate such service for City employing units. The Seattle Human Resources Director may delegate authority to department heads to fill temporary worker positions when such delegation would improve the quality of the temporary employment service or would result in cost efficiencies.
+
+(Ord. 124567, § 9, 2014; Ord. 123361, § 72, 2010; Ord. 118404 § 1, 1996; Ord. 114811 § 1, 1989.)
