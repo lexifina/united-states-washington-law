@@ -1,0 +1,5 @@
+# 1.04.060 Construction of ordinances concerning domestic relations
+
+For the purposes of this code and any legislation hereafter enacted by the legislature or by the people, the terms spouse, marriage, marital, husband, wife, next of kin, and family shall be interpreted as applying equally to state registered domestic partnerships or individuals in state registered domestic partnerships as well as to marital relationships and married persons, and references to dissolution of marriage shall apply equally to state registered domestic partnerships that have been terminated, dissolved, or invalidated, unless the legislation expressly states otherwise and to the extent that such interpretation does not conflict with state or federal law. Where necessary to implement this Section 1.04.060, gender-specific terms such as husband and wife used in any ordinance, rule, or other law shall be construed to be gender-neutral and applicable to individuals in state-registered domestic partnerships and spouses of the same sex.
+
+(Ord. 125890, § 6, 2019.)
