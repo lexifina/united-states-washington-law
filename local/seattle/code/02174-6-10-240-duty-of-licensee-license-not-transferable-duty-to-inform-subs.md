@@ -1,0 +1,4 @@
+# 6.10.240 Duty of licensee; License not transferable; Duty to inform subscribers; Penalty and interest for failure to pay; Violation—Civil penalties.
+
+The provisions applicable to alarm system monitoring companies contained in SMC 6.10.040, 6.10.050, 6.10.060, 6.10.080, and 6.10.090 shall be applicable to fire alarm monitoring companies as if fully set forth herein. Reference in these sections to the Seattle Police Department shall be construed in this subchapter as reference to the Seattle Fire Department. Reference in the above sections to alarm system monitoring companies shall be construed in this subchapter as reference to fire alarm monitoring companies. This chapter does not modify any provision of SMC 12A.60.105, and is not intended to impose any penalty for activating or triggering a false fire alarm.
+(Ord. 121332 § 1, 2003.)
