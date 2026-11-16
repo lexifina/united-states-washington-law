@@ -1,0 +1,3 @@
+# 5.64.090 Apportionment.
+
+When a sale involves a single property bisected by the City’s limits, or two or more real properties, some of which are located within the City and some of which are located outside, King County may determine the tax amount due to the City according to information supplied upon accompanying affidavits, and, if unable to determine the appropriate value therefrom, King County may rely upon recommendations of the State Department of Revenue, or the King County Assessor in making a determination of the amount of tax due. (Ord. 123361, § 167, 2010; Ord. 110674 § 1(part), 1982.)
