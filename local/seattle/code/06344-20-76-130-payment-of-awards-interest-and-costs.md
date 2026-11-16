@@ -1,0 +1,5 @@
+# 20.76.130 Payment of awards, interest and costs.
+
+The proceeds of the sale of bonds issued therefor, together with the proceeds of the collection of special assessments therefor, made during the 30 day period following the date of the first publication of the Director of Finance and Administrative Services’ notice of collection, shall be applied by the Director of Finance and Administrative Services in payment of awards, interest and costs of any judgment in any eminent domain proceedings, and the redemption of any warrants issued in payment of any portion of such judgment. No priority of payment shall exist as between any such warrants and any portion of such judgment, but warrants shall be paid in the order of their issuance; provided, that warrants payable to the General Fund may be held until warrants issued for the payment of awards have been paid. If the applicable fund is solvent at the time payment is ordered, the Director of Finance and Administrative Services may elect to make payment by check.
+
+(Ord. 123361, § 329, 2010; Ord. 120794 § 256, 2002: Ord. 120114 § 41, 2000: Ord. 116368 § 261, 1992: Ord. 54547 § 13, 1928.)
