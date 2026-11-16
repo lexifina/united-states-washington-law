@@ -1,0 +1,3 @@
+# 6.102.070 Recordkeeping.
+
+Permanent records for each patron shall be maintained by the operator of the tattoo shop. Before any tattooing operation starts, the patron shall be required personally to enter on a record form provided for such shop the date, his or her name, age, serial number if he or she is in the military, and his or her signature. Such records shall at all times be maintained in the tattoo shop and shall be open at all reasonable times to examination by the Chief of Police and Director of Public Health or the Director of Finance and Administrative Services. The tattoo operator shall issue a receipt to each patron containing the name and address of the tattoo shop, and the signature of the operator. When the shop is closed
