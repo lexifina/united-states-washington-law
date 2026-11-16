@@ -1,0 +1,3 @@
+# 3.02.080 Declaratory ruling.
+
+On petition of any interested person, any agency may issue a declaratory ruling with respect to applicability to any person, property, or state of facts of any rules or ordinance enforceable by it. Such petition shall be considered, and granted or denied in accordance with Section 3.02.040. A declaratory ruling, if issued after argument and stated to be binding, is binding between the agency and the petitioner on the state of facts alleged, unless it is altered or set aside by a court upon judicial review in the manner prescribed by law. (Ord. 102228 § 7, 1973.)
