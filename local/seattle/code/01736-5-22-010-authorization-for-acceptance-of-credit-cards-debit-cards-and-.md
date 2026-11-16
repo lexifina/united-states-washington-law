@@ -1,0 +1,5 @@
+# 5.22.010 Authorization for acceptance of credit cards, debit cards, and electronic commerce
+
+All City departments are authorized to accept credit cards, debit cards, and electronic commerce for payment of City taxes, licenses, fees, and other services, but only if and to the extent approved by the Director of Finance and Administrative Services ("Director"). Before approving a City department's policies and procedures for the acceptance of credit cards, debit cards, or electronic commerce payments for City taxes, licenses, fees, or services, the Director shall consider whether sufficient provision has been made for internal financial controls and security. The Director is further authorized to establish City-wide policies and procedures for the acceptance of credit cards, debit cards, and electronic commerce for payment of City taxes, licenses, fees, and other services.
+
+(Ord. 123361, § 146, 2010 [department head name change]; Ord. 121364, § 2, 2003 [replaced entire text]; Ord. 120794, § 102, 2002 [department head name change]; Ord. 120181, § 93, 2000 [department head name change]; Ord. 119283, § 1, 1998.)
