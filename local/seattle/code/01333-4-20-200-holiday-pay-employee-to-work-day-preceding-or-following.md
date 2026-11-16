@@ -1,0 +1,5 @@
+# 4.20.200 Holiday pay—Employee to work day preceding or following
+
+An employee must be on pay status on the regularly scheduled workday immediately preceding or immediately following a holiday to be entitled to holiday pay and new employees and employees returning from nonpay leave starting work the day after a holiday shall not be entitled to pay for the holiday preceding their first day of work; provided, that short authorized absences of not to exceed four days’ duration shall not be considered in the application of the preceding portion of this Section 4.20.200, and provided further that no combination of circumstances whereby two holidays are affected by the foregoing provisions may result in payment for more than one of such holidays. Employees who work less than a full calendar year shall be entitled only to those holidays Monday to Friday inclusive, which fall within their work period. Employees quitting work or discharged for cause shall not be entitled to pay for holidays following their last day of work.
+
+(Ord. 99752 § 1, 1971; Ord. 98316, § 1, 1969; Ord. 97330, § 49.4, 1968.)
