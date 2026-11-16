@@ -1,0 +1,3 @@
+# 11.53.040 Slow vehicles—Right side—Exceptions.
+
+Upon all roadways, any vehicle, proceeding slower than the legal maximum speed or at a speed slower than necessary for safe operation at the time and place under the conditions then existing, shall be driven in the right-hand lane then available for traffic, or as close as practicable to the right-hand curb or edge of the roadway, except when overtaking and passing another vehicle proceeding in the same direction or when preparing for a left turn at an intersection, exit, or into a private road or driveway when such left turn is legally permitted. (RCW 46.61.100(2)) (Ord. 108200, § 2(11.53.040), 1979.)
