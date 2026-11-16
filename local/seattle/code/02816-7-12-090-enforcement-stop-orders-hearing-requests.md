@@ -1,0 +1,11 @@
+# 7.12.090 Enforcement—Stop orders—Hearing requests.
+
+A. The City Sealer shall enforce the provisions of this chapter, and he may establish rules
+
+and regulations consistent with this chapter for the purpose of enforcing and carrying out the provisions thereof.
+
+B. The City Sealer shall have power to issue stop-sale orders, stop-removal orders, and removal orders with respect to packages or amounts of consumer commodities kept, offered, sold, or exposed for sale in violation of this chapter. Such an order shall take effect immediately upon issuance by the City Sealer and shall continue in effect until withdrawn or modified by the City Sealer, or, in the event a hearing shall be requested as provided in this chapter, until withdrawn or modified by the Hearing Examiner. The grocery store or grocery department affected by a stop-sale, stop-removal or removal order may request a hearing thereon by filing a written request for a hearing with the City Sealer within forty-eight (48) hours, excluding Saturdays, Sundays and holidays, after the issuance of such order. A copy of such request shall forthwith be delivered to the Hearing Examiner who shall give notice and conduct such hearing in accordance with procedures established by the Administrative Code of the City (Ordinance 102228).* After such hearing, the final decision as to such order shall be made by the Hearing Examiner, who shall sustain, modify or withdraw such order based on findings as to whether there has been compliance with this chapter; provided, the decision of the Hearing Examiner shall be rendered no later than ten (10) days after the date of the hearing. If the order is sustained or modified, the City Sealer shall cause a copy of the order to be personally delivered to the affected grocery store or grocery department. Whenever the City Sealer issues an order pursuant to this section the order shall include notice of the hearing rights of the affected grocery store or grocery department granted in this chapter.
+
+C. It is unlawful for any person to sell, remove from the premises specified, or fail to remove from the premises specified any consumer commodity contrary to the terms of a stop-sale order, a stop-removal order, or a removal order issued under the authority of this section.
+
+(Ord. 104313 § 1, 1975: Ord. 100708 § 9, 1972.)
