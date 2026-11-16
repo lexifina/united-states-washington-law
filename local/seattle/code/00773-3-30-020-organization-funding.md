@@ -1,0 +1,5 @@
+# 3.30.020 Organization—Funding.
+
+The Department shall include an Administrative Division, County Services Division, Regional Services Division and Seattle Services Division. The County shall be financially responsible for the funding of the County Division and the Regional Services Division. The City shall fund the Seattle Services Division. The City and the county shall jointly fund the Administrative Division as follows: The county’s share shall be the ratio of the population within the county, exclusive of the City, to the total population of the county; the City’s share shall be the ratio of the population within its corporate limits to the total population within the county. The funding ratio shall be determined annually in accordance with the official population figures for the City and the county as determined by the State of Washington, Office of Fiscal Management, or its successor, in the publication entitled "State of Washington Population Trends," or its successor.
+
+(Ord. 109522 § 2, 1980.)
