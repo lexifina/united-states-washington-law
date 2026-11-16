@@ -1,0 +1,3 @@
+# 3.116.020 Amendments—Dissolution.
+
+The City reserves the right, in its discretion, by ordinance, at any time, to alter or change the structure, organizational programs, or activities of the Corporation, including termination or dissolution of the Corporation if contracts made by the public corporation are not impaired. Any net earnings of the Corporation beyond those necessary for the retirement of the indebtedness incurred by it shall inure exclusively to the benefit of The City of Seattle (called "the City"). Upon dissolution of the Corporation, title to all property owned by the Corporation shall vest in the City. (Ord. 111396 § 1(part), 1983.)
