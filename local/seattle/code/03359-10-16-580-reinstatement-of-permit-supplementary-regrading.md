@@ -1,0 +1,11 @@
+# 10.16.580 Reinstatement of permit—Supplementary regrading.
+
+A. If, at any time between regular announcements of the grades of milk or milk products, a lower grade shall become justified in accordance with Sections 10.16.050, 10.16.060, or 10.16.070 through 10.16.550, the Director shall immediately lower the grade of such milk or milk products, and shall enforce proper labeling thereof.
+
+B. Any producer or distributor of milk or milk products, the grade of which has been lowered by the Director, and who is properly labeling his milk and milk products, or, whose permit has been suspended at any time may make application for the regrading of his products or the reinstatement of his permit.
+
+C. Upon receipt of a satisfactory application for regrading or reinstatement of permit based on correction of a violation of any bacteriological or cooling temperature standard, the Director shall take further samples at the rate of not more than two (2) per week, and shall approve the application upon compliance with the grade requirements as determined in accordance with Section 10.16.060; provided, that if samples are not available because of suspension of permit to operate, or for other reasons, the Director may issue a temporary permit not to exceed thirty (30) days, upon satisfying himself, by inspection of the facilities and the operating methods, that the conditions responsible for the violation have been corrected, with final reinstatement of permit conditional upon subsequent bacteriological or temperature findings.
+
+D. In case the lowered grade of the applicant’s product or the permit suspension had been due to a violation of an item other than bacteriological standards or cooling temperature, the application must be accompanied by a statement, signed by the applicant, to the effect that the violated item of the specifications has been corrected. Within one (1) week after the receipt of such an application and statement, the Director shall make a reinspection of the applicant’s establishment, and thereafter as many additional reinspections as he may deem necessary, to assure himself that the applicant is again complying with the higher grade requirements, and, in case the findings justify, shall regrade the milk or milk products upward or reinstate the permit.
+
+(Ord. 84106 § 9, 1955.)
