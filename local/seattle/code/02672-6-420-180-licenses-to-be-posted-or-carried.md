@@ -1,0 +1,3 @@
+# 6.420.180 Licenses to be posted or carried
+
+All licensed steam engineers and boiler operators on duty shall display their licenses in a conspicuous place in the room where the boiler or steam engine is located. Licenses shall be effective only for the operation of the plant where they are displayed. When the posting of their licenses is not practicable, steam engineers and boiler operators shall carry their licenses on their persons, and on demand shall exhibit the licenses. Boiler supervisors shall display legible copies of their licenses in the logbook of each boiler they supervise, pursuant to the requirements of Section 6.420.120. (Ord. 126359, § 1, 2021; Ord. 122115, § 2, 2006.)
