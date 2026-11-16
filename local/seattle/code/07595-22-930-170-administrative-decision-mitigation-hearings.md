@@ -1,0 +1,7 @@
+# 22.930.170 Administrative decision mitigation hearings
+
+A. Date and notice. If a building owner requests a mitigation hearing, the mitigation hearing shall be held within 30 days after a written response to the administrative decision requesting a hearing is received by the Hearing Examiner. Notice of the time, place, and date of the hearing will be sent in accordance with Section 3.02.090 not less than ten days prior to the hearing date.
+
+B. Procedure at hearing. The Hearing Examiner shall hold an informal hearing that shall not be governed by the Rules of Evidence. The person cited may present witnesses, but witnesses may not be compelled to attend. A representative from the OSE Director may also be present and may present additional information; however, attendance by a representative from The City of Seattle or the OSE Director is not required.
+
+C. Disposition. The Hearing Examiner shall determine whether the building owner’s explanation justifies reduction of the penalty; however, the penalty may not be reduced unless the Director affirms or certifies that the violation has been corrected before the mitigation hearing. Factors that may be considered in whether to reduce the penalty include: whether the violation was caused by the act, neglect, or abuse of another; or whether correction of the violation was commenced promptly before notice of violation but that full compliance was prevented by a condition or circumstance beyond the control of the person cited. (Ord. 125002, § 1, 2016.)
