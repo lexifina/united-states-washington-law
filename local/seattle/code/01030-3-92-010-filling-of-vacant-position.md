@@ -1,0 +1,9 @@
+# 3.92.010 Filling of vacant position
+
+A. If any appointive Charter office to be filled by mayoral appointment or the position of department or office head in any department or office created by ordinance, with the exception of the Office of Hearing Examiner becomes vacant, to ensure that the department or office functions and the interest of the public is protected pending the filling of such vacancy under Charter Article XIX, Section 6, or applicable ordinance, the highest-ranking unsubordinated officer or employee in such department or office shall perform, in addition to his/her regular duties, the duties of such appointive office unless the Mayor determines, and the President of the City Council and the Chair of the City Council Finance Committee concur, and so indicate their concurrence in writing filed with the City Clerk, that the interests of the City would be better served by the designation of another person of the Mayor’s choosing to serve as acting head of such department or office.
+
+B. If the appointive Charter office of City Auditor becomes vacant, to ensure that the office functions and the interest of the public is protected pending the filling of such vacancy, the highest-ranking unsubordinated officer or employee in the City Auditor’s office shall perform, in addition to his/her regular duties, the duties of such appointive office unless the Chair of the City Council Finance Committee determines, and the President of the City Council concurs, and so indicates his/her concurrent in writing filed with the City Clerk, that the interests of the City would be better served by the designation of another identified person to serve as acting head of such office.
+
+(Ord. 121379, § 2, 2003; Ord. 118957, § 2, 1998; Ord. 113147, § 1, 1986; Ord. 107904, § 1, 1978; Ord. 83897, § 1, 1955.)
+
+---
