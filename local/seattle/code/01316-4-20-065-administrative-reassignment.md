@@ -1,0 +1,9 @@
+# 4.20.065 Administrative reassignment
+
+A. "Administrative reassignment" means paid leave status that an appointing authority may authorize for any City officer or employee in his or her department or office, when such employee is the cause of or subject of, or otherwise significantly affected by an active official investigative process related to alleged violations of personnel rules, City ordinances, or state or federal laws and/or regulations, or an investigation intended to determine the employee's fitness for duty. Administrative reassignment shall not be considered discipline.
+
+B. The appointing authority of each City department or his/her designated management representative for this purpose shall have the sole authority to make an administrative reassignment of an employee when, and only when, such employee's absence from his or her regular work unit is deemed to be in the best business interest of the department, and there is no other work unit to which the employee can be assigned. Administrative reassignment may only be made after the appointing authority determines that it is the only reasonable course of action available within the department for such employee. The appointing authority shall complete the investigation as expeditiously as possible to limit the length of the administration reassignment.
+
+C. In each instance where administrative reassignment has been authorized, the appointing authority shall record the circumstances and/or business justification necessitating the reassignment. Such documentation shall be reasonably available to the Seattle Human Resources Director for purposes of assessing and evaluating use patterns. The Seattle Human Resources Director shall provide a summary report of the use of administrative reassignment to the City Council on a regular basis.
+
+(Ord. 124567, § 36, 2014 [department head name change]; Ord. 120298, § 1, 2001; Ord. 118717, § 1, 1997; Ord. 117424, § 1, 1994.)
