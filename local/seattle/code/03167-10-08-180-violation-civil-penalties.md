@@ -1,0 +1,7 @@
+# 10.08.180 Violation—Civil penalties.
+
+A. The failure of an alarm system monitoring company that engages in business activities in Seattle to comply with any of the requirements of Section 10.08.165 shall be a civil infraction as contemplated by RCW Chapter 7.80 and subject as a Class 1 civil infraction under RCW 7.80.120(2) to a maximum monetary penalty and a default amount of Two Hundred Fifty Dollars ($250.00) plus statutory assessments. With respect to Subsections A, B, C, and E of Section 10.08.165, each day of noncompliance shall be a separate violation, and the monetary penalties shall accumulate. With respect to Subsection D of Section 10.08.165, each failure to verify an alarm signal that has been accepted by the alarm system monitoring company and results in a false alarm, shall be a separate violation.
+
+B. The violation of or failure to comply with any other provisions of this subchapter shall be a civil infraction as contemplated by RCW Chapter 7.80 and subject as a Class 1 civil infraction under RCW 7.80.120(c) to a maximum penalty and a default amount of Two Hundred Fifty Dollars ($250) plus statutory assessments.
+
+C. There shall be a maximum penalty and default amount of Two Hundred Fifty Dollars ($250) plus statutory assessments as contemplated by RCW 7.80.160(3), for a failure to pay a penalty imposed pursuant to subsection A or B. (Ord. 121332 § 8, 2003; Ord. 121009 § 2, 2002; Ord. 116702, § 4, 1993; Ord. 101467 § 5, 1972.)
