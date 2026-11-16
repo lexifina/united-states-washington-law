@@ -1,0 +1,4 @@
+# 5.75.080 Transfer of ownership
+
+Transfer of investment project ownership does not terminate the deferral. The deferral is transferred subject to the successor meeting the eligibility requirements of this Chapter 5.75. The transferor of an eligible project must notify the Director and the Washington State Department of Revenue of such transfer, in writing and whereupon the Director will certify to the Washington State Department of Revenue whether the successor meets the requirements of the deferral. The transferor must provide the information necessary for the Washington State Department of Revenue to transfer the deferral. If the transferor fails to notify the Director and the Washington State Department of Revenue, all deferred sales and use taxes are immediately due and payable.
+(Ord. 127181, § 1, 2025.)
