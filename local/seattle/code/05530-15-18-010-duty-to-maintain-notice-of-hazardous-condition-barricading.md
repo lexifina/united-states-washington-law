@@ -1,0 +1,9 @@
+# 15.18.010 Duty to maintain—Notice of hazardous condition—Barricading
+
+A. The owner of a structure or trees on property abutting a public place has an obligation to maintain it so that it does not create a hazard to the public using the public place; and, if a hazard to the public should develop, to promptly place barricades in the public place to warn the public of the danger and discourage entry into the area of risk. Upon discovering the hazard, the owner shall immediately inform the Director of the Seattle Department of Construction and Inspections, and, as to park drives and boulevards, the Superintendent of Parks and Recreation, and as to other public places, the Director of Transportation.
+
+B. Whenever the Director of the Seattle Department of Construction and Inspections finds that a building is unsafe, according to the Building Code (Title 22), or any other applicable ordinance, and a hazard to public safety, health, or welfare may exist to members of the public using a public place, then the authorizing official may in the official’s discretion immediately barricade the public place or require the owner or occupant of the adjoining property to set up barricades to the extent necessary, so as to prevent public access to such area in the interest of public safety. If the City incurs an expense in erecting or maintaining barricades, the authorizing official shall bill the owner or occupant the cost thereof together with an administrative charge equal to 15 percent of the amounts expended.
+
+The Director of the Seattle Department of Construction and Inspections forthwith shall notify the owner or the owner’s agent of such hazardous condition and to correct this condition within ten days from the date of notice thereof.
+
+(Ord. 124919, § 52, 2015; Ord. 124166, § 5, 2013; Ord. 121276, § 37, 2003; Ord. 118409, § 60, 1996; Ord. 117569, § 51, 1995; Ord. 90047, § 23(A), 1961.)
