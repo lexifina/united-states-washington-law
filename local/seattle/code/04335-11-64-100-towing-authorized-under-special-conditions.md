@@ -1,0 +1,5 @@
+# 11.64.100 Towing authorized under special conditions.
+
+Any vehicle otherwise legally parked but obstructing access to a public utility manhole or pole, obstructing access to a drain inlet or sewer manhole or other public utility facilities, obstructing passage of an oversize vehicular load, or obstructing a street or alley after snow reaches a depth of two inches (2") on such street or alley may be moved under emergency conditions at the direction of a peace officer by means of towing or otherwise to a location not to exceed three hundred feet (300') away from such interference whenever such distance is practicable. The peace officer authorizing such parked vehicle to be moved shall affix a notice in writing to the vehicle on which shall be noted the location from which the vehicle has been moved and the location to which the vehicle has been moved and the reason for the move. Such tow shall be at the expense and liability of the person, agency, or utility making the request. The Police Department shall maintain a record of this information.
+
+(Ord. 108200, § 2(11.64.100), 1979.)
