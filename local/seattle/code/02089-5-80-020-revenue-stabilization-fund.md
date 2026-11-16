@@ -1,0 +1,22 @@
+# 5.80.020 Revenue Stabilization Fund
+
+The Revenue Stabilization Fund shall be used for revenue stabilization for future City operations and to fund activities that would otherwise be reduced in scope, suspended, or eliminated due to unanticipated shortfalls in General Fund revenues. Transfers into and expenditures from the Revenue Stabilization Fund shall occur as follows:
+
+A. Expenditures from the Revenue Stabilization Fund shall require an ordinance. An assessment of the City’s long-term financial outlook should be considered when making decisions about how much to expend from the Revenue Stabilization Fund, including a projection of how Revenue Stabilization Fund resources are expected to be used and at least partially replenished over the following four years.
+
+(Seattle 3-20) 5-126
+B. The Revenue Stabilization Fund shall be funded by (1) transfers by ordinance, (2) automatic transfer of 0.25 percent of General Fund tax revenues forecast for 2012 and the automatic transfer of 0.50 percent of forecast General Fund tax revenues for each year thereafter, and (3) upon completion of fiscal year accounting, automatic transfer of 50 percent of the ending General Fund fund balance, less encumbrances, carryforwards as authorized by ordinance or state law, and planned reserve amounts reflected in the adopted budget, that is in excess of the latest revised estimate of the unreserved ending fund balance for that closed fiscal year (as published in the adopted budget). A transfer as described in subsection 5.80.020.B.3 shall occur at the time the City completes its accounting for the closed fiscal year.
+
+C. For purposes of this Section 5.80.020, the phrase "tax revenues" means all tax revenues deposited into the General Fund, including but not limited to tax revenue from the regular property tax levy, business and occupation tax, utility business taxes, the portion of admissions tax not dedicated to the Arts and Culture Fund, leasehold excise tax, gambling taxes, and sales and use taxes.
+
+D. At no time shall the balance of the Revenue Stabilization Fund exceed five percent of the General Fund tax revenues forecast underlying the adopted budget for the current fiscal year. Automatic transfers of funds into the Revenue Stabilization Fund as required by subsection 5.80.020.B shall be made only to the extent that the fund balance for the Revenue Stabilization Fund does not exceed five percent of the tax revenues forecast for the current fiscal year, and the automatic transfer of any amount that would result in such an excess shall be suspended.
+
+E. When the Revenue Stabilization Fund balance reaches five percent of forecast tax revenues, and automatic transfers are suspended, the amount that would have been automatically transferred into the Revenue Stabilization Fund had the Revenue Stabilization Fund not reached its maximum-allowed fund balance should be used to pay for existing obligations rather than to fund new programs.
+
+F. The transfer of 0.50 percent of General Fund tax revenues and 50 percent of General Fund year-end balances that is described in subsection 5.80.020.B shall be temporarily suspended when revenue forecasts underlying the adopted budget anticipate a nominal decline in General Fund revenues, as compared to the revenue forecasts underlying the adopted budget for the fiscal year immediately prior. Automatic transfers shall remain suspended until positive revenue growth is reflected in the revenue forecasts underlying the adopted budget.
+
+G. In the first year during which positive revenue growth is again forecast, the automatic transfer of tax revenues described in subsection 5.80.020.B.2 shall be limited to 0.25 percent, followed by an automatic transfer of 0.50 percent in each year thereafter, unless the City again forecasts a nominal decline in General Fund tax revenues or the value of the Revenue Stabilization Fund reaches five percent of forecast tax revenues.
+
+H. The automatic transfer of 0.25 percent or 0.50 percent of General Fund tax revenues that is described in subsections 5.80.020.B.2 and 5.80.020.G shall also be temporarily suspended in any year that an expenditure from the Revenue Stabilization Fund is authorized in the adopted budget.
+
+(Ord. 125492, § 19, 2017; Ord. 123772, § 4, 2011; Ord. 123743, § 1, 2011; Ord. 123361, § 186, 2010; Ord. 122557, § 1, 2007; Ord. 121661 § 4, 2004; Ord. 121642 § 1, 2004; Ord. 120411, § 3, 2001; Ord. 119761 §§ 1, 5, 1999: Ord. 117977 § 1(part), 1995; Ord. 117256, § 1, 1994; Ord. 116497, § 2, 1992; Ord. 81301, § 1, 1952.)
