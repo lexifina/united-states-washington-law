@@ -1,0 +1,3 @@
+# 15.65.060 Submission of construction plans
+
+If conceptual approval of the preliminary application for the proposed new significant structure is obtained from the City Council, the applicant shall submit final construction plans to the Director of Transportation and the Director of the Seattle Department of Construction and Inspections for their final review and recommendation to the City Council. As part of the final review, the Directors shall review the structural adequacy and potential conflict with existing or proposed utilities, street lighting, traffic control devices, or other upcoming transportation projects. (Ord. 124919, § 60, 2015; Ord. 123919, § 22, 2012)
