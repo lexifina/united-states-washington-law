@@ -1,0 +1,5 @@
+# 5.78.180 Expenditures—Department of Neighborhoods.
+
+The Director of the Department of Neighborhoods is authorized to direct expenditures from the donations made to that Department’s programs that are in the City’s Gift Catalogue, as amended from time to time, or for which an account or subaccount for deposit of donations is established by ordinance. Such expenditures shall be consistent with the designation by the donor. The Director of Finance and Administrative Services is authorized to draw and to pay warrants against said accounts or subaccounts for such programs, or make appropriate transfers from such accounts or subaccounts, based on vouchers approved by the Director of Neighborhoods as to payee and purpose. If the applicable fund is solvent at the time payment is ordered, the Director of Finance and Administrative Services may elect to make payment by check.
+
+(Ord. 123361, § 182, 2010; Ord. 120794 § 145, 2002: Ord. 120181 § 26(part), 2000; Ord. 120114 § 30, 2000: Ord. 118546 § 5, 1997.)
