@@ -1,0 +1,5 @@
+# C. Exempt floor area. The following is not included in calculating floor area subject to the floor area limit:
+
+1. Floor area within an existing character structure either on the lot or an abutting lot within the same development site if the entire character structure is retained according to the provisions of subsection 23.73.024.C.4.
+
+2. For a project that retains an entire character structure on the lot according to the requirements of subsection 23.73.024.C.4, any floor area in a portion of the new structure that extends or cantilevers over the character structure; provided that the new structure does not alter the envelope or interior of the character structure. Connections between the new structure and the facades of the retained character structure that do not face a public street are allowed. (Ord. 126855, § 63, 2023; Ord. 125791, § 103, 2019; Ord. 125429, § 18, 2017; Ord. 124503, § 8, 2014; Ord. 123776, § 7, 2011; Ord. 123392, § 5, 2010; Ord. 123020, § 8, 2009; Ord. 122311, § 93, 2006; Ord. 121196 § 28, 2003; Ord. 120004 § 7, 2000.)
