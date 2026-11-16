@@ -1,0 +1,5 @@
+# 22.904.100 Approval of site and building plans.
+
+Site and building plans and specifications shall be examined by the Director of the Seattle Department of Construction and Inspections, and by the Fire Chief and the Director of Public Health, to whom the Director of the Seattle Department of Construction and Inspections shall supply copies. Upon approval of the Fire Chief and the Director of Public Health, and, upon being himself satisfied that the plans conform to the requirements of this Chapter 22.904 and other applicable ordinances, the Director of the Seattle Department of Construction and Inspections shall approve the same. One copy of approved plans shall be retained in the office of the Director of the Seattle Department of Construction and Inspections, one copy in the office of the Director of Public Health, and one copy, which shall be maintained in the mobile home park office, shall be returned to the applicant.
+
+(Ord. 124919, § 126, 2015; Ord. 109125 § 4 (part), 1980; Ord. 89715 § 3.030, 1960.)
