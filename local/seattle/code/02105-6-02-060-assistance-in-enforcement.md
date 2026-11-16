@@ -1,0 +1,5 @@
+# 6.02.060 Assistance in enforcement.
+
+The Boiler Inspector shall assist in the enforcement of the provisions hereof relating to stationary engineers and firemen; the Chief of the Fire Department and members of the Fire Department detailed as Inspectors shall assist in the enforcement of the provisions hereof, particularly with reference to gasoline stations; the Plumbing Inspectors of Public Health—Seattle and King County shall assist in the enforcement of the provisions hereof relating to master plumbers and journeyman plumbers and it shall be the duty of all department heads and the inspectors thereof to report in writing to the Director of Finance and Administrative Services and to the Chief of Police and, if a violation of Chapter 6.420 is involved, to the Director of the Seattle Department of Construction and Inspections any violations of this Subtitle I coming to their attention.
+
+(Ord. 124919, § 18, 2015; Ord. 123668, § 1, 2011; Ord. 123361, § 191, 2010; Ord. 120794, § 150, 2002; Ord. 117169, § 63, 1994; Ord. 102636, § 16, 1973; Ord. 65426, 1935; Ord. 53079, 1927; Ord. 48022, § 20, 1924.)
