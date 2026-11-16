@@ -1,0 +1,11 @@
+# 23.60A.072 Commencement of construction
+
+A. No construction pursuant to a shoreline substantial development permit authorized by this Chapter 23.60A shall begin or be authorized and no building, grading or other construction permits shall be issued by the Director until 21 days from the date the Director’s final decision granting the shoreline substantial development permit was filed with the Director of Ecology and the Attorney General; or until all review proceedings are terminated, if such proceedings were initiated within 21 days of the date of filing the Director’s final decision as defined in RCW 90.58.140 (5) and 90.58.140(6), except as provided in subsections 23.60A.072.B, 23.60A.072.C and 23.60A.072.D.
+
+B. Exception: Construction may be commenced no sooner than 30 days after the date of filing of a judicial appeal of a decision of the Shoreline Hearings Board approving the Director’s decision to grant the shoreline substantial development permit or approving a portion of the substantial development for which the permit was granted, unless construction is prohibited until all Superior Court review proceedings are final after a judicial hearing as provided in RCW 90.58.140. Any applicant who wishes to begin construction pursuant to this Section 23.60A.072 prior to termination of all review proceedings does so at the applicant’s own risk.
+
+C. Exception: If the permit is for a substantial development meeting the requirements of Section 23.60A.064, construction pursuant to that permit may not begin or be authorized until 21 days from the date the permit decision was filed as provided in RCW 98.58.140(6). Any applicant who wishes to begin construction pursuant to this Section 23.60A.072 prior to termination of all review proceedings does so at the applicant’s own risk.
+
+D. Exception: In the case of any permit or decision to issue a permit to the state of Washington Department of Transportation for the replacement of the floating bridge and landings of the state route number 520 Evergreen Point bridge on or adjacent to Lake Washington, construction may begin as provided in RCW 90.58.140(5). Any applicant who wishes to begin construction pursuant to this Section 23.60A.072 prior to termination of all review proceedings does so at the applicant’s own risk.
+
+(Ord. 124105, § 3, 2013)
