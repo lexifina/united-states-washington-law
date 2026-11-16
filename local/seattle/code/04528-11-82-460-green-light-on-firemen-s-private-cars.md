@@ -1,0 +1,3 @@
+# 11.82.460 Green light on firemen's private cars.
+
+Firemen, when approved by the chief of their respective service, shall be authorized to use a green light on the front of their private cars when on emergency duty only. Such green light shall be visible for a distance of two hundred feet (200') under normal atmospheric conditions and shall be of a type and mounting approved by the State Commission on Equipment. The use of the green light shall only be for the purpose of identification and the operator of a vehicle so equipped shall not be entitled to any of the privileges provided in Section 11.12.080 for the operators of authorized emergency vehicles. (RCW 46.37.185) (Ord. 108200, § 2(11.82.460), 1979.)
