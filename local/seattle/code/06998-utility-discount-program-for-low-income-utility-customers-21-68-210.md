@@ -1,0 +1,7 @@
+# UTILITY DISCOUNT PROGRAM FOR LOW-INCOME UTILITY CUSTOMERS 21.68.210
+
+thence north along last described centerline to its intersection with the centerline of East Cherry Street; thence east along last described centerline to its intersection with a line drawn midway between 32nd Avenue and 33rd Avenue; thence south along last described midway line to its intersection with the centerline of East Alder Street; thence east along last described centerline to its intersection with the production northwesterly of the northeasterly line of Lot 3, Block 3, Dodge and Dodge Addition, as recorded in Volume 3 of Plats, page 106, Records of King County, Washington; thence southeasterly along said produced and northeasterly line and same produced southeasterly to its intersection with the centerline of Lake Dell Avenue; thence southerly along last described centerline to its intersection with the production north of the centerline of the vacated alley as platted adjoining Block 49 in Yesler’s Third Addition as recorded in Volume 6 of Plats, page 41, Records of King County, Washington; thence south along last described centerline and same produced south to its intersection with the centerline of East Yesler Way; thence west along last described centerline to the beginning;
+
+and as illustrated by the blueprint map marked Exhibit "A"* attached to Ordinance 99641 and by this reference made a part of this subchapter.
+
+(Ord. 123361, § 373, 2010; Ord. 99641 § 2, 1971.)
