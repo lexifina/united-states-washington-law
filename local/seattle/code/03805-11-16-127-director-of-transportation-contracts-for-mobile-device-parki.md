@@ -1,0 +1,3 @@
+# 11.16.127 Director of Transportation—Contracts for mobile device parking fee payments and services; convenience fee.
+
+The Director of Transportation is authorized to prepare specifications for and to execute one or more contracts from time to time for the provision of services to allow persons to make valid payments by mobile devices as provided in Chapter 11.76 for parking areas regulated by parking payment devices. The Director of Transportation is authorized to determine and set forth in each contract a convenience fee in a reasonable amount to compensate the contractor for such service, which shall be added to the payment due. (Ord. 123941, § 2, 2012)
