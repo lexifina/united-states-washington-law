@@ -1,0 +1,5 @@
+# 5.78.160 Expenditures—Seattle Department of Construction and Inspections
+
+The Director of the Seattle Department of Construction and Inspections is authorized to direct expenditures for donations made to the Seattle Department of Construction and Inspections or former Department of Planning and Development or former Department of Design, Construction and Land Use programs in the City’s Gift Catalogue as designated by the donor; and the Director of Finance and Administrative Services is authorized to draw and to pay warrants against said program accounts or subaccounts on vouchers approved by the Director of the Seattle Department of Construction and Inspections as to payee and purpose. If the applicable fund is solvent at the time payment is ordered, the Director of Finance and Administrative Services may elect to make payment by check.
+
+(Ord. 124919, § 17, 2015; Ord. 123361, § 180, 2010; Ord. 120794, § 143, 2002; Ord. 120181, § 26, 2000; Ord. 120114, § 28, 2000; Ord. 116368, § 183, 1992; Ord. 114260, § 2, 1988.)
