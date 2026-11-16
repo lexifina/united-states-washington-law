@@ -1,0 +1,5 @@
+# 6.202.150 License—Application—Investigation.
+
+The Director may investigate the application. The Director shall request record checks, site inspections or confirmation of zoning compliance to be performed by appropriate City agencies when they are required by the new license code. If criminal conviction data is required, the Director may require that the applicant be fingerprinted for purposes of verifying identification. The agency to which such request has been directed shall ascertain whether the applicant, activity, and/or premises comply with the requirements of laws, rules, and regulations of laws, rules and regulations enforced by the agency. The agencies shall notify the Director in writing whether any violation is found, specifying any noncompliance. In the event a written reply is not received by the Director within thirty (30) days from the date of the original request for the check or inspection, the Director may issue the license if the applicant is deemed qualified to hold the license in all other respects.
+
+(Ord. 108934 § 1.070, 1980.)
