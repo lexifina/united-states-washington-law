@@ -1,0 +1,24 @@
+# 10.14.420 Sanitation standards for retail commercial fishing boat operations.
+
+No person shall dispense aquatic food from a retail commercial fishing boat that is not in compliance with the following standards:
+
+A. Ice and Water Used in Retail Operations. Ice and water used on a retail commercial fishing boat for dressing, storing or dispensing aquatic food must be from a source that is not contaminated and has not been disapproved by the Director.
+
+B. Refrigeration Levels. All fresh aquatic foods shall be kept under refrigeration while in storage or available for dispensing at a temperature not higher than forty (40) degrees Fahrenheit (four (4) degrees Celsius). Frozen aquatic foods not on display for dispensing shall be kept frozen in a cold storage area maintaining a temperature at or below zero (0) degrees Fahrenheit (minus eighteen (18) degrees Celsius). No frozen aquatic foods available for dispensing shall be stored or displayed at a temperature higher than fifteen (15) degrees Fahrenheit (minus nine (9) degrees Celsius). Every retail commercial fishing boat shall install a thermometer inside each storage and dispensing area or piece of equipment used for storage or display to measure the temperature therein and such area’s or equipment’s compliance with these requirements.
+
+C. Storage of Inedible Products. Inedible products and poisons must be stored in a location sufficiently separated from any aquatic foods to ensure that contamination of edible materials cannot occur.
+
+D. Use of Poisons. Poisons may be used on a retail commercial fishing boat only consistent with directions and labels on the poison package or container, and in a manner not prohibited by law.
+
+E. Live Animals on Premises. Live animals other than Seeing-eye, guide, hearing, and guard dogs shall be prohibited from being in any area of a retail commercial fishing boat where aquatic foods are stored or dispensed. Seeing-eye, guide, hearing, and guard dogs are permitted only in the area of a retail commercial fishing boat used for dispensing, and only when accompanying a blind or deaf consumer or when on guard duty.
+
+F. Packaging of Aquatic Foods. All aquatic foods, whether fresh or frozen, shall be packaged prior to being dispensed to a consumer. The packaging material used for such purpose shall consist of a container, carton, paper, plastic, cellophane, or other material that has not been disapproved by the Director, and shall be of such strength and quality as will prevent the aquatic food from becoming contaminated prior to being unwrapped by the consumer.
+
+G. Containment of Garbage and Refuse. Any garbage or refuse aboard a retail commercial fishing boat shall be kept in durable, easily cleanable, insect-proof and rodent-proof containers that do not leak and do not absorb liquids. Plastic bags and wet-strength paper bags may be used to line garbage containers. Outside storage of unprotected plastic bags, wet-strength paper bags, or baled units containing garbage or refuse is prohibited. In containers designed with drains, drain plugs shall be in place at all times, except during cleaning. Soiled containers shall be cleaned at a frequency that will prevent insect and rodent attraction. Each container shall be thoroughly cleaned on the inside and outside in a way that does not contaminate aquatic food. Liquid waste from compacting or cleaning shall be disposed of as sewage.
+
+H. Cleaning of Retail Commercial Fishing Boat and Equipment. Every retail commercial fishing
+boat, including its bulkheads, decks, holds, hatches, marine sanitation devices, toilets, and lavatories, and all equipment used in dispensing and storing aquatic food shall be kept clean and free of gear and other items not reasonably necessary to the catching, harvesting, dressing and retail operations of the boat. All retail commercial fishing boat or equipment surfaces with which aquatic foods may come in contact during dressing and retail operations shall be kept free of oil, debris, and other contaminants. All hatches and holds used to store aquatic foods shall be free of bilge water and evidence of infestation by insects, pests, or rodents. Dust, spiders, rodents, and insects shall be prevented from boarding or remaining on any such boat. Notwithstanding any other provision hereof, the presence of rust on any such boat or its equipment shall not be considered evidence of a lack of cleanliness so long as appropriate steps have been taken to prevent rust from coming into contact with aquatic foods.
+
+I. Ventilation. All hatches, holds, and other areas and equipment used for the storage of aquatic foods shall be kept free from smoke, steam and obnoxious odors. All hatches, holds, and equipment used for the storage of aquatic foods shall be periodically vented as necessary to prevent condensation from forming.
+
+(Ord. 110940 § 1(part), 1982.)
