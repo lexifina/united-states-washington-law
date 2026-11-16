@@ -1,0 +1,5 @@
+# 3.33.090 Director of Traffic Violations/Director of Information and Revenue.
+
+There shall be a Director of the Traffic Violations Bureau/Director of Information and Revenue. The Director shall be appointed by the judges of the Municipal Court subject to civil service laws and rules. The Director shall act under the supervision of the Traffic Violations Bureau. Before entering upon the duties of his or her office, the Director shall take and subscribe an oath the same as required for other officers of the City and shall execute a penal bond in such sum and with such sureties as the City’s legislative authority may direct and, subject to their approval, conditioned for the faithful performance of his or her duties, and that he or she will faithfully account to and pay over to the Director of Finance and Administrative Services all moneys belonging to the City which shall come into his or her hands as such Director. The Director shall be paid such compensation as may be provided in the salary schedule.
+
+(Ord. 123361, § 42, 2010; Ord. 120794, § 21, 2002; Ord. 116368, § 47, 1992; Ord. 113786, § 1(part), 1987.)
