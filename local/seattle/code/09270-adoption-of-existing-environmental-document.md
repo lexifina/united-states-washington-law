@@ -1,0 +1,60 @@
+# ADOPTION OF EXISTING ENVIRONMENTAL DOCUMENT
+
+Adoption for (check appropriate box) ☐ DNS ☐ EIS ☐ Other ___________________________
+
+Description of current proposal
+__________________________________________________________
+__________________________________________________________
+__________________________________________________________
+
+Proponent
+__________________________________________________________
+
+Location of current proposal
+__________________________________________________________
+__________________________________________________________
+__________________________________________________________
+
+Title of document being adopted
+__________________________________________________________
+
+Agency that prepared document being adopted
+__________________________________________________________
+
+Date adopted document was prepared
+__________________________________________________________
+
+Description of document (or portion) being adopted
+__________________________________________________________
+__________________________________________________________
+__________________________________________________________
+
+If the document being adopted has been challenged (WAC 197-11-630), please describe:
+__________________________________________________________
+__________________________________________________________
+__________________________________________________________
+
+The document is available to be read at (place/time)
+__________________________________________________________
+__________________________________________________________
+
+We have identified and adopted this document as being appropriate for this proposal after independent review. The document meets our environmental review needs for the current proposal and will accompany the proposal to the decisionmaker.
+
+Name of agency adopting document
+__________________________________________________________
+
+Current person, if other than responsible official ___________________________ Phone ___________________________
+
+Responsible official
+__________________________________________________________
+
+Position/title ___________________________ Phone ___________________________
+
+Address
+__________________________________________________________
+
+Date ___________________________ Signature ___________________________
+
+(Ord. 111866, § 1(part), 1984.)
+
+(Seattle 12-19)
