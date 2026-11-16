@@ -1,0 +1,5 @@
+# 25.24.050 Commission procedures
+
+The Commission shall adopt rules and regulations for its own government, not inconsistent with the provisions of this Chapter 25.24 or any other ordinance of the City. Meetings of the Commission shall be open to the public and shall be held at the call of the Chairperson and at such other times as the Commission may determine. All official meetings of the Commission shall keep minutes of its proceedings, showing the action of the Commission upon each question, and shall keep records of its proceedings and other official actions taken by it, all of which shall be immediately filed in the Department of Neighborhoods and shall be a public record. All actions of the Commission shall be by resolution which shall include the reasons for each decision. A majority vote shall be necessary to decide in favor of an applicant on any matter upon which it is required to render a decision under this Chapter 25.24.
+
+(Ord. 126685, § 86, 2022 [gender neutrality and style update]; Ord. 115958, § 37, 1991; Ord. 100475 § 5, 1971)
