@@ -1,0 +1,13 @@
+# 3.14.920 ADMINISTRATION
+
+and four members shall be appointed by the Commission as constituted; provided that, such appointments shall be made so as to reflect the diversity of the community.
+
+B. Seattle Human Rights Commission, Seattle LGBTQ (Lesbian, Gay, Bisexual, Transgender, Queer) Commission, and Seattle Disability Commission: For each of these commissions, eight members shall be appointed by the Mayor, eight members shall be appointed by the City Council, and four members shall be appointed by the Commission as constituted; provided, that such appointments shall be made so as to reflect the diversity of the community.
+
+C. Pursuant to the Get Engaged program, Chapter 3.51, one designated young adult position shall be added to each of these four commissions: the Seattle Women’s Commission, the Seattle Human Rights Commission, the Seattle LGBTQ (Lesbian, Gay, Bisexual, Transgender, Queer) Commission, and the Seattle Disability Commission. Pursuant to Section 3.51.030, the designated young adult shall be nominated by the Mayor and shall be subject to confirmation by the City Council by majority vote. The terms of service related to a young adult member’s role on each of these commissions shall be as set forth in Chapter 3.51.
+
+D. All appointments other than City Council appointments shall be subject to confirmation by a majority vote of the City Council. Each member appointed pursuant to the authority of this Section 3.14.920 shall serve for a term of two years, but no member of the Seattle Human Rights Commission shall serve more than two consecutive two year terms. No member of the Seattle Immigrant and Refugee Commission, Seattle Women’s Commission, or the Seattle Disability Commission shall serve more than three consecutive two year terms. The Seattle LGBT (Lesbian, Gay, Bisexual, Transgender) Commission does not have term limits. If a member is appointed to serve an unexpired term of a previous commission member, that term shall qualify as one of two consecutive terms only if the length of the unexpired term actually served is one year or more. Any vacancy shall be filled for the unexpired term in the same manner as an original appointment. A member whose term is ending may continue on an interim basis as a member with voting rights until such time as a successor for that position has been appointed by the City Council or confirmed by the City Council.
+
+([Commission name change by Ord. 126277, § 2, 2021]; Ord. 125370, § 1, 2017; Ord. 125231, § 4, 2016; Ord. 123734, § 1, 2011; Ord. 123219, § 1,
+
+2010; Ord. 123088, § 2, 2009; Ord. 120871, § 1, 2002; Ord. 120325, § 2, 2001; Ord. 119494, § 1, 1999; Ord. 118392, § 10, 1996; Ord. 116226, § 1, 1992; Ord. 115940, § 1, 1991; Ord. 109114, § 3, 1980.)
