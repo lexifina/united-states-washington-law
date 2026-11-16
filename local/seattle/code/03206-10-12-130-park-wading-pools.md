@@ -1,0 +1,3 @@
+# 10.12.130 Park wading pools.
+
+It is the intent and the understanding of the City in adopting the State rules and regulations that existing park wading pools will continue in use without installing the barriers contemplated by WAC 246-260-050(3) and WAC 246-260-130(4) through the administrative authorizations of the rules, e.g., the granting of a variance or finding of substantial equivalence in the use of trained attendants at wading pools during their daylight hours of operation, daily draining, and regular monitoring of water quality or through a modification of the rules pursuant to legislative review under RCW 34.05.610 through RCW 34.05.660. (Ord. 117092 § 1(part), 1994.)
