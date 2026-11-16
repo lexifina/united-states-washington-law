@@ -1,0 +1,7 @@
+# 21.16.330 Standards for measurements and analyses.
+
+Measurements, tests, and analyses of the characteristics of waters and waste to which reference is made in this chapter shall be determined in accordance with the standards prescribed by the most recent edition of "Standard Methods for the Examination of Water and Wastewater" (edited by Lenore S. Clesceri et alia, published by American Waterworks Association et alia). Other standards, such as Washington State Department of Ecology’s Analytical Methods for Petroleum Hydrocarbons and other USEPA test methods may also apply, depending on analytes and appropriate parameters, as determined by the Director of Seattle Public Utilities. In or on any property served by a side sewer carrying industrial wastes, the owner, occupant, or operator shall install a manhole in the side sewer to facilitate observation, sampling, and measurement of the wastes, when required by the Director of Seattle Public Utilities. Such manhole shall be accessible, safely located, and shall be constructed and installed in accordance with plans approved by the Director of Seattle Public Utilities. Such manhole shall be installed on the owner’s property and shall be installed and maintained by the owner, occupant, or operator at his or her expense.
+
+(Ord. 123494, § 35, 2010; Ord. 118396 § 110, 1996; Ord. 117242 § 22, 1994: Ord. 114298 § 31, 1988: Ord. 97016 § 32, 1968.)
+
+---
