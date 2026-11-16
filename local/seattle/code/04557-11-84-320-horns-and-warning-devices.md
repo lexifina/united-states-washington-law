@@ -1,0 +1,3 @@
+# 11.84.320 Horns and warning devices.
+
+Every motor vehicle when operated upon a street shall be equipped with a horn in good working order and capable of emitting sound audible under conditions of no background noise from a distance of not less than two hundred feet (200'), but no horn or other warning device shall emit an unreasonably loud or harsh sound which exceeds eighty-five (85) dB(a) at two hundred feet (200'). The driver of a motor vehicle shall when reasonably necessary to insure safe operation give audible warning with his horn but shall not otherwise use such horn when upon a street or alley. (RCW 46.37.380) (Ord. 108200, § 2(11.84.320), 1979.)
