@@ -1,0 +1,3 @@
+# 16.24.020 Filing of report.
+
+The master, owner or operator of any vessel shall file a report within forty-eight (48) hours with the Chief of Police of any accident involving death or personal injury requiring medical treatment beyond first aid in which such vessel shall have been involved in Seattle Harbor. The master or owner of any vessel shall file a report within ten (10) days of any accident if damage to the vessel and other property totals more than Two Thousand Dollars ($2,000) or there is a complete loss of the vessel. (Ord. 123151, § 1, 2009; Ord. 120023 § 59, 2000: Ord. 87983 § 16, 1959.)
