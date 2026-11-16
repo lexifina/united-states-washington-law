@@ -1,0 +1,3 @@
+# B. Inquiry
+
+Within 14 days after receiving an assertion of alleged improper governmental action, the Executive Director shall conduct a confidential preliminary inquiry to determine if the facts as asserted would constitute improper governmental action. The Executive Director shall communicate the results to the reporting individual along with the actions, if any, that will be taken. If, after a preliminary inquiry, the Executive Director determines that the facts as asserted would constitute improper governmental action, the Executive Director shall make a mandatory or discretionary referral, or may open an investigation.
