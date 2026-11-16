@@ -1,0 +1,3 @@
+# 22.904.310 Garbage containers.
+
+All garbage and other refuse from mobile home parks shall be deposited in tightly covered refuse containers of not less than twenty (20), nor more than thirty (30) gallons capacity, or equivalent approved by the Director of Public Health, which shall be in sufficient number to provide at least one (1) container for each two (2) mobile home lots. Such containers shall be located not more than two hundred feet (200') from any mobile home lot, and installed so as to prevent tipping, minimize spillage and container deterioration, facilitate cleaning and prevent rodent harborage. (Ord. 89715 § 5.060, 1960.)
