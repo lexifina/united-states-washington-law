@@ -1,0 +1,5 @@
+# 15.04.090 Refund of permit fee
+
+A. Whenever the fee paid for any use or occupation permit is in error for any reason, and an application is made for refund; the authorizing official shall certify the facts justifying the refund, the refund amount, and their approval of the refund; and upon presenting the certificate to the Director of Finance and Administrative Services; a warrant shall be drawn and paid in the amount stated. The necessary appropriations are then made and authorized. If the appropriate fund is solvent at the time payment is ordered, the Director may elect to make payment by check.
+
+B. Alternatively, whenever the fee paid for any use or occupation permit is in error for any reason, and an application is made for refund, the authorizing official shall verify the facts justifying the refund and approve a credit for future fees for using or occupying the public place. If the permit is closed any credit balance remaining will be refunded. (Ord. 126732, § 21, 2022; Ord. 123830, § 39, 2012; Ord. 123361, § 263, 2010; Ord. 120794, § 208, 2002; Ord. 120114, § 35, 2000; Ord. 117569, § 12, 1995; Ord. 116368, § 219, 1992; Ord. 84706, § 1, 1955.)
