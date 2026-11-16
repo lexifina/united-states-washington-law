@@ -1,0 +1,11 @@
+# Sec. 6. VACANCIES: HOW FILLED:
+
+A. APPOINTIVE OFFICES: If any appointive office shall become vacant, the same shall, except as is otherwise provided in this Charter, be filled in the same manner as if at the beginning of the term, and the person appointed to fill the vacancy shall hold office for the unexpired term.
+
+B. MAYOR AND OTHER ELECTIVE OFFICES: If the office of Mayor shall become vacant, the President of the City Council shall become Mayor; provided, that said President may within five days of such vacancy decline the office of Mayor, in which event the City Council shall select one of its members to be Mayor in the manner provided for filling vacancies in other elective offices. If any other elective office shall become vacant, the City Council shall, within twenty days thereafter, proceed to select by ballot a person to fill such vacancy, who shall possess the qualifications required for election to such office; such selection to be effective only upon the affirmative vote of a majority of all members of the City Council. If any elective office shall not be filled within twenty days after it becomes vacant, the City Council shall meet and ballot at least once each day, excluding Saturdays, Sundays and legal holidays, until such vacancy has been filled.
+
+C. PERSONS FILLING VACANCIES IN ELECTIVE OFFICE; LENGTH OF TERM: A person who thus succeeds to fill a vacancy in an elective office shall hold such office until a successor is elected and qualified. Such successor shall be elected at the next regular municipal general election or at a special election held in concert with the next state general election, whichever occurs first, and shall hold the office for the remainder of the unexpired term and until a successor is elected and qualified; provided, should a vacancy in an elective office occur after the filings for elective office have closed for the next regular municipal general election or state general election, no successor for the unexpired term shall be elected until the next succeeding regular municipal general election or state general election, whichever occurs first.
+
+Persons elected, succeeding ex officio, or selected to fill vacancies shall qualify within the same time and in the same manner as prescribed for persons elected for full terms.
+
+(Res. 22148, 1969; In 1946 Charter.)
