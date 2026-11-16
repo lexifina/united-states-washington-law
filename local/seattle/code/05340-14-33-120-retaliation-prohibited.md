@@ -1,0 +1,16 @@
+# 14.33.120 Retaliation prohibited
+
+A. No TNC or any other person shall interfere with, restrain, deny, or attempt to deny the exercise of any right protected under this Chapter 14.33.
+
+B. No TNC or any other person shall take any adverse action against any person because the person has exercised in good faith the rights protected under this Chapter 14.33. Such rights include but are not limited to the right to make inquiries about the rights protected under this Chapter 14.33; the right to inform others about their rights under this Chapter 14.33; the right to inform the person’s TNC, union, or similar organization, and/or the person’s legal counsel or any other person about an alleged violation of this Chapter 14.33; the right to file an oral or written complaint with the Agency, or bring a civil action for an alleged violation of this Chapter 14.33; the right to cooperate with the Agency in its investigations of this Chapter 14.33; the right to testify in a proceeding under or related to this Chapter 14.33; the right to refuse to participate in an activity that would result in a violation of city, state or federal law; and the right to oppose any policy, practice, or act that is unlawful under this Chapter 14.33.
+
+C. No TNC or any other person shall communicate to a person exercising rights protected under this Section 14.33.120, directly or indirectly, the willingness to inform a government employee or contracted organization that the person is not lawfully in the United States, or to report, or to make an implied or express assertion of a willingness to report, suspected citizenship or immigration status of a TNC driver or a family member of the TNC driver to a federal, state, or local agency because the TNC driver has exercised a right under this Chapter 14.33.
+
+D. It shall be considered a rebuttable presumption of retaliation if the TNC or any other person takes an adverse action against a person within 90 calendar days of the person’s exercise of rights protected in this Section 14.33.120. The TNC may rebut the presumption with clear and convincing evidence that the adverse action was taken for a permissible purpose.
+
+E. Proof of retaliation under this Section 14.33.120 shall be sufficient upon a showing that the TNC or any other person has taken an adverse action against a person and the person’s exercise of rights protected in Section 14.33.120 was a motivating factor in the adverse action, unless the TNC can prove that the action would have been taken in the absence of such protected activity.
+
+F. The protections afforded under this Section 14.33.120 shall apply to any person who mistakenly but in good faith alleges violations of this Chapter 14.33.
+
+G. A complaint or other communication by any person triggers the protections of this Section 14.33.120 regardless of whether the complaint or communication is in writing or makes explicit reference to this Chapter 14.33.
+(Ord. 126189, § 2, 2020.)
