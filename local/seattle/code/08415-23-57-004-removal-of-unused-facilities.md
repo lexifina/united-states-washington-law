@@ -1,0 +1,5 @@
+# 23.57.004 Removal of unused facilities.
+
+There shall be a rebuttable presumption that any major or minor communication utility or accessory communication device that is regulated by this chapter and that is not operated for a period of twelve (12) months shall be considered abandoned. This presumption may be rebutted by a showing that such utility or device is an auxiliary, back-up, or emergency utility or device not subject to regular use or that the facility is otherwise not abandoned. For those utilities deemed abandoned, all equipment, including but not limited to antennas, poles, towers, and equipment shelters associated with the utility or accessory communication device shall be removed within twelve (12) months of the cessation of operation. Irrespective of any agreement among them to the contrary, the owner or operator of such unused facility, or the owner of a building or land upon which the utility is located, shall be jointly and severally responsible for the removal of abandoned utilities or devices (Ord. 120928 § 27, 2002.)
+
+Subchapter II Major Communication Utilities
