@@ -1,0 +1,5 @@
+# 11.20.345 Post citation proof of financial responsibility.
+
+If a person cited for a violation of Section 11.20.340 appears in person before the court and provides written evidence that at the time the person was cited, he or she was in compliance with the financial responsibility requirements of Section 11.20.340, the citation shall be dismissed and the court may assess court administrative costs of Twenty-five Dollars ($25.00) at the time of dismissal. In lieu of personal appearance, a person cited for a violation of the financial responsibility requirements of Section 11.20.340 may, before the date scheduled for the person's appearance before the court, submit by mail to the court written evidence that at the time the person was cited, he or she was in compliance with the financial responsibility requirements of Section 11.20.340, in which case the citation shall be dismissed without cost, except that the court may assess court administrative costs of Twenty-five Dollars ($25) at the time of dismissal. (RCW 46.30.020(2)) (Ord. 121525 § 3, 2004; Ord. 115895, § 2, 1991; Ord. 115040 § 1(part), 1990.)
+
+---
