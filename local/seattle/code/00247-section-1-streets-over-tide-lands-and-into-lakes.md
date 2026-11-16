@@ -1,0 +1,5 @@
+# Section 1. STREETS OVER TIDE LANDS AND INTO LAKES:
+
+All streets, avenues and other public highways heretofore established upon, over or across any tide lands within The City of Seattle, or into the waters of Lake Washington, Lake Union, Green Lake or other lakes, streams or bodies of fresh water within The City of Seattle, either under and by virtue of the Constitution and laws of the State of Washington or under and by virtue of any charter or ordinance of The City of Seattle, or by the dedication of any plat within the City, or by any other lawful authority established as public streets or highways, are hereby continued, established and declared to be public streets and highways of The City of Seattle, subject to the same power of the City to control, improve or vacate the same as is or shall be provided for other public streets and highways within the City.
+
+The City Council may by ordinance extend, establish or vacate any street over or across or along the harbor, shore or tide lands in the City.
