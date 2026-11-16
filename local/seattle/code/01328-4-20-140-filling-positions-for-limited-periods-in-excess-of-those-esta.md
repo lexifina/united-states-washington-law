@@ -1,0 +1,3 @@
+# 4.20.140 Filling positions for limited periods in excess of those established
+
+The City Budget Director may, within the limits of moneys appropriated for "salaries," authorize filling positions for limited periods of no longer than one year, in excess of those established in the current budget and may authorize the use of unencumbered salary funds as a reimbursement for trainee positions budgeted in the Seattle Department of Human Resources. (Ord. 124567, § 38, 2014 [department name change and style update]; Ord. 123361, § 81, 2010; Ord. 120181, § 76, 2000 [department/department head name change]; Ord. 118397, § 67, 1996 [department name change]; Ord. 97330, § 47.3, 1968.)
