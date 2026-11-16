@@ -1,0 +1,11 @@
+# 22.210.090 Tenant income verification
+
+A. Within 30 days after the date of delivery of the tenant relocation information packet, each tenant of a dwelling unit to be demolished, changed in use, or substantially rehabilitated, or from which rent or income restrictions are to be removed, shall submit to the Director a signed and completed relocation assistance certification form certifying the names and addresses of all occupants of the dwelling unit, the total combined annual income of the occupants of the dwelling unit for the previous calendar year, and the total combined income of the occupants for the current calendar year. However, a tenant who, with good cause, is unable to return the certification form within 30 days may, within 30 days after the date of delivery of the tenant relocation information packet, submit to the Director a written request for an extension of time, which details the facts supporting the claim of “good cause.” If the request is submitted within the 30-day period and the facts constitute good cause in accordance with the rules adopted pursuant to this Chapter
+
+22.210, the deadline for submission of the tenant certification form shall be extended 30 days. When an extension has been granted, the Director shall notify the tenant and the owner of the extension.
+
+B. Any tenant who fails or refuses to submit the relocation assistance certification form, who refuses to provide information regarding the tenant’s income within 30 days of receipt of the information packet or any extension thereof, or who intentionally misrepresents any material information regarding income or entitlement to relocation benefits shall not be entitled to relocation assistance under this Chapter 22.210.
+
+C. If information submitted by a tenant on a relocation assistance certification form is incomplete, is inadequate, or appears to be inaccurate, the Director may require the tenant to submit additional information to establish eligibility for relocation assistance. If the tenant fails or refuses to respond within 15 days to the Director’s request for additional information, such tenant shall not be eligible for relocation assistance.
+
+(Ord. 126458, § 7, 2021; Ord. 118839, § 2, 1997; Ord. 117094, § 3, 1994; Ord. 115141, § 1, 1990.)
