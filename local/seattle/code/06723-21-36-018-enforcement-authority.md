@@ -1,0 +1,9 @@
+# 21.36.018 Enforcement authority.
+
+A. The Director of Seattle Public Utilities is authorized and directed to supervise and manage the collection and disposal of solid waste under this Chapter 21.36 and to provide, designate, and supervise places for the disposal thereof, and shall with the assistance of the Chief of Police have general charge of supervision over the administration and enforcement of this Chapter 21.36. The fire, health, engineering, construction, inspections and land use and other appropriate City departments are authorized to assist in enforcing the provisions of this Chapter 21.36.
+
+B. Upon a determination that in order to promote the public health, safety, or welfare and that the successful operation of the system for collection and disposal of solid waste within the City requires such action, the Director of Seattle Public Utilities may direct that anyone, including but not limited to the persons or organizations exempted from the proscription of Section 21.36.030, must deposit solid waste hauled by them at designated disposal sites or interim solid-waste handling sites. The determination by the Director of Seattle Public Utilities shall set forth the reasons therefor, shall be filed with the City Clerk and mailed on the date of filing to all persons and organizations covered by subsections 21.36.030.A through 21.36.030.D and subsection 21.36.030.F, and shall be published within three days thereafter in the City official newspaper.
+
+C. The Director of Seattle Public Utilities may request that the Chief of Police commission authorized representatives of the Director as nonuniformed special police officers with powers to enforce the provisions of the Solid Waste Code.
+
+(Ord. 124919, § 73, 2015; Ord. 118396, § 141, 1996; Ord. 117441, § 5, 1994; Ord. 116419, § 7, 1992; Ord. 114723, § 19, 1989; Ord. 113502, § 6, 1987; Ord. 107208, § 73, 1978; Ord. 96003, § 10, 1967.)
