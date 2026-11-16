@@ -1,0 +1,15 @@
+# 17.16.030 Seattle Center lease agreements
+
+The Seattle Center Director is hereby authorized, for and on behalf of The City of Seattle, to negotiate and execute lease agreements and to modify existing lease agreements for the use and occupancy of spaces within or on Seattle Center grounds or under the management of the Seattle Center for uses that are not Events, and to execute all other necessary documents in connection therewith provided that:
+
+A. Any lease agreement shall be in a standard form of agreement prepared with the assistance or advice of the City Attorney, or on a non-standard form contingent upon prior consultation with the City Attorney regarding the differences between the standard form and the non-standard form; and,
+
+B. Lease agreements for food and beverage services in the Armory and on the Seattle Center campus shall be for a term of no more than ten years and lease agreements for all other locations on the Seattle Center grounds shall be for a term of no more than five years without prior approval of the City Council by ordinance; provided, however, that the Seattle Center Director may enter into new leases for the same property with the same tenant upon different terms and conditions from a previous lease for the same property; and provided, however, that until December 31, 2022, the Seattle Center Director is authorized to modify the covenants and conditions and extend the term of any food and beverage service lease agreement for up to two additional years without prior approval of the City Council by ordinance; and
+
+C. The basic rent for Seattle Center lease agreements shall be at a rate that is commensurate with the quality of the space and prevailing market rates for similar property in the vicinity of Seattle Center. The Seattle Center Director is authorized to accept in-kind contributions of services for the City’s benefit in order to offset all or a portion of any cash rent due from not-for-profit organizations or any other entities as the Director deems reasonable; any such services to be accepted shall be specifically identified in the lease agreement along with a statement as to the amount of cash rent offset for such services.
+
+D. One or more parking spaces in Seattle Center parking facilities may, but need not, be provided to Seattle Center tenants in conjunction with such lease for no added consideration under new lease agreements, and under amendments of existing lease agreements, for such added cash rent or in-kind services for the City’s benefit as the Director deems reasonable, taking into consideration the parking rates established pursuant to Chapter 17.19.
+
+E. The authority in this Section 17.16.030 does not apply to: (1) agreements allowing the use of Seattle Center space for Events or (2) the use and occupancy of facilities described in the Terms and Conditions for Events at Seattle Center.
+
+(Ord. No. 126217, § 5, 2020; Ord. 124628, § 5, 2014; Ord. 124042, § 5, 2012; Ord. 123802, § 1, 2011; Ord. 123446, § 4, 2010; Ord. 123171, § 2, 2009; Ord. 115934, §§ 1, 2, 1991; Ord. 112790 § 1, 1986.)
