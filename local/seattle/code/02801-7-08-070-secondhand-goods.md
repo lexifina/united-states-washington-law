@@ -1,0 +1,4 @@
+# 7.08.070 Secondhand goods
+
+It shall be unlawful for any person to advertise the sale of any merchandise that is secondhand or used merchandise, or which consists of articles or units or parts known as "seconds," or that has been rejected by the manufacturer thereof as not first class, unless there be conspicuously displayed directly in connection with the name and description of such merchandise and each specified article, unit or part thereof, a direct and unequivocal statement, phrase, or word which will clearly indicate that such merchandise or such article, unit or part thereof so advertised is secondhand, used or consists of "seconds," or has been rejected by the manufacturer thereof as not first class as the fact shall be.
+(Ord. 68362, § 1, 1938 [added § 4(c) to Ord. 43475, 1922].)
