@@ -1,0 +1,4 @@
+# 5.55.165 Director of Finance and Administrative Services to make rules
+
+The Director of Finance and Administrative Services shall have the power and it shall be the Director’s duty, from time to time, to adopt, publish, and enforce rules and regulations not inconsistent with this Chapter 5.55, with Chapters 5.30, 5.35, 5.37, 5.38, 5.39, 5.40, 5.45, 5.46, 5.48, 5.50, 5.52, or 5.53, or with law for the purpose of carrying out the provisions of such chapters, and it shall be unlawful to violate or fail to comply with any such rule or regulation.
+(Ord. I-137, § 8, 2025; Ord. 126880, § 10, 2023; Ord. 126108, § 8, 2020; Ord. 125971, § 8, 2019; Ord. 125324, § 13, 2017; Ord. 124833, § 8, 2015; Ord. 123361, § 161, 2010; Ord. 122564, § 8, 2008; Ord. 122192, § 7, 2006; Ord. 122191, § 7, 2006; Ord. 120794, § 124, 2002; Ord. 120668, § 4, 2001.)
