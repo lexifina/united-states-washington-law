@@ -1,0 +1,7 @@
+# 4.20.450 Investments/Debt Director Compensation Program
+
+A. As recommended by the Seattle Human Resources Director, there is established a discretionary pay program to be known as the Investments/Debt Director Compensation Program, under which positions identified as “Investments/Debt Director” and “Assistant Investments/Debt Director” shall be compensated. This program shall be used by the Department of Finance and Administrative Services. Base pay for any position incumbent of the above titles shall be set by the appointing authority, and may not exceed the pay band maximum.
+
+B. Program administration. The Seattle Human Resources Director is authorized to develop and publish guidelines and a plan document to support the Department of Finance and Administrative Services in administration of the Investments/Debt Director Compensation Program. The Seattle Human Resources Director shall review the pay band at least every two years and, when appropriate, recommend a structure adjustment to the City Council. If the structure adjustment is approved by the City Council, the appointing authority shall determine whether position incumbents shall receive a base salary increase (market adjustment) to reflect any or all of the approved structure adjustment; provided, that no incumbent shall be eligible for the market adjustment if his or her performance in the most recent evaluation cycle failed to be described as “satisfactory” or better. The positions within the Investments/Debt Director Compensation Program are not eligible for
+
+(Seattle 9-21)
