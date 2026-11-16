@@ -1,0 +1,7 @@
+# 3.14.920 Commissions—Established—Membership
+
+There is established a Seattle Women’s Commission, to be composed of 21 members appointed from among those persons who are conscious of the discrimination against and oppression of women in this society, and who are working to eliminate these injustices; a Seattle Human Rights Commission, to be composed of 21 members who shall be representative residents and shall include representatives of minority communities, other protected classes, and persons with demonstrated concern and background in human rights; a Seattle LGBTQ (Lesbian, Gay, Bisexual, Transgender, Queer) Commission, to be composed of 21 members appointed from among those persons who are conscious of the discrimination against and oppression of lesbians, gays, and sexual minorities in this society, and who are working to eliminate these injustices; and a Seattle Disability Commission, to be composed of 21 members appointed from among those persons who are conscious of the discrimination against and oppression and neglect of people with disabilities, and who are working to eliminate these injustices. Upon the expiration of existing terms, new appointments to each position on each commission shall be made under this Section 3.14.920 by the authority originally appointing persons to that position, as follows:
+
+A. Seattle Women’s Commission: Eight members shall be appointed by the Mayor, eight members shall be appointed by the City Council,
+
+(Seattle 3-24)
