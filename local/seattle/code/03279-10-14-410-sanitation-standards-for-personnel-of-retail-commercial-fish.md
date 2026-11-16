@@ -1,0 +1,7 @@
+# 10.14.410 Sanitation standards for personnel of retail commercial fishing boats.
+
+A. Personal Hygiene Requirements. No person who works in or on a retail commercial fishing boat and handles, or who undertakes any of the functions connected with the dispensing of aquatic foods, shall use tobacco in any form while on duty, eat any food, or engage in any other potentially unsanitary practice or activity where aquatic foods are processed, dispensed or stored. Each such person shall put on clean outer garments in good repair immediately prior to dispensing aquatic food. Each such person shall wash his/her hands with soap and water immediately prior to dispensing any aquatic food that is not wrapped or otherwise protected against contamination; immediately after smoking, eating, drinking, or using the toilet; and otherwise during retail operations as necessary to keep them clean.
+
+B. Food and Beverage Service Workers Permits. Every person whose duties, for more than thirty (30) days, include the handling of unwrapped or unpackaged aquatic food shall obtain and file with his/her employer, or where self-employed shall obtain a valid Food and Beverage Worker’s Permit issued under RCW Chapter 69.06. No person shall employ for more than thirty (30) days any person whose duties include the handling of unwrapped or unpackaged aquatic food and who has not filed such permit with his/her employer.
+
+(Ord. 110940 § 1(part), 1982.)
