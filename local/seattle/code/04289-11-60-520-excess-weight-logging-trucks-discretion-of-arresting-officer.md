@@ -1,0 +1,4 @@
+# 11.60.520 Excess weight—Logging trucks—Discretion of arresting officer.
+
+Any person, firm or corporation using any City street or alley to reach or leave a state highway route for the purpose of transporting logs with weights authorized by state highway log tolerance permits, without first obtaining a City permit when required by the City, shall be subject to the penalties prescribed by Sections 11.60.060 through 11.60.130. For the purpose of determining gross weight the actual scale weight taken by the officer shall be prima facie evidence of such total weight. In the event the gross weight is in excess of the weight permitted by law, the officer may, within his discretion, permit the operator to proceed with his vehicles in combination. (RCW 46.44.047)
+(Ord. 112092, § 13, 1984; Ord. 108200, § 2(11.60.520), 1979.)
