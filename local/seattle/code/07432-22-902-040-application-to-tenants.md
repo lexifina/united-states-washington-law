@@ -1,0 +1,5 @@
+# 22.902.040 Application to tenants.
+
+This chapter shall apply only to those tenants and subtenants who occupy rental units in converted buildings at the time the notices, offers, and disclosures provided by this chapter are required to be delivered. This chapter shall not apply to tenants who take possession of a unit vacated by a tenant who has received the notices and other benefits provided by this chapter; provided, that developers shall disclose in writing to all tenants who take possession after service of the notice required by Section 22.902.060, that the unit has been sold or will be offered for sale as a cooperative. This disclosure shall be made prior to the execution of any written rental agreement or prior to the tenant’s taking possession whichever occurs earlier. A developer’s failure to disclose, within the time specified above, that the unit has been sold, or offered for sale shall entitle the tenant to all the protections and benefits of this chapter.
+
+(Ord. 115105, § 4, 1990; Ord. 107707, § 2.2, 1978.)
