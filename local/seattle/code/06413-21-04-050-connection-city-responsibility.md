@@ -1,0 +1,5 @@
+# 21.04.050 Connection—City responsibility
+
+Upon the presentation at the office of the Director of Finance and Administrative Services' receipt for the installation fees and the execution of the contract provided for in Section 21.04.030, the Director shall cause the premises described in the application, if the same abut upon a street in which there is a City water main, to be connected with the City's water main by a service pipe extending at right angles from the main to the property line, except as provided in Sections 21.04.060, 21.04.061, 21.04.062, 21.04.070, and 21.04.080. The City connection, which shall include a union placed at the end of pipe, and a stopcock placed within the curbline, shall be maintained by and kept within the exclusive control of the City.
+
+(Ord. 126268, § 4, 2021; Ord. 123361, § 342, 2010 [department head name change]; Ord. 120794, § 269, 2002 [department head name change]; Ord. 118396, § 18, 1996 [department head name change]; Ord. 116368, § 274, 1992 [department head name change and other cleanup]; Ord. 65877, § 5, 1935.)
