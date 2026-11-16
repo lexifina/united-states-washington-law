@@ -1,0 +1,7 @@
+# 6.295.150 Indemnification.
+
+The licensee shall indemnify and hold the City harmless from any and all losses, claims, actions or damages suffered by any person or persons by reason of or resulting from any negligence of the licensee or its agents, employees, or patrons or on account of any act or omission of the licensee in its exercise of its license or use or occupancy of any premises in connection with such license. In the event any suit or action is brought against the City, the licensee shall, upon notice of the commencement thereof, defend the same, at no cost and expense to the City, and promptly satisfy any final judgment adverse to the City or to the City and the licensee jointly; provided, that in the event the City determines that one (1) or more principles of governmental or public law are involved, the City retains the right to participate in such action. The above liability shall not be diminished by the fact, if it be a fact, that any such death, injury, damage, loss, cost or expense may have been, or may be alleged to have been, contributed to by the negligence of the City or its officers, employees or agents; provided, however, that nothing contained in this section shall be construed as requiring the licensee to indemnify the City against liability for damages arising out of bodily injury to persons or damage to property caused by or resulting from the sole negligence of the City, or its officers, employees or agents.
+
+(Ord. 120889, § 2(part), 2002.)
+
+Subchapter III Enforcement
