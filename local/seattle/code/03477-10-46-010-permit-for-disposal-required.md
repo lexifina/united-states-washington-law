@@ -1,0 +1,5 @@
+# 10.46.010 Permit for disposal required.
+
+It shall be unlawful for anyone to deposit or dispose of the cleanings of septic tanks, cesspools, grease traps and seepage pits within the City without a proper permit issued by the Director of Seattle Public Utilities authorizing the disposal of such cleanings at points to be specified by the Director of Seattle Public Utilities. The fee for such permit, which shall be issued only to the holder of a proper registration and inspection certificate to carry on or engage in the business of cleaning septic tanks, cesspools, grease traps and seepage pits issued by the Seattle-King County Health Department pursuant to law for carrying on such business, shall be $30 per month, payable in advance on the first day of each and every month to defray the costs of supervision of such waste disposal and in addition such permit holder shall deposit with the Director of Finance and Administrative Services in the Guaranty Deposit Fund the sum of $150 to guarantee compliance with the terms of Section 10.46.020.
+
+(Ord. 123361, § 248, 2010; Ord. 118396 § 11(part), 1996: Ord. 116368 § 209, 1992: Ord. 84055 § 1, 1955.)
