@@ -1,0 +1,12 @@
+# 25.20.040 Criteria for designation of the District.
+
+A. Historical. Columbia City has significance and value as part of the development of Seattle. Its early growth, like that of Seattle, Ballard and other Puget Sound settlements, was as a pioneer mill town. But while Seattle grew and remained dominant in the region, because of its harbor, and later the railroads, Columbia City developed less
+
+(Seattle 6-23) 25-234
+dramatically only to be annexed by Seattle after fourteen (14) years as an incorporated town. Nonetheless, Columbia City retained its identity even following annexation, and to this day remains a distinct and historic part of Greater Seattle. Columbia City as a separate municipality contributed to the historic growth of the Seattle Area from the time of its incorporation in 1893 until its annexation in 1907, growing with logging and railroad development. When the Seattle, Renton and Southern Railways stretched the seven (7) miles from Seattle to Columbia City in 1890 it claimed a lucrative two-way freight business. Columbia City shipped surplus lumber to a rebuilding Seattle (after 1889 fire) and Columbia City needed the finished goods Seattle could provide. Much of Columbia City’s lumber, as well as the goods from Seattle, went into its own buildings and lakeshore summer residences. Remote Columbia City, thanks to nearby Lake Washington and Wetmore Slough, was a busy summer escape for the neighboring city’s residents. Until the lowering of Lake Washington with the cutting of the Ship Canal, Wetmore Slough had been considered by Columbia City as its port to the sea.
+
+B. Sociological. The District is associated with the lives of many of the region’s pioneers through business, transportation and commercial activities and general pioneering efforts that were concentrated in the area.
+
+C. Architectural. A significant number of buildings within the Columbia City Landmark District embody distinctive characteristics of turn-of-the-century modest commercial and residential architecture. They possess integrity of location, compatibility of design, scale, and use of materials, and impart a sense of historic continuity, a feeling of association and a sense of place. The area is significant for landmark designation not only because of its buildings, but especially because of the total quality of an earlier small town: a pleasant admixture of commercial buildings, churches, apartments and houses, and within its core a small and integral park.
+
+(Ord. 107679 § 4, 1978)
