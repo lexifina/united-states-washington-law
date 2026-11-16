@@ -1,0 +1,12 @@
+# 16.32.050 Unseaworthy craft.
+
+A. It shall be unlawful for a master, owner or other person without a permit from the Chief of Police to tow or move in any fairway any vessel or obstruction which prior to movement or tow:
+
+1. Has been used as a permanent place of abode and was not engaged in navigation under its own power within ninety (90) days; or
+
+2. Appears or exists in an unseaworthy condition, uses or needs support from another vessel to remain afloat, or otherwise appears to lack the capacity for safe movement through and across navigable waters, other than the following: (a) barges, scows, log booms, or disabled but buoyant aircraft in tow by a towage company authorized to do business in the state, (b) vessels temporarily disabled by accident, collision, or other malfunction but otherwise seaworthy and capable of safe movement, and (c) vessels or obstructions being towed or moved by or under the control of the Chief of Police or the Director of Transportation.
+
+B. Any person seeking a permit to tow or move any vessel or obstruction identified in subsection A of this section shall apply to the Chief of Police therefor, and shall, irrespective of the distance to be moved, post a surety bond with the City in an amount that the Director of Transportation shall determine reflects the estimated expense of the removal of such vessel or obstruction in event of its breakup or sinking, provided the Chief of Police may accept in lieu thereof an indemnity agreement by a towage company agreeing to remove the vessel or obstruction within ten (10) days in event of breakup or sinking; and if not so removed, to reimburse the City any expense incurred by removal thereof by the City. In addition, the person seeking the permit shall specify the destination of the vessel or obstruction to be towed and, if the destination is a waterway, fairway, submerged street end or other area which requires a permit or other governmental approval for occupancy, shall secure and present such permit or approval to the Chief of Police when applying for the permit. An anchorage as defined in Chapter 16.04 of this title shall not be considered a permitted destination. The Chief of Police shall not issue a towing permit until all required
+permits, leases and occupancy agreements whether public or private, and other needed approvals have been issued.
+
+(Ord. 120023 § 67, 2000: Ord. 118409 § 129, 1996: Ord. 111349 § 2, 1983: Ord. 100171 § 15, 1971: Ord. 87983 § 71, 1959.)
