@@ -1,0 +1,16 @@
+# 11.16.125 Director of Transportation—Authority—Street and alley closures
+
+The Director of Transportation is authorized:
+
+A. To close, or authorize closure, of any street or alley or portion thereof to any or all traffic pursuant to the provisions of this Subtitle I;
+
+B. To close or authorize closure of any alley for entry or travel by the general public in order to make repairs or maintenance of the street; to accommodate construction on abutting properties or of utilities in the alley or a special use of an abutter under permit; to protect the public from a health or sanitation hazard, a hazard or obstruction in the alley or an unsafe structure on abutting property; or based on a recommendation of the Chief of Police that such a closure is necessary in order to prevent criminal activity occurring in or emanating from the alley. Unless otherwise ordered, the alley shall remain open to access by the following persons: owners and occupants of the abutting properties and their guests; agents of utilities with facilities in the alley or serving the abutting properties; government employees and emergency personnel in the performance of their duties; and permittees under a street use permit issued pursuant to Title 15. Upon ordering the closure, the Director shall cause the area to be posted with signs or barricades stating the hours of closure;
+
+C. To designate any streets for one way traffic and the required direction of such traffic;
+
+D. To close or authorize the closure during hours of darkness of any shoreline street end, as defined at Section 15.02.046, for entry, travel, or use by the general public, based on a determination that such a closure is necessary to control or prevent unlawful or disorderly behavior occurring in or emanating from the shoreline street end. The street end shall remain open to owners and occupants of abutting property and their guests for access and parking purposes, agents of utilities in the street end, government employees and emergency personnel in the performance of their duties, and permittees under a street use permit issued pursuant to Title 15. Upon ordering the closure, the Director shall cause the street
+
+(Seattle 12-23) 11-30
+end to be posted with a sign stating that the street end is closed from dusk to dawn, or such other hours as the Director deems appropriate.
+
+E. To close or authorize the closure of the Waterfront Promenade, the Overlook Walk, and other areas under the jurisdiction of the Department of Parks and Recreation in the park boulevard designated by Ordinance 126444, or portions of those areas, for entry, travel, or use by the general public during designated hours. Unless otherwise ordered, the area shall remain open to allow access by owners and occupants of the abutting properties and their guests, government employees or emergency personnel in performance of their duties; and permittees under a street use permit issued pursuant to Title 15. The Director shall cause the area proposed to be closed to be posted with a sign or signs stating that the designated area is closed from dusk to dawn, or such other hours as the Director deems appropriate. (Ord. 126444, § 6, 2021; Ord. 121389, § 1, 2004; Ord. 118409, § 13, 1996; Ord. 118369, § 2, 1996; Ord. 116871, § 1, 1993; Ord. 115995, § 2, 1991.)
