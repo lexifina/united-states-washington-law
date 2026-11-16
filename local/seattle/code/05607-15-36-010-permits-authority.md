@@ -1,0 +1,7 @@
+# 15.36.010 Permits—Authority
+
+A. The Director of Transportation, or as to park drives and boulevards the Superintendent of Parks and Recreation, may grant permits for construction equipment, including but not limited to cranes, lifts, or booms; for purposes including but not limited to raising or lowering machinery or any other heavy articles over or on a portion of the public place. The permittee shall ensure that the permitted activity minimizes soil compaction and protects the public place, including but not limited to pervious pavement, green stormwater infrastructure, and street trees; as necessary for and subject to the conditions and regulations prescribed for the safety and convenience of the public. Upon completing the permitted activity, the permittee shall restore the public place to the condition that existed prior to use occurring in the public place. The Director of Transportation, or as to park drives and boulevards the Superintendent of Parks and Recreation, may restrict heavy equipment on pervious surfaces and other non-paved public place areas.
+
+B. Street trees shall not be removed to clear space or accommodate lifting heavy equipment unless the Director of Transportation, or as to park drives and boulevards the Superintendent of Parks and Recreation, determines that no other physically feasible option exists to accommodate the lifting of heavy equipment.
+
+(Ord. 124951, § 13, 2015; Ord. 118409, § 83, 1996; Ord. 117569, § 91, 1995; Ord. 90047, § 32, 1961.)
