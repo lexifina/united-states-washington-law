@@ -1,0 +1,11 @@
+# 14.08.180 Decision and order
+
+A. Within 30 days after conclusion of the hearing, the Hearing Examiner shall prepare a written decision and order, file it as a public record with the City Clerk, and provide a copy to each party of record and to the Department.
+
+B. Such decision shall contain a brief summary of the evidence considered and shall contain findings of fact, conclusions of law upon which the decision is based, and an order detailing the relief deemed appropriate, together with a brief statement of the reasons supporting the decision.
+
+C. In the event the Hearing Examiner or a majority of the panel composed of the Hearing Examiner and Commissioners determines that a respondent has committed an unfair practice under this Chapter 14.08, the Hearing Examiner may order the respondent to take such affirmative action or provide for such relief as is deemed necessary to correct the practice, effectuate the purpose of this Chapter 14.08, and secure compliance therewith, including but not limited to, rent refund or credit, reinstatement to tenancy, affirmative recruiting and advertising measures, reasonable attorney’s fees and costs, or to take such other action as in the judgment of the Hearing Examiner will carry out the purposes of this Chapter 14.08. The Hearing Examiner may grant any relief that could be ordered by a court, including actual damages, damages for loss of the right to be free from discrimination in real estate transactions, injunctive or equitable relief, any other appropriate remedy set forth in the federal Fair Housing Amendments Act of 1988 (42 U.S.C. §3601 et seq.), and assessment of civil penalties as set forth in Section 14.08.185. An order may include the requirement for a report on the matter of compliance.
+
+D. Any person aggrieved by a final order of the Hearing Examiner may appeal the order on the record to an appropriate court.
+
+E. The Department in the performance of its functions may enlist the aid of all departments of City government, and all said departments are directed to fully cooperate with the Department. (Ord. 123899, § 14, 2012; Ord. 121593 § 23, 2004; Ord. 117615 § 6, 1995: Ord. 116818, § 22, 1993: Ord. 113610 § 6, 1987; Ord. 112903 § 19, 1986; Ord. 109208 § 7, 1980: Ord. 104839 § 10, 1975.)
