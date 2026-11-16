@@ -1,0 +1,5 @@
+# 3.33.150 Judicial officers
+
+The judges of the Municipal Court may employ judicial officers to assist in the administration of justice and the accomplishment of the work of the Court as said work may be assigned to it by statute or ordinance. The duties and responsibilities of such officers shall be judicial in nature and shall be fixed by Court rule as adopted by the Municipal Court judges or fixed by ordinance. The judicial officers may be authorized to hear and determine cases involving the commission of traffic infractions and violations as provided in RCW Chapter 46.63 and Title 11 and other applicable portions of the Seattle Municipal Code, and cases involving the commission of civil infractions and violations as provided for in RCW Chapter 7.80. The Presiding Municipal Court Judge may appoint the judicial officers as judges pro tempore pursuant to RCW 35.20.200 and Section 3.33.130; provided that, the judicial officer need not be a resident of the City.
+
+(Ord. 124684, § 1, 2015; Ord. 119338 § 1, 1999; Ord. 113786, § 1(part), 1987.)
