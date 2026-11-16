@@ -1,0 +1,5 @@
+# 20.84.215 Relocation payments not considered income.
+
+A. As provided by state and federal law, no relocation payment received by a Displaced Person as a result of displacement for a program or project with Federal or State Financial Assistance shall be considered income for the purpose of any income tax or any tax imposed under Title 82 RCW or for purposes of determining eligibility or the extent of eligibility of any Person for assistance under state law, the Social Security Act or any other Federal law, except for any Federal law providing low-income housing assistance. Such payments shall not be deducted from any amount to which any recipient would otherwise be entitled under Title 74 RCW.
+
+B. A relocation assistance payment received pursuant to this chapter by a Displaced Person as a result of displacement for a Program or Project shall not be considered income to the extent allowed by state and federal law, and shall not be considered income for purposes of determining eligibility for or the extent of eligibility of any Person for City programs. (Ord. 121998, § 13, 2005.)
