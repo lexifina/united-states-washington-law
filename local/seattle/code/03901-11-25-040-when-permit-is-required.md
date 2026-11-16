@@ -1,0 +1,6 @@
+# 11.25.040 When permit is required.
+
+A parade permit is required for marches of 50 or more persons, or for parades involving motorized vehicles, bicycles, floats, animals or large objects that require more than one person to move and control or for any march conducted in the street or that would require closure of any portion of a public street. No person shall conduct or participate in a parade upon any street or alley in the City without first submitting an application to the Chief of Police and obtaining a permit from the Chief of Police to do so. Upon submitting a written application to the Chief of Police, the Chief of Police shall grant a permit in accordance with this Chapter.
+A parade permit is also required for marches that are conducted on sidewalks that also require traffic control at intersections (See SMC 11.25.110). No parade permit is required where marchers remain on sidewalks and obey all traffic signals and laws at intersections. No parade permit is required, nor will one be issued, for any procession of less than 50 persons on foot, in wheelchairs or in strollers. Closure of streets, or a portion thereof, is required whenever the parade includes the use of vehicles, floats, non-domesticated animals or other objects or things whose size or dimensions are incompatible with use on a sidewalk.
+
+(Ord. 122999, § 2, 2009)
