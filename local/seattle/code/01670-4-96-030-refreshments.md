@@ -1,0 +1,7 @@
+# 4.96.030 Refreshments.
+
+A. To assist in performance of assigned activities or to show appreciation of time and service donated or of meritorious compensated service, the heads of City employing units may provide light refreshments to volunteers and, as a condition of employment, to compensated City staff, or any of the same, during or immediately after the performance of their duties if (1) funds are appropriated in the City's annual budget for the employing unit for providing refreshments to volunteers and such staff, or (2) the refreshments are donated to the City for such purposes. For this purpose, the head of a city employing unit may authorize an organization that regularly provides or coordinates volunteers, to maintain furniture, machines and/or equipment for dispensing light refreshment to volunteers and to compensated City staff, and subject to the authorization of the Director of Finance and Administrative Services, contract with such an organization for providing volunteers and such staff with light refreshments as authorized in this section.
+
+B. The term, "light refreshments," is illustrated by these examples: coffee, tea, milk, hot chocolate, fruit juices, soft drinks and nonalcoholic beverages; doughnuts, cakes, pies, cookies, fruit, sandwiches, and light snacks; and when donated to the City for an activity or to assist volunteers and further motivate compensated City staff and volunteers, the food and drink supplied by the donor.
+
+(Ord. 123361, § 111, 2010; Ord. 120794 § 77, 2002; Ord. 115303 § 3, 1990: Ord. 111787 § 3, 1984.)
