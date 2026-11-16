@@ -1,0 +1,3 @@
+# 6.295.120 License—Limited to licensee.
+
+Any license issued under this chapter shall apply to a single licensee, and shall not be transferable to other persons or licensees. The licensee may use such license at any all-ages dance venue or venues; provided, however, that such use shall not excuse the licensee or venue from compliance with any ordinance, rule or requirement that may relate to such licensee or venue, including but not limited to building, land-use, planning, health and fire codes; and provided further that such use shall not result in an extension of the duration of such license. (Ord. 120889, § 2(part), 2002.)
