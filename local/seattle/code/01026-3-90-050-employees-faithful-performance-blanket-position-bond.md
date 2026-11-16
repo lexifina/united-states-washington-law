@@ -1,0 +1,7 @@
+# 3.90.050 Employees faithful performance blanket position bond
+
+A. All officers and employees of the City, including employees of the Seattle Public Library, shall be covered by a public employees faithful performance blanket position bond or, if it is impracticable to obtain such bond, insurance, including self-insurance, that provides equivalent coverage. Such bond or insurance shall be conditioned to indemnify and save the City harmless from loss sustained by the City from or due to theft, dishonesty, or fraudulent conduct of any officer or employee or to failure of any officer or employee to faithfully perform the duties of his or her office or position, and further conditioned that no third person shall have any right of action on the bond or insurance for any acts or conduct or failure to act of the officer or employee.
+
+B. Such performance bonds or insurance shall be in an amount to indemnify the City for loss which may reasonably be anticipated due to theft, dishonesty, or fraudulent conduct of any and all officers or employees or failure to any officers or employees to faithfully perform the duties of his or her office or position during the term of the bond. The Director of Finance and Administrative Services shall set the amount of the bond or insurance, including the amount of any applicable deductibles.
+
+(Ord. 123361, § 54, 2010; Ord. 120794, § 29, 2002 [department head name change]; Ord. 118912, § 23, 1998; Ord. 117408, § 12, 1994 [department name change]; Ord. 112072, § 4, 1984; Ord. 101084, § 2, 1972; Ord. 93603, § 5, 1965.)
