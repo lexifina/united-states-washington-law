@@ -1,0 +1,4 @@
+# 11.84.160 Windshield wiper.
+
+The windshield on every motor vehicle shall be equipped with a device for cleaning rain, snow, or other moisture from the windshield, which device shall be so constructed as to be controlled or operated by the driver of the vehicle. No person shall operate a motor vehicle which is not equipped with such device or devices in good working order capable of cleaning the windshield thereof over two (2) separate arcs, one each on the left and right side of the windshield, each capable of cleaning a surface of not less than one hundred twenty (120) square inches, or other device or devices capable of accomplishing substantially
+the same result. Every windshield wiper upon a motor vehicle shall be maintained in good working order. (RCW 46.37.410(2)(3)) (Ord. 108200, § 2(11.84.160), 1979.)
