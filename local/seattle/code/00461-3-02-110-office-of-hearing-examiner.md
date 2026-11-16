@@ -1,0 +1,20 @@
+# 3.02.110 Office of Hearing Examiner
+
+A. There is created the Office of Hearing Examiner as a separate and independent office of the City for the conduct of hearings in rulemaking and contested cases as provided in this chapter or other applicable ordinances. The Office of Hearing Examiner shall not be in the municipal court as contemplated in RCW 35.20.205.
+
+B. Appointment to the Office of Hearing Examiner shall be made by the City Council, from among no fewer than three persons recommended by a committee composed of the Seattle Human Resources Director, the King County Ombudsman or equivalent King County officer, and a private attorney selected by the Seattle/King County Bar Association. The Civil Service Commission having filed as a permanent record in the Office of the City Comptroller its recommendation that the Office of Hearing Examiner is a professional or administrative office or position similar to offices and positions designated in Article XVI, Section 11 of the City Charter and should not be included in the classified civil service, such office shall not be included in the classified civil service. Each Hearing Examiner shall be appointed to an initial term of one year and may thereafter be reappointed to subsequent four year terms, subject to removal for cause by the City Council.
+
+C. Upon the occurrence of a vacancy in the position of Hearing Examiner, the senior Deputy Hearing Examiner in the Office of Hearing Examiner shall perform, in addition to his/her regular duties, the duties of the Hearing Examiner unless the President of the City Council and the Chair of the committee responsible for land use legislation concur, and indicate their concurrence in writing filed with the City Clerk, that the interests of the City would be better served by the designation of another person to serve as acting Hearing Examiner until such time as a Hearing Examiner is appointed through the process set forth in subsection 3.02.110.B.
+
+D. The Hearing Examiner’s performance as a department head may be reviewed annually through a process developed by the Council President or his/her designee for this process, or at a minimum, prior to consideration of reappointment.
+
+E. The Hearing Examiner is authorized from time to time to appoint Hearing Examiners Pro Tempore to serve on a day-to-day basis during the absence, unavailability, incapacity, or disqualification of the Hearing Examiner or to enable the Hearing Examiner to meet statutory deadlines. All regulations and rules that apply to the Hearing Examiner and Deputy Hearing Examiner, including those related to disqualification or recusal, shall also apply to any Hearing Examiners Pro Tempore.
+
+(Seattle 12-19) 3-8
+F. There is created in the Office of Hearing Examiner the position of Deputy Hearing Examiner. The Civil Service Commission having filed as a permanent record in the Office of the City Comptroller its recommendation that the position of Deputy Hearing Examiner is a professional or administrative office or position similar to offices and positions designated in Article XVI, Section 11 of the City Charter and should not be included in the classified civil service, such position shall not be included in the classified civil service. Each Deputy Hearing Examiner shall be appointed by the Hearing Examiner, shall perform such duties as shall be required by the Hearing Examiner, and may be removed at will by the Hearing Examiner.
+
+G. Each Hearing Examiner, and each Deputy Hearing Examiner, shall be an attorney having training and experience for the conduct of administrative or quasi-judicial hearings, or shall have such other qualifications as may be prescribed by ordinance providing for the appointment of a special Hearing Examiner.
+
+(Ord. 125964, § 2, 2019; Ord. 124567, § 2, 2014 [department head name change and other cleanup]; Ord. 121379, § 1, 2003; Ord. 106724, § 1, 1977; Ord. 106477, § 1, 1977; Ord. 104383, § 1, 1975; Ord. 102228, § 10, 1973.)
+
+Reviser’s notes—The civil service exemptions in 3.02.110.B and 3.02.110.F are in Comptroller (Clerk) Files 277182 and 281103, respectively.
