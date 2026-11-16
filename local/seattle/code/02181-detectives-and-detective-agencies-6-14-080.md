@@ -1,0 +1,5 @@
+# DETECTIVES AND DETECTIVE AGENCIES 6.14.080
+
+taining and being the owner and holder of a valid and subsisting license so to do, to be known as a "private detective license," the fee for which shall be and is fixed in the sum of Forty-five Dollars ($45.00) per year; provided, that a private detective license shall without the payment of any fee therefor be issued to an individual, to one (1) member of a partnership, or firm, or to one (1) officer of a corporation holding a detective agency license, or employed by a holder of a detective agency license. On such private detective license shall be designated the number of the detective agency license by reason of which the private detective license is issued, and such license shall be in force and effect only so long as such person is possessed of, or is a member of a partnership or officer of a corporation holding, or is employed by the holder of, such detective agency license.
+
+(Ord. 113185 § 1(part), 1986: Ord. 110888 § 1(part), 1982: Ord. 106063 § 1, 1976: Ord. 67473 § 5, 1937: Ord. 48022 § 90-2, 1924.)
