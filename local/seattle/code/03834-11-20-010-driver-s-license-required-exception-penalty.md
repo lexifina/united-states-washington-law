@@ -1,0 +1,5 @@
+# 11.20.010 Driver's license required—Exception—Penalty.
+
+A. No person, except those expressly exempted by RCW Chapter 46.20, shall operate a motor vehicle within the City unless such person has a valid driver's license issued under the provisions of RCW Chapter 46.20.
+
+B. A violation of this section is a misdemeanor and is a lesser included offense within the offense described in Section 11.56.320 or Section 11.56.340. However, if a person in violation of this section provides the citing officer with an expired driver's license or other valid identifying documentation under RCW 46.20.035 at the time of the stop and is not in violation of Section 11.56.320 or Section 11.56.340, the violation of this section is an infraction and is subject to a penalty of Two Hundred Fifty Dollars ($250). If the person appears in person before the court or submits by mail written proof that he or she obtained a valid license after being cited, the court shall reduce the penalty to Fifty Dollars ($50). (RCW 46.20.021) (Ord. 118105 § 1, 1996; Ord. 116872, § 2, 1993; Ord. 109476 § 3(part), 1980: Ord. 108200, § 1(11.20.010), 1979.)
