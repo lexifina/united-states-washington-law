@@ -1,0 +1,5 @@
+# 11.12.100 Authorized work upon street.
+
+The provisions of this subtitle relating to the operation of vehicles upon the streets or alleys of this City shall not apply to any persons, vehicles or other equipment while actually engaged in authorized work upon the surface of a street or alley insofar as suspension of the provisions of this subtitle are reasonably necessary for the carrying on of such work. Reasonable precautions must be taken to apprise and protect the users of such street or alley, in conformance with the guidelines set forth in the City’s Traffic Control Manual for In-street Work which is adopted by reference, and three (3) copies of which are filed with the City Clerk. Such provisions of this subtitle shall apply to such persons, vehicles and other equipment when traveling to and from such works. The contract or permit for such authorized work shall set forth the extent of such suspension, and over what portions of the street or alley the suspensions shall apply. (RCW 46.61.030)
+
+(Ord. 108200, § 2(11.12.100), 1979.)
