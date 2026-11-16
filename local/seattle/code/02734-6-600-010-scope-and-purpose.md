@@ -1,0 +1,5 @@
+# 6.600.010 Scope and purpose
+
+This Chapter 6.600 applies to all short-term rental operators and short-term rental platforms that facilitate short-term rental operators to offer a dwelling unit, or portion thereof, for short-term rental use within The City of Seattle, and to all bed and breakfast operators who list a bed and breakfast unit on a short-term rental platform. The ordinance enacting this Chapter 6.600 is an exercise of the City’s police power to license short-term rental platforms, short-term rental operators and bed and breakfast operators. The purpose of the ordinance is to preserve the City’s permanent housing stock, balance the economic opportunity created by short-term rentals with the need to maintain supply of long-term rental housing stock available at a range of prices, reduce any indirect negative effects on the availability of affordable housing, create a level playing field for all parties engaged in the business of providing lodging, and protect the livability of residential neighborhoods.
+
+(Ord. 125490, § 1, 2017.)
