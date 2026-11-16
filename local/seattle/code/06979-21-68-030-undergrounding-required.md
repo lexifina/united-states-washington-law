@@ -1,0 +1,5 @@
+# 21.68.030 Undergrounding required.
+
+Everyone owning, using or maintaining any such wires are directed, ordered and required to place the same underground as their interest therein may appear, and at their own cost and expense, and thereafter, at their own cost and expense, to maintain and replace the underground wires as public interest may require and to the satisfaction, and subject to the supervision, of the Seattle Department of Transportation in consultation with the City Light Department and Seattle Public Utilities, as appropriate. Pavement or sidewalk restoration and repair shall be completed to the satisfaction of the Seattle Department of Transportation; sewer, water main, or public utility equipment or facilities restoration and repair shall be completed to the satisfaction of Seattle Public Utilities; and electrical connections, and electrical equipment, wiring, or conduit restoration or repair, shall be completed to the satisfaction of the City Light Department.
+
+(Ord. 123361, § 364, 2010; Ord. 90695 § 3, 1961.)
