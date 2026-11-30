@@ -1,0 +1,6 @@
+# CRLJ 13.04 - SETOFFS AGAINST ASSIGNEES
+
+CRLJ 13.04 
+SETOFFS AGAINST ASSIGNEES 
+ 
+[Rescinded. Provisions transferred to rule 13.]
