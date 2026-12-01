@@ -14,7 +14,7 @@ The Constitution of the State of Washington and the Revised Code of Washington (
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
 | `constitution/` | Constitution of the State of Washington (1889, as amended): Preamble and Articles I to XXXII, 270 units | 1 | One version, the current text in the Legislature's PDF printed 11 December 2025 |
-| `title-9a-criminal-code/` | Title 9A RCW, Washington Criminal Code (402 sections) | 1 | One version, the Code Reviser's current text (section files) |
+| `code/title-9a-criminal-code/` | Title 9A RCW, Washington Criminal Code (402 sections) | 1 | One version, the Code Reviser's current text (section files) |
 | `title-*/` | Every other RCW title, one folder per title | 1 | One version, the Code Reviser's certified text (combined title PDF) |
 
 Titles were added in parts from 2 November 2026; `data/versions.json` lists what each commit holds. Since 2026-11-30 it also holds session laws (`session-laws/`), the Washington Administrative Code (`administrative-code/`) and the Washington State Register (`register/`). The code has no amendment history yet.
